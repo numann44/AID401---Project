@@ -1,0 +1,37 @@
+{
+  "question_id": "e685771734523370230eeb258d94c3dd",
+  "document_id": "4019726b5c5f1860e8e050030da24a5a",
+  "page": 1,
+  "image_path": "data/pages/dev/4019726b5c5f1860e8e050030da24a5a.png",
+  "question": "What is the company's total other non-current assets as at December 31, 2018?",
+  "prediction": [
+    "8620",
+    "thousand"
+  ],
+  "draft": [
+    "8620",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 157.926,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/e685771734523370230eeb258d94c3dd/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 46.712
+    },
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/e685771734523370230eeb258d94c3dd/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 64.669
+    }
+  ]
+}

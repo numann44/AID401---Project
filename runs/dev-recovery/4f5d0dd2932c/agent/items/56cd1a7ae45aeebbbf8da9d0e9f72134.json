@@ -1,0 +1,18 @@
+{
+  "question_id": "56cd1a7ae45aeebbbf8da9d0e9f72134",
+  "document_id": "13c5057e813cedb2666f3422749a2070",
+  "page": 1,
+  "image_path": "data/pages/dev/13c5057e813cedb2666f3422749a2070.png",
+  "question": "How many antidilutive shares were excluded for the year ended September 30, 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "answer_source": "unanswered",
+  "fallback_attempted": false,
+  "strict_stop": "no_progress",
+  "trace_path": "runs/dev30-C-985d1706171d/items/56cd1a7ae45aeebbbf8da9d0e9f72134.json",
+  "baseline_item": null,
+  "calls": 4,
+  "seconds": 137.734
+}

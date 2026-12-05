@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "9623a2062c2a0cff015e3b09b85a966ed6f844bbb1f6633fd33eee3c79e735ed",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [120, 190, 870, 210], \"reason\": \"The previous region contains the table but lacks the explicit column headings for the years and the unit caption for the discount rate. The heading 'Discount rate:' is visible but the table row and column labels are not fully captured in the previous region. Inspecting the table heading will ensure the correct context for the data cells.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        120,
+        190,
+        870,
+        210
+      ],
+      "reason": "The previous region contains the table but lacks the explicit column headings for the years and the unit caption for the discount rate. The heading 'Discount rate:' is visible but the table row and column labels are not fully captured in the previous region. Inspecting the table heading will ensure the correct context for the data cells."
+    },
+    "usage": {
+      "completion_tokens": 100,
+      "prompt_tokens": 2432,
+      "total_tokens": 2532,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 47.98,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    365
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "question_id": "d534bc8beaefb6a159e37407fcd17ee9",
+  "document_id": "1dcc49e0d122ddd39f5df46093f57e4d",
+  "page": 1,
+  "image_path": "data/pages/dev/1dcc49e0d122ddd39f5df46093f57e4d.png",
+  "question": "What was the fair value of derivatives non-current liability in 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "no_progress",
+  "calls": 4,
+  "tools_used": 4,
+  "crop_attempts": 1,
+  "seconds": 231.959,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            167,
+            417,
+            817,
+            447
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    167,\n    417,\n    817,\n    447\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 74.881,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 2039,
+          "total_tokens": 2093,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        5,
+        267,
+        979,
+        522
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "1dcc49e0d122ddd39f5df46093f57e4d",
+          "page": 1,
+          "box": [
+            0.005,
+            0.267,
+            0.979,
+            0.522
+          ],
+          "crop_path": "runs/dev30-B-a60b89d7dafb/crops/d534bc8beaefb6a159e37407fcd17ee9/1.png",
+          "size_px": [
+            2393,
+            817
+          ],
+          "seconds": 0.226,
+          "sha256": "eba9514c028a161948b63f5b30682200c28d65db1cccf6b1510e070fafeba584"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Derivative financial instruments, non-current liability\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"41,837\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Derivative financial instruments, non-current liability",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "41,837",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "1dcc49e0d122ddd39f5df46093f57e4d:p1:eba9514c028a"
+              }
+            ]
+          },
+          "region_id": "1dcc49e0d122ddd39f5df46093f57e4d:p1:eba9514c028a",
+          "usage": {
+            "completion_tokens": 108,
+            "prompt_tokens": 2361,
+            "total_tokens": 2469,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 96.038
+        },
+        "ocr": {
+          "region_id": "1dcc49e0d122ddd39f5df46093f57e4d:p1:eba9514c028a",
+          "lines": [
+            "Derivative liabilities carried at fair value through profit or loss",
+            "(FVTPL)",
+            "Interest rate swaps .",
+            "Forward foreign exchange contracts",
+            "Derivative liabilities designated and effective as hedging",
+            "instruments carried at fair value",
+            "Cross currency swaps",
+            "Total .",
+            "Derivative financial instruments, current liability",
+            "Derivative financial instruments, non-current liability",
+            "Total .",
+            "9,196",
+            "1,467",
+            "1,429",
+            "12,092",
+            "2,091",
+            "10,001",
+            "12,092",
+            "49,891",
+            "41",
+            "49,932",
+            "8,095",
+            "41,837",
+            "49,932",
+            "Interest rate swap agreements",
+            "The Group enters into interest rate swap agreements which convert the floating interest rate"
+          ],
+          "seconds": 2.315
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Derivative liabilities carried at fair value through profit or loss | (FVTPL) | Interest rate swaps . | Forward foreign exchange contracts | Derivative liabilities designated and effective as hedging | instruments carried at fair value | Cross currency swaps | Total . | Derivative financial instruments, current liability | Derivative financial instruments, non-current liability | Total . | 9,196 | 1,467 | 1,429 | 12,092 | 2,091 | 10,001 | 12,092 | 49,891 | 41 | 49,932 | 8,095"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 173.475,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "1dcc49e0d122ddd39f5df46093f57e4d:p1:eba9514c028a",
+            "box": [
+              5,
+              267,
+              979,
+              522
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Derivative financial instruments, non-current liability",
+            "period": "2019",
+            "value": "41,837",
+            "unit": "amount",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_year",
+                "message": "The crop OCR could not confirm the claimed year.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Derivative liabilities carried at fair value through profit or loss | (FVTPL) | Interest rate swaps . | Forward foreign exchange contracts | Derivative liabilities designated and effective as hedging | instruments carried at fair value | Cross currency swaps | Total . | Derivative financial instruments, current liability | Derivative financial instruments, non-current liability | Total . | 9,196 | 1,467 | 1,429 | 12,092 | 2,091 | 10,001 | 12,092 | 49,891 | 41 | 49,932 | 8,095"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The fair value of derivatives non-current liability in 2019 was $41,837 thousand, as shown in the table under 'Derivative financial instruments, non-current liability' for the year 2019.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The fair value of derivatives non-current liability in 2019 was $41,837 thousand, as shown in the table under 'Derivative financial instruments, non-current liability' for the year 2019.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 36.635,
+        "usage": {
+          "completion_tokens": 98,
+          "prompt_tokens": 2591,
+          "total_tokens": 2689,
+          "prompt_tokens_details": {
+            "cached_tokens": 1905
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_year",
+            "message": "The crop OCR could not confirm the claimed year.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 210.113,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "1dcc49e0d122ddd39f5df46093f57e4d:p1:eba9514c028a",
+            "box": [
+              5,
+              267,
+              979,
+              522
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Derivative financial instruments, non-current liability",
+            "period": "2019",
+            "value": "41,837",
+            "unit": "amount",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The fair value of derivatives non-current liability in 2019 was $41,837 thousand, as shown in the table under 'Derivative financial instruments, non-current liability' for the year 2019.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The fair value of derivatives non-current liability in 2019 was $41,837 thousand, as shown in the table under 'Derivative financial instruments, non-current liability' for the year 2019.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\n    \"r1v1\"\n  ],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 21.842,
+        "usage": {
+          "completion_tokens": 102,
+          "prompt_tokens": 2420,
+          "total_tokens": 2522,
+          "prompt_tokens_details": {
+            "cached_tokens": 2325
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_year",
+            "message": "The crop OCR could not confirm the claimed year.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 4,
+      "elapsed_seconds": 231.959,
+      "stop_reason": "no_progress"
+    }
+  ]
+}

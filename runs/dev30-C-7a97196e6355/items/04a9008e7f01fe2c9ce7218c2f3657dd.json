@@ -1,0 +1,355 @@
+{
+  "question_id": "04a9008e7f01fe2c9ce7218c2f3657dd",
+  "document_id": "8c4cc201460e6703dc58f5d07900f34b",
+  "page": 1,
+  "image_path": "data/pages/dev/8c4cc201460e6703dc58f5d07900f34b.png",
+  "question": "What was the change in total debt between 2017 and 2018?",
+  "prediction": [
+    "-1100",
+    "thousand"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_calculation",
+  "calls": 4,
+  "tools_used": 3,
+  "crop_attempts": 1,
+  "seconds": 197.657,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            145,
+            230,
+            850,
+            312
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    145,\n    230,\n    850,\n    312\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 66.417,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 2092,
+          "total_tokens": 2146,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        80,
+        1000,
+        387
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "8c4cc201460e6703dc58f5d07900f34b",
+          "page": 1,
+          "box": [
+            0.0,
+            0.08,
+            1.0,
+            0.387
+          ],
+          "crop_path": "runs/dev30-C-7a97196e6355/crops/04a9008e7f01fe2c9ce7218c2f3657dd/1.png",
+          "size_px": [
+            2473,
+            983
+          ],
+          "seconds": 0.179,
+          "sha256": "bc07cb8d518ce9dd37cdbe1d638ed08f81917349ea22c47766bb914f57e78cd2"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Total debt (2)\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"$25,600\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    },\n    {\n      \"label\": \"Total debt (2)\",\n      \"period\": \"2017\",\n      \"period_quote\": \"2017\",\n      \"value\": \"$26,700\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Total debt (2)",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "$25,600",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "8c4cc201460e6703dc58f5d07900f34b:p1:bc07cb8d518c"
+              },
+              {
+                "label": "Total debt (2)",
+                "period": "2017",
+                "period_quote": "2017",
+                "value": "$26,700",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "8c4cc201460e6703dc58f5d07900f34b:p1:bc07cb8d518c"
+              }
+            ]
+          },
+          "region_id": "8c4cc201460e6703dc58f5d07900f34b:p1:bc07cb8d518c",
+          "usage": {
+            "completion_tokens": 194,
+            "prompt_tokens": 2402,
+            "total_tokens": 2596,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 87.228
+        },
+        "ocr": {
+          "region_id": "8c4cc201460e6703dc58f5d07900f34b:p1:bc07cb8d518c",
+          "lines": [
+            "BALANCE SHEET DATA",
+            "(In thousands)",
+            "As of December 31,",
+            "2019",
+            "2018",
+            "2017",
+            "2016",
+            "2015",
+            "Working capital (",
+            "$207,599",
+            "$237,416",
+            "$306,296",
+            "$226,367",
+            "$219,219",
+            "Total assets",
+            "$545,118",
+            "$628,027",
+            "$669,094",
+            "$667,235",
+            "$632,904",
+            "Total debt (2)",
+            "$24,600",
+            "$25,600",
+            "$26,700",
+            "$27,800",
+            "$28,900",
+            "Stockholders' equity",
+            "$380,426",
+            "$446,279",
+            "$497,911",
+            "$479,517",
+            "$480,160",
+            "(1) Working capital consists of current assets less current liabilities. Amounts prior to 2016 have been recast to conform",
+            "to the current period's presentation as a result of our adoption of Accounting Standards Update 2015-17, Balance",
+            "Sheet Classification of Deferred Taxes. See Note 1 of Notes to Consolidated Financial Statements, included in Part II,",
+            "Item 8 of this report for additional information.",
+            "(2) Total debt outstanding consisted of taxable revenue bonds due to the State of Alabama Industrial Development"
+          ],
+          "seconds": 1.024
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "BALANCE SHEET DATA | (In thousands) | As of December 31, | 2019 | 2018 | 2017 | 2016 | 2015 | Working capital ( | $207,599 | $237,416 | $306,296 | $226,367 | $219,219 | Total assets | $545,118 | $628,027 | $669,094 | $667,235 | $632,904 | Total debt (2) | $24,600 | $25,600 | $26,700 | $27,800 | $28,900 | Stockholders' equity | $380,426 | $446,279 | $497,911 | $479,517 | $480,160 | (1) Working capital consists of current assets less current liabilities. Amounts prior to 2016 h"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 154.856,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "8c4cc201460e6703dc58f5d07900f34b:p1:bc07cb8d518c",
+            "box": [
+              0,
+              80,
+              1000,
+              387
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Total debt (2)",
+            "period": "2018",
+            "value": "$25,600",
+            "unit": "dollar",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Total debt (2)",
+            "period": "2017",
+            "value": "$26,700",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "difference",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "BALANCE SHEET DATA | (In thousands) | As of December 31, | 2019 | 2018 | 2017 | 2016 | 2015 | Working capital ( | $207,599 | $237,416 | $306,296 | $226,367 | $219,219 | Total assets | $545,118 | $628,027 | $669,094 | $667,235 | $632,904 | Total debt (2) | $24,600 | $25,600 | $26,700 | $27,800 | $28,900 | Stockholders' equity | $380,426 | $446,279 | $497,911 | $479,517 | $480,160 | (1) Working capital consists of current assets less current liabilities. Amounts prior to 2016 h"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The total debt in 2018 was $25,600 (in thousands), and in 2017 it was $26,700 (in thousands).",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The total debt in 2018 was $25,600 (in thousands), and in 2017 it was $26,700 (in thousands).\",\n  \"action\": \"calculate\",\n  \"box\": [],\n  \"ids\": [\"r1v1\", \"r1v2\"],\n  \"operation\": \"difference\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 26.146,
+        "usage": {
+          "completion_tokens": 97,
+          "prompt_tokens": 2739,
+          "total_tokens": 2836,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "answer": "-1100",
+        "unit": "dollar",
+        "scale": "thousand"
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 181.004,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "8c4cc201460e6703dc58f5d07900f34b:p1:bc07cb8d518c",
+            "box": [
+              0,
+              80,
+              1000,
+              387
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Total debt (2)",
+            "period": "2018",
+            "value": "$25,600",
+            "unit": "dollar",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Total debt (2)",
+            "period": "2017",
+            "value": "$26,700",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "ok": true,
+          "answer": "-1100",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        "calculator_result": {
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "ok": true,
+          "answer": "-1100",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        "tools_left": 2,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The change in total debt between 2017 and 2018 was calculated as -1100 thousand dollars, based on the values $25,600 (2018) and $26,700 (2017).",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The change in total debt between 2017 and 2018 was calculated as -1100 thousand dollars, based on the values $25,600 (2018) and $26,700 (2017).\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\", \"r1v2\"],\n  \"operation\": \"difference\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 16.652,
+        "usage": {
+          "completion_tokens": 115,
+          "prompt_tokens": 2497,
+          "total_tokens": 2612,
+          "prompt_tokens_details": {
+            "cached_tokens": 2418
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "calculator_result": {
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "ok": true,
+          "answer": "-1100",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      },
+      "tool_cost": 0,
+      "tools_used": 3,
+      "elapsed_seconds": 197.657,
+      "stop_reason": "verified_calculation"
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "question_id": "56cd1a7ae45aeebbbf8da9d0e9f72134",
+  "document_id": "13c5057e813cedb2666f3422749a2070",
+  "page": 1,
+  "image_path": "data/pages/dev/13c5057e813cedb2666f3422749a2070.png",
+  "question": "How many antidilutive shares were excluded for the year ended September 30, 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "no_progress",
+  "calls": 4,
+  "tools_used": 4,
+  "crop_attempts": 1,
+  "seconds": 225.035,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            28,
+            247,
+            967,
+            267
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    28,\n    247,\n    967,\n    267\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 73.459,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2095,
+          "total_tokens": 2148,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        97,
+        1000,
+        342
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "13c5057e813cedb2666f3422749a2070",
+          "page": 1,
+          "box": [
+            0.0,
+            0.097,
+            1.0,
+            0.342
+          ],
+          "crop_path": "runs/dev30-C-7a97196e6355/crops/56cd1a7ae45aeebbbf8da9d0e9f72134/1.png",
+          "size_px": [
+            2473,
+            785
+          ],
+          "seconds": 0.056,
+          "sha256": "5941a988e581bd2c901dcbc6d905c1e60e9ed536095d87d49e3fc8cd8201e030"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"268,000\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "268,000",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "13c5057e813cedb2666f3422749a2070:p1:5941a988e581"
+              }
+            ]
+          },
+          "region_id": "13c5057e813cedb2666f3422749a2070:p1:5941a988e581",
+          "usage": {
+            "completion_tokens": 159,
+            "prompt_tokens": 2342,
+            "total_tokens": 2501,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 101.247
+        },
+        "ocr": {
+          "region_id": "13c5057e813cedb2666f3422749a2070:p1:5941a988e581",
+          "lines": [
+            "Weighted average common shares outstanding for the years ended September 30, 2019, 2018, and 2017 were as follows:",
+            "Year ended September 30,",
+            "Net income",
+            "Weighted average common shares",
+            "Dilutive potential common shares",
+            "Weighted average dilutive common shares outstanding",
+            "Earnings per share:",
+            "Basic",
+            "Diluted",
+            "2019",
+            "4,566,156",
+            "13,442,871",
+            "8,343",
+            "13,451,214",
+            "2018",
+            "4,274,547",
+            "13,429,232",
+            "23,628",
+            "13,452,860",
+            "$",
+            "2017",
+            "3,847,839",
+            "13,532,375",
+            "128,431",
+            "13,660,806",
+            "$",
+            "$",
+            "0.34",
+            "0.34",
+            "$",
+            "$",
+            "0.32",
+            "0.32",
+            "$",
+            "$",
+            "0.28",
+            "0.28",
+            "There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were",
+            "considered antidilutive in nature. No shares were considered antidilutive for the year ended September 30, 2017.",
+            "Use of Estimates: The preparation of financial statements in conformity with accounting principles generally accepted in the United States of America requires management",
+            "to make estimates and assumptions that affect the reported amounts of assets and liabilities, related revenues and expenses and disclosure about contingent assets and",
+            "liabilities at the date of the financial statements. Significant estimates include the rebates related to revenue recognition, stock based compensation and the valuation of",
+            "inventory, long-lived assets, finite lived intangible assets and goodwill. Actual results may differ materially from these estimates.",
+            "Recently Issued Accounting Pronouncements: In February 2016, the FASB issued ASU 2016-02, Leases. There have been further amendments, including practical",
+            "evnedient with the iccuance of ASTT2018 01 in Tanuarv 2018 AST2018-11in Iulv 2018 and ASTT2018.20 in Decemher 2018 The amended auidance renuirec the"
+          ],
+          "seconds": 2.369
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Weighted average common shares outstanding for the years ended September 30, 2019, 2018, and 2017 were as follows: | Year ended September 30, | Net income | Weighted average common shares | Dilutive potential common shares | Weighted average dilutive common shares outstanding | Earnings per share: | Basic | Diluted | 2019 | 4,566,156 | 13,442,871 | 8,343 | 13,451,214 | 2018 | 4,274,547 | 13,429,232 | 23,628 | 13,452,860 | $ | 2017 | 3,847,839 | 13,532,375 | 128,431 | 13,660,8"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 177.138,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "13c5057e813cedb2666f3422749a2070:p1:5941a988e581",
+            "box": [
+              0,
+              97,
+              1000,
+              342
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.",
+            "period": "2019",
+            "value": "268,000",
+            "unit": "amount",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Weighted average common shares outstanding for the years ended September 30, 2019, 2018, and 2017 were as follows: | Year ended September 30, | Net income | Weighted average common shares | Dilutive potential common shares | Weighted average dilutive common shares outstanding | Earnings per share: | Basic | Diluted | 2019 | 4,566,156 | 13,442,871 | 8,343 | 13,451,214 | 2018 | 4,274,547 | 13,429,232 | 23,628 | 13,452,860 | $ | 2017 | 3,847,839 | 13,532,375 | 128,431 | 13,660,8"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The text explicitly states that 'There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.'",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The text explicitly states that 'There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.'\", \"action\": \"answer\", \"box\": [], \"ids\": [\"r1v1\"], \"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 29.44,
+        "usage": {
+          "completion_tokens": 104,
+          "prompt_tokens": 2760,
+          "total_tokens": 2864,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 206.581,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "13c5057e813cedb2666f3422749a2070:p1:5941a988e581",
+            "box": [
+              0,
+              97,
+              1000,
+              342
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.",
+            "period": "2019",
+            "value": "268,000",
+            "unit": "amount",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The text states that 268,000 shares were excluded for the year ended September 30, 2019, as they were considered antidilutive.",
+          "action": "answer",
+          "box": [
+            0,
+            97,
+            1000,
+            342
+          ],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The text states that 268,000 shares were excluded for the year ended September 30, 2019, as they were considered antidilutive.\", \"action\": \"answer\", \"box\": [0, 97, 1000, 342], \"ids\": [\"r1v1\"], \"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 18.451,
+        "usage": {
+          "completion_tokens": 92,
+          "prompt_tokens": 2511,
+          "total_tokens": 2603,
+          "prompt_tokens_details": {
+            "cached_tokens": 2438
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 4,
+      "elapsed_seconds": 225.035,
+      "stop_reason": "no_progress"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "3500393c57c88c251f482dfffde9377acf855b1bfcc754ee0089f018a4102209",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"433\", \"row\": \"Investment income\", \"column\": \"2018\", \"scale_quote\": \"€m\", \"period\": \"2018\", \"unit\": \"EUR\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"685\", \"row\": \"Investment income\", \"column\": \"2019\", \"scale_quote\": \"€m\", \"period\": \"2019\", \"unit\": \"EUR\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The table shows investment income for 2018 and 2019, but the full-page draft incorrectly uses '559' as the average, which is not the correct value. The correct average is (433 + 685) / 2 = 559, but the draft's answer is already correct. The draft's working is also correct. However, the draft's answer is presented as '559' without the unit 'million', which is inconsistent with the scale_quote. The correct answer should be '559 million'.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "433",
+          "row": "Investment income",
+          "column": "2018",
+          "scale_quote": "€m",
+          "period": "2018",
+          "unit": "EUR",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "685",
+          "row": "Investment income",
+          "column": "2019",
+          "scale_quote": "€m",
+          "period": "2019",
+          "unit": "EUR",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The table shows investment income for 2018 and 2019, but the full-page draft incorrectly uses '559' as the average, which is not the correct value. The correct average is (433 + 685) / 2 = 559, but the draft's answer is already correct. The draft's working is also correct. However, the draft's answer is presented as '559' without the unit 'million', which is inconsistent with the scale_quote. The correct answer should be '559 million'."
+    },
+    "usage": {
+      "completion_tokens": 282,
+      "prompt_tokens": 443,
+      "total_tokens": 725,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 30.395,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 30.395,
+  "reason": "The visual reader requests additional source context."
+}

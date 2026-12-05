@@ -1,0 +1,1063 @@
+{
+  "pilot_sha256": "edbbe71880b55b1e2dde2a0e9dfba591d583259aebf7cd1cbf0408f85e9e0a58",
+  "runs": {
+    "A": "runs/dev30-A-500dd8f158ff",
+    "B": "runs/dev30-B-2c8e329bf0d3",
+    "C": "runs/dev30-C-985d1706171d"
+  },
+  "totals": {
+    "A": {
+      "correct": 1,
+      "questions": 6,
+      "by_group": {
+        "direct": 1,
+        "arithmetic": 0
+      },
+      "unanswered": 0,
+      "model_calls": 6,
+      "tool_calls": 0,
+      "median_seconds": 24.9935,
+      "total_seconds": 155.688,
+      "questions_reread": 0,
+      "stop_reasons": {}
+    },
+    "B": {
+      "correct": 2,
+      "questions": 6,
+      "by_group": {
+        "direct": 1,
+        "arithmetic": 1
+      },
+      "unanswered": 3,
+      "model_calls": 24,
+      "tool_calls": 20,
+      "median_seconds": 103.02,
+      "total_seconds": 612.933,
+      "questions_reread": 0,
+      "stop_reasons": {
+        "no_progress": 2,
+        "verified_calculation": 1,
+        "tool_budget": 1,
+        "verified_read": 2
+      }
+    },
+    "C": {
+      "correct": 2,
+      "questions": 6,
+      "by_group": {
+        "direct": 1,
+        "arithmetic": 1
+      },
+      "unanswered": 3,
+      "model_calls": 24,
+      "tool_calls": 20,
+      "median_seconds": 111.7885,
+      "total_seconds": 655.118,
+      "questions_reread": 0,
+      "stop_reasons": {
+        "no_progress": 2,
+        "verified_calculation": 1,
+        "tool_budget": 1,
+        "verified_read": 2
+      }
+    }
+  },
+  "paired": {
+    "B-A": {
+      "fixed": [
+        "b90cdd4cf5316c3d6fe8526bcc656332",
+        "62cc75239e8cda1ae5668c5d3a7adb27"
+      ],
+      "lost": [
+        "13810cb0adb9693515fef4a5d9b05649"
+      ]
+    },
+    "C-A": {
+      "fixed": [
+        "b90cdd4cf5316c3d6fe8526bcc656332",
+        "62cc75239e8cda1ae5668c5d3a7adb27"
+      ],
+      "lost": [
+        "13810cb0adb9693515fef4a5d9b05649"
+      ]
+    },
+    "C-B": {
+      "fixed": [],
+      "lost": []
+    }
+  },
+  "items": {
+    "13810cb0adb9693515fef4a5d9b05649": {
+      "question": "What was the increase in valuation allowance in current fiscal year?",
+      "document_id": "fa6d3bb564fd09c1211f53e9836af30d",
+      "group": "direct",
+      "reference": [
+        "$2.9 million"
+      ],
+      "reference_scale": "",
+      "A": {
+        "prediction": [
+          "2900",
+          "thousand"
+        ],
+        "em": 1,
+        "seconds": 23.455,
+        "calls": 1,
+        "status": "answered"
+      },
+      "B": {
+        "prediction": [
+          null,
+          ""
+        ],
+        "em": 0,
+        "seconds": 74.763,
+        "calls": 4,
+        "status": "unanswered",
+        "stop": "no_progress",
+        "tools": 4,
+        "views": [
+          {
+            "step": 1,
+            "action": "inspect_table",
+            "box": [
+              0,
+              487,
+              1000,
+              741
+            ],
+            "image": "runs/dev30-B-2c8e329bf0d3/crops/13810cb0adb9693515fef4a5d9b05649/1.png",
+            "sha256": "7207de8a0b20e1190dbf5aa0ffbfac12a83e26a02a028ce9c37c044e6c786627",
+            "reason": "inspect_table",
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Less valuation allowance",
+                "period": "not_applicable",
+                "period_quote": "not_applicable",
+                "value": "31,421",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "unknown",
+                "region_id": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20"
+              },
+              {
+                "label": "Less valuation allowance",
+                "period": "not_applicable",
+                "period_quote": "not_applicable",
+                "value": "28,541",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "unknown",
+                "region_id": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20"
+              }
+            ],
+            "previous_feedback": {},
+            "validation": {
+              "ok": false,
+              "issues": [
+                {
+                  "code": "missing_unit",
+                  "message": "Find the unit symbol or unit description in the crop.",
+                  "operand": 0
+                },
+                {
+                  "code": "missing_scale",
+                  "message": "Find a visible cell, heading or phrase establishing the scale.",
+                  "operand": 0
+                },
+                {
+                  "code": "missing_unit",
+                  "message": "Find the unit symbol or unit description in the crop.",
+                  "operand": 1
+                },
+                {
+                  "code": "missing_scale",
+                  "message": "Find a visible cell, heading or phrase establishing the scale.",
+                  "operand": 1
+                }
+              ]
+            }
+          }
+        ],
+        "reread": false,
+        "actions": [
+          "inspect_table",
+          "calculate",
+          "calculate"
+        ]
+      },
+      "C": {
+        "prediction": [
+          null,
+          ""
+        ],
+        "em": 0,
+        "seconds": 90.226,
+        "calls": 4,
+        "status": "unanswered",
+        "stop": "no_progress",
+        "tools": 4,
+        "views": [
+          {
+            "step": 1,
+            "action": "inspect_table",
+            "box": [
+              0,
+              487,
+              1000,
+              741
+            ],
+            "image": "runs/dev30-C-985d1706171d/crops/13810cb0adb9693515fef4a5d9b05649/1.png",
+            "sha256": "7207de8a0b20e1190dbf5aa0ffbfac12a83e26a02a028ce9c37c044e6c786627",
+            "reason": "inspect_table",
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Less valuation allowance",
+                "period": "not_applicable",
+                "period_quote": "not_applicable",
+                "value": "31,421",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "unknown",
+                "region_id": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20"
+              },
+              {
+                "label": "Less valuation allowance",
+                "period": "not_applicable",
+                "period_quote": "not_applicable",
+                "value": "28,541",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "unknown",
+                "region_id": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20"
+              }
+            ],
+            "previous_feedback": {},
+            "validation": {
+              "ok": false,
+              "issues": [
+                {
+                  "code": "missing_unit",
+                  "message": "Find the unit symbol or unit description in the crop.",
+                  "operand": 0
+                },
+                {
+                  "code": "missing_scale",
+                  "message": "Find a visible cell, heading or phrase establishing the scale.",
+                  "operand": 0
+                },
+                {
+                  "code": "missing_unit",
+                  "message": "Find the unit symbol or unit description in the crop.",
+                  "operand": 1
+                },
+                {
+                  "code": "missing_scale",
+                  "message": "Find a visible cell, heading or phrase establishing the scale.",
+                  "operand": 1
+                }
+              ]
+            }
+          }
+        ],
+        "reread": false,
+        "actions": [
+          "inspect_table",
+          "calculate",
+          "calculate"
+        ]
+      },
+      "same_first_crop": true
+    },
+    "b90cdd4cf5316c3d6fe8526bcc656332": {
+      "question": "What is the percentage change in the company's 2018 and 2019 income tax expense?",
+      "document_id": "2d0a18481b593ddb25ad895e642c8b6c",
+      "group": "arithmetic",
+      "reference": 38.23,
+      "reference_scale": "percent",
+      "A": {
+        "prediction": [
+          "38.2",
+          "percent"
+        ],
+        "em": 0,
+        "seconds": 23.485,
+        "calls": 1,
+        "status": "answered"
+      },
+      "B": {
+        "prediction": [
+          "38.23",
+          "percent"
+        ],
+        "em": 1,
+        "seconds": 110.115,
+        "calls": 4,
+        "status": "answered",
+        "stop": "verified_calculation",
+        "tools": 3,
+        "views": [
+          {
+            "step": 1,
+            "action": "inspect_table",
+            "box": [
+              0,
+              0,
+              1000,
+              342
+            ],
+            "image": "runs/dev30-B-2c8e329bf0d3/crops/b90cdd4cf5316c3d6fe8526bcc656332/1.png",
+            "sha256": "c07759181bac203ba20fbc82bb7c671cbd76474f71283d7ff8fd41aebfab0110",
+            "reason": "inspect_table",
+            "operation": "percent_change",
+            "evidence": [
+              {
+                "label": "Income tax expense",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "1,609,000",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac"
+              },
+              {
+                "label": "Income tax expense",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "1,164,000",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac"
+              }
+            ],
+            "previous_feedback": {},
+            "validation": {
+              "ok": false,
+              "issues": [
+                {
+                  "code": "operand_order",
+                  "message": "For percent_change, supply 2018 first, then 2019.",
+                  "operand": null
+                }
+              ],
+              "shared_scale": {
+                "region": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac",
+                "row": "Income tax expense",
+                "cells": [
+                  {
+                    "year": "2019",
+                    "printed": "$1,609,000",
+                    "symbol": "$"
+                  },
+                  {
+                    "year": "2018",
+                    "printed": "$1,164,000",
+                    "symbol": "$"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "reread": false,
+        "actions": [
+          "inspect_table",
+          "calculate",
+          "answer"
+        ]
+      },
+      "C": {
+        "prediction": [
+          "38.23",
+          "percent"
+        ],
+        "em": 1,
+        "seconds": 123.335,
+        "calls": 4,
+        "status": "answered",
+        "stop": "verified_calculation",
+        "tools": 3,
+        "views": [
+          {
+            "step": 1,
+            "action": "inspect_table",
+            "box": [
+              0,
+              0,
+              1000,
+              342
+            ],
+            "image": "runs/dev30-C-985d1706171d/crops/b90cdd4cf5316c3d6fe8526bcc656332/1.png",
+            "sha256": "c07759181bac203ba20fbc82bb7c671cbd76474f71283d7ff8fd41aebfab0110",
+            "reason": "inspect_table",
+            "operation": "percent_change",
+            "evidence": [
+              {
+                "label": "Income tax expense",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "1,609,000",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac"
+              },
+              {
+                "label": "Income tax expense",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "1,164,000",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac"
+              }
+            ],
+            "previous_feedback": {},
+            "validation": {
+              "ok": false,
+              "issues": [
+                {
+                  "code": "operand_order",
+                  "message": "For percent_change, supply 2018 first, then 2019.",
+                  "operand": null
+                }
+              ],
+              "shared_scale": {
+                "region": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac",
+                "row": "Income tax expense",
+                "cells": [
+                  {
+                    "year": "2019",
+                    "printed": "$1,609,000",
+                    "symbol": "$"
+                  },
+                  {
+                    "year": "2018",
+                    "printed": "$1,164,000",
+                    "symbol": "$"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "reread": false,
+        "actions": [
+          "inspect_table",
+          "calculate",
+          "answer"
+        ]
+      },
+      "same_first_crop": true
+    },
+    "57a4cd6f338a31c541e3a8489caf7bea": {
+      "question": "What were the total Assets as reported?",
+      "document_id": "c0f59dc0805b69629226d293243600c6",
+      "group": "arithmetic",
+      "reference": 64509,
+      "reference_scale": "thousand",
+      "A": {
+        "prediction": [
+          "64509",
+          ""
+        ],
+        "em": 0,
+        "seconds": 24.553,
+        "calls": 1,
+        "status": "answered"
+      },
+      "B": {
+        "prediction": [
+          null,
+          ""
+        ],
+        "em": 0,
+        "seconds": 126.99,
+        "calls": 6,
+        "status": "unanswered",
+        "stop": "tool_budget",
+        "tools": 5,
+        "views": [
+          {
+            "step": 1,
+            "action": "inspect_table",
+            "box": [
+              0,
+              337,
+              1000,
+              667
+            ],
+            "image": "runs/dev30-B-2c8e329bf0d3/crops/57a4cd6f338a31c541e3a8489caf7bea/1.png",
+            "sha256": "b141876449c246f64c4328cf306179f64edcaaefa121d2c5adc37323924232cd",
+            "reason": "inspect_table",
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Assets",
+                "period": "2019",
+                "period_quote": "February 28, 2019",
+                "value": "19,373",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "c0f59dc0805b69629226d293243600c6:p1:b141876449c2"
+              }
+            ],
+            "previous_feedback": {},
+            "validation": {
+              "ok": false,
+              "issues": [
+                {
+                  "code": "unconfirmed_scale",
+                  "message": "The crop OCR could not confirm the claimed magnitude.",
+                  "operand": 0
+                }
+              ]
+            }
+          }
+        ],
+        "reread": false,
+        "actions": [
+          "inspect_table",
+          "answer",
+          "calculate",
+          "answer",
+          "calculate"
+        ]
+      },
+      "C": {
+        "prediction": [
+          null,
+          ""
+        ],
+        "em": 0,
+        "seconds": 120.139,
+        "calls": 6,
+        "status": "unanswered",
+        "stop": "tool_budget",
+        "tools": 5,
+        "views": [
+          {
+            "step": 1,
+            "action": "inspect_table",
+            "box": [
+              0,
+              337,
+              1000,
+              667
+            ],
+            "image": "runs/dev30-C-985d1706171d/crops/57a4cd6f338a31c541e3a8489caf7bea/1.png",
+            "sha256": "b141876449c246f64c4328cf306179f64edcaaefa121d2c5adc37323924232cd",
+            "reason": "inspect_table",
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Assets",
+                "period": "2019",
+                "period_quote": "February 28, 2019",
+                "value": "19,373",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "c0f59dc0805b69629226d293243600c6:p1:b141876449c2"
+              }
+            ],
+            "previous_feedback": {},
+            "validation": {
+              "ok": false,
+              "issues": [
+                {
+                  "code": "unconfirmed_scale",
+                  "message": "The crop OCR could not confirm the claimed magnitude.",
+                  "operand": 0
+                }
+              ]
+            }
+          }
+        ],
+        "reread": false,
+        "actions": [
+          "inspect_table",
+          "answer",
+          "calculate",
+          "calculate",
+          "calculate"
+        ]
+      },
+      "same_first_crop": true
+    },
+    "bdfc0977405c56bdb17094d78bd52243": {
+      "question": "What is the percentage change in the fair value for real estate in 2019?",
+      "document_id": "a439e497dcd9dba6faef30e08235b44a",
+      "group": "arithmetic",
+      "reference": 25.07,
+      "reference_scale": "percent",
+      "A": {
+        "prediction": [
+          "25.73",
+          "percent"
+        ],
+        "em": 0,
+        "seconds": 25.434,
+        "calls": 1,
+        "status": "answered"
+      },
+      "B": {
+        "prediction": [
+          null,
+          ""
+        ],
+        "em": 0,
+        "seconds": 112.049,
+        "calls": 4,
+        "status": "unanswered",
+        "stop": "no_progress",
+        "tools": 4,
+        "views": [
+          {
+            "step": 1,
+            "action": "inspect_table",
+            "box": [
+              0,
+              63,
+              1000,
+              395
+            ],
+            "image": "runs/dev30-B-2c8e329bf0d3/crops/bdfc0977405c56bdb17094d78bd52243/1.png",
+            "sha256": "ab710575ef601ffb68eb786817023fe6ba23d26259589decf03dbd4d1a8a742c",
+            "reason": "inspect_table",
+            "operation": "percent_change",
+            "evidence": [
+              {
+                "label": "Real estate",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "948",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "table_header",
+                "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60"
+              },
+              {
+                "label": "Real estate",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "758",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "table_header",
+                "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60"
+              }
+            ],
+            "previous_feedback": {},
+            "validation": {
+              "ok": false,
+              "issues": [
+                {
+                  "code": "missing_unit",
+                  "message": "Find the unit symbol or unit description in the crop.",
+                  "operand": 0
+                },
+                {
+                  "code": "missing_scale",
+                  "message": "Find a visible cell, heading or phrase establishing the scale.",
+                  "operand": 0
+                },
+                {
+                  "code": "missing_unit",
+                  "message": "Find the unit symbol or unit description in the crop.",
+                  "operand": 1
+                },
+                {
+                  "code": "missing_scale",
+                  "message": "Find a visible cell, heading or phrase establishing the scale.",
+                  "operand": 1
+                },
+                {
+                  "code": "operand_order",
+                  "message": "For percent_change, supply 2018 first, then 2019.",
+                  "operand": null
+                }
+              ]
+            }
+          }
+        ],
+        "reread": false,
+        "actions": [
+          "inspect_table",
+          "calculate",
+          "calculate"
+        ]
+      },
+      "C": {
+        "prediction": [
+          null,
+          ""
+        ],
+        "em": 0,
+        "seconds": 118.726,
+        "calls": 4,
+        "status": "unanswered",
+        "stop": "no_progress",
+        "tools": 4,
+        "views": [
+          {
+            "step": 1,
+            "action": "inspect_table",
+            "box": [
+              0,
+              63,
+              1000,
+              395
+            ],
+            "image": "runs/dev30-C-985d1706171d/crops/bdfc0977405c56bdb17094d78bd52243/1.png",
+            "sha256": "ab710575ef601ffb68eb786817023fe6ba23d26259589decf03dbd4d1a8a742c",
+            "reason": "inspect_table",
+            "operation": "percent_change",
+            "evidence": [
+              {
+                "label": "Real estate",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "948",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "table_header",
+                "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60"
+              },
+              {
+                "label": "Real estate",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "758",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "table_header",
+                "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60"
+              }
+            ],
+            "previous_feedback": {},
+            "validation": {
+              "ok": false,
+              "issues": [
+                {
+                  "code": "missing_unit",
+                  "message": "Find the unit symbol or unit description in the crop.",
+                  "operand": 0
+                },
+                {
+                  "code": "missing_scale",
+                  "message": "Find a visible cell, heading or phrase establishing the scale.",
+                  "operand": 0
+                },
+                {
+                  "code": "missing_unit",
+                  "message": "Find the unit symbol or unit description in the crop.",
+                  "operand": 1
+                },
+                {
+                  "code": "missing_scale",
+                  "message": "Find a visible cell, heading or phrase establishing the scale.",
+                  "operand": 1
+                },
+                {
+                  "code": "operand_order",
+                  "message": "For percent_change, supply 2018 first, then 2019.",
+                  "operand": null
+                }
+              ]
+            }
+          }
+        ],
+        "reread": false,
+        "actions": [
+          "inspect_table",
+          "calculate",
+          "calculate"
+        ]
+      },
+      "same_first_crop": true
+    },
+    "62cc75239e8cda1ae5668c5d3a7adb27": {
+      "question": "What was the Basic weighted average common shares outstanding in 2018?",
+      "document_id": "e0e37989c1b2a2a688220c3057f07276",
+      "group": "direct",
+      "reference": [
+        "439,606"
+      ],
+      "reference_scale": "thousand",
+      "A": {
+        "prediction": [
+          "439606",
+          ""
+        ],
+        "em": 0,
+        "seconds": 26.087,
+        "calls": 1,
+        "status": "answered"
+      },
+      "B": {
+        "prediction": [
+          "439606",
+          "thousand"
+        ],
+        "em": 1,
+        "seconds": 93.091,
+        "calls": 3,
+        "status": "answered",
+        "stop": "verified_read",
+        "tools": 2,
+        "views": [
+          {
+            "step": 1,
+            "action": "inspect_table",
+            "box": [
+              0,
+              73,
+              1000,
+              327
+            ],
+            "image": "runs/dev30-B-2c8e329bf0d3/crops/62cc75239e8cda1ae5668c5d3a7adb27/1.png",
+            "sha256": "2ff39e78754a29a9b428f8f1a5cf3a39466f298317c4942676c679bf9a6d4d63",
+            "reason": "inspect_table",
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Basic weighted average common shares outstanding",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "439,606",
+                "unit": "shares",
+                "unit_quote": "shares",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "e0e37989c1b2a2a688220c3057f07276:p1:2ff39e78754a"
+              }
+            ],
+            "previous_feedback": {},
+            "validation": {
+              "ok": true,
+              "issues": []
+            }
+          }
+        ],
+        "reread": false,
+        "actions": [
+          "inspect_table",
+          "answer"
+        ]
+      },
+      "C": {
+        "prediction": [
+          "439606",
+          "thousand"
+        ],
+        "em": 1,
+        "seconds": 97.841,
+        "calls": 3,
+        "status": "answered",
+        "stop": "verified_read",
+        "tools": 2,
+        "views": [
+          {
+            "step": 1,
+            "action": "inspect_table",
+            "box": [
+              0,
+              73,
+              1000,
+              327
+            ],
+            "image": "runs/dev30-C-985d1706171d/crops/62cc75239e8cda1ae5668c5d3a7adb27/1.png",
+            "sha256": "2ff39e78754a29a9b428f8f1a5cf3a39466f298317c4942676c679bf9a6d4d63",
+            "reason": "inspect_table",
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Basic weighted average common shares outstanding",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "439,606",
+                "unit": "shares",
+                "unit_quote": "shares",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "e0e37989c1b2a2a688220c3057f07276:p1:2ff39e78754a"
+              }
+            ],
+            "previous_feedback": {},
+            "validation": {
+              "ok": true,
+              "issues": []
+            }
+          }
+        ],
+        "reread": false,
+        "actions": [
+          "inspect_table",
+          "answer"
+        ]
+      },
+      "same_first_crop": true
+    },
+    "15ede3fecadee1ac93c2d58fd4c72d6e": {
+      "question": "What was the income from vessel operations for Teekay LNG in 2018?",
+      "document_id": "65284013fe496c70e2976333eeb4abae",
+      "group": "direct",
+      "reference": [
+        "$148.6 million"
+      ],
+      "reference_scale": "",
+      "A": {
+        "prediction": [
+          "148599",
+          "thousand"
+        ],
+        "em": 0,
+        "seconds": 32.674,
+        "calls": 1,
+        "status": "answered"
+      },
+      "B": {
+        "prediction": [
+          "148599",
+          "thousand"
+        ],
+        "em": 0,
+        "seconds": 95.925,
+        "calls": 3,
+        "status": "answered",
+        "stop": "verified_read",
+        "tools": 2,
+        "views": [
+          {
+            "step": 1,
+            "action": "inspect_table",
+            "box": [
+              0,
+              123,
+              1000,
+              375
+            ],
+            "image": "runs/dev30-B-2c8e329bf0d3/crops/15ede3fecadee1ac93c2d58fd4c72d6e/1.png",
+            "sha256": "c96ca7427a5fcaa8e2f2f17a4bdd84902bfd9f7faff0a777a79778e5a31eba25",
+            "reason": "inspect_table",
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Income from vessel operations",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "148,599",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "65284013fe496c70e2976333eeb4abae:p1:c96ca7427a5f"
+              }
+            ],
+            "previous_feedback": {},
+            "validation": {
+              "ok": true,
+              "issues": []
+            }
+          }
+        ],
+        "reread": false,
+        "actions": [
+          "inspect_table",
+          "answer"
+        ]
+      },
+      "C": {
+        "prediction": [
+          "148599",
+          "thousand"
+        ],
+        "em": 0,
+        "seconds": 104.851,
+        "calls": 3,
+        "status": "answered",
+        "stop": "verified_read",
+        "tools": 2,
+        "views": [
+          {
+            "step": 1,
+            "action": "inspect_table",
+            "box": [
+              0,
+              123,
+              1000,
+              375
+            ],
+            "image": "runs/dev30-C-985d1706171d/crops/15ede3fecadee1ac93c2d58fd4c72d6e/1.png",
+            "sha256": "c96ca7427a5fcaa8e2f2f17a4bdd84902bfd9f7faff0a777a79778e5a31eba25",
+            "reason": "inspect_table",
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Income from vessel operations",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "148,599",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "65284013fe496c70e2976333eeb4abae:p1:c96ca7427a5f"
+              }
+            ],
+            "previous_feedback": {},
+            "validation": {
+              "ok": true,
+              "issues": []
+            }
+          }
+        ],
+        "reread": false,
+        "actions": [
+          "inspect_table",
+          "answer"
+        ]
+      },
+      "same_first_crop": true
+    }
+  }
+}

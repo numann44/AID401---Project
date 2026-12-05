@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "3100c82428fc418c3d70af9cc8930ad67d821f9b27132ac9edbbd29573653491",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 247, 1000, 275], \"reason\": \"The sentence 'There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.' contains the exact value and context needed. The region includes the full sentence, which clearly states the number of antidilutive shares for 2019.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        247,
+        1000,
+        275
+      ],
+      "reason": "The sentence 'There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.' contains the exact value and context needed. The region includes the full sentence, which clearly states the number of antidilutive shares for 2019."
+    },
+    "usage": {
+      "completion_tokens": 131,
+      "prompt_tokens": 2203,
+      "total_tokens": 2334,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 48.56,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    247,
+    1000,
+    275
+  ]
+}

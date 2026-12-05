@@ -1,0 +1,406 @@
+{
+  "question_id": "7928b32690d0fee58874309708bd6d09",
+  "document_id": "1a6355211f4927c88d1a7c1325562cdc",
+  "page": 1,
+  "image_path": "data/examples/1a6355211f4927c88d1a7c1325562cdc.png",
+  "question": "What was the change in the investments into Novasentis between 2018 and 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "no_progress",
+  "calls": 4,
+  "tools_used": 4,
+  "crop_attempts": 1,
+  "seconds": 90.003,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table in Note 6: Equity Method Investments shows the investment amounts for Novasentis for both 2018 and 2019. The value for 2018 is $2,870 thousand, and for 2019 it is $977 thousand. The change is calculated by subtracting the 2018 value from the 2019 value, which gives a decrease of $1,893 thousand.",
+          "box": [
+            72,
+            763,
+            928,
+            800
+          ],
+          "action": "inspect"
+        },
+        "raw": "{\n  \"observation\": \"The table in Note 6: Equity Method Investments shows the investment amounts for Novasentis for both 2018 and 2019. The value for 2018 is $2,870 thousand, and for 2019 it is $977 thousand. The change is calculated by subtracting the 2018 value from the 2019 value, which gives a decrease of $1,893 thousand.\",\n  \"box\": [72, 763, 928, 800]\n}",
+        "finish_reason": "stop",
+        "seconds": 34.977,
+        "usage": {
+          "completion_tokens": 136,
+          "prompt_tokens": 2083,
+          "total_tokens": 2219,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "1a6355211f4927c88d1a7c1325562cdc",
+          "page": 1,
+          "box": [
+            0.072,
+            0.763,
+            0.928,
+            0.8
+          ],
+          "crop_path": "runs/train2-C-0d6d3fc769df/crops/7928b32690d0fee58874309708bd6d09/1.png",
+          "size_px": [
+            2111,
+            119
+          ],
+          "seconds": 0.023,
+          "sha256": "d652bfd6ca59457fb6501dc08c4bdb948bb466389b2473321a49e5c3de5d9f40"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Novasentis\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"977\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"amount\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    },\n    {\n      \"label\": \"Novasentis\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"2,870\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"amount\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Novasentis",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "977",
+                "unit": "amount",
+                "unit_quote": "amount",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:d652bfd6ca59"
+              },
+              {
+                "label": "Novasentis",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "2,870",
+                "unit": "amount",
+                "unit_quote": "amount",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:d652bfd6ca59"
+              }
+            ]
+          },
+          "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:d652bfd6ca59",
+          "usage": {
+            "completion_tokens": 190,
+            "prompt_tokens": 683,
+            "total_tokens": 873,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 21.916
+        },
+        "ocr": {
+          "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:d652bfd6ca59",
+          "lines": [
+            "Novasentis",
+            "KEMET Jianghai Electronics Components Co.. Ltd (*KEMET Jianghai\")",
+            "977",
+            "2,515",
+            "2,870"
+          ],
+          "seconds": 0.592
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 1
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 1
+            }
+          ]
+        }
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 57.517,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "1a6355211f4927c88d1a7c1325562cdc:p1:d652bfd6ca59",
+            "box": [
+              72,
+              763,
+              928,
+              800
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Novasentis",
+            "period": "2018",
+            "value": "977",
+            "unit": "amount",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Novasentis",
+            "period": "2019",
+            "value": "2,870",
+            "unit": "amount",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "difference",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "unconfirmed_year",
+                "message": "The crop OCR could not confirm the claimed year.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_year",
+                "message": "The crop OCR could not confirm the claimed year.",
+                "operand": 1
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 1
+              }
+            ]
+          }
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table in Note 6: Equity Method Investments shows the investment in Novasentis was $977 thousand in 2018 and $2,870 thousand in 2019.",
+          "action": "calculate",
+          "box": [
+            72,
+            763,
+            928,
+            800
+          ],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The table in Note 6: Equity Method Investments shows the investment in Novasentis was $977 thousand in 2018 and $2,870 thousand in 2019.\", \"action\": \"calculate\", \"box\": [72, 763, 928, 800], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"difference\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 18.018,
+        "usage": {
+          "completion_tokens": 106,
+          "prompt_tokens": 2493,
+          "total_tokens": 2599,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "unconfirmed_year",
+            "message": "The crop OCR could not confirm the claimed year.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_year",
+            "message": "The crop OCR could not confirm the claimed year.",
+            "operand": 1
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 1
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 75.537,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "1a6355211f4927c88d1a7c1325562cdc:p1:d652bfd6ca59",
+            "box": [
+              72,
+              763,
+              928,
+              800
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Novasentis",
+            "period": "2018",
+            "value": "977",
+            "unit": "amount",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Novasentis",
+            "period": "2019",
+            "value": "2,870",
+            "unit": "amount",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 1
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 1
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table in Note 6: Equity Method Investments shows the investment in Novasentis was $977 thousand in 2018 and $2,870 thousand in 2019.",
+          "action": "calculate",
+          "box": [
+            72,
+            763,
+            928,
+            800
+          ],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The table in Note 6: Equity Method Investments shows the investment in Novasentis was $977 thousand in 2018 and $2,870 thousand in 2019.\", \"action\": \"calculate\", \"box\": [72, 763, 928, 800], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"difference\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 14.46,
+        "usage": {
+          "completion_tokens": 106,
+          "prompt_tokens": 2471,
+          "total_tokens": 2577,
+          "prompt_tokens_details": {
+            "cached_tokens": 2354
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "unconfirmed_year",
+            "message": "The crop OCR could not confirm the claimed year.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_year",
+            "message": "The crop OCR could not confirm the claimed year.",
+            "operand": 1
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 1
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 4,
+      "elapsed_seconds": 90.003,
+      "stop_reason": "no_progress"
+    }
+  ]
+}

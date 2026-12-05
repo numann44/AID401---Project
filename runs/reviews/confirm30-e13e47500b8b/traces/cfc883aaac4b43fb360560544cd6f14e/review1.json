@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "b076da57ce672203180bc95ddfae2ad46817513df394add87e2bc0c0ffda854f",
+    "raw": "{\"status\": \"supported\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"254,592\", \"row\": \"Net balances at September 30, 2019\", \"column\": \"Systems\", \"scale_quote\": \"thousand\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"181,424\", \"row\": \"Net balances at September 30, 2019\", \"column\": \"Solutions\", \"scale_quote\": \"thousand\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"142,081\", \"row\": \"Net balances at September 30, 2019\", \"column\": \"Defense\", \"scale_quote\": \"thousand\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The average of the net balances at September 30, 2019 for Cubic Transportation Systems, Cubic Mission Solutions and Cubic Global Defense is ($254,592 + $181,424 + $142,081) / 3 = $192,665.66666666666 thousand.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "254,592",
+          "row": "Net balances at September 30, 2019",
+          "column": "Systems",
+          "scale_quote": "thousand",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "181,424",
+          "row": "Net balances at September 30, 2019",
+          "column": "Solutions",
+          "scale_quote": "thousand",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "142,081",
+          "row": "Net balances at September 30, 2019",
+          "column": "Defense",
+          "scale_quote": "thousand",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The average of the net balances at September 30, 2019 for Cubic Transportation Systems, Cubic Mission Solutions and Cubic Global Defense is ($254,592 + $181,424 + $142,081) / 3 = $192,665.66666666666 thousand."
+    },
+    "usage": {
+      "completion_tokens": 351,
+      "prompt_tokens": 2678,
+      "total_tokens": 3029,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 70.278,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 70.278,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,58 @@
+{
+  "question_id": "29aa12b11b3ff8328db92dfd1d0751f3",
+  "document_id": "784ffc40b8607b94b6f8b8f5a750ad65",
+  "page": 1,
+  "image_path": "data/pages/dev/784ffc40b8607b94b6f8b8f5a750ad65.png",
+  "question": "What is the percentage change in Other for deferred tax assets?",
+  "prediction": [
+    "-17.28",
+    "percent"
+  ],
+  "draft": [
+    "-17.28",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 238.624,
+  "tools_used": 5,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-d3a968cd2de5/traces/29aa12b11b3ff8328db92dfd1d0751f3/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 49.638000000000005
+    },
+    {
+      "record": "runs/reviews/dev30-d3a968cd2de5/traces/29aa12b11b3ff8328db92dfd1d0751f3/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 61.919
+    },
+    {
+      "record": "runs/reviews/dev30-d3a968cd2de5/traces/29aa12b11b3ff8328db92dfd1d0751f3/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 43.56
+    },
+    {
+      "record": "runs/reviews/dev30-d3a968cd2de5/traces/29aa12b11b3ff8328db92dfd1d0751f3/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.478
+    },
+    {
+      "record": "runs/reviews/dev30-d3a968cd2de5/traces/29aa12b11b3ff8328db92dfd1d0751f3/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 42.041
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "39985d2c96ce6f5c167ef84e69f0979f43363278f023f891ee49d695b617c7c1",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"79570\", \"row\": \"Purchase obligations\", \"column\": \"Up to 1 year\", \"scale_quote\": \"in thousands\", \"period\": \"December 31, 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"16220\", \"row\": \"Purchase obligations\", \"column\": \"1 to 3 years\", \"scale_quote\": \"in thousands\", \"period\": \"December 31, 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"7595\", \"row\": \"Purchase obligations\", \"column\": \"3 to 5 years\", \"scale_quote\": \"in thousands\", \"period\": \"December 31, 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table in the document shows the 'Purchase obligations' row with values 55,755, 16,220, and 7,595 for the 'Up to 1 year', '1 to 3 years', and '3 to 5 years' columns respectively. Summing these gives 79,570. The full-page draft correctly states this sum, but the indexed OCR has a typo in the '3 to 5 years' column value for 'Purchase obligations' (it shows '7,595' correctly, but the OCR text has '7,595' in the correct position, so the sum is accurate). The full-page draft is correct.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "79570",
+          "row": "Purchase obligations",
+          "column": "Up to 1 year",
+          "scale_quote": "in thousands",
+          "period": "December 31, 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "16220",
+          "row": "Purchase obligations",
+          "column": "1 to 3 years",
+          "scale_quote": "in thousands",
+          "period": "December 31, 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "7595",
+          "row": "Purchase obligations",
+          "column": "3 to 5 years",
+          "scale_quote": "in thousands",
+          "period": "December 31, 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table in the document shows the 'Purchase obligations' row with values 55,755, 16,220, and 7,595 for the 'Up to 1 year', '1 to 3 years', and '3 to 5 years' columns respectively. Summing these gives 79,570. The full-page draft correctly states this sum, but the indexed OCR has a typo in the '3 to 5 years' column value for 'Purchase obligations' (it shows '7,595' correctly, but the OCR text has '7,595' in the correct position, so the sum is accurate). The full-page draft is correct."
+    },
+    "usage": {
+      "completion_tokens": 398,
+      "prompt_tokens": 3424,
+      "total_tokens": 3822,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 99.974,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 99.974,
+  "reason": "The visual reader requests additional source context."
+}

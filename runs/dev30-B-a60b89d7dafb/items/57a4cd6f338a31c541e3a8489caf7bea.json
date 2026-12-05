@@ -1,0 +1,474 @@
+{
+  "question_id": "57a4cd6f338a31c541e3a8489caf7bea",
+  "document_id": "c0f59dc0805b69629226d293243600c6",
+  "page": 1,
+  "image_path": "data/pages/dev/c0f59dc0805b69629226d293243600c6.png",
+  "question": "What were the total Assets as reported?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "tool_budget",
+  "calls": 6,
+  "tools_used": 5,
+  "crop_attempts": 1,
+  "seconds": 180.996,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            107,
+            487,
+            867,
+            592
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    107,\n    487,\n    867,\n    592\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 50.719,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 2080,
+          "total_tokens": 2134,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        337,
+        1000,
+        667
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "c0f59dc0805b69629226d293243600c6",
+          "page": 1,
+          "box": [
+            0.0,
+            0.337,
+            1.0,
+            0.667
+          ],
+          "crop_path": "runs/dev30-B-a60b89d7dafb/crops/57a4cd6f338a31c541e3a8489caf7bea/1.png",
+          "size_px": [
+            2489,
+            1057
+          ],
+          "seconds": 0.063,
+          "sha256": "b141876449c246f64c4328cf306179f64edcaaefa121d2c5adc37323924232cd"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Assets\",\n      \"period\": \"2019\",\n      \"period_quote\": \"February 28, 2019\",\n      \"value\": \"19,373\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Assets",
+                "period": "2019",
+                "period_quote": "February 28, 2019",
+                "value": "19,373",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "c0f59dc0805b69629226d293243600c6:p1:b141876449c2"
+              }
+            ]
+          },
+          "region_id": "c0f59dc0805b69629226d293243600c6:p1:b141876449c2",
+          "usage": {
+            "completion_tokens": 109,
+            "prompt_tokens": 2403,
+            "total_tokens": 2512,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 63.686
+        },
+        "ocr": {
+          "region_id": "c0f59dc0805b69629226d293243600c6:p1:b141876449c2",
+          "lines": [
+            "Stockholders' equity",
+            "Accumulated deficit",
+            "(19,459)",
+            "(1,595)",
+            "(21,054)",
+            "(1) Deferred product costs included in Prepaid expenses and other current assets and Other assets amounted",
+            "to $5.4 million and $6.0 million, respectively, as of March 1, 2018.",
+            "In accordance with the requirements of ASC 606, the disclosure of the impact of adoption on our consolidated",
+            "balance sheet as of the fiscal year ended February 28, 2019 is as follows:",
+            "As reported",
+            "As of February 28, 2019",
+            "ASC 606",
+            "Without ASC 606",
+            "Adjustments",
+            "Adoption",
+            "Assets",
+            "Prepaid expenses and other current assets (1) $",
+            "Deferred income tax assets",
+            "Other assets (1)",
+            "19,373",
+            "22,626",
+            "22,510",
+            "(1,473)",
+            "(532)",
+            "(3,319)",
+            "$",
+            "17,900",
+            "22,094",
+            "19,191",
+            "Liabilities and Stockholders' Equity",
+            "Deferred revenue (2)",
+            "Other non-current liabilities (2)",
+            "$",
+            "24,264",
+            "38,476",
+            "(1,945)",
+            "(5,353)",
+            "22,319",
+            "33,123"
+          ],
+          "seconds": 0.964
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Stockholders' equity | Accumulated deficit | (19,459) | (1,595) | (21,054) | (1) Deferred product costs included in Prepaid expenses and other current assets and Other assets amounted | to $5.4 million and $6.0 million, respectively, as of March 1, 2018. | In accordance with the requirements of ASC 606, the disclosure of the impact of adoption on our consolidated | balance sheet as of the fiscal year ended February 28, 2019 is as follows: | As reported | As of February 28, 20"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 115.438,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "c0f59dc0805b69629226d293243600c6:p1:b141876449c2",
+            "box": [
+              0,
+              337,
+              1000,
+              667
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Assets",
+            "period": "2019",
+            "value": "19,373",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Stockholders' equity | Accumulated deficit | (19,459) | (1,595) | (21,054) | (1) Deferred product costs included in Prepaid expenses and other current assets and Other assets amounted | to $5.4 million and $6.0 million, respectively, as of March 1, 2018. | In accordance with the requirements of ASC 606, the disclosure of the impact of adoption on our consolidated | balance sheet as of the fiscal year ended February 28, 2019 is as follows: | As reported | As of February 28, 20"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The OCR result for 'Assets' as reported on February 28, 2019, is $19,373 (in thousands). The scale was not confirmed by the OCR, but the context and formatting suggest it is in thousands.",
+          "action": "answer",
+          "box": [
+            0,
+            337,
+            1000,
+            667
+          ],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The OCR result for 'Assets' as reported on February 28, 2019, is $19,373 (in thousands). The scale was not confirmed by the OCR, but the context and formatting suggest it is in thousands.\", \"action\": \"answer\", \"box\": [0, 337, 1000, 667], \"ids\": [\"r1v1\"], \"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 22.546,
+        "usage": {
+          "completion_tokens": 108,
+          "prompt_tokens": 2581,
+          "total_tokens": 2689,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 137.987,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "c0f59dc0805b69629226d293243600c6:p1:b141876449c2",
+            "box": [
+              0,
+              337,
+              1000,
+              667
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Assets",
+            "period": "2019",
+            "value": "19,373",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The total Assets as reported for 2019 is $19,373 thousand, but the scale is unconfirmed by OCR.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The total Assets as reported for 2019 is $19,373 thousand, but the scale is unconfirmed by OCR.\",\n  \"action\": \"calculate\",\n  \"box\": [],\n  \"ids\": [\n    \"r1v1\"\n  ],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 11.59,
+        "usage": {
+          "completion_tokens": 83,
+          "prompt_tokens": 2417,
+          "total_tokens": 2500,
+          "prompt_tokens_details": {
+            "cached_tokens": 2366
+          }
+        }
+      },
+      "feedback": {
+        "error": "arithmetic_operation_required"
+      },
+      "tool_cost": 1,
+      "tools_used": 4,
+      "elapsed_seconds": 149.579,
+      "stop_reason": null
+    },
+    {
+      "step": 4,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "c0f59dc0805b69629226d293243600c6:p1:b141876449c2",
+            "box": [
+              0,
+              337,
+              1000,
+              667
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Assets",
+            "period": "2019",
+            "value": "19,373",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "error": "arithmetic_operation_required"
+        },
+        "calculator_result": null,
+        "tools_left": 1,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The total Assets as reported for the fiscal year ended February 28, 2019, were $19,373 thousand.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The total Assets as reported for the fiscal year ended February 28, 2019, were $19,373 thousand.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\n    \"r1v1\"\n  ],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 14.443,
+        "usage": {
+          "completion_tokens": 84,
+          "prompt_tokens": 2394,
+          "total_tokens": 2478,
+          "prompt_tokens_details": {
+            "cached_tokens": 2366
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 5,
+      "elapsed_seconds": 164.025,
+      "stop_reason": null
+    },
+    {
+      "step": 5,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "c0f59dc0805b69629226d293243600c6:p1:b141876449c2",
+            "box": [
+              0,
+              337,
+              1000,
+              667
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Assets",
+            "period": "2019",
+            "value": "19,373",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 0,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The total Assets as reported for 2019 is $19,373 thousand, but the scale is unconfirmed by OCR.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The total Assets as reported for 2019 is $19,373 thousand, but the scale is unconfirmed by OCR.\",\n  \"action\": \"calculate\",\n  \"box\": [],\n  \"ids\": [\n    \"r1v1\"\n  ],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 16.967,
+        "usage": {
+          "completion_tokens": 83,
+          "prompt_tokens": 2417,
+          "total_tokens": 2500,
+          "prompt_tokens_details": {
+            "cached_tokens": 2366
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 0,
+      "tools_used": 5,
+      "elapsed_seconds": 180.996,
+      "stop_reason": "tool_budget"
+    }
+  ]
+}

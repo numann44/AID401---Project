@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "ed480a1ff58821004903d1250459a8def9e25a03ef70b928ccc433fb0d44e341",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"30\", \"row\": \"Forfeited on Jan 1, 2017: (19) thousand; Forfeited between Dec 30, 2018 and Dec 29, 2019: (41) thousand. Average = (19 + 41) / 2 = 30.\", \"column\": \"Number of Shares (in thousands)\", \"scale_quote\": \"Nonvested at January 1, 2017\", \"period\": \"2017\", \"unit\": \"shares\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"30\", \"row\": \"Forfeited on Jan 1, 2017: (19) thousand; Forfeited between Dec 30, 2018 and Dec 29, 2019: (41) thousand. Average = (19 + 41) / 2 = 30.\", \"column\": \"Number of Shares (in thousands)\", \"scale_quote\": \"Nonvested at December 29, 2019\", \"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table shows forfeited shares as negative values: (19) thousand for the 2017 period and (41) thousand for the 2019 period. The average is (19 + 41) / 2 = 30 thousand. The full-page draft correctly states the average as 30 thousand, but the OCR output does not include the full context of the table or the calculation. The OCR output is incomplete and does not provide the necessary context to verify the full-page draft. The full-page draft is correct, but the OCR output is insufficient to verify it.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "30",
+          "row": "Forfeited on Jan 1, 2017: (19) thousand; Forfeited between Dec 30, 2018 and Dec 29, 2019: (41) thousand. Average = (19 + 41) / 2 = 30.",
+          "column": "Number of Shares (in thousands)",
+          "scale_quote": "Nonvested at January 1, 2017",
+          "period": "2017",
+          "unit": "shares",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "30",
+          "row": "Forfeited on Jan 1, 2017: (19) thousand; Forfeited between Dec 30, 2018 and Dec 29, 2019: (41) thousand. Average = (19 + 41) / 2 = 30.",
+          "column": "Number of Shares (in thousands)",
+          "scale_quote": "Nonvested at December 29, 2019",
+          "period": "2019",
+          "unit": "shares",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table shows forfeited shares as negative values: (19) thousand for the 2017 period and (41) thousand for the 2019 period. The average is (19 + 41) / 2 = 30 thousand. The full-page draft correctly states the average as 30 thousand, but the OCR output does not include the full context of the table or the calculation. The OCR output is incomplete and does not provide the necessary context to verify the full-page draft. The full-page draft is correct, but the OCR output is insufficient to verify it."
+    },
+    "usage": {
+      "completion_tokens": 447,
+      "prompt_tokens": 3201,
+      "total_tokens": 3648,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 90.971,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 90.971,
+  "reason": "The visual reader requests additional source context."
+}

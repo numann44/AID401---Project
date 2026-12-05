@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "636c3f8ad05a11847db50aec2d4f1184f6554c3d5990a97d3a5d718fe27130fa",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [530, 133, 950, 170], \"reason\": \"The table row for 'Investment income' with the corresponding 2019 and 2018 values (433 and 685) is needed to calculate the average. The column headings (2019 £m, 2018 £m) and the unit caption (£m) are also required for context.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        530,
+        133,
+        950,
+        170
+      ],
+      "reason": "The table row for 'Investment income' with the corresponding 2019 and 2018 values (433 and 685) is needed to calculate the average. The column headings (2019 £m, 2018 £m) and the unit caption (£m) are also required for context."
+    },
+    "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 1941,
+      "total_tokens": 2051,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 42.976,
+    "finish_reason": "stop"
+  },
+  "box": [
+    530,
+    133,
+    950,
+    170
+  ]
+}

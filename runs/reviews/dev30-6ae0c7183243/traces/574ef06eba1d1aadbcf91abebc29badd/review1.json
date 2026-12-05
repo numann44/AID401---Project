@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "1d563dc10c6851ce1cb6ac503043fd6903f4c7bf316c7f50801c153424c91095",
+    "raw": "{\"status\": \"supported\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"2.0\", \"row\": \"maturities and repayments of $2.0 billion of senior notes during fiscal 2019\", \"column\": \"fiscal 2019\", \"scale_quote\": \"billion\", \"period\": \"fiscal 2019\", \"unit\": \"dollar\", \"scale\": \"billion\"}, {\"kind\": \"prose\", \"printed\": \"6.0\", \"row\": \"maturities and repayments of $6.0 billion of senior notes during fiscal 2018\", \"column\": \"fiscal 2018\", \"scale_quote\": \"billion\", \"period\": \"fiscal 2018\", \"unit\": \"dollar\", \"scale\": \"billion\"}], \"output_scale\": \"billion\", \"observation\": \"The text explicitly states the maturities and repayments for fiscal 2019 as $2.0 billion and for fiscal 2018 as $6.0 billion. Summing these gives $8.0 billion total across both years.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "2.0",
+          "row": "maturities and repayments of $2.0 billion of senior notes during fiscal 2019",
+          "column": "fiscal 2019",
+          "scale_quote": "billion",
+          "period": "fiscal 2019",
+          "unit": "dollar",
+          "scale": "billion"
+        },
+        {
+          "kind": "prose",
+          "printed": "6.0",
+          "row": "maturities and repayments of $6.0 billion of senior notes during fiscal 2018",
+          "column": "fiscal 2018",
+          "scale_quote": "billion",
+          "period": "fiscal 2018",
+          "unit": "dollar",
+          "scale": "billion"
+        }
+      ],
+      "output_scale": "billion",
+      "observation": "The text explicitly states the maturities and repayments for fiscal 2019 as $2.0 billion and for fiscal 2018 as $6.0 billion. Summing these gives $8.0 billion total across both years."
+    },
+    "usage": {
+      "completion_tokens": 265,
+      "prompt_tokens": 647,
+      "total_tokens": 912,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 31.202,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 31.202,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

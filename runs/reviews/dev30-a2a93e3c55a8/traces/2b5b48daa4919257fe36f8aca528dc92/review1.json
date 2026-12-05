@@ -1,0 +1,74 @@
+{
+  "reading": {
+    "request_sha256": "8b9b76bbdcf44c15c96b3364d5a34c2b9415cdb982290af9d3e377f2894dd85d",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"238\", \"row\": \"Loss allowance provision\", \"column\": \"Current\", \"scale_quote\": \"$'000\", \"period\": \"30 June 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"238\", \"row\": \"Loss allowance provision\", \"column\": \"Current\", \"scale_quote\": \"$'000\", \"period\": \"30 June 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table explicitly shows the value 238 under the 'Loss allowance provision' row and 'Current' column for the period 30 June 2019, with the unit specified as $'000.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "238",
+          "row": "Loss allowance provision",
+          "column": "Current",
+          "scale_quote": "$'000",
+          "period": "30 June 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "238",
+          "row": "Loss allowance provision",
+          "column": "Current",
+          "scale_quote": "$'000",
+          "period": "30 June 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table explicitly shows the value 238 under the 'Loss allowance provision' row and 'Current' column for the period 30 June 2019, with the unit specified as $'000."
+    },
+    "usage": {
+      "completion_tokens": 219,
+      "prompt_tokens": 2482,
+      "total_tokens": 2701,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 56.59,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "238",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "30 June 2019",
+        "label": "Loss allowance provision",
+        "period_quote": "30 June 2019 is determined as follows; the expected credit losses below also incorporate forward looking",
+        "column": "Current",
+        "scale_quote": "$'000",
+        "value_text": "238",
+        "region_id": "e396d0738a381232e945585ef638aa88889c68ae655649da1ccd2974e9bb82b9"
+      }
+    ],
+    "prediction": [
+      "238",
+      "thousand"
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 56.59,
+  "candidate": [
+    "238",
+    "thousand"
+  ],
+  "accepted": true,
+  "corroborated_draft": true
+}

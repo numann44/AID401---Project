@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "24d2869dbda06162b8c2f673c0df5eb6ccd64b6f8d3e0b501294f30e57ea955c",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"14,650\", \"row\": \"Total.\", \"column\": \"Unrealized Gains\", \"scale_quote\": \"As of December 31, 2018\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"416\", \"row\": \"U.S. government obligations\", \"column\": \"Unrealized Gains\", \"scale_quote\": \"As of December 31, 2018\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The full-page draft incorrectly uses 416,000 and 14,650,000 as the values, but the table shows them in thousands. The correct calculation is (416 / 14,650) * 100 = 2.84%. The draft's working is correct but misapplies the scale. The answer should be 2.84 percent.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "14,650",
+          "row": "Total.",
+          "column": "Unrealized Gains",
+          "scale_quote": "As of December 31, 2018",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "416",
+          "row": "U.S. government obligations",
+          "column": "Unrealized Gains",
+          "scale_quote": "As of December 31, 2018",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The full-page draft incorrectly uses 416,000 and 14,650,000 as the values, but the table shows them in thousands. The correct calculation is (416 / 14,650) * 100 = 2.84%. The draft's working is correct but misapplies the scale. The answer should be 2.84 percent."
+    },
+    "usage": {
+      "completion_tokens": 278,
+      "prompt_tokens": 2866,
+      "total_tokens": 3144,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 68.429,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 68.429,
+  "reason": "The visual reader requests additional source context."
+}

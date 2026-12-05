@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "a431944a9a293576227f6b2f5ab3f22171868415470418f66e9f28532391c81f",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [100, 105, 875, 220], \"reason\": \"The previous region is inadequate because the value for 'Total other non-current assets' as at December 31, 2018, is not uniquely bound to its row, period, column, and unit. A new region is needed to isolate the specific table row and its corresponding column headings and unit caption to ensure accurate extraction.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        100,
+        105,
+        875,
+        220
+      ],
+      "reason": "The previous region is inadequate because the value for 'Total other non-current assets' as at December 31, 2018, is not uniquely bound to its row, period, column, and unit. A new region is needed to isolate the specific table row and its corresponding column headings and unit caption to ensure accurate extraction."
+    },
+    "usage": {
+      "completion_tokens": 105,
+      "prompt_tokens": 2184,
+      "total_tokens": 2289,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 47.098,
+    "finish_reason": "stop"
+  },
+  "box": [
+    100,
+    105,
+    875,
+    220
+  ]
+}

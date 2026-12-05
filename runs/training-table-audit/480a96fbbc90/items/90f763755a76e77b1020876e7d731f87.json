@@ -1,0 +1,74 @@
+{
+  "question_id": "90f763755a76e77b1020876e7d731f87",
+  "document_id": "04d7f60dcca8bb48aa7e35fcd3ce65eb",
+  "question": "What was the Cost of SaaS and license revenue in 2019?",
+  "pdf_sha256": "79fc2b16581525f68d85a331c80542f64d44024f6cdea8adedd90a332dfbd1fb",
+  "prediction": [
+    "50066",
+    "percent"
+  ],
+  "actions": {
+    "proposal": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "50,066",
+          "row_id": 63,
+          "value_id": 68,
+          "period_id": 58,
+          "column_id": 58,
+          "period": "2019",
+          "unit": "rate",
+          "scale_quote": "",
+          "scale_id": 54,
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "auto"
+    },
+    "verification": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "50,066",
+          "scale": "percent",
+          "unit": "rate",
+          "period": "2019",
+          "label": "Cost of SaaS and license revenue",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "segment decreased 13% in 2019 as compared to 2018, primarily due to the timing of sales related to our remote access",
+          "value_text": "50,066",
+          "region_id": "c9d7fa0900c1c7407c4ebfe666bab1274a216f1969975407408ec23fa89370b3"
+        }
+      ],
+      "prediction": [
+        "50066",
+        "percent"
+      ]
+    },
+    "result": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "50,066",
+          "scale": "percent",
+          "unit": "rate",
+          "period": "2019",
+          "label": "Cost of SaaS and license revenue",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "segment decreased 13% in 2019 as compared to 2018, primarily due to the timing of sales related to our remote access",
+          "value_text": "50,066",
+          "region_id": "c9d7fa0900c1c7407c4ebfe666bab1274a216f1969975407408ec23fa89370b3"
+        }
+      ],
+      "prediction": [
+        "50066",
+        "percent"
+      ]
+    }
+  }
+}

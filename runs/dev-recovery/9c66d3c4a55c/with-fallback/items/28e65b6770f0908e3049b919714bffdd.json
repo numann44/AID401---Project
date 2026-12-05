@@ -1,0 +1,18 @@
+{
+  "question_id": "28e65b6770f0908e3049b919714bffdd",
+  "document_id": "0069c940cfca223b2789cbbcc846b038",
+  "page": 1,
+  "image_path": "data/pages/dev/0069c940cfca223b2789cbbcc846b038.png",
+  "question": "What was the Free Cash flow in 2019?",
+  "prediction": [
+    "497",
+    "million"
+  ],
+  "answer_source": "agent",
+  "fallback_attempted": false,
+  "strict_stop": "verified_read",
+  "trace_path": "runs/dev30-C-985d1706171d/items/28e65b6770f0908e3049b919714bffdd.json",
+  "baseline_item": null,
+  "calls": 3,
+  "seconds": 104.77
+}

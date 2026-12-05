@@ -1,0 +1,99 @@
+{
+  "draft_formula": {
+    "status": "supported",
+    "operation": "percent_change",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "110.43",
+        "value_id": 18,
+        "row_id": 10,
+        "period_id": 8,
+        "column_id": 8,
+        "period": "2018",
+        "scale": "unknown",
+        "scale_id": -1,
+        "unit": "amount"
+      },
+      {
+        "kind": "table",
+        "printed": "109.01",
+        "value_id": 14,
+        "row_id": 10,
+        "period_id": 7,
+        "column_id": 7,
+        "period": "2019",
+        "scale": "unknown",
+        "scale_id": -1,
+        "unit": "amount"
+      }
+    ],
+    "output_scale": "percent",
+    "observation": "The draft specifies the operation and operands; OCR locates both under annual headings on the requested row."
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "110.43",
+        "scale": "",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Japanese Yen",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "",
+        "value_text": "110.43",
+        "region_id": "bcf11ad70bda7f5b986b4c07e58844056eb34c0115cf311f1218efbdfff659cb"
+      },
+      {
+        "value": "109.01",
+        "scale": "",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Japanese Yen",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "",
+        "value_text": "109.01",
+        "region_id": "bcf11ad70bda7f5b986b4c07e58844056eb34c0115cf311f1218efbdfff659cb"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 38.461,
+  "calculator": {
+    "ok": true,
+    "answer": "-1.29",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "-1.29",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "42de24187270b32a2493636f4118adbf883c0d16174f178195270c4580aaea8d",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2405,
+      "total_tokens": 2413,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 38.461,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "-1.29",
+    "percent"
+  ],
+  "accepted": true
+}

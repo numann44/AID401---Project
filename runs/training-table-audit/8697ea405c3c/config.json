@@ -1,0 +1,13 @@
+{
+  "dataset_revision": "bc46208b22f0bfe47152c98fd0938d238ce868c2",
+  "code": {
+    "annual_table.py": "c0d8337527cdc42c249322464ef9aadc54f02c3b87adc1dcca3f90930fddaf4e",
+    "review_quotes.py": "eb8ac9ed463e8b6cde74acaef424a100e0715e664100b50dabfa5e9ba188b73f",
+    "review_evidence.py": "5f9b72c0560199d841a7105704a8dd048ccb0582aec95b1754c968cb1faeb636",
+    "document_tools.py": "37df74e02b092e23c9063570eea90775461433b56c3762ddda9f1c9af087b085",
+    "ocr_crop.swift": "b683112d467f2a512b76d878d7deeb25e4db9b03d9aa25608ceb769e39357c18",
+    "audit_training_tables.py": "22d931cbebd5dcdcb0778c74a2ee726c34f96e080eec2e466e0e4cd64c7b3b71"
+  },
+  "manifest_sha256": "6cc058c9877505be754cfb96160526fdd4bb6b71316331bb928d3024c02c8c63",
+  "input": "Fixed full-page crop; no VLM locator or answer model."
+}

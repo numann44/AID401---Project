@@ -1,0 +1,58 @@
+{
+  "question_id": "401e530166050ab76833ef32249a987e",
+  "document_id": "2f953cd75c08f708a2e239ce7a81bdd7",
+  "page": 1,
+  "image_path": "data/pages/confirm30/2f953cd75c08f708a2e239ce7a81bdd7.png",
+  "question": "What is the  total compensation cost not yet recognized related to unvested RSUs as of December 31, 2019?",
+  "prediction": [
+    "0.8",
+    ""
+  ],
+  "draft": [
+    "0.8",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 211.645,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/401e530166050ab76833ef32249a987e/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.705
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/401e530166050ab76833ef32249a987e/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 31.966
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/401e530166050ab76833ef32249a987e/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 13.918
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/401e530166050ab76833ef32249a987e/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.642
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/401e530166050ab76833ef32249a987e/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 85.664
+    }
+  ]
+}

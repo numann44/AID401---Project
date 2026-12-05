@@ -1,0 +1,608 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "5564a04e9402d5a3d313fc72a7e028e3",
+    "page": 1,
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "crop_path": "runs/review-diagnostics/full-view/32a3f7e8334a22c49ca63463f8c1b562.png",
+    "size_px": [
+      2456,
+      3200
+    ],
+    "sha256": "21433f4005a85d6da897a1b8331ac2631f401debf352ed4e7e9c18e17118a4d8",
+    "seconds": 0.228
+  },
+  "layout": [
+    {
+      "box": [
+        0.7935606070942904,
+        0.029062500047895568,
+        0.9412878775623407,
+        0.04069767420313086
+      ],
+      "text": "2019 Annual Report"
+    },
+    {
+      "box": [
+        0.5549242366726921,
+        0.04215116299544386,
+        0.9412878843324411,
+        0.0537790695563416
+      ],
+      "text": "Notes to Consolidated Financial Statements continued"
+    },
+    {
+      "box": [
+        0.06060605372922643,
+        0.07558139530575192,
+        0.7367424309209253,
+        0.08575581399357235
+      ],
+      "text": "The balances of deferred contract costs included in our consolidated balance sheets were as follows:"
+    },
+    {
+      "box": [
+        0.7159090925347497,
+        0.10029069746326036,
+        0.8106060569602,
+        0.11046511615108079
+      ],
+      "text": "At December 31,"
+    },
+    {
+      "box": [
+        0.780303030647439,
+        0.11191860451274471,
+        0.8106060600091266,
+        0.12063953473144129
+      ],
+      "text": "2019"
+    },
+    {
+      "box": [
+        0.8424987011281215,
+        0.09979394943874398,
+        0.9340349900574177,
+        0.11191742093723334
+      ],
+      "text": "At December 31,"
+    },
+    {
+      "box": [
+        0.9034090912850654,
+        0.11191860454908198,
+        0.933712120646753,
+        0.12063953476777856
+      ],
+      "text": "2018"
+    },
+    {
+      "box": [
+        0.06060606371192892,
+        0.11337209307221319,
+        0.16666666337140443,
+        0.12063953482178591
+      ],
+      "text": "(dollars in millions)"
+    },
+    {
+      "box": [
+        0.06038064967991406,
+        0.1297934431763993,
+        0.10818424267244194,
+        0.13903284856999976
+      ],
+      "text": "Assets"
+    },
+    {
+      "box": [
+        0.06048006405055588,
+        0.14672086285921848,
+        0.23874276840898295,
+        0.1583972077307394
+      ],
+      "text": "Prepaid expenses and other"
+    },
+    {
+      "box": [
+        0.06031713375297855,
+        0.16404897153853515,
+        0.1441923736191545,
+        0.1756344425725851
+      ],
+      "text": "Other assets"
+    },
+    {
+      "box": [
+        0.059935443977683384,
+        0.18132973780133788,
+        0.09895649176244518,
+        0.19320650329091604
+      ],
+      "text": "Total"
+    },
+    {
+      "box": [
+        0.7481060605113636,
+        0.1468023254216808,
+        0.8106060605113636,
+        0.16000000017296256
+      ],
+      "text": "$ 2,578"
+    },
+    {
+      "box": [
+        0.7765151515481278,
+        0.16424418586117695,
+        0.8106060603566341,
+        0.17732558148724498
+      ],
+      "text": "1,911"
+    },
+    {
+      "box": [
+        0.7498901885081772,
+        0.18141168284201203,
+        0.8107158719031157,
+        0.19649529385351716
+      ],
+      "text": "$ 4,489"
+    },
+    {
+      "box": [
+        0.8768705786589189,
+        0.14673472873789484,
+        0.9337354817641174,
+        0.15849782936197931
+      ],
+      "text": "$ 2,083"
+    },
+    {
+      "box": [
+        0.8996212121621461,
+        0.16424418622023507,
+        0.9337121209706524,
+        0.17587209278113292
+      ],
+      "text": "1,812"
+    },
+    {
+      "box": [
+        0.8787699956289328,
+        0.18162888619271156,
+        0.9337300041818072,
+        0.1919176253971182
+      ],
+      "text": "$ 3,895"
+    },
+    {
+      "box": [
+        0.06060603786450522,
+        0.20624999978978986,
+        0.9185606285035015,
+        0.21947674432237496
+      ],
+      "text": "For the years ended December 31, 2019 and 2018, we recognized expense of $2.7 billion and $2.0 billion, respectively, associated"
+    },
+    {
+      "box": [
+        0.060606056090642395,
+        0.22093023241653742,
+        0.9071969742184417,
+        0.23406250001087492
+      ],
+      "text": "with the amortization of deferred contract costs, primarily within Selling, general and administrative expense in our consolidated"
+    },
+    {
+      "box": [
+        0.06048016865476674,
+        0.2357369027423688,
+        0.21229155093604218,
+        0.24717052915571402
+      ],
+      "text": "statements of income."
+    },
+    {
+      "box": [
+        0.06060603786567292,
+        0.25581395369351356,
+        0.9185606285046691,
+        0.2674999998170181
+      ],
+      "text": "We assess our deferred contract costs for impairment on a quarterly basis. We recognize an impairment charge to the extent the"
+    },
+    {
+      "box": [
+        0.06060608010574992,
+        0.2703125000401052,
+        0.9337121015519532,
+        0.28197674397664385
+      ],
+      "text": "carrying amount of a deferred cost exceeds the remaining amount of consideration we expect to receive in exchange for the goods"
+    },
+    {
+      "box": [
+        0.06060604697031766,
+        0.2848837211366688,
+        0.9128788013537155,
+        0.29656250026188236
+      ],
+      "text": "and services related to the cost, less the expected costs related directly to providing those goods and services that have not yet"
+    },
+    {
+      "box": [
+        0.06060605599291856,
+        0.29937499988780103,
+        0.9071969741207179,
+        0.31104651141867734
+      ],
+      "text": "been recognized as expenses. There have been no impairment charges recognized for the years ended December 31, 2019 and"
+    },
+    {
+      "box": [
+        0.06044627792686899,
+        0.31359174413885293,
+        0.098644630951827,
+        0.3244896511575144
+      ],
+      "text": "2018."
+    },
+    {
+      "box": [
+        0.05871212223395584,
+        0.3386627907067178,
+        0.456439392702006,
+        0.356250000050628
+      ],
+      "text": "Note 3. Acquisitions and Divestitures"
+    },
+    {
+      "box": [
+        0.05871211993039036,
+        0.36031249988137626,
+        0.3484848494623402,
+        0.37499999988137633
+      ],
+      "text": "Spectrum License Transactions"
+    },
+    {
+      "box": [
+        0.06060604921148624,
+        0.3837209300919424,
+        0.7083333445309844,
+        0.3968749998732459
+      ],
+      "text": "Since 2017, we have entered into or completed several strategic spectrum transactions including:"
+    },
+    {
+      "box": [
+        0.10795454234803609,
+        0.40116279055738624,
+        0.9015151544332356,
+        0.41437499990129645
+      ],
+      "text": "During the fourth quarter of 2016, we entered into a license exchange agreement with affiliates of AT&T Inc. (AT&T) to"
+    },
+    {
+      "box": [
+        0.11553029391410741,
+        0.41562499987364454,
+        0.9337121301697059,
+        0.4273255811858241
+      ],
+      "text": "exchange certain Advanced Wireless Services (AWS) and Personal Communication Services (PCS) spectrum licenses. This"
+    },
+    {
+      "box": [
+        0.11363635752087281,
+        0.43023255834566365,
+        0.8882575816912717,
+        0.4418750000952364
+      ],
+      "text": "non-cash exchange was completed in February 2017. As a result, we received $1.0 billion of AWS and PCS spectrum"
+    },
+    {
+      "box": [
+        0.11363635222826142,
+        0.4446874997210839,
+        0.8863636475477595,
+        0.4563953486276009
+      ],
+      "text": "licenses at fair value and recorded a pre-tax gain of $126 million in Selling, general and administrative expense in our"
+    },
+    {
+      "box": [
+        0.11363636276697077,
+        0.45781250026853826,
+        0.6041666688095705,
+        0.4709375002685383
+      ],
+      "text": "consolidated statement of income for the year ended December 31, 2017."
+    },
+    {
+      "box": [
+        0.08333332270849933,
+        0.4767441859061139,
+        0.8920454650066976,
+        0.48982558153218214
+      ],
+      "text": "• During the first quarter of 2017, we entered into a license exchange agreement with affiliates of Sprint Corporation to"
+    },
+    {
+      "box": [
+        0.11363637108938494,
+        0.49125000019243314,
+        0.9109848408763862,
+        0.5029069765346343
+      ],
+      "text": "exchange certain PCS spectrum licenses. This non-cash exchange was completed in May 2017. As a result, we received"
+    },
+    {
+      "box": [
+        0.11553032027431841,
+        0.5043604653556868,
+        0.9242424128696207,
+        0.5174999999483153
+      ],
+      "text": "$132 million of PCS spectrum licenses at fair value and recorded an insignificant gain in Selling, general and administrative"
+    },
+    {
+      "box": [
+        0.11363637151655111,
+        0.5187499999932667,
+        0.7045454533887519,
+        0.5306249999932666
+      ],
+      "text": "expense in our consolidated statement of income for the year ended December 31, 2017."
+    },
+    {
+      "box": [
+        0.08333332269864496,
+        0.5377906978809027,
+        0.8920454649968432,
+        0.5494186044418005
+      ],
+      "text": "• During the third quarter of 2017, we entered into a license exchange agreement with affiliates of T-Mobile USA Inc. to"
+    },
+    {
+      "box": [
+        0.1136134674221342,
+        0.5509334243473691,
+        0.9337403271056898,
+        0.5640616608795804
+      ],
+      "text": "exchange certain AWS and PCS spectrum licenses. This non-cash exchange was completed in December 2017. As a result,"
+    },
+    {
+      "box": [
+        0.11363635526645949,
+        0.5668604650733342,
+        0.9053030385007579,
+        0.577187500262009
+      ],
+      "text": "we received $414 million of AWS and PCS spectrum licenses at fair value and recorded a pre-tax gain of $143 million in"
+    },
+    {
+      "box": [
+        0.11363636504737251,
+        0.5799418603249726,
+        0.9356060590047727,
+        0.5931249998875795
+      ],
+      "text": "Selling, general and administrative expense in our consolidated statement of income for the year ended December 31, 2017."
+    },
+    {
+      "box": [
+        0.08333335734037615,
+        0.5987500001649608,
+        0.9223484606587801,
+        0.6104651160697689
+      ],
+      "text": "• During 2018, we entered into and completed various wireless license transactions, including the purchase of Straight Path"
+    },
+    {
+      "box": [
+        0.11553030820603269,
+        0.6133720932289428,
+        0.6174242370569335,
+        0.6249999997898407
+      ],
+      "text": "Communications Inc. (Straight Path) and NextLink Wireless LLC (NextLink)."
+    },
+    {
+      "box": [
+        0.08328980311248059,
+        0.6289735680603303,
+        0.9318613816446467,
+        0.6442028754734315
+      ],
+      "text": "• During 2019, the FCC completed two millimeter wave spectrum license auctions. Verizon participated in these auctions and"
+    },
+    {
+      "box": [
+        0.11363636202961724,
+        0.6453125000398594,
+        0.9166666680722169,
+        0.6569767439763982
+      ],
+      "text": "was the high bidder on 9 and 1,066 licenses, respectively, in the 24 Gigahertz (GHz) and 28 GHz bands. We submitted an"
+    },
+    {
+      "box": [
+        0.11361271791361836,
+        0.6584738642553392,
+        0.9091189498615266,
+        0.6715806496719422
+      ],
+      "text": "application to the FCC and paid cash of approximately $521 million for the licenses. We received the licenses during the"
+    },
+    {
+      "box": [
+        0.11363636090105074,
+        0.6743749998816538,
+        0.26893939647560033,
+        0.68604651141253
+      ],
+      "text": "fourth quarter of 2019."
+    },
+    {
+      "box": [
+        0.0833015102289592,
+        0.691545238291939,
+        0.9261626236374485,
+        0.7051956842300494
+      ],
+      "text": "• During 2019, we entered into and completed various other wireless license acquisitions for an insignificant amount of cash"
+    },
+    {
+      "box": [
+        0.11343582204470828,
+        0.7051911221174134,
+        0.21239202022446893,
+        0.718146244111432
+      ],
+      "text": "consideration."
+    },
+    {
+      "box": [
+        0.060606068042753966,
+        0.7267441862524435,
+        0.9204545378297553,
+        0.7384374999702856
+      ],
+      "text": "In December 2019, the FCC incentive auction for spectrum licenses in the upper 37 GHz, 39 GHz, and 47 GHz bands commenced."
+    },
+    {
+      "box": [
+        0.06060604090741259,
+        0.7412500001919241,
+        0.9375000194612095,
+        0.7529069765341254
+      ],
+      "text": "As an incumbent licensee, Verizon received vouchers related to our existing 39 GHz licenses. These vouchers can be converted into"
+    },
+    {
+      "box": [
+        0.060606080093211875,
+        0.7558139536949858,
+        0.9337121015394151,
+        0.7674999998184905
+      ],
+      "text": "cash, the amount of which will not be known until the conclusion of the auction, or applied toward the purchase price of spectrum in"
+    },
+    {
+      "box": [
+        0.06060609353381493,
+        0.7687500001701,
+        0.9090908908096191,
+        0.7819767435105922
+      ],
+      "text": "the auction. At the conclusion of the auction, all existing licenses will be cancelled and new reconfigured licenses or cash will be"
+    },
+    {
+      "box": [
+        0.06060606052634555,
+        0.7834302327643272,
+        0.9356060605263454,
+        0.795058139325225
+      ],
+      "text": "distributed depending on the results of the auction. Due to the FCC's rules restricting communications regarding the auction, we will"
+    },
+    {
+      "box": [
+        0.0606060680552173,
+        0.7978124999846478,
+        0.9204545378422186,
+        0.8096874999846477
+      ],
+      "text": "not disclose our financial plans for the auction during the quiet period for this auction unless legally required. In addition, as of this"
+    },
+    {
+      "box": [
+        0.060606058997844894,
+        0.8124999998598419,
+        0.9261363650404446,
+        0.825624999859842
+      ],
+      "text": "time, until the completion of the auction process, we cannot determine the resulting financial outcome, including a potential gain or"
+    },
+    {
+      "box": [
+        0.06060605709449954,
+        0.8270348839242022,
+        0.3674242456903489,
+        0.8387499998290103
+      ],
+      "text": "loss. Such gain or loss, if any, may be material."
+    },
+    {
+      "box": [
+        0.05871212223308016,
+        0.8517441861497539,
+        0.2689393927011303,
+        0.8662790696488994
+      ],
+      "text": "Acquisition of AOL Inc."
+    },
+    {
+      "box": [
+        0.0606060559911928,
+        0.8734374997075832,
+        0.907196974118992,
+        0.8853124997075832
+      ],
+      "text": "In May 2015, we entered into an Agreement and Plan of Merger with AOL Inc. (AOL) pursuant to which we commenced a tender"
+    },
+    {
+      "box": [
+        0.060606054487206476,
+        0.8880813955554209,
+        0.8977272786576056,
+        0.8997093021163187
+      ],
+      "text": "offer to acquire all of the outstanding shares of common stock of AOL at a price of $50.00 per share, net to the seller in cash,"
+    },
+    {
+      "box": [
+        0.06060605636041159,
+        0.9025000001492108,
+        0.45643939797756095,
+        0.9143750001492108
+      ],
+      "text": "without interest and less any applicable withholding taxes."
+    },
+    {
+      "box": [
+        0.06060607105305895,
+        0.922812499984764,
+        0.8768939287548606,
+        0.934687499984764
+      ],
+      "text": "On June 23, 2015, we completed the tender offer and merger, and AOL became a wholly-owned subsidiary of Verizon. The"
+    },
+    {
+      "box": [
+        0.060578202959323695,
+        0.9360320853705207,
+        0.8864049410497146,
+        0.9504046415800849
+      ],
+      "text": "aggregate cash consideration paid by Verizon at the closing of these transactions was approximately $3.8 billion. Holders of"
+    },
+    {
+      "box": [
+        0.47727272640902146,
+        0.9665625000526511,
+        0.9412878794303213,
+        0.9781976742078864
+      ],
+      "text": "Verizon Communications Inc. and Subsidiaries 2019 Annual Report 57"
+    }
+  ],
+  "ocr_seconds": 1.186
+}

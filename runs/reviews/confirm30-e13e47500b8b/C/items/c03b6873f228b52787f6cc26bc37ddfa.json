@@ -1,0 +1,37 @@
+{
+  "question_id": "c03b6873f228b52787f6cc26bc37ddfa",
+  "document_id": "d627a8321046e289ef994162d76432eb",
+  "page": 1,
+  "image_path": "data/pages/confirm30/d627a8321046e289ef994162d76432eb.png",
+  "question": "What is the change in prepaid expenses between 2018 and 2019?",
+  "prediction": [
+    "523",
+    "thousand"
+  ],
+  "draft": [
+    "523",
+    ""
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 106.904,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/c03b6873f228b52787f6cc26bc37ddfa/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.512
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/c03b6873f228b52787f6cc26bc37ddfa/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 39.128
+    }
+  ]
+}

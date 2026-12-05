@@ -1,0 +1,100 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "difference",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "(42.7)",
+        "row_id": 16,
+        "value_id": 17,
+        "period_id": 12,
+        "column_id": 12,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 14,
+        "scale": "million"
+      },
+      {
+        "kind": "table",
+        "printed": "20.9",
+        "row_id": 16,
+        "value_id": 18,
+        "period_id": 13,
+        "column_id": 13,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 15,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "(42.7)",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Loss)/profit before taxation",
+        "period_quote": "30 Mar 2019",
+        "column": "30 Mar 2019",
+        "scale_quote": "£m",
+        "value_text": "(42.7)",
+        "region_id": "43b30b508ea59e80508d3f614f4fb3f0be790846bb853c6f0cdc750c338cdb9e"
+      },
+      {
+        "value": "20.9",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Loss)/profit before taxation",
+        "period_quote": "31 Mar 2018",
+        "column": "31 Mar 2018",
+        "scale_quote": "£m",
+        "value_text": "20.9",
+        "region_id": "43b30b508ea59e80508d3f614f4fb3f0be790846bb853c6f0cdc750c338cdb9e"
+      }
+    ],
+    "operation": "difference"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 39.612,
+  "calculator": {
+    "ok": true,
+    "answer": "-63.6",
+    "unit": "amount",
+    "scale": "million",
+    "prediction": [
+      "-63.6",
+      "million"
+    ]
+  },
+  "judge": {
+    "request_sha256": "bfc055670e5e7796b8d490510ae78d537fe5987e7b44aa0feda962236dadc68d",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2452,
+      "total_tokens": 2460,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 39.612,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "-63.6",
+    "million"
+  ],
+  "accepted": true
+}

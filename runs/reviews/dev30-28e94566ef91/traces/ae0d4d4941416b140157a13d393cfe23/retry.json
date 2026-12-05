@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "337a6c6479211b329cadeb6247191294db36f5690a07c92c9b39cf2d9cc79bd1",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 345, 984, 475], \"reason\": \"The previous region is adequate except for a heading above it. The table row for 'Other assets(1)' and its corresponding column headings for 2019 and 2018 are visible, but the unit 'in thousands' is not explicitly stated in the table itself. To verify the unit and ensure the data is correctly interpreted, a new region containing the table and its heading is needed.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        345,
+        984,
+        475
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The table row for 'Other assets(1)' and its corresponding column headings for 2019 and 2018 are visible, but the unit 'in thousands' is not explicitly stated in the table itself. To verify the unit and ensure the data is correctly interpreted, a new region containing the table and its heading is needed."
+    },
+    "usage": {
+      "completion_tokens": 117,
+      "prompt_tokens": 2277,
+      "total_tokens": 2394,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 50.738,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    345,
+    984,
+    475
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "question_id": "9de11318a0a4da3dc8750889439befe4",
+  "document_id": "cc7eab75f0439bf464bd8f4407da09e2",
+  "question": "What is the income tax (benefit) provision related to continuing operations in 2017?",
+  "pdf_sha256": "846701d55e7ec606d01d942f650b66992013bf2185f8e97286551dbbc35bfbc4",
+  "prediction": [
+    "26.7",
+    "million"
+  ],
+  "actions": {
+    "proposal": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "26.7",
+          "row_id": 94,
+          "value_id": 115,
+          "period_id": 114,
+          "column_id": 114,
+          "period": "2017",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 92,
+          "scale": "million"
+        }
+      ],
+      "output_scale": "auto"
+    },
+    "verification": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "26.7",
+          "scale": "million",
+          "unit": "amount",
+          "period": "2017",
+          "label": "Continuing operations",
+          "period_quote": "2017",
+          "column": "2017",
+          "scale_quote": "(dollars in millions)",
+          "value_text": "26.7",
+          "region_id": "1c207a537eca1cc43e3f03f7c35c42af099689c28011f52b017c3696db73c1fe",
+          "section_heading": "income tax benefit provision related to"
+        }
+      ],
+      "prediction": [
+        "26.7",
+        "million"
+      ]
+    },
+    "result": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "26.7",
+          "scale": "million",
+          "unit": "amount",
+          "period": "2017",
+          "label": "Continuing operations",
+          "period_quote": "2017",
+          "column": "2017",
+          "scale_quote": "(dollars in millions)",
+          "value_text": "26.7",
+          "region_id": "1c207a537eca1cc43e3f03f7c35c42af099689c28011f52b017c3696db73c1fe",
+          "section_heading": "income tax benefit provision related to"
+        }
+      ],
+      "prediction": [
+        "26.7",
+        "million"
+      ]
+    }
+  }
+}

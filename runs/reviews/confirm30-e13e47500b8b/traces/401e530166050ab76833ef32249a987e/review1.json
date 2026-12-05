@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "76922acbdce2104520362d17256ecfd439b111bc53fdcc00e3b41b7888ba9273",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"0.8\", \"row\": \"As of December 31, 2019, total compensation cost not yet recognized related to unvested RSUs was approximately\", \"column\": \"D.8 million\", \"scale_quote\": \"approximately $0.8 million\", \"period\": \"December 31, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"prose\", \"printed\": \"0.8\", \"row\": \"As of December 31, 2019, total compensation cost not yet recognized related to unvested RSUs was approximately\", \"column\": \"D.8 million\", \"scale_quote\": \"approximately $0.8 million\", \"period\": \"December 31, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The text explicitly states that the total compensation cost not yet recognized related to unvested RSUs as of December 31, 2019, was approximately $0.8 million. The OCR output contains a typographical error ('D.8' instead of '$0.8'), but the correct value is clearly printed in the original text. The value is explicitly stated and does not require any calculation or inference.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "0.8",
+          "row": "As of December 31, 2019, total compensation cost not yet recognized related to unvested RSUs was approximately",
+          "column": "D.8 million",
+          "scale_quote": "approximately $0.8 million",
+          "period": "December 31, 2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "prose",
+          "printed": "0.8",
+          "row": "As of December 31, 2019, total compensation cost not yet recognized related to unvested RSUs was approximately",
+          "column": "D.8 million",
+          "scale_quote": "approximately $0.8 million",
+          "period": "December 31, 2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The text explicitly states that the total compensation cost not yet recognized related to unvested RSUs as of December 31, 2019, was approximately $0.8 million. The OCR output contains a typographical error ('D.8' instead of '$0.8'), but the correct value is clearly printed in the original text. The value is explicitly stated and does not require any calculation or inference."
+    },
+    "usage": {
+      "completion_tokens": 313,
+      "prompt_tokens": 496,
+      "total_tokens": 809,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 31.966,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 31.966,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

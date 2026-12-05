@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "f835de022297a0a588d856a73b5b3a60fec3a83b4e5857f33d84f6f414fc2f07",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"83.2\", \"row\": \"Revenue from external customers by country\", \"column\": \"Year-ended 31 March 2019\", \"scale_quote\": \"Revenue from external customers by country\", \"period\": \"Year-ended 31 March 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"73.5\", \"row\": \"Revenue from external customers by country\", \"column\": \"Year-ended 31 March 2018 Restated\", \"scale_quote\": \"Revenue from external customers by country\", \"period\": \"Year-ended 31 March 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The change in revenue from external customers from UK in 2019 from 2018 is explicitly stated as 9.7 million in the full-page draft, which is derived from 83.2 minus 73.5. The OCR text confirms these figures under the 'Revenue from external customers by country' table for the UK row.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "83.2",
+          "row": "Revenue from external customers by country",
+          "column": "Year-ended 31 March 2019",
+          "scale_quote": "Revenue from external customers by country",
+          "period": "Year-ended 31 March 2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "73.5",
+          "row": "Revenue from external customers by country",
+          "column": "Year-ended 31 March 2018 Restated",
+          "scale_quote": "Revenue from external customers by country",
+          "period": "Year-ended 31 March 2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The change in revenue from external customers from UK in 2019 from 2018 is explicitly stated as 9.7 million in the full-page draft, which is derived from 83.2 minus 73.5. The OCR text confirms these figures under the 'Revenue from external customers by country' table for the UK row."
+    },
+    "usage": {
+      "completion_tokens": 280,
+      "prompt_tokens": 2972,
+      "total_tokens": 3252,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 73.441,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 73.441,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

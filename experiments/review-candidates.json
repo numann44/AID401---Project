@@ -1,0 +1,23 @@
+{
+  "development_split": "dev30",
+  "confirmation_split": "confirm30",
+  "ranking": [
+    "Maximize C correct on the 30 development questions.",
+    "Minimize correct A answers lost by C.",
+    "Maximize B correct on the same 30 questions.",
+    "Maximize correct minus incorrect annual-table proposals on the first 40 training pages.",
+    "Minimize C model calls, then sort by snapshot name."
+  ],
+  "snapshots": [
+    {"id": "e5b77ee1712a", "change": "Bind literal model-transcribed values to OCR rows and columns."},
+    {"id": "a9c8cc9e7f28", "change": "Read uniquely matching annual rows directly from the selected region."},
+    {"id": "af1477c94661", "change": "Resolve fiscal-year labels and numbered metrics; reject duplicate requested headers."},
+    {"id": "1c84668d4847", "change": "Qualify repeated rows by their section and allow a paragraph to be expanded."},
+    {"id": "9027f240ea3a", "change": "Check cell-level percent signs, accounting brackets, explicit unit captions and both sides of a percentage-of question."},
+    {"id": "d17e23ff3246", "change": "Give the reread planner the failed evidence, allow full-page reinspection, and keep intervening years in explicit ranges."},
+    {"id": "690535e268f2", "change": "Independently check a draft's missing or conflicting scale when its quoted row, exact signed number, year and caption all match the selected view."},
+    {"id": "c8cad8e94de8", "change": "Replace truncated, contradictory free-text judgments with a bounded source verdict. Show the question, crop and checked operands to the judge."},
+    {"id": "972deae0e67f", "change": "Bind two model-proposed numbers to explicit inline currencies, magnitudes and fiscal years across adjacent lines of one paragraph before using the calculator."},
+    {"id": "25cf00fa1094", "change": "When the visual judge is inconclusive, spend one tool action to recheck the named annual row, every value, period and unit against embedded PDF text limited to the cited cells in the selected region."}
+  ]
+}

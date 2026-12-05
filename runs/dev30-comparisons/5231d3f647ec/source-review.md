@@ -1,0 +1,52 @@
+# Source-page review of development decisions
+
+The tables follow the frozen development order within each group. The page link opens the original report image. The trace links record the model's selected region, source reading, verifier feedback and stop decision. The baseline is A and the single-crop agent is B. The full agent C submitted the same predictions as B for all 30 questions. Official Exact Match uses the supplied answer and scale.
+
+## C's responses to a missing heading
+
+On the forfeited-shares question, the verifier requested the missing 2018 period. C selected a second crop below the first. OCR could confirm neither the years nor the scale there. C then requested the same view and stopped under the no-progress rule. [Full trace and both crops](../../dev30-C-985d1706171d/items/0364f014a75c0374597390eeb92ab029.json)
+
+On the rights-outstanding question, C expanded the region after the unit and scale checks failed. The second reading supplied “NO. OF RIGHTS” as the unit heading for 13,477,758. Its claimed millions scale remained unsupported, and C used its tool budget and abstained. [Full trace and both crops](../../dev30-C-985d1706171d/items/96dde315bd8f1c357ae6751f62648fe9.json)
+
+## Answers B corrected
+
+| Question and evidence | A | B | Published reference | Source-page finding |
+|---|---|---|---|---|
+| [Income tax expense](../../../data/pages/dev/2d0a18481b593ddb25ad895e642c8b6c.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/b90cdd4cf5316c3d6fe8526bcc656332.json) | 38.2 percent | 38.23 percent | 38.23 percent | The same row gives $1,164,000 under 2018 and $1,609,000 under 2019. Chronological order and the common currency evidence support 38.23%. A rounded the result to 38.2%. |
+| [Basic shares outstanding](../../../data/pages/dev/e0e37989c1b2a2a688220c3057f07276.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/62cc75239e8cda1ae5668c5d3a7adb27.json) | 439606 | 439606 thousand | 439,606 thousand | The Basic weighted average common shares outstanding row gives 439,606 for 2018. The caption specifies shares in thousands. A read the number and omitted the scale. |
+| [Deferred tax assets, Other](../../../data/pages/dev/784ffc40b8607b94b6f8b8f5a750ad65.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/29aa12b11b3ff8328db92dfd1d0751f3.json) | -17.28 percent | 4.34 percent | 4.34 percent | The Other row shows 553 in 2018 and 577 in 2019. The chronological change is +4.34%. A's operands, 134 and 162, belong to Other employee benefits. |
+| [Value-added tax receivables](../../../data/pages/dev/97a9a4b91711c72e996c74f2c2d406dd.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/a54fea68abb8811e205a225872303372.json) | 73 | 73 thousand | 73 thousand | The noncurrent receivables row shows 592 and 519, with the caption in thousands. A also returned 73, but its submitted scale was empty. |
+
+## Correct A answers lost by B
+
+| Question and evidence | A | B | Published reference | Source-page finding |
+|---|---|---|---|---|
+| [Valuation allowance](../../../data/pages/dev/fa6d3bb564fd09c1211f53e9836af30d.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/13810cb0adb9693515fef4a5d9b05649.json) | 2900 thousand | Unanswered | $2.9 million | The paragraph gives the increase directly as $2.9 million. The agent selected two balances from the table and could not establish the unit and scale for its subtraction. |
+| [Forfeited shares](../../../data/pages/dev/1596b597b42a2ac41d2f489f4a10eff6.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/0364f014a75c0374597390eeb92ab029.json) | 30 thousand | Unanswered | 30 thousand | The Forfeited rows contain magnitudes 19 and 41 in thousands. The first reading selected a balance of 377 and proposed subtraction. The question asks for an average. |
+| [Antidilutive shares](../../../data/pages/dev/13c5057e813cedb2666f3422749a2070.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/56cd1a7ae45aeebbbf8da9d0e9f72134.json) | 268000 | Unanswered | 268,000 | The paragraph gives 268,000 and 108,000 shares for 2019 and 2018, respectively. The agent found 268,000 but its evidence failed the unit and magnitude checks. |
+| [Net deferred tax liabilities](../../../data/pages/dev/8f9110a2af02383fbae1dd8502df63a0.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/4b5b7b3def65b832a683719f6cae1e21.json) | 68462.5 thousand | Unanswered | 68462.5 thousand | The row contains 74,132 and 62,793. The reader chose the correct average. The selected crop's OCR could not corroborate all the claimed year and scale information. |
+| [Goodwill acquisitions](../../../data/pages/dev/a571916433e6c8333e7d86057e82613b.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/b4b5fe81716ce629e10bf92f968e95a4.json) | 1758 million | 7155 million | 1,758 million | The Data Center Group row contains 1,758 million in Acquisitions and 7,155 million in the closing balance. The reader submitted the closing balance. Both cells were visible. |
+| [Total assets](../../../data/pages/dev/ad4a7e874ca9fb1684c3dd056b8cf966.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/34405940a65fcf3720951a73359ee79a.json) | 19694 million | Unanswered | $ 19,694 million | The total row contains 19,694. The reader found the value but OCR could not confirm the year on that crop. |
+| [Rights outstanding](../../../data/pages/dev/ee28934335672ebab5b099ae67bbd83c.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/96dde315bd8f1c357ae6751f62648fe9.json) | 13477758 | Unanswered | 13,477,758 | The table gives a count of 13,477,758. The reader transcribed the count and assigned a millions multiplier. OCR did not confirm that multiplier. |
+
+## Errors shared by A and B
+
+| Question and evidence | A | B | Published reference | Source-page finding |
+|---|---|---|---|---|
+| [Assets as reported](../../../data/pages/dev/c0f59dc0805b69629226d293243600c6.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/57a4cd6f338a31c541e3a8489caf7bea.json) | 64509 | Unanswered | 64509 thousand | The requested column contains 19,373, 22,626 and 22,510 in three separate rows. The first reading selected only 19,373. A summed all three but omitted the thousands scale. |
+| [Real estate fair value](../../../data/pages/dev/a439e497dcd9dba6faef30e08235b44a.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/bdfc0977405c56bdb17094d78bd52243.json) | 25.73 percent | Unanswered | 25.07 percent | The reader identified 758 and 948, but reported no independently supported unit on the two cells. The verifier blocked the relative change. A selected the same numbers and returned 25.73%. Their relative increase rounds to 25.07%. |
+| [Other assets](../../../data/pages/dev/4cd52447741f46568e053e5e755d0a74.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/ae0d4d4941416b140157a13d393cfe23.json) | 29215 thousand | 29215 thousand | 8590 thousand | The requested row gives 18,111 and 9,521. The values actually subtracted, 140,964 and 111,749, appear one row lower under Total other assets. The calculator performed the requested subtraction accurately. |
+| [Vessel operating income](../../../data/pages/dev/65284013fe496c70e2976333eeb4abae.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/15ede3fecadee1ac93c2d58fd4c72d6e.json) | 148599 thousand | 148599 thousand | $148.6 million | The table gives 148,599 thousand. The paragraph rounds that figure to 148.6 million, which is the published reference. The $1,000 difference after conversion affects Exact Match. |
+| [Gross emissions](../../../data/pages/dev/24cdb867060b85c3bae91de86f56562a.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/55617a737b8427b0ff73d9b23a71da76.json) | 87128 thousand | Unanswered | 87,128 | The FY19 emissions row gives 87,128. A added a thousands multiplier. The agent transcribed the number but its scale check failed. |
+| [Maturities and repayments](../../../data/pages/dev/a956b9e636892385294674ee71b0996f.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/574ef06eba1d1aadbcf91abebc29badd.json) | 2000 million | Unanswered | 8 billion | The paragraph states 2.0 billion and 6.0 billion. The agent proposed subtraction for a total and put the word billion in the numeric fields. A submitted only the first amount. |
+| [Domestic discount rate](../../../data/pages/dev/655b1f6aa9c1e5daf366f0ab9014687b.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/0f1bd1c1c768f7a45639ec1ac8ef42ba.json) | 0.25 percent | Unanswered | 6.67 percent | Two tables report domestic discount rates. The reader used 3.00% and 4.00% from one table. The reference derivation uses 4.00% and 3.75% from the other. The question leaves the intended table ambiguous. |
+| [Other non-current assets](../../../data/pages/dev/4019726b5c5f1860e8e050030da24a5a.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/e685771734523370230eeb258d94c3dd.json) | 8620 thousand | 8620 thousand | $8,620 | The identified cell shows $8,620. The predictions use a thousands scale and the published answer uses an empty scale. The reason for the discrepancy in the reference scale is uncertain. |
+| [Segment goodwill acquired](../../../data/pages/dev/3fa3766530d2f9f7c533e997f5d7a5dd.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/4db1602aaf9f7887ddd4f1cfea6609c5.json) | 1447 | Unanswered | 1336.7 | The target segment has acquisitions of 33.1 and 1,303.6. The agent proposed subtraction and included a total-column value of 1,447.0. A used the adjacent segment's 143.4. |
+| [Non-current derivative liability](../../../data/pages/dev/1dcc49e0d122ddd39f5df46093f57e4d.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/d534bc8beaefb6a159e37407fcd17ee9.json) | 41837 | Unanswered | 41,837 thousand | The relevant row contains 41,837 for 2019. The agent transcribed that figure but the unit, year and scale checks blocked submission. A returned the number with an empty scale. |
+
+## Previously missed scale headings
+
+| Question and evidence | A | B | Published reference | Source-page finding |
+|---|---|---|---|---|
+| [UK revenue](../../../data/pages/dev/4bac0b8169e05a0e8d1220fab5e165d5.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/1eb127e42e0d7aa90d3aea0eb58fc69a.json) | 9.7 million | 9.7 million | 9.7 million | The UK row shows 83.2 and 73.5. Each column carries a $M heading. OCR recognized one as SM and the other as $M. The change is 9.7 million. |
+| [Investment income](../../../data/pages/dev/db42f6e5a29d64137be36d103f88f114.pdf) · [Trace](../../dev30-B-2c8e329bf0d3/items/f3137e99edbb27d4cb15d9e6520c730e.json) | 559 million | 559 million | 559 million | The Investment income row gives 433 and 685. Both columns have a €m heading. The average is 559 million. |

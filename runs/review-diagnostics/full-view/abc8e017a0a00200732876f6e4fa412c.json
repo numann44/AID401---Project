@@ -1,0 +1,491 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "4b528eb35807a61dcad7b7f9c3b994a2",
+    "page": 1,
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "crop_path": "runs/review-diagnostics/full-view/abc8e017a0a00200732876f6e4fa412c.png",
+    "size_px": [
+      2473,
+      3200
+    ],
+    "sha256": "c0a7feddf1c45b9d8f53e0f933d746a3a9600daa77957500b6f4193612066a43",
+    "seconds": 0.166
+  },
+  "layout": [
+    {
+      "text": "Liquidity and Capital Resources",
+      "box": [
+        0.028195491746266153,
+        0.06395348857256244,
+        0.22932330498835893,
+        0.07562500010343864
+      ]
+    },
+    {
+      "text": "At December 31, 2019, our principal sources of liquidity were $215.9 million of cash and cash equivalents, investments of $261.8 million, and $131.1",
+      "box": [
+        0.06390979364294223,
+        0.08124999979050074,
+        0.9266917099475097,
+        0.09447674432308584
+      ]
+    },
+    {
+      "text": "In December 2017, we issued $300.0 million principal amount of 5.75% senior convertible notes due July 1, 2021 (the \"2021 Notes\") for a purchase price",
+      "box": [
+        0.06390975802626635,
+        0.11187499988772664,
+        0.9492481365377862,
+        0.12354651141860284
+      ]
+    },
+    {
+      "text": "equal to 98% of the principal amount, to certain entities affiliated with Silver Lake and LinkedIn. Holders of the 2021 Notes may convert their 2021 Notes at any",
+      "box": [
+        0.028195505692563877,
+        0.12500000020656477,
+        0.9548872008850658,
+        0.13662790676746261
+      ]
+    },
+    {
+      "text": "time prior to the close of business on the scheduled trading day immediately preceding the maturity date. We utilized the proceeds in part to repay the 2018 Notes",
+      "box": [
+        0.028195499771021253,
+        0.13808139555533538,
+        0.9586466053313487,
+        0.14970930211623323
+      ]
+    },
+    {
+      "text": "on July 2, 2018. The 2018 Notes are no longer outstanding. For additional information regarding certain amendments we expect to be made to the 2021 Notes in",
+      "box": [
+        0.02819551162676756,
+        0.1511627909043337,
+        0.9511277964514442,
+        0.1628125002482439
+      ]
+    },
+    {
+      "text": "connection with our anticipated acquisition of Saba, refer to Note 20 of the Notes to Consolidated Financial Statements included in this Annual Report on Form 10-",
+      "box": [
+        0.028195484925969887,
+        0.16424418625316262,
+        0.9680451164058608,
+        0.17593749997100472
+      ]
+    },
+    {
+      "text": "In September 2018, we used approximately $18.2 million of cash in connection with our acquisition of Workpop and in November 2018, we used",
+      "box": [
+        0.06390978287459555,
+        0.1946874997214626,
+        0.9022556304708466,
+        0.2063953486279796
+      ]
+    },
+    {
+      "text": "approximately $22.9 million of cash in connection with our acquisition of Grovo. In connection with the acquisition of Grovo, we recorded a facility tinancing",
+      "box": [
+        0.02819547713317555,
+        0.20781249979092586,
+        0.9417293347208373,
+        0.2181249997909258
+      ]
+    },
+    {
+      "text": "obligation of $46.1 million associated with the build-to-suit asset recorded on our consolidated balance sheets in 2018; this was de-recognized and accounted for as",
+      "box": [
+        0.02819548492276368,
+        0.21937499986008968,
+        0.9680451164026546,
+        0.23124999986008965
+      ]
+    },
+    {
+      "text": "an operating lease during 2019 due to the adoption of Accounting Standards Update No. 2016-02,&Leases (Topic 842)\". During the fourth quarter of 2019, we",
+      "box": [
+        0.02819547989977811,
+        0.23110465109199696,
+        0.9417293374874398,
+        0.24563953459114252
+      ]
+    },
+    {
+      "text": "invested $8.0 million in Talespin, a developer of enterprise virtual reality training software.",
+      "box": [
+        0.028195499388802794,
+        0.24562499990053654,
+        0.5526315680971193,
+        0.2572674416501093
+      ]
+    },
+    {
+      "text": "In February 2020, we entered into a definitive agreement to acquire Saba, which acquisition remains subject to customary closing conditions and regulatory",
+      "box": [
+        0.060150391051123395,
+        0.26308139555541765,
+        0.9567669019835708,
+        0.2747093021163155
+      ]
+    },
+    {
+      "text": "reviews. In connection with the anticipated acquisition of Saba, we expect to incur approximately $985.0 million of additional indebtedness as a senior term loan as",
+      "box": [
+        0.028195481950053045,
+        0.2761627909038087,
+        0.9699248186138566,
+        0.28781250024771887
+      ]
+    },
+    {
+      "text": "well as a revolving credit facility to borrow up to an additional $150.0 million to finance a portion of the $1.33 billion cash consideration payable. For additional",
+      "box": [
+        0.028195508662877348,
+        0.28924418600386936,
+        0.9530074986714666,
+        0.2994186046916898
+      ]
+    },
+    {
+      "text": "information regarding our anticipated acquisition of Saba, including the consideration payable and expected debt arrangements, refer to Note 20 of the Notes to",
+      "box": [
+        0.02819547118837133,
+        0.3021875002898312,
+        0.9454887391438584,
+        0.3140625002898312
+      ]
+    },
+    {
+      "text": "Consolidated Financial Statements included in this Annual Report on Form 10-K",
+      "box": [
+        0.028195492802661804,
+        0.3139534885752895,
+        0.49436089817478185,
+        0.3256250001061656
+      ]
+    },
+    {
+      "text": "We intend to use our cash for general corporate purposes, potential future acquisitions or other transactions. Depending on certain growth opportunities, we",
+      "box": [
+        0.0639097925161316,
+        0.3328125000403068,
+        0.9586465982646664,
+        0.34447674397684547
+      ]
+    },
+    {
+      "text": "may choose to accelerate investments in sales and marketing, research and development, technology and services, which may require the use of proceeds for such",
+      "box": [
+        0.02819549982461334,
+        0.3443750001084054,
+        0.9586466053849406,
+        0.35755813967101213
+      ]
+    },
+    {
+      "text": "additional expansion and expenditures. Based on our current level of operations and anticipated growth, we believe our future cash flows from operating activities",
+      "box": [
+        0.028195496848709818,
+        0.3575000001775085,
+        0.9605263075929499,
+        0.36918604630101315
+      ]
+    },
+    {
+      "text": "and existing cash and cash equivalents will provide adequate funds for our ongoing operations and general corporate purposes for at least the next 12 months. Our",
+      "box": [
+        0.02819549678933781,
+        0.37062499990175546,
+        0.960526307533578,
+        0.3822674416513281
+      ]
+    },
+    {
+      "text": "future capital requirements will depend on many factors, including our rate of revenue growth and collections, the level of our sales and marketing efforts, the",
+      "box": [
+        0.028195482781059253,
+        0.3821874997542536,
+        0.9379699300008957,
+        0.395348836533848
+      ]
+    },
+    {
+      "text": "timing and extent of spending to support product development efforts and expansion into new territories, the timing of introductions of new services and",
+      "box": [
+        0.02819548418222646,
+        0.39680232578798513,
+        0.9060150419580955,
+        0.4084374999432203
+      ]
+    },
+    {
+      "text": "enhancements to existing services, the timing of general and administrative expenses as we grow our administrative intrastructure, and the contınuing market",
+      "box": [
+        0.028195491966702634,
+        0.40988372113691063,
+        0.9323308236348008,
+        0.4215625002621244
+      ]
+    },
+    {
+      "text": "acceptance of our products. To the extent that existing cash and cash from operations are insufficient to fund our future activities, we may need to raise additional",
+      "box": [
+        0.026315797481605226,
+        0.4215116281126019,
+        0.9586466082258454,
+        0.43313953467349975
+      ]
+    },
+    {
+      "text": "funds. In addition, we may enter into agreements or letters of intent with respect to potential investments in, or acquisitions of, complementary businesses, services",
+      "box": [
+        0.028195487858504405,
+        0.43459302346222706,
+        0.9661654141544825,
+        0.44624999980442825
+      ]
+    },
+    {
+      "text": "or technologies in the future, which could also require us to seek additional financing or utilize our cash resources.",
+      "box": [
+        0.028195483057393816,
+        0.44767441881064274,
+        0.6879699302772301,
+        0.4593750001228223
+      ]
+    },
+    {
+      "text": "The following table sets forth a summary of our cash flows for the periods indicated (in thousands):",
+      "box": [
+        0.06390978195176603,
+        0.46500000015037046,
+        0.6372180374179898,
+        0.47687500015037043
+      ]
+    },
+    {
+      "text": "2019",
+      "box": [
+        0.6052631581200378,
+        0.5058139534128727,
+        0.635338345463922,
+        0.5159883721006931
+      ]
+    },
+    {
+      "text": "Year Ended December 31,",
+      "box": [
+        0.693609024871211,
+        0.4883720929746056,
+        0.8327067644092818,
+        0.49854651166242603
+      ]
+    },
+    {
+      "text": "2018",
+      "box": [
+        0.7481203008549816,
+        0.5058139534662331,
+        0.7763157891826123,
+        0.5145348836849297
+      ]
+    },
+    {
+      "text": "2017",
+      "box": [
+        0.8872180452225972,
+        0.5058139534641567,
+        0.9154135335502279,
+        0.5145348836828533
+      ]
+    },
+    {
+      "text": "Net cash provided by operating activities",
+      "box": [
+        0.030075193306947596,
+        0.5203124997862295,
+        0.2687969868741086,
+        0.5306249997862296
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.5563909772554704,
+        0.5203488370659736,
+        0.5676691728949057,
+        0.530523255753794
+      ]
+    },
+    {
+      "text": "Net cash used in investing activities",
+      "box": [
+        0.03007519148661339,
+        0.5377906978766418,
+        0.23872180079371977,
+        0.5494186044375396
+      ]
+    },
+    {
+      "text": "Net cash provided by (used in) financing actıvities",
+      "box": [
+        0.029960200298873026,
+        0.5536543895265801,
+        0.32153814313088847,
+        0.5673758234045251
+      ]
+    },
+    {
+      "text": "115,549",
+      "box": [
+        0.629699248558537,
+        0.5203488373830258,
+        0.687969924230052,
+        0.5319767439439237
+      ]
+    },
+    {
+      "text": "(97,727)",
+      "box": [
+        0.6315789474405022,
+        0.537790697859086,
+        0.6842105260632569,
+        0.5494186044199838
+      ]
+    },
+    {
+      "text": "14,775",
+      "box": [
+        0.6371031349418796,
+        0.555002187211516,
+        0.6805660378035157,
+        0.5685443243575121
+      ]
+    },
+    {
+      "text": "90,253",
+      "box": [
+        0.7762144237709578,
+        0.5200992321940588,
+        0.8234096363055362,
+        0.5322263491126227
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.8327067669986155,
+        0.51889534856778,
+        0.8477443606705576,
+        0.531976744193848
+      ]
+    },
+    {
+      "text": "(20,876)",
+      "box": [
+        0.7706766919217513,
+        0.5377906978570637,
+        0.8251879695607593,
+        0.5494186044179615
+      ]
+    },
+    {
+      "text": "(278,016)",
+      "box": [
+        0.763157895391793,
+        0.5552325583259249,
+        0.8251879690958148,
+        0.5668604648868227
+      ]
+    },
+    {
+      "text": "67,510",
+      "box": [
+        0.9153329251777894,
+        0.5201592141235413,
+        0.9606069241814904,
+        0.5321663671577516
+      ]
+    },
+    {
+      "text": "(36,666)",
+      "box": [
+        0.9116355460857607,
+        0.5377458706420161,
+        0.9643043033586646,
+        0.5509169199984766
+      ]
+    },
+    {
+      "text": "276,852",
+      "box": [
+        0.9097080720248748,
+        0.5550570601978362,
+        0.9605926796591147,
+        0.5670359630146087
+      ]
+    },
+    {
+      "text": "Our cash flows from operating activities are significantly influenced by our growth, ability to maintain our contractual billing and collection terms, and our",
+      "box": [
+        0.06390979548591919,
+        0.5755813955554993,
+        0.9567668960505411,
+        0.587209302116397
+      ]
+    },
+    {
+      "text": "investments in headcount and infrastructure to support anticipated growth. Given the seasonality and continued growth of our business, our cash tlows trom",
+      "box": [
+        0.028195503836266442,
+        0.5886627909043473,
+        0.9248120147687139,
+        0.6003125002482576
+      ]
+    },
+    {
+      "text": "operations will vary from period to period.",
+      "box": [
+        0.028195485210583692,
+        0.6017441860003439,
+        0.27255639432948275,
+        0.6119186046881643
+      ]
+    },
+    {
+      "text": "Cash provided by operating activities was $115.5 million in 2019, compared to $90.3 million in 2018. The increase in operating cash flow was primarily due",
+      "box": [
+        0.06203008436726673,
+        0.6190624999987682,
+        0.9624060056675395,
+        0.6309374999987682
+      ]
+    },
+    {
+      "text": "to improved profitability, improved collections, and other working capital changes in 2019 when compared to 2018.",
+      "box": [
+        0.02815818610781901,
+        0.6307672289900422,
+        0.6974068487619217,
+        0.6450938169054627
+      ]
+    },
+    {
+      "text": "45",
+      "box": [
+        0.48684210565153485,
+        0.6569767442776907,
+        0.5056390973559838,
+        0.6686046508385886
+      ]
+    }
+  ],
+  "ocr_seconds": 1.12
+}

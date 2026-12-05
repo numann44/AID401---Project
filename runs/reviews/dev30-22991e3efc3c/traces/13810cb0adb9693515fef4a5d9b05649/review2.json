@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "cca2720b50c3ac8c1764092eb360933b59855683c174017d1772da797854adcd",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"2.9\", \"row\": \"The increase of $2.9 million in the valuation allowance in the current fiscal year\", \"column\": \"increase in valuation allowance\", \"scale_quote\": \"million\", \"period\": \"current fiscal year\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"prose\", \"printed\": \"2.9\", \"row\": \"The increase of $2.9 million in the valuation allowance in the current fiscal year\", \"column\": \"increase in valuation allowance\", \"scale_quote\": \"million\", \"period\": \"current fiscal year\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The text explicitly states: 'The increase of $2.9 million in the valuation allowance in the current fiscal year relates primarily to net operating losses and income tax credits incurred in certain tax jurisdictions for which no tax benefit was recognized.' This directly provides the value and context for the increase.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "2.9",
+          "row": "The increase of $2.9 million in the valuation allowance in the current fiscal year",
+          "column": "increase in valuation allowance",
+          "scale_quote": "million",
+          "period": "current fiscal year",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "prose",
+          "printed": "2.9",
+          "row": "The increase of $2.9 million in the valuation allowance in the current fiscal year",
+          "column": "increase in valuation allowance",
+          "scale_quote": "million",
+          "period": "current fiscal year",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The text explicitly states: 'The increase of $2.9 million in the valuation allowance in the current fiscal year relates primarily to net operating losses and income tax credits incurred in certain tax jurisdictions for which no tax benefit was recognized.' This directly provides the value and context for the increase."
+    },
+    "usage": {
+      "completion_tokens": 237,
+      "prompt_tokens": 1228,
+      "total_tokens": 1465,
+      "prompt_tokens_details": {
+        "cached_tokens": 775
+      }
+    },
+    "seconds": 63.59,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 63.59,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

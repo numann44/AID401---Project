@@ -1,0 +1,43 @@
+{
+  "reading": {
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"The increase of $2.9 million in the valuation allowance in the current fiscal year relates primarily to net operating losses and income tax credits incurred in certain tax jurisdictions for which no tax benefit was recognized.\", \"value_id\": 0, \"row_id\": 0, \"period_id\": 1, \"column_id\": -1, \"scale_id\": -1, \"period\": \"current fiscal year\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"auto\", \"observation\": \"The provided OCR lines do not contain the exact text from the full-page draft. The OCR lines show 'Less valuation allowance' with values 31,421 and 28,541, which are likely in thousands. The difference is 2,880, not 2,900. The full-page draft's text is not present in the OCR, so the exact value cannot be confirmed from the provided crop. The crop is insufficient to independently verify the exact increase stated in the draft.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "The increase of $2.9 million in the valuation allowance in the current fiscal year relates primarily to net operating losses and income tax credits incurred in certain tax jurisdictions for which no tax benefit was recognized.",
+          "value_id": 0,
+          "row_id": 0,
+          "period_id": 1,
+          "column_id": -1,
+          "scale_id": -1,
+          "period": "current fiscal year",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "auto",
+      "observation": "The provided OCR lines do not contain the exact text from the full-page draft. The OCR lines show 'Less valuation allowance' with values 31,421 and 28,541, which are likely in thousands. The difference is 2,880, not 2,900. The full-page draft's text is not present in the OCR, so the exact value cannot be confirmed from the provided crop. The crop is insufficient to independently verify the exact increase stated in the draft."
+    },
+    "usage": {
+      "completion_tokens": 251,
+      "prompt_tokens": 2626,
+      "total_tokens": 2877,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 95.459,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reading requests additional evidence."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 95.459,
+  "reason": "The visual reading requests additional evidence."
+}

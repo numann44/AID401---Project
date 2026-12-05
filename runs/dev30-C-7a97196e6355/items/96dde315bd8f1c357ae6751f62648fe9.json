@@ -1,0 +1,582 @@
+{
+  "question_id": "96dde315bd8f1c357ae6751f62648fe9",
+  "document_id": "ee28934335672ebab5b099ae67bbd83c",
+  "page": 1,
+  "image_path": "data/pages/dev/ee28934335672ebab5b099ae67bbd83c.png",
+  "question": "What is the outstanding number of rights at end of period in 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "tool_budget",
+  "calls": 6,
+  "tools_used": 5,
+  "crop_attempts": 2,
+  "seconds": 197.105,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            87,
+            453,
+            907,
+            533
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    87,\n    453,\n    907,\n    533\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 36.898,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 1890,
+          "total_tokens": 1943,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        303,
+        1000,
+        608
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "ee28934335672ebab5b099ae67bbd83c",
+          "page": 1,
+          "box": [
+            0.0,
+            0.303,
+            1.0,
+            0.608
+          ],
+          "crop_path": "runs/dev30-C-7a97196e6355/crops/96dde315bd8f1c357ae6751f62648fe9/1.png",
+          "size_px": [
+            2263,
+            977
+          ],
+          "seconds": 0.038,
+          "sha256": "689a5e0d34656341ecc61cb46f6f42f6c012c830267ff10ff92aec875762bce2"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Outstanding at end of period\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"13,477,758\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Outstanding at end of period",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "13,477,758",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465"
+              }
+            ]
+          },
+          "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+          "usage": {
+            "completion_tokens": 108,
+            "prompt_tokens": 2384,
+            "total_tokens": 2492,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 55.82
+        },
+        "ocr": {
+          "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+          "lines": [
+            "Sign-on and retention rights generally do not have performance measures attached to them due to the objective of retaining key",
+            "talent and vest subject to the executive remaining employed by the Group, generally for two or more years.",
+            "Recognition share plan",
+            "The performance rights sub-plan has also been used to compensate employees of the Group. Participants are required to meet",
+            "a service condition and other performance measures to gain access to the performance rights.",
+            "Movements in outstanding performance rights",
+            "The following table summarises movements in outstanding rights:",
+            "Outstanding at start of period",
+            "Granted during the period",
+            "Vested during the period",
+            "Lapsed during the period",
+            "Outstanding at end of period",
+            "2019",
+            "NO. OF RIGHTS",
+            "10,692,594",
+            "4,465,617",
+            "(182,601)",
+            "(1,497,852)",
+            "13,477,758",
+            "Share-based payments expense for the period was $62,028,117 (2018: $57,710,434).",
+            "The variables in the table below are used as inputs into the model to determine the fair value of performance rights.",
+            "2019",
+            "2018",
+            "NO. OFRIGHTS",
+            "6,737,076",
+            "5,691,731",
+            "(586,663)",
+            "(1,149,550)",
+            "10,692,594",
+            "2018"
+          ],
+          "seconds": 0.771
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Sign-on and retention rights generally do not have performance measures attached to them due to the objective of retaining key | talent and vest subject to the executive remaining employed by the Group, generally for two or more years. | Recognition share plan | The performance rights sub-plan has also been used to compensate employees of the Group. Participants are required to meet | a service condition and other performance measures to gain access to the performance rights."
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 93.533,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+            "box": [
+              0,
+              303,
+              1000,
+              608
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Outstanding at end of period",
+            "period": "2019",
+            "value": "13,477,758",
+            "unit": "amount",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Sign-on and retention rights generally do not have performance measures attached to them due to the objective of retaining key | talent and vest subject to the executive remaining employed by the Group, generally for two or more years. | Recognition share plan | The performance rights sub-plan has also been used to compensate employees of the Group. Participants are required to meet | a service condition and other performance measures to gain access to the performance rights."
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The outstanding number of rights at the end of the period in 2019 is 13,477,758, as shown in the table under 'Outstanding at end of period' for the 2019 column.",
+          "action": "answer",
+          "box": [
+            0,
+            303,
+            1000,
+            608
+          ],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The outstanding number of rights at the end of the period in 2019 is 13,477,758, as shown in the table under 'Outstanding at end of period' for the 2019 column.\", \"action\": \"answer\", \"box\": [0, 303, 1000, 608], \"ids\": [\"r1v1\"], \"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 18.801,
+        "usage": {
+          "completion_tokens": 108,
+          "prompt_tokens": 2359,
+          "total_tokens": 2467,
+          "prompt_tokens_details": {
+            "cached_tokens": 1755
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 112.336,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+            "box": [
+              0,
+              303,
+              1000,
+              608
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Outstanding at end of period",
+            "period": "2019",
+            "value": "13,477,758",
+            "unit": "amount",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table shows 'Outstanding at end of period' for 2019 as 13,477,758, but the unit is missing and the scale is unconfirmed.",
+          "action": "expand",
+          "box": [
+            0,
+            303,
+            1000,
+            608
+          ],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The table shows 'Outstanding at end of period' for 2019 as 13,477,758, but the unit is missing and the scale is unconfirmed.\", \"action\": \"expand\", \"box\": [0, 303, 1000, 608], \"ids\": [\"r1v1\"], \"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 10.412,
+        "usage": {
+          "completion_tokens": 97,
+          "prompt_tokens": 2253,
+          "total_tokens": 2350,
+          "prompt_tokens_details": {
+            "cached_tokens": 2180
+          }
+        }
+      },
+      "render_box": [
+        0,
+        151,
+        1000,
+        684
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "ee28934335672ebab5b099ae67bbd83c",
+          "page": 1,
+          "box": [
+            0.0,
+            0.151,
+            1.0,
+            0.684
+          ],
+          "crop_path": "runs/dev30-C-7a97196e6355/crops/96dde315bd8f1c357ae6751f62648fe9/2.png",
+          "size_px": [
+            2263,
+            1706
+          ],
+          "seconds": 0.079,
+          "sha256": "a40606159a744e2d4a04fa0486cb8d064d9a52aea6b4f6f96ddf0b8d05535d9f"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Outstanding at end of period\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"13,477,758\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"NO. OF RIGHTS\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Outstanding at end of period",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "13,477,758",
+                "unit": "amount",
+                "unit_quote": "NO. OF RIGHTS",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:a40606159a74"
+              }
+            ]
+          },
+          "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:a40606159a74",
+          "usage": {
+            "completion_tokens": 113,
+            "prompt_tokens": 2440,
+            "total_tokens": 2553,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 53.856
+        },
+        "ocr": {
+          "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:a40606159a74",
+          "lines": [
+            "6.2",
+            "EMPLOYEE BENEFITS (CONTINUED)",
+            "6.2.2",
+            "Share-based payments (continued)",
+            "Sign-on and retention rights",
+            "The performance rights sub-plan has also been used to compensate new hires for foregone equity, and ensure that key",
+            "employees are retained to protect and deliver on the Group's strategic direction. It has been offered to:",
+            "• Executives of newly acquired businesses in order to retain intellectual property during transition periods; or",
+            "• Attract new executives, generally from overseas; or",
+            "• Middle management or executives deemed to be top talent who had either no or relatively small grants scheduled to vest",
+            "over the ensuing two years.",
+            "Sign-on and retention rights generally do not have performance measures attached to them due to the objective of retaining key",
+            "talent and vest subject to the executive remaining employed by the Group, generally for two or more years.",
+            "Recognition share plan",
+            "The performance rights sub-plan has also been used to compensate employees of the Group. Participants are required to meet",
+            "a service condition and other performance measures to gain access to the performance rights.",
+            "Movements in outstanding performance rights",
+            "The following table summarises movements in outstanding rights:",
+            "Outstanding at start of period",
+            "Granted during the period",
+            "Vested during the period",
+            "Lapsed during the period",
+            "Outstanding at end of period",
+            "2019",
+            "NO. OFRIGHTS",
+            "10,692,594",
+            "4,465,617",
+            "(182,601)",
+            "(1,497,852)",
+            "13,477,758",
+            "Share-based payments expense for the period was $62,028,117 (2018: $57,710,434).",
+            "The variables in the table below are used as inputs into the model to determine the fair value of performance rights.",
+            "2018",
+            "NO. OFRIGHTS",
+            "6,737,076",
+            "5,691,731",
+            "(586,663)",
+            "(1,149,550)",
+            "10,692,594",
+            "Grant date 1",
+            "Performance period start date",
+            "Exercise date",
+            "Expected volatility 2",
+            "2019",
+            "F19 LTI",
+            "30 Nov 2018",
+            "1 Jul 2018",
+            "1 Jul 2021",
+            "15.0%",
+            "2018",
+            "F18 LTI",
+            "31 Oct 2017",
+            "1 Jul 2017",
+            "1 Jul 2020",
+            "16.0%"
+          ],
+          "seconds": 0.948
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r2v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "6.2 | EMPLOYEE BENEFITS (CONTINUED) | 6.2.2 | Share-based payments (continued) | Sign-on and retention rights | The performance rights sub-plan has also been used to compensate new hires for foregone equity, and ensure that key | employees are retained to protect and deliver on the Group's strategic direction. It has been offered to: | • Executives of newly acquired businesses in order to retain intellectual property during transition periods; or | • Attract new executives, g"
+      },
+      "tool_cost": 2,
+      "tools_used": 5,
+      "elapsed_seconds": 177.637,
+      "stop_reason": null
+    },
+    {
+      "step": 4,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+            "box": [
+              0,
+              303,
+              1000,
+              608
+            ]
+          },
+          {
+            "region": "ee28934335672ebab5b099ae67bbd83c:p1:a40606159a74",
+            "box": [
+              0,
+              151,
+              1000,
+              684
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Outstanding at end of period",
+            "period": "2019",
+            "value": "13,477,758",
+            "unit": "amount",
+            "scale": "million"
+          },
+          "r2v1": {
+            "label": "Outstanding at end of period",
+            "period": "2019",
+            "value": "13,477,758",
+            "unit": "amount",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r2v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "6.2 | EMPLOYEE BENEFITS (CONTINUED) | 6.2.2 | Share-based payments (continued) | Sign-on and retention rights | The performance rights sub-plan has also been used to compensate new hires for foregone equity, and ensure that key | employees are retained to protect and deliver on the Group's strategic direction. It has been offered to: | • Executives of newly acquired businesses in order to retain intellectual property during transition periods; or | • Attract new executives, g"
+        },
+        "calculator_result": null,
+        "tools_left": 0,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The outstanding number of rights at the end of the period in 2019 is 13,477,758, as shown in the table under 'Outstanding at end of period' for the 2019 column.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The outstanding number of rights at the end of the period in 2019 is 13,477,758, as shown in the table under 'Outstanding at end of period' for the 2019 column.\", \"action\": \"answer\", \"box\": [], \"ids\": [\"r1v1\"], \"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 19.465,
+        "usage": {
+          "completion_tokens": 90,
+          "prompt_tokens": 2473,
+          "total_tokens": 2563,
+          "prompt_tokens_details": {
+            "cached_tokens": 2131
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 0,
+      "tools_used": 5,
+      "elapsed_seconds": 197.105,
+      "stop_reason": "tool_budget"
+    }
+  ]
+}

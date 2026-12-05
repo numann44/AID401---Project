@@ -1,0 +1,18 @@
+{
+  "decision": {
+    "request_sha256": "b1e58ef8a4499a0c3173755c5b63400fe764b321e6825dad3fce85b0f8130e25",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 493, 1000, 892], \"reason\": \"The previous region contains the table for Accrued Expenses and Other Current Liabilities, which includes the row for Accrued payroll and employee benefits and the column headings for 2019 and 2018. The heading for this table is '9. Accrued Expenses and Other Current Liabilities', which is relevant to the question. The unit for the values is implied to be in millions of dollars, as is standard for financial statements, but it is not explicitly stated in the table. The heading does not establish the magnitude, so inspecting the table heading is necessary to confirm",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 155,
+      "prompt_tokens": 2342,
+      "total_tokens": 2497,
+      "prompt_tokens_details": {
+        "cached_tokens": 1908
+      }
+    },
+    "seconds": 18.655,
+    "finish_reason": "length"
+  },
+  "box": null
+}

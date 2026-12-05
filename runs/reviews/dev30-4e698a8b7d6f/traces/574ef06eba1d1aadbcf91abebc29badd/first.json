@@ -1,0 +1,70 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect",
+      "action": "inspect",
+      "box": [
+        10,
+        437,
+        999,
+        470
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect\",\n  \"action\": \"inspect\",\n  \"box\": [\n    10,\n    437,\n    999,\n    470\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 44.752,
+    "usage": {
+      "completion_tokens": 51,
+      "prompt_tokens": 2100,
+      "total_tokens": 2151,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    10,
+    437,
+    999,
+    470
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "a956b9e636892385294674ee71b0996f",
+    "page": 1,
+    "box": [
+      0.01,
+      0.437,
+      0.999,
+      0.47
+    ],
+    "crop_path": "runs/dev30-C-985d1706171d/crops/574ef06eba1d1aadbcf91abebc29badd/1.png",
+    "size_px": [
+      2447,
+      106
+    ],
+    "seconds": 0.038,
+    "sha256": "1827ba0c969a60f083db8071adab22ffae25195876f3620bfea330565c397bf4"
+  },
+  "layout": [
+    {
+      "text": "Interest expense increased in fiscal 2019 compared to fiscal 2018 primarily due to higher average borrowings resulting from our issuance of $10.0 billion of senior",
+      "box": [
+        0.018878008515035568,
+        0.027032805471413845,
+        0.969499370341016,
+        0.39905097177954696
+      ]
+    },
+    {
+      "text": "notes in November 2017, which was partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of",
+      "box": [
+        0.01889536862145087,
+        0.43333333925587025,
+        0.9709302129139857,
+        0.7666666605933004
+      ]
+    }
+  ],
+  "ocr_seconds": 1.54
+}

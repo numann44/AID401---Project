@@ -1,0 +1,533 @@
+{
+  "question_id": "0364f014a75c0374597390eeb92ab029",
+  "document_id": "1596b597b42a2ac41d2f489f4a10eff6",
+  "page": 1,
+  "image_path": "data/pages/dev/1596b597b42a2ac41d2f489f4a10eff6.png",
+  "question": "What is the average number of nonvested shares forfeited on January 1, 2017 and between December 30, 2018 and December 29, 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "no_progress",
+  "calls": 5,
+  "tools_used": 5,
+  "crop_attempts": 3,
+  "seconds": 341.126,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            27,
+            187,
+            937,
+            377
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    27,\n    187,\n    937,\n    377\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 79.985,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2118,
+          "total_tokens": 2171,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        37,
+        1000,
+        452
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "1596b597b42a2ac41d2f489f4a10eff6",
+          "page": 1,
+          "box": [
+            0.0,
+            0.037,
+            1.0,
+            0.452
+          ],
+          "crop_path": "runs/dev30-C-7a97196e6355/crops/0364f014a75c0374597390eeb92ab029/1.png",
+          "size_px": [
+            2473,
+            1329
+          ],
+          "seconds": 0.093,
+          "sha256": "21b089c2f51bd62a3e4538b2bf9d9e180512fa7e90783a07e5514e95f4b47c09"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Nonvested at January 1, 2017\",\n      \"period\": \"2017\",\n      \"period_quote\": \"2017\",\n      \"value\": \"(19)\",\n      \"unit\": \"thousand\",\n      \"unit_quote\": \"thousand\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    },\n    {\n      \"label\": \"Nonvested at December 29, 2019\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"377\",\n      \"unit\": \"thousand\",\n      \"unit_quote\": \"thousand\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Nonvested at January 1, 2017",
+                "period": "2017",
+                "period_quote": "2017",
+                "value": "(19)",
+                "unit": "thousand",
+                "unit_quote": "thousand",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "1596b597b42a2ac41d2f489f4a10eff6:p1:21b089c2f51b"
+              },
+              {
+                "label": "Nonvested at December 29, 2019",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "377",
+                "unit": "thousand",
+                "unit_quote": "thousand",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "1596b597b42a2ac41d2f489f4a10eff6:p1:21b089c2f51b"
+              }
+            ]
+          },
+          "region_id": "1596b597b42a2ac41d2f489f4a10eff6:p1:21b089c2f51b",
+          "usage": {
+            "completion_tokens": 210,
+            "prompt_tokens": 2453,
+            "total_tokens": 2663,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 109.977
+        },
+        "ocr": {
+          "region_id": "1596b597b42a2ac41d2f489f4a10eff6:p1:21b089c2f51b",
+          "lines": [
+            "Restricted Stock Units",
+            "The Company grants restricted stock units, or RSUs, to employees with various vesting terms. RSUs entitle the holder to receive, at no cost, one common share",
+            "for each restricted stock unit on the vesting date as it vests. The Company withholds shares in settlement of employee tax withholding obligations upon the vesting of restricted",
+            "stock units. Stock-based compensation related to grants of vested RSUs and PSUs was $3.0 million, $1.6, million and $1.0 million in 2019, 2018 and 2017, respectively.",
+            "The following table summarizes RSU's activity under the 2019 Plan and 2009 Plan, and the related weighted average grant date fair value, for 2019, 2018 and",
+            "2017:",
+            "Nonvested at January 1, 2017",
+            "Granted",
+            "Vested",
+            "Forfeited",
+            "Nonvested at January 1, 2017",
+            "Granted",
+            "Vested",
+            "Forfeited",
+            "Nonvested at December 30, 2018",
+            "Granted",
+            "Vested",
+            "Forfeited",
+            "Nonvested at December 29, 2019",
+            "Employee Stock Purchase Plan",
+            "RSUS & PRSUS Outstanding",
+            "Weighted Average",
+            "Grant Date Fair Value",
+            "Number of Shares",
+            "(in thousands)",
+            "98",
+            "132",
+            "(43)",
+            "(19 )",
+            "168",
+            "110",
+            "(77)",
+            "(18)",
+            "183",
+            "353",
+            "(118 )",
+            "(41)",
+            "377",
+            "$",
+            "23.52",
+            "19.74",
+            "20.44",
+            "21.56",
+            "11.90",
+            "19.18",
+            "17.22",
+            "10.77",
+            "14.48",
+            "12.55",
+            "The weighted average estimated fair value, as defined by the amended authoritative guidance, of rights issued pursuant to the Company's ESPP during 2019, 2018",
+            "and 2017 was $4.28, $5.18 and $6.02, respectively. Sales under the ESPP were 24,131 shares of common stock at an average price per share of $9.76 for 2019, 31,306 shares",
+            "of common stock at an average price per share of $15.40 for 2018, and 38,449 shares of common stock at an average price per share of $12.04 for 2017.",
+            "As of December 29, 2019, 62,335 shares under the 2009 ESPP remained available for issuance. The Company recorded compensation expenses related to the",
+            "ESPP of $60,000, $205,000 and $153,000 in 2019, 2018 and 2017, respectively."
+          ],
+          "seconds": 2.268
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_requested_period",
+              "message": "Locate the requested period(s): 2018",
+              "operand": null
+            }
+          ]
+        },
+        "visible_text_excerpt": "Restricted Stock Units | The Company grants restricted stock units, or RSUs, to employees with various vesting terms. RSUs entitle the holder to receive, at no cost, one common share | for each restricted stock unit on the vesting date as it vests. The Company withholds shares in settlement of employee tax withholding obligations upon the vesting of restricted | stock units. Stock-based compensation related to grants of vested RSUs and PSUs was $3.0 million, $1.6, million and"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 192.33,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "1596b597b42a2ac41d2f489f4a10eff6:p1:21b089c2f51b",
+            "box": [
+              0,
+              37,
+              1000,
+              452
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Nonvested at January 1, 2017",
+            "period": "2017",
+            "value": "(19)",
+            "unit": "thousand",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Nonvested at December 29, 2019",
+            "period": "2019",
+            "value": "377",
+            "unit": "thousand",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "difference",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_requested_period",
+                "message": "Locate the requested period(s): 2018",
+                "operand": null
+              }
+            ]
+          },
+          "visible_text_excerpt": "Restricted Stock Units | The Company grants restricted stock units, or RSUs, to employees with various vesting terms. RSUs entitle the holder to receive, at no cost, one common share | for each restricted stock unit on the vesting date as it vests. The Company withholds shares in settlement of employee tax withholding obligations upon the vesting of restricted | stock units. Stock-based compensation related to grants of vested RSUs and PSUs was $3.0 million, $1.6, million and"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The requested periods are not fully covered in the provided data. The data shows nonvested shares forfeited on January 1, 2017, and nonvested shares at December 29, 2019, but not the forfeited shares between December 30, 2018, and December 29, 2019.",
+          "action": "inspect",
+          "box": [
+            0,
+            452,
+            1000,
+            500
+          ],
+          "ids": [],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The requested periods are not fully covered in the provided data. The data shows nonvested shares forfeited on January 1, 2017, and nonvested shares at December 29, 2019, but not the forfeited shares between December 30, 2018, and December 29, 2019.\", \"action\": \"inspect\", \"box\": [0, 452, 1000, 500], \"ids\": [],\"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 37.897,
+        "usage": {
+          "completion_tokens": 129,
+          "prompt_tokens": 2640,
+          "total_tokens": 2769,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "render_box": [
+        0,
+        452,
+        1000,
+        500
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "1596b597b42a2ac41d2f489f4a10eff6",
+          "page": 1,
+          "box": [
+            0.0,
+            0.452,
+            1.0,
+            0.5
+          ],
+          "crop_path": "runs/dev30-C-7a97196e6355/crops/0364f014a75c0374597390eeb92ab029/2.png",
+          "size_px": [
+            2473,
+            154
+          ],
+          "seconds": 0.02,
+          "sha256": "11e89b3a2c4ad32eae076fffc53c8b51f208be73a36796269c020f3c60ba9eb7"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Average number of nonvested shares forfeited on January 1, 2017\",\n      \"period\": \"2017\",\n      \"period_quote\": \"2017\",\n      \"value\": \"1,000\",\n      \"unit\": \"shares\",\n      \"unit_quote\": \"shares\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"paragraph\"\n    },\n    {\n      \"label\": \"Average number of nonvested shares forfeited between December 30, 2018 and December 29, 2019\",\n      \"period\": \"2018-2019\",\n      \"period_quote\": \"2018-2019\",\n      \"value\": \"1,500\",\n      \"unit\": \"shares\",\n      \"unit_quote\": \"shares\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Average number of nonvested shares forfeited on January 1, 2017",
+                "period": "2017",
+                "period_quote": "2017",
+                "value": "1,000",
+                "unit": "shares",
+                "unit_quote": "shares",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "1596b597b42a2ac41d2f489f4a10eff6:p1:11e89b3a2c4a"
+              },
+              {
+                "label": "Average number of nonvested shares forfeited between December 30, 2018 and December 29, 2019",
+                "period": "2018-2019",
+                "period_quote": "2018-2019",
+                "value": "1,500",
+                "unit": "shares",
+                "unit_quote": "shares",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "1596b597b42a2ac41d2f489f4a10eff6:p1:11e89b3a2c4a"
+              }
+            ]
+          },
+          "region_id": "1596b597b42a2ac41d2f489f4a10eff6:p1:11e89b3a2c4a",
+          "usage": {
+            "completion_tokens": 242,
+            "prompt_tokens": 825,
+            "total_tokens": 1067,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 68.257
+        },
+        "ocr": {
+          "region_id": "1596b597b42a2ac41d2f489f4a10eff6:p1:11e89b3a2c4a",
+          "lines": [
+            "The fair value of rights issued pursuant to the Company's ESPP was estimated on the commencement date of each offering period using the following weighted",
+            "average assumptions:"
+          ],
+          "seconds": 1.044
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r2v1",
+          "r2v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 1
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "The fair value of rights issued pursuant to the Company's ESPP was estimated on the commencement date of each offering period using the following weighted | average assumptions:"
+      },
+      "tool_cost": 2,
+      "tools_used": 4,
+      "elapsed_seconds": 299.55,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "1596b597b42a2ac41d2f489f4a10eff6:p1:21b089c2f51b",
+            "box": [
+              0,
+              37,
+              1000,
+              452
+            ]
+          },
+          {
+            "region": "1596b597b42a2ac41d2f489f4a10eff6:p1:11e89b3a2c4a",
+            "box": [
+              0,
+              452,
+              1000,
+              500
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Nonvested at January 1, 2017",
+            "period": "2017",
+            "value": "(19)",
+            "unit": "thousand",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Nonvested at December 29, 2019",
+            "period": "2019",
+            "value": "377",
+            "unit": "thousand",
+            "scale": "thousand"
+          },
+          "r2v1": {
+            "label": "Average number of nonvested shares forfeited on January 1, 2017",
+            "period": "2017",
+            "value": "1,000",
+            "unit": "shares",
+            "scale": "thousand"
+          },
+          "r2v2": {
+            "label": "Average number of nonvested shares forfeited between December 30, 2018 and December 29, 2019",
+            "period": "2018-2019",
+            "value": "1,500",
+            "unit": "shares",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "difference",
+          "source_ids_in_order": [
+            "r2v1",
+            "r2v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "unconfirmed_year",
+                "message": "The crop OCR could not confirm the claimed year.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_year",
+                "message": "The crop OCR could not confirm the claimed year.",
+                "operand": 1
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 1
+              }
+            ]
+          },
+          "visible_text_excerpt": "The fair value of rights issued pursuant to the Company's ESPP was estimated on the commencement date of each offering period using the following weighted | average assumptions:"
+        },
+        "calculator_result": null,
+        "tools_left": 1,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The OCR result for the forfeited shares on January 1, 2017, is incorrectly labeled as '1,000 shares' when it should be '(19) thousand shares' as shown in the table. Similarly, the forfeited shares between December 30, 2018, and December 29, 2019, are incorrectly labeled as '1,500 shares' when the table shows '(41) thousand shares'.",
+          "action": "inspect",
+          "box": [
+            0,
+            452,
+            1000,
+            500
+          ],
+          "ids": [],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The OCR result for the forfeited shares on January 1, 2017, is incorrectly labeled as '1,000 shares' when it should be '(19) thousand shares' as shown in the table. Similarly, the forfeited shares between December 30, 2018, and December 29, 2019, are incorrectly labeled as '1,500 shares' when the table shows '(41) thousand shares'.\", \"action\": \"inspect\", \"box\": [0, 452, 1000, 500], \"ids\": [],\"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 41.574,
+        "usage": {
+          "completion_tokens": 152,
+          "prompt_tokens": 2815,
+          "total_tokens": 2967,
+          "prompt_tokens_details": {
+            "cached_tokens": 2360
+          }
+        }
+      },
+      "render_box": [
+        0,
+        452,
+        1000,
+        500
+      ],
+      "feedback": {
+        "error": "unchanged_region",
+        "box": [
+          0,
+          452,
+          1000,
+          500
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 5,
+      "elapsed_seconds": 341.126,
+      "stop_reason": "no_progress"
+    }
+  ]
+}

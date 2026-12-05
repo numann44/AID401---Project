@@ -1,0 +1,242 @@
+{
+  "question_id": "6e1d1948dfce647d26e335cfc5d102fa",
+  "document_id": "fbdd7d58d5707d0b3cb8821ad330d860",
+  "page": 1,
+  "image_path": "data/pages/dev/fbdd7d58d5707d0b3cb8821ad330d860.png",
+  "question": "What was the beginning balance in 2019?",
+  "prediction": [
+    "738.7",
+    "million"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_read",
+  "calls": 3,
+  "tools_used": 2,
+  "crop_attempts": 1,
+  "seconds": 77.115,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            24,
+            287,
+            976,
+            312
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    24,\n    287,\n    976,\n    312\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 25.667,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 1884,
+          "total_tokens": 1937,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        137,
+        1000,
+        387
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "fbdd7d58d5707d0b3cb8821ad330d860",
+          "page": 1,
+          "box": [
+            0.0,
+            0.137,
+            1.0,
+            0.387
+          ],
+          "crop_path": "runs/dev30-C-7a97196e6355/crops/6e1d1948dfce647d26e335cfc5d102fa/1.png",
+          "size_px": [
+            2262,
+            801
+          ],
+          "seconds": 0.042,
+          "sha256": "7a0f289f2f23b15ae312826b767f2787ded127afd6444ffd7b3e06c015151363"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Beginning balance\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"$ 738.7\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Beginning balance",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "$ 738.7",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "paragraph",
+                "region_id": "fbdd7d58d5707d0b3cb8821ad330d860:p1:7a0f289f2f23"
+              }
+            ]
+          },
+          "region_id": "fbdd7d58d5707d0b3cb8821ad330d860:p1:7a0f289f2f23",
+          "usage": {
+            "completion_tokens": 101,
+            "prompt_tokens": 2181,
+            "total_tokens": 2282,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 37.377
+        },
+        "ocr": {
+          "region_id": "fbdd7d58d5707d0b3cb8821ad330d860:p1:7a0f289f2f23",
+          "lines": [
+            "Long-term care insurance reserves",
+            "Traditional life insurance reserves",
+            "Other accident and health insurance reserves",
+            "Total life, accident and health reserves",
+            "$",
+            "The following table sets forth changes in the liability for claims for the portion of our long-term care insurance reserves (in millions):",
+            "Beginning balance",
+            "Less: recoverable from reinsurers",
+            "Beginning balance, net",
+            "Opening balance due to business acquired",
+            "Less: recoverable from reinsurers",
+            "Net balance of business acquired",
+            "$",
+            "4,201.6",
+            "173.4",
+            "192.1",
+            "4,567.1",
+            "$",
+            "4,142.5",
+            "196.8",
+            "222.8",
+            "4,562.1",
+            "Years Ended December 31,",
+            "2019",
+            "738.7",
+            "(136.4)",
+            "602.3",
+            "2018",
+            "$",
+            "243.5",
+            "(100.6)",
+            "142.9",
+            "295.4",
+            "(55.9)",
+            "239.5"
+          ],
+          "seconds": 0.684
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "Long-term care insurance reserves | Traditional life insurance reserves | Other accident and health insurance reserves | Total life, accident and health reserves | $ | The following table sets forth changes in the liability for claims for the portion of our long-term care insurance reserves (in millions): | Beginning balance | Less: recoverable from reinsurers | Beginning balance, net | Opening balance due to business acquired | Less: recoverable from reinsurers | Net balance"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 63.775,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "fbdd7d58d5707d0b3cb8821ad330d860:p1:7a0f289f2f23",
+            "box": [
+              0,
+              137,
+              1000,
+              387
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Beginning balance",
+            "period": "2019",
+            "value": "$ 738.7",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "Long-term care insurance reserves | Traditional life insurance reserves | Other accident and health insurance reserves | Total life, accident and health reserves | $ | The following table sets forth changes in the liability for claims for the portion of our long-term care insurance reserves (in millions): | Beginning balance | Less: recoverable from reinsurers | Beginning balance, net | Opening balance due to business acquired | Less: recoverable from reinsurers | Net balance"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The beginning balance for 2019 is $738.7 million, as shown in the table under 'Beginning balance' for the year 2019.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The beginning balance for 2019 is $738.7 million, as shown in the table under 'Beginning balance' for the year 2019.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 13.338,
+        "usage": {
+          "completion_tokens": 86,
+          "prompt_tokens": 2307,
+          "total_tokens": 2393,
+          "prompt_tokens_details": {
+            "cached_tokens": 1755
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "source_ids": [
+          "r1v1"
+        ],
+        "prediction": [
+          "738.7",
+          "million"
+        ]
+      },
+      "tool_cost": 0,
+      "tools_used": 2,
+      "elapsed_seconds": 77.115,
+      "stop_reason": "verified_read"
+    }
+  ]
+}

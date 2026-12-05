@@ -1,0 +1,58 @@
+{
+  "question_id": "7a4e428d41f636ad7347dc97f23db73d",
+  "document_id": "67aba113a9b4e546ddf93d06e54ad287",
+  "page": 1,
+  "image_path": "data/pages/confirm30/67aba113a9b4e546ddf93d06e54ad287.png",
+  "question": "What is the average quarterly low price for 2019?",
+  "prediction": [
+    "10.3025",
+    "percent"
+  ],
+  "draft": [
+    "10.3025",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 330.547,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/7a4e428d41f636ad7347dc97f23db73d/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.113
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/7a4e428d41f636ad7347dc97f23db73d/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 80.64
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/7a4e428d41f636ad7347dc97f23db73d/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 16.45
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/7a4e428d41f636ad7347dc97f23db73d/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.8270000000000001
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/7a4e428d41f636ad7347dc97f23db73d/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 84.511
+    }
+  ]
+}

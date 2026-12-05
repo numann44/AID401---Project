@@ -1,0 +1,451 @@
+{
+  "question_id": "13810cb0adb9693515fef4a5d9b05649",
+  "document_id": "fa6d3bb564fd09c1211f53e9836af30d",
+  "page": 1,
+  "image_path": "data/pages/dev/fa6d3bb564fd09c1211f53e9836af30d.png",
+  "question": "What was the increase in valuation allowance in current fiscal year?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "no_progress",
+  "calls": 4,
+  "tools_used": 4,
+  "crop_attempts": 1,
+  "seconds": 165.704,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            48,
+            637,
+            947,
+            666
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    48,\n    637,\n    947,\n    666\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 55.065,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2084,
+          "total_tokens": 2137,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      "render_box": [
+        0,
+        487,
+        1000,
+        741
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "fa6d3bb564fd09c1211f53e9836af30d",
+          "page": 1,
+          "box": [
+            0.0,
+            0.487,
+            1.0,
+            0.741
+          ],
+          "crop_path": "runs/dev30-C-7a97196e6355/crops/13810cb0adb9693515fef4a5d9b05649/1.png",
+          "size_px": [
+            2473,
+            814
+          ],
+          "seconds": 0.069,
+          "sha256": "7207de8a0b20e1190dbf5aa0ffbfac12a83e26a02a028ce9c37c044e6c786627"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Less valuation allowance\",\n      \"period\": \"not_applicable\",\n      \"period_quote\": \"not_applicable\",\n      \"value\": \"31,421\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"unknown\"\n    },\n    {\n      \"label\": \"Less valuation allowance\",\n      \"period\": \"not_applicable\",\n      \"period_quote\": \"not_applicable\",\n      \"value\": \"28,541\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"unknown\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Less valuation allowance",
+                "period": "not_applicable",
+                "period_quote": "not_applicable",
+                "value": "31,421",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "unknown",
+                "region_id": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20"
+              },
+              {
+                "label": "Less valuation allowance",
+                "period": "not_applicable",
+                "period_quote": "not_applicable",
+                "value": "28,541",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "unknown",
+                "region_id": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20"
+              }
+            ]
+          },
+          "region_id": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20",
+          "usage": {
+            "completion_tokens": 178,
+            "prompt_tokens": 2331,
+            "total_tokens": 2509,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 74.327
+        },
+        "ocr": {
+          "region_id": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20",
+          "lines": [
+            "Net operating loss carryforwards",
+            "Tax credits",
+            "Total deferred tax assets",
+            "Less valuation allowance",
+            "Net deferred tax assets",
+            "Less deferred tax liabilities:",
+            "Intangible assets",
+            "Convertible debt",
+            "Property and equipment",
+            "Unremitted foreign earnings",
+            "Capitalized commissions",
+            "Total deferred tax liabilities",
+            "Deferred tax assets, net",
+            "Less foreign deferred revenue",
+            "Less foreign capitalized commissions",
+            "Total net deferred tax assets",
+            "55,881",
+            "74,819",
+            "147,239",
+            "31,421",
+            "115,818",
+            "7,413",
+            "10,274",
+            "1,435",
+            "302",
+            "6,086",
+            "25,510",
+            "90,308",
+            "906",
+            "89,402",
+            "56,668",
+            "60,450",
+            "142,196",
+            "28,541",
+            "113,655",
+            "11,461",
+            "11,567",
+            "258",
+            "23,286",
+            "90,369",
+            "69",
+            "90,300"
+          ],
+          "seconds": 0.723
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 1
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "Net operating loss carryforwards | Tax credits | Total deferred tax assets | Less valuation allowance | Net deferred tax assets | Less deferred tax liabilities: | Intangible assets | Convertible debt | Property and equipment | Unremitted foreign earnings | Capitalized commissions | Total deferred tax liabilities | Deferred tax assets, net | Less foreign deferred revenue | Less foreign capitalized commissions | Total net deferred tax assets | 55,881 | 74,819 | 147,239 | 31,421"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 130.189,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20",
+            "box": [
+              0,
+              487,
+              1000,
+              741
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Less valuation allowance",
+            "period": "not_applicable",
+            "value": "31,421",
+            "unit": "amount",
+            "scale": "unknown"
+          },
+          "r1v2": {
+            "label": "Less valuation allowance",
+            "period": "not_applicable",
+            "value": "28,541",
+            "unit": "amount",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "operation_read": "difference",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 0
+              },
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 0
+              },
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 1
+              },
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 1
+              }
+            ]
+          },
+          "visible_text_excerpt": "Net operating loss carryforwards | Tax credits | Total deferred tax assets | Less valuation allowance | Net deferred tax assets | Less deferred tax liabilities: | Intangible assets | Convertible debt | Property and equipment | Unremitted foreign earnings | Capitalized commissions | Total deferred tax liabilities | Deferred tax assets, net | Less foreign deferred revenue | Less foreign capitalized commissions | Total net deferred tax assets | 55,881 | 74,819 | 147,239 | 31,421"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The valuation allowance increased from $28.5 million in 2018 to $31.4 million in 2019.",
+          "action": "calculate",
+          "box": [
+            0,
+            487,
+            1000,
+            741
+          ],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The valuation allowance increased from $28.5 million in 2018 to $31.4 million in 2019.\", \"action\": \"calculate\", \"box\": [0, 487, 1000, 741], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"difference\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 21.19,
+        "usage": {
+          "completion_tokens": 92,
+          "prompt_tokens": 2657,
+          "total_tokens": 2749,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 0
+          },
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 1
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 1
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 151.381,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20",
+            "box": [
+              0,
+              487,
+              1000,
+              741
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Less valuation allowance",
+            "period": "not_applicable",
+            "value": "31,421",
+            "unit": "amount",
+            "scale": "unknown"
+          },
+          "r1v2": {
+            "label": "Less valuation allowance",
+            "period": "not_applicable",
+            "value": "28,541",
+            "unit": "amount",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 1
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 1
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The valuation allowance increased from $28.5 million in 2018 to $31.4 million in 2019.",
+          "action": "calculate",
+          "box": [
+            0,
+            487,
+            1000,
+            741
+          ],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The valuation allowance increased from $28.5 million in 2018 to $31.4 million in 2019.\", \"action\": \"calculate\", \"box\": [0, 487, 1000, 741], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"difference\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 14.321,
+        "usage": {
+          "completion_tokens": 92,
+          "prompt_tokens": 2519,
+          "total_tokens": 2611,
+          "prompt_tokens_details": {
+            "cached_tokens": 2400
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 0
+          },
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 1
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 1
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 4,
+      "elapsed_seconds": 165.704,
+      "stop_reason": "no_progress"
+    }
+  ]
+}

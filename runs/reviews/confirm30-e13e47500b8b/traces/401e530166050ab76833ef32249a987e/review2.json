@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "f8baa4ea1c680194cd284a232a4b607a79d7bb74b8b1e57db71bb6dd0d77c52f",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"486,135\", \"row\": \"Non-vested at end of year\", \"column\": \"unknown\", \"scale_quote\": \"unknown\", \"period\": \"unknown\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2.53\", \"row\": \"Non-vested at end of year\", \"column\": \"unknown\", \"scale_quote\": \"unknown\", \"period\": \"unknown\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"315,292\", \"row\": \"Non-vested at end of year\", \"column\": \"unknown\", \"scale_quote\": \"unknown\", \"period\": \"unknown\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2.26\", \"row\": \"Non-vested at end of year\", \"column\": \"unknown\", \"scale_quote\": \"unknown\", \"period\": \"unknown\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"0.3\", \"row\": \"For the years ended December 31, 2019\", \"column\": \"unknown\", \"scale_quote\": \"stock-based compensation expense related to the RSUs\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"0.9\", \"row\": \"For the years ended December 31, 2018\", \"column\": \"unknown\", \"scale_quote\": \"stock-based compensation expense related to the RSUs\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"0.6\", \"row\": \"For the years ended December 31, 2017\", \"column\": \"unknown\", \"scale_quote\": \"stock-based compensation expense related to the RSUs\", \"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"0.8\", \"row\": \"As of December 31, 2019\", \"column\": \"unknown\", \"scale_quote\": \"total compensation cost not yet recognized related to unvested RSUs\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The text explicitly states: 'As of December 31, 2019, total compensation",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2107,
+      "total_tokens": 2727,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 85.664,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 85.664,
+  "reason": "The visual reader requests additional source context."
+}

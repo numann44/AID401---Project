@@ -1,0 +1,109 @@
+{
+  "reading": {
+    "request_sha256": "351992f436bfeaa7e05f043e5616118b075cb8f9335215548c0c76b0f5329dc7",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"577\", \"row\": \"Other\", \"column\": \"2019\", \"scale_quote\": \"As of December 31, 2019 (Dollars in millions)\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"553\", \"row\": \"Other\", \"column\": \"2018\", \"scale_quote\": \"As of December 31, 2018 (Dollars in millions)\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"percent\", \"observation\": \"The percentage change in Other for deferred tax assets is calculated as ((New - Old) / Old) * 100. Using the values from the table, ((577 - 553) / 553) * 100 = (24 / 553) * 100 = 4.34%. The full-page draft incorrectly states -17.28%, which is the percentage change for Other employee benefits, not Other.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "577",
+          "row": "Other",
+          "column": "2019",
+          "scale_quote": "As of December 31, 2019 (Dollars in millions)",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "553",
+          "row": "Other",
+          "column": "2018",
+          "scale_quote": "As of December 31, 2018 (Dollars in millions)",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The percentage change in Other for deferred tax assets is calculated as ((New - Old) / Old) * 100. Using the values from the table, ((577 - 553) / 553) * 100 = (24 / 553) * 100 = 4.34%. The full-page draft incorrectly states -17.28%, which is the percentage change for Other employee benefits, not Other."
+    },
+    "usage": {
+      "completion_tokens": 287,
+      "prompt_tokens": 2555,
+      "total_tokens": 2842,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 66.987,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "553",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "Other ..",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(Dollars in millions)",
+        "value_text": "553",
+        "region_id": "fbb4667fee4c476fac3a34315e9cdf42b5b0eb9201cbbae33534bcaf46b449f5"
+      },
+      {
+        "value": "577",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Other ..",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(Dollars in millions)",
+        "value_text": "577",
+        "region_id": "fbb4667fee4c476fac3a34315e9cdf42b5b0eb9201cbbae33534bcaf46b449f5"
+      }
+    ],
+    "operation": "percent_change",
+    "ordering": "Reordered the two verified annual values to match the direction in the question."
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 87.818,
+  "calculator": {
+    "ok": true,
+    "answer": "4.34",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "4.34",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "c827dc46a770bce7121eff181126de5bc3930405987f632525ffc4d5ed58817b",
+    "raw": "{\n  \"decision\": \"use_candidate\",\n  \"reason\": \"The candidate answer '4.34 percent' is incorrect. The correct percentage change is calculated as (577 - 553) / 553 * 100 = 4.34%. However, the provided working in the draft shows a calculation for 'Other' as 134 - 162, which is incorrect. The correct values for 'Other' are 577 (2019) and 553 (2018). The correct calculation is (577 - 553) / 553 * 100 = 4.34%. The draft's working is wrong because it uses the wrong row ('Other employee benefits",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 170,
+      "prompt_tokens": 2522,
+      "total_tokens": 2692,
+      "prompt_tokens_details": {
+        "cached_tokens": 2030
+      }
+    },
+    "seconds": 20.831,
+    "finish_reason": "length"
+  },
+  "candidate": [
+    "4.34",
+    "percent"
+  ],
+  "reason": "Incomplete model judgment.",
+  "keep": false
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "48bf35fd064a0c9b963c0856bb2c3431",
+  "document_id": "2385630b7fc9cda435bcc112729ce455",
+  "page": 1,
+  "image_path": "data/pages/confirm30/2385630b7fc9cda435bcc112729ce455.png",
+  "question": "How much was the income tax expense from continuing operations in 2019?",
+  "raw": "{\n  \"working\": \"The text states: 'The Company recorded an income tax expense from continuing operations of $39,000 in fiscal year 2019.'\",\n  \"answer\": 39000,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "39000",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 37.642,
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 2057,
+    "total_tokens": 2122,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

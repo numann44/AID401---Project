@@ -1,0 +1,450 @@
+{
+  "question_id": "55617a737b8427b0ff73d9b23a71da76",
+  "document_id": "24cdb867060b85c3bae91de86f56562a",
+  "page": 1,
+  "image_path": "data/pages/dev/24cdb867060b85c3bae91de86f56562a.png",
+  "question": "What is the total gross emissions (Scope 1 and 2) for FY19?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "tool_budget",
+  "calls": 6,
+  "tools_used": 5,
+  "crop_attempts": 1,
+  "seconds": 194.065,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            63,
+            813,
+            927,
+            833
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    63,\n    813,\n    927,\n    833\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 52.231,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 1891,
+          "total_tokens": 1944,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        663,
+        1000,
+        908
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "24cdb867060b85c3bae91de86f56562a",
+          "page": 1,
+          "box": [
+            0.0,
+            0.663,
+            1.0,
+            0.908
+          ],
+          "crop_path": "runs/dev30-B-a60b89d7dafb/crops/55617a737b8427b0ff73d9b23a71da76/1.png",
+          "size_px": [
+            2263,
+            785
+          ],
+          "seconds": 0.071,
+          "sha256": "6dff44c1d18a7ece6aa924594cd27c67392e878e6dfe34d34acf223c65e02dbd"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Total gross emissions (Scope 1 and 2)\",\n      \"period\": \"FY19\",\n      \"period_quote\": \"FY19\",\n      \"value\": \"87,128\",\n      \"unit\": \"tonnes CO₂e\",\n      \"unit_quote\": \"tonnes CO₂e\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Total gross emissions (Scope 1 and 2)",
+                "period": "FY19",
+                "period_quote": "FY19",
+                "value": "87,128",
+                "unit": "tonnes CO₂e",
+                "unit_quote": "tonnes CO₂e",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "paragraph",
+                "region_id": "24cdb867060b85c3bae91de86f56562a:p1:6dff44c1d18a"
+              }
+            ]
+          },
+          "region_id": "24cdb867060b85c3bae91de86f56562a:p1:6dff44c1d18a",
+          "usage": {
+            "completion_tokens": 115,
+            "prompt_tokens": 2188,
+            "total_tokens": 2303,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 77.01
+        },
+        "ocr": {
+          "region_id": "24cdb867060b85c3bae91de86f56562a:p1:6dff44c1d18a",
+          "lines": [
+            "per tonne of product - UK",
+            "manufacturing (kWh, per tonne)",
+            "FY19",
+            "FY18",
+            "1,235",
+            "1,299",
+            "Emissions are summarised below, all reported as CO, equivalent ('CO,e)",
+            "Emissions from:",
+            "Combustion of fuel and operation of facilities (Scope 1)",
+            "Electricity, heat, steam and cooling purchased for own use (Scope 2)",
+            "Total gross emissions (Scope 1 and 2)",
+            "Green tariff",
+            "Total net emissions (Scope 1 and 2)",
+            "Ratio (KgCO,e per £1 sales revenue)",
+            "Emissions reported in tonnes CO,e*",
+            "FY19**",
+            "FY18**",
+            "59,495",
+            "66,336",
+            "27,633",
+            "32,389",
+            "87,128",
+            "98,725",
+            "-27,603",
+            "59,525",
+            "0.060",
+            "98,725",
+            "0.066",
+            "FY18**х",
+            "75,600",
+            "67,754",
+            "143,354",
+            "143,354",
+            "0.056"
+          ],
+          "seconds": 1.402
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "per tonne of product - UK | manufacturing (kWh, per tonne) | FY19 | FY18 | 1,235 | 1,299 | Emissions are summarised below, all reported as CO, equivalent ('CO,e) | Emissions from: | Combustion of fuel and operation of facilities (Scope 1) | Electricity, heat, steam and cooling purchased for own use (Scope 2) | Total gross emissions (Scope 1 and 2) | Green tariff | Total net emissions (Scope 1 and 2) | Ratio (KgCO,e per £1 sales revenue) | Emissions reported in tonnes CO,e* | "
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 130.723,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "24cdb867060b85c3bae91de86f56562a:p1:6dff44c1d18a",
+            "box": [
+              0,
+              663,
+              1000,
+              908
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Total gross emissions (Scope 1 and 2)",
+            "period": "FY19",
+            "value": "87,128",
+            "unit": "tonnes CO₂e",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "per tonne of product - UK | manufacturing (kWh, per tonne) | FY19 | FY18 | 1,235 | 1,299 | Emissions are summarised below, all reported as CO, equivalent ('CO,e) | Emissions from: | Combustion of fuel and operation of facilities (Scope 1) | Electricity, heat, steam and cooling purchased for own use (Scope 2) | Total gross emissions (Scope 1 and 2) | Green tariff | Total net emissions (Scope 1 and 2) | Ratio (KgCO,e per £1 sales revenue) | Emissions reported in tonnes CO,e* | "
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table shows 'Total gross emissions (Scope 1 and 2)' for FY19 is 87,128 tonnes CO₂e, but the scale is missing in the validation.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The table shows 'Total gross emissions (Scope 1 and 2)' for FY19 is 87,128 tonnes CO₂e, but the scale is missing in the validation.\", \"action\": \"calculate\", \"box\": [], \"ids\": [\"r1v1\"], \"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 23.459,
+        "usage": {
+          "completion_tokens": 78,
+          "prompt_tokens": 2411,
+          "total_tokens": 2489,
+          "prompt_tokens_details": {
+            "cached_tokens": 1755
+          }
+        }
+      },
+      "feedback": {
+        "error": "arithmetic_operation_required"
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 154.189,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "24cdb867060b85c3bae91de86f56562a:p1:6dff44c1d18a",
+            "box": [
+              0,
+              663,
+              1000,
+              908
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Total gross emissions (Scope 1 and 2)",
+            "period": "FY19",
+            "value": "87,128",
+            "unit": "tonnes CO₂e",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "error": "arithmetic_operation_required"
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The total gross emissions (Scope 1 and 2) for FY19 is 87,128 tonnes CO₂e, as shown in the emissions summary table.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The total gross emissions (Scope 1 and 2) for FY19 is 87,128 tonnes CO₂e, as shown in the emissions summary table.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 13.937,
+        "usage": {
+          "completion_tokens": 86,
+          "prompt_tokens": 2215,
+          "total_tokens": 2301,
+          "prompt_tokens_details": {
+            "cached_tokens": 2187
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 4,
+      "elapsed_seconds": 168.135,
+      "stop_reason": null
+    },
+    {
+      "step": 4,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "24cdb867060b85c3bae91de86f56562a:p1:6dff44c1d18a",
+            "box": [
+              0,
+              663,
+              1000,
+              908
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Total gross emissions (Scope 1 and 2)",
+            "period": "FY19",
+            "value": "87,128",
+            "unit": "tonnes CO₂e",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 1,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table shows 'Total gross emissions (Scope 1 and 2)' for FY19 is 87,128 tonnes CO₂e, but the scale is missing.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The table shows 'Total gross emissions (Scope 1 and 2)' for FY19 is 87,128 tonnes CO₂e, but the scale is missing.\", \"action\": \"calculate\", \"box\": [], \"ids\": [\"r1v1\"], \"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 12.484,
+        "usage": {
+          "completion_tokens": 75,
+          "prompt_tokens": 2239,
+          "total_tokens": 2314,
+          "prompt_tokens_details": {
+            "cached_tokens": 2187
+          }
+        }
+      },
+      "feedback": {
+        "error": "arithmetic_operation_required"
+      },
+      "tool_cost": 1,
+      "tools_used": 5,
+      "elapsed_seconds": 180.626,
+      "stop_reason": null
+    },
+    {
+      "step": 5,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "24cdb867060b85c3bae91de86f56562a:p1:6dff44c1d18a",
+            "box": [
+              0,
+              663,
+              1000,
+              908
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Total gross emissions (Scope 1 and 2)",
+            "period": "FY19",
+            "value": "87,128",
+            "unit": "tonnes CO₂e",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "error": "arithmetic_operation_required"
+        },
+        "calculator_result": null,
+        "tools_left": 0,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The total gross emissions (Scope 1 and 2) for FY19 is 87,128 tonnes CO₂e, as shown in the emissions summary table.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The total gross emissions (Scope 1 and 2) for FY19 is 87,128 tonnes CO₂e, as shown in the emissions summary table.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 13.433,
+        "usage": {
+          "completion_tokens": 86,
+          "prompt_tokens": 2215,
+          "total_tokens": 2301,
+          "prompt_tokens_details": {
+            "cached_tokens": 2187
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 0,
+      "tools_used": 5,
+      "elapsed_seconds": 194.065,
+      "stop_reason": "tool_budget"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "04a9008e7f01fe2c9ce7218c2f3657dd",
+  "document_id": "8c4cc201460e6703dc58f5d07900f34b",
+  "page": 1,
+  "image_path": "data/pages/dev/8c4cc201460e6703dc58f5d07900f34b.png",
+  "question": "What was the change in total debt between 2017 and 2018?",
+  "prediction": [
+    "-1100",
+    "thousand"
+  ],
+  "draft": [
+    "-1100",
+    "thousand"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 122.79,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-a2a93e3c55a8/traces/04a9008e7f01fe2c9ce7218c2f3657dd/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 43.675000000000004
+    },
+    {
+      "record": "runs/reviews/dev30-a2a93e3c55a8/traces/04a9008e7f01fe2c9ce7218c2f3657dd/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 39.485
+    }
+  ]
+}

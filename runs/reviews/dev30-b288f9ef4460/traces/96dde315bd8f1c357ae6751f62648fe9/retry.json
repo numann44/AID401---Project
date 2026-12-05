@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "50bda837071963e711af2b9449c2d8a02b7da07839bc730ae03e6dddaf87f519",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 303, 1000, 608], \"reason\": \"The previous region includes the table but lacks the explicit heading that labels the columns '2019 NO. OF RIGHTS' and '2018 NO. OF RIGHTS'. Adding this heading context will verify the source and ensure the data is correctly interpreted.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        303,
+        1000,
+        608
+      ],
+      "reason": "The previous region includes the table but lacks the explicit heading that labels the columns '2019 NO. OF RIGHTS' and '2018 NO. OF RIGHTS'. Adding this heading context will verify the source and ensure the data is correctly interpreted."
+    },
+    "usage": {
+      "completion_tokens": 88,
+      "prompt_tokens": 2077,
+      "total_tokens": 2165,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 41.398,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    648
+  ]
+}

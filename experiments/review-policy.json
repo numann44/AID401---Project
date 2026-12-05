@@ -1,0 +1,6 @@
+{
+  "policy_sha256": "8d10986153085f8b879c141c21a7340af9eebaaada39614a1f33f251b989bb7a",
+  "policy_path": "experiments/review-policies/25cf00fa1094/config.json",
+  "development_run": "runs/reviews/dev30-a2a93e3c55a8",
+  "metrics_sha256": "330ca2ce8733949b115c92d35371f3c45be686f7f3f9584e80faa4bce293b337"
+}

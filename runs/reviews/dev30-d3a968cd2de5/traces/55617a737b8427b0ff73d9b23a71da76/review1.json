@@ -1,0 +1,69 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "87,128",
+        "row_id": 10,
+        "value_id": 21,
+        "period_id": 15,
+        "column_id": 15,
+        "period": "FY19",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 14,
+        "scale": ""
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "87,128",
+        "scale": "",
+        "unit": "amount",
+        "period": "FY19",
+        "label": "Total gross emissions (Scope 1 and 2)",
+        "period_quote": "FY19**",
+        "column": "FY19**",
+        "scale_quote": "Emissions reported in tonnes CO,e*",
+        "value_text": "87,128",
+        "region_id": "6dff44c1d18a7ece6aa924594cd27c67392e878e6dfe34d34acf223c65e02dbd"
+      }
+    ],
+    "prediction": [
+      "87128",
+      ""
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 33.418,
+  "judge": {
+    "request_sha256": "64596f7ce53385fdbb5d411a4e021ccf73584a40f73c3a0ff1c32521a950222f",
+    "raw": "{\"decision\": \"use_candidate\", \"reason\": \"The candidate answer '87128' matches the value '87,128' found in the document for 'Total gross emissions (Scope 1 and 2)' in FY19. The unit is implied to be tonnes CO₂e from the column header, and the scale is not explicitly stated in the candidate but is consistent with the document's context. The candidate omits the comma, which is common in numerical representation, and the value is correct.\"}",
+    "parsed": {
+      "decision": "use_candidate",
+      "reason": "The candidate answer '87128' matches the value '87,128' found in the document for 'Total gross emissions (Scope 1 and 2)' in FY19. The unit is implied to be tonnes CO₂e from the column header, and the scale is not explicitly stated in the candidate but is consistent with the document's context. The candidate omits the comma, which is common in numerical representation, and the value is correct."
+    },
+    "usage": {
+      "completion_tokens": 113,
+      "prompt_tokens": 2118,
+      "total_tokens": 2231,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "seconds": 33.418,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "87128",
+    ""
+  ],
+  "accepted": true
+}

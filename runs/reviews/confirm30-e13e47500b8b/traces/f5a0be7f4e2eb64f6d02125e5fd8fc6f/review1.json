@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "b91eff668cbe0f6d2a1798bab334a53d072d323c4a1adf65a43040c3979e5aa4",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"46.4\", \"row\": \"unrecognized stock-based compensation expense related to RSUs\", \"column\": \"as of December 31, 2019\", \"scale_quote\": \"As of December 31, 2019, there was $60.3 million unrecognized stock-based compensation expense of which $13.9 million is related to stock options and ESPP and $46.4 million is related to RSUs.\",\"period\": \"December 31, 2019\", \"unit\": \"amount\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"60.3\", \"row\": \"unrecognized stock-based compensation expense\", \"column\": \"as of December 31, 2019\", \"scale_quote\": \"As of December 31, 2019, there was $60.3 million unrecognized stock-based compensation expense of which $13.9 million is related to stock options and ESPP and $46.4 million is related to RSUs.\", \"period\": \"December 31, 2019\", \"unit\": \"amount\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"13.9\", \"row\": \"unrecognized stock-based compensation expense related to stock options and ESPP\", \"column\": \"as of December 31, 2019\", \"scale_quote\": \"As of December 31, 2019, there was $60.3 million unrecognized stock-based compensation expense of which $13.9 million is related to stock options and ESPP and $46.4 million is related to RSUs.\", \"period\": \"December 31, 2019\", \"unit\": \"amount\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The full-page draft correctly identifies the amount of unrecognized stock-based compensation expense related to RSUs as of December 31, 2019, as $46.4 million. The indexed OCR confirms this value and provides additional context about the total unrecognized expense and the portion related to stock options and ESPP. The draft's answer is accurate and supported by the OCR evidence.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "46.4",
+          "row": "unrecognized stock-based compensation expense related to RSUs",
+          "column": "as of December 31, 2019",
+          "scale_quote": "As of December 31, 2019, there was $60.3 million unrecognized stock-based compensation expense of which $13.9 million is related to stock options and ESPP and $46.4 million is related to RSUs.",
+          "period": "December 31, 2019",
+          "unit": "amount",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "60.3",
+          "row": "unrecognized stock-based compensation expense",
+          "column": "as of December 31, 2019",
+          "scale_quote": "As of December 31, 2019, there was $60.3 million unrecognized stock-based compensation expense of which $13.9 million is related to stock options and ESPP and $46.4 million is related to RSUs.",
+          "period": "December 31, 2019",
+          "unit": "amount",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "13.9",
+          "row": "unrecognized stock-based compensation expense related to stock options and ESPP",
+          "column": "as of December 31, 2019",
+          "scale_quote": "As of December 31, 2019, there was $60.3 million unrecognized stock-based compensation expense of which $13.9 million is related to stock options and ESPP and $46.4 million is related to RSUs.",
+          "period": "December 31, 2019",
+          "unit": "amount",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The full-page draft correctly identifies the amount of unrecognized stock-based compensation expense related to RSUs as of December 31, 2019, as $46.4 million. The indexed OCR confirms this value and provides additional context about the total unrecognized expense and the portion related to stock options and ESPP. The draft's answer is accurate and supported by the OCR evidence."
+    },
+    "usage": {
+      "completion_tokens": 520,
+      "prompt_tokens": 558,
+      "total_tokens": 1078,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 52.014,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 52.014,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

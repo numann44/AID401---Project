@@ -1,0 +1,37 @@
+{
+  "question_id": "1c2f96bd3ad88817cc4fd3c7e98a4fa1",
+  "document_id": "4e8e1ca7d19c7b2eb51fbdc68cdc1df1",
+  "page": 1,
+  "image_path": "data/pages/confirm30/4e8e1ca7d19c7b2eb51fbdc68cdc1df1.png",
+  "question": "What was the In-game net revenues in 2019?",
+  "prediction": [
+    "3376",
+    "million"
+  ],
+  "draft": [
+    "3376",
+    "million"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 2,
+  "seconds": 66.492,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/1c2f96bd3ad88817cc4fd3c7e98a4fa1/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.217999999999996
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/1c2f96bd3ad88817cc4fd3c7e98a4fa1/review1.json",
+      "kind": "review",
+      "calls": 0,
+      "tools": 0,
+      "seconds": 0.0
+    }
+  ]
+}

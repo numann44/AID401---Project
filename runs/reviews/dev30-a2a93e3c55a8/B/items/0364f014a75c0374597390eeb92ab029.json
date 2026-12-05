@@ -1,0 +1,37 @@
+{
+  "question_id": "0364f014a75c0374597390eeb92ab029",
+  "document_id": "1596b597b42a2ac41d2f489f4a10eff6",
+  "page": 1,
+  "image_path": "data/pages/dev/1596b597b42a2ac41d2f489f4a10eff6.png",
+  "question": "What is the average number of nonvested shares forfeited on January 1, 2017 and between December 30, 2018 and December 29, 2019?",
+  "prediction": [
+    "30",
+    "thousand"
+  ],
+  "draft": [
+    "30",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 146.029,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-a2a93e3c55a8/traces/0364f014a75c0374597390eeb92ab029/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 23.965999999999998
+    },
+    {
+      "record": "runs/reviews/dev30-a2a93e3c55a8/traces/0364f014a75c0374597390eeb92ab029/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 83.011
+    }
+  ]
+}

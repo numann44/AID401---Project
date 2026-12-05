@@ -1,0 +1,380 @@
+{
+  "question_id": "f3137e99edbb27d4cb15d9e6520c730e",
+  "document_id": "db42f6e5a29d64137be36d103f88f114",
+  "page": 1,
+  "image_path": "data/pages/dev/db42f6e5a29d64137be36d103f88f114.png",
+  "question": "What is the average investment income between 2018 and 2019? ",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "no_progress",
+  "calls": 4,
+  "tools_used": 4,
+  "crop_attempts": 1,
+  "seconds": 166.147,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            530,
+            137,
+            950,
+            156
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    530,\n    137,\n    950,\n    156\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 60.182,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 1892,
+          "total_tokens": 1946,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        425,
+        0,
+        1000,
+        231
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "db42f6e5a29d64137be36d103f88f114",
+          "page": 1,
+          "box": [
+            0.425,
+            0.0,
+            1.0,
+            0.231
+          ],
+          "crop_path": "runs/dev30-B-a60b89d7dafb/crops/f3137e99edbb27d4cb15d9e6520c730e/1.png",
+          "size_px": [
+            1302,
+            740
+          ],
+          "seconds": 0.036,
+          "sha256": "bbc7e9b7578a217b2c390120bc069fad036e389bdf5e5dadef6b740acbb00c0f"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"average\",\n  \"evidence\": [\n    {\n      \"label\": \"Investment income\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"433\",\n      \"unit\": \"€m\",\n      \"unit_quote\": \"€m\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    },\n    {\n      \"label\": \"Investment income\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"685\",\n      \"unit\": \"€m\",\n      \"unit_quote\": \"€m\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "average",
+            "evidence": [
+              {
+                "label": "Investment income",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "433",
+                "unit": "€m",
+                "unit_quote": "€m",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "db42f6e5a29d64137be36d103f88f114:p1:bbc7e9b7578a"
+              },
+              {
+                "label": "Investment income",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "685",
+                "unit": "€m",
+                "unit_quote": "€m",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "db42f6e5a29d64137be36d103f88f114:p1:bbc7e9b7578a"
+              }
+            ]
+          },
+          "region_id": "db42f6e5a29d64137be36d103f88f114:p1:bbc7e9b7578a",
+          "usage": {
+            "completion_tokens": 186,
+            "prompt_tokens": 1357,
+            "total_tokens": 1543,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 66.493
+        },
+        "ocr": {
+          "region_id": "db42f6e5a29d64137be36d103f88f114:p1:bbc7e9b7578a",
+          "lines": [
+            "uring the year",
+            "to the adoption",
+            "o, reflecting",
+            "of Vodafone",
+            "eclined by 0.1%*.",
+            "Ith Africa, Turkey",
+            "UK",
+            "Net financing costs",
+            "Investment income",
+            "Financing costs",
+            "Net financing costs",
+            "Analysed as:",
+            "Net financing costs before interest on",
+            "settlement of tax issues",
+            "Overview",
+            "Strategic Report",
+            "Governance",
+            "Financials",
+            "Other information",
+            "2019",
+            "€m",
+            "433",
+            "(2,088)",
+            "(1,655)",
+            "2018",
+            "€m",
+            "685",
+            "(1,074)",
+            "(389)",
+            "(1,043)",
+            "(749)"
+          ],
+          "seconds": 1.095
+        }
+      },
+      "feedback": {
+        "operation_read": "average",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "uring the year | to the adoption | o, reflecting | of Vodafone | eclined by 0.1%*. | Ith Africa, Turkey | UK | Net financing costs | Investment income | Financing costs | Net financing costs | Analysed as: | Net financing costs before interest on | settlement of tax issues | Overview | Strategic Report | Governance | Financials | Other information | 2019 | €m | 433 | (2,088) | (1,655) | 2018 | €m | 685 | (1,074) | (389) | (1,043) | (749)"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 127.818,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "db42f6e5a29d64137be36d103f88f114:p1:bbc7e9b7578a",
+            "box": [
+              425,
+              0,
+              1000,
+              231
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Investment income",
+            "period": "2019",
+            "value": "433",
+            "unit": "€m",
+            "scale": "million"
+          },
+          "r1v2": {
+            "label": "Investment income",
+            "period": "2018",
+            "value": "685",
+            "unit": "€m",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "average",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 1
+              }
+            ]
+          },
+          "visible_text_excerpt": "uring the year | to the adoption | o, reflecting | of Vodafone | eclined by 0.1%*. | Ith Africa, Turkey | UK | Net financing costs | Investment income | Financing costs | Net financing costs | Analysed as: | Net financing costs before interest on | settlement of tax issues | Overview | Strategic Report | Governance | Financials | Other information | 2019 | €m | 433 | (2,088) | (1,655) | 2018 | €m | 685 | (1,074) | (389) | (1,043) | (749)"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The OCR failed to confirm the scale for the investment income values, which are presented as 433 and 685 with the unit '€m' (million euros).",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "average",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The OCR failed to confirm the scale for the investment income values, which are presented as 433 and 685 with the unit '€m' (million euros).\", \"action\": \"calculate\", \"box\": [], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"average\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 22.478,
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 2473,
+          "total_tokens": 2554,
+          "prompt_tokens_details": {
+            "cached_tokens": 1755
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 1
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 150.3,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "db42f6e5a29d64137be36d103f88f114:p1:bbc7e9b7578a",
+            "box": [
+              425,
+              0,
+              1000,
+              231
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Investment income",
+            "period": "2019",
+            "value": "433",
+            "unit": "€m",
+            "scale": "million"
+          },
+          "r1v2": {
+            "label": "Investment income",
+            "period": "2018",
+            "value": "685",
+            "unit": "€m",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 1
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The OCR could not confirm the scale for the investment income values, but the values are clearly visible as 433 and 685 million euros for 2019 and 2018 respectively.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "average",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The OCR could not confirm the scale for the investment income values, but the values are clearly visible as 433 and 685 million euros for 2019 and 2018 respectively.\",\n  \"action\": \"calculate\",\n  \"box\": [],\n  \"ids\": [\n    \"r1v1\",\n    \"r1v2\"\n  ],\n  \"operation\": \"average\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 15.844,
+        "usage": {
+          "completion_tokens": 105,
+          "prompt_tokens": 2288,
+          "total_tokens": 2393,
+          "prompt_tokens_details": {
+            "cached_tokens": 2215
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 1
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 4,
+      "elapsed_seconds": 166.147,
+      "stop_reason": "no_progress"
+    }
+  ]
+}

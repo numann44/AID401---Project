@@ -1,0 +1,24 @@
+{
+  "question_id": "f5a0be7f4e2eb64f6d02125e5fd8fc6f",
+  "document_id": "60e406f5b6f6ae7121f8684fb3e4b05e",
+  "page": 1,
+  "image_path": "data/pages/confirm30/60e406f5b6f6ae7121f8684fb3e4b05e.png",
+  "question": "What was the amount of unrecognized stock-based compensation expense related to RSUs as of December 31, 2019?",
+  "raw": "{\n  \"working\": \"As of December 31, 2019, there was $60.3 million unrecognized stock-based compensation expense of which $13.9 million is related to stock options and ESPP and $46.4 million is related to RSUs.\",\n  \"answer\": 46.4,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "46.4",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 43.272,
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 2067,
+    "total_tokens": 2152,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

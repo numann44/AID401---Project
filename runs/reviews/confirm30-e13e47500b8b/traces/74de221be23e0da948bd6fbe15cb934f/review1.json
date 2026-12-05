@@ -1,0 +1,100 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "average",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "26.3",
+        "row_id": 9,
+        "value_id": 20,
+        "period_id": 12,
+        "column_id": 12,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 13,
+        "scale": "million"
+      },
+      {
+        "kind": "table",
+        "printed": "32.8",
+        "row_id": 9,
+        "value_id": 17,
+        "period_id": 11,
+        "column_id": 11,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 13,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "26.3",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Adjusted EBITDA",
+        "period_quote": "Fiscal 2018",
+        "column": "Fiscal 2018",
+        "scale_quote": "(in millions)",
+        "value_text": "26.3",
+        "region_id": "341234e1c49311b15f4ed44ce861a6631bfa11662d966c8eab23e7670825f5d6"
+      },
+      {
+        "value": "32.8",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Adjusted EBITDA",
+        "period_quote": "Fiscal 2019",
+        "column": "Fiscal 2019",
+        "scale_quote": "(in millions)",
+        "value_text": "32.8",
+        "region_id": "341234e1c49311b15f4ed44ce861a6631bfa11662d966c8eab23e7670825f5d6"
+      }
+    ],
+    "operation": "average"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 39.404,
+  "calculator": {
+    "ok": true,
+    "answer": "29.55",
+    "unit": "amount",
+    "scale": "million",
+    "prediction": [
+      "29.55",
+      "million"
+    ]
+  },
+  "judge": {
+    "request_sha256": "d983a0906a51b62fdecb9f866d604264b518fa7dd6c44cff894c56b9fea3be32",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2456,
+      "total_tokens": 2464,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 39.404,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "29.55",
+    "million"
+  ],
+  "accepted": true
+}

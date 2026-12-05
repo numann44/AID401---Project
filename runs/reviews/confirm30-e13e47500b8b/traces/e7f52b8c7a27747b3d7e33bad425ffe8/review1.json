@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "90d6eb52150b5d01f4da5494969ebcdbaf8eac2a9243ee4dc0b08e3e09cf5181",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"650\", \"row\": \"Finjan Mobile future commitment\", \"column\": \"Less Than 1 Year\", \"scale_quote\": \"Payments due by Period (In thousands)\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"prose\", \"printed\": \"7,478\", \"row\": \"Total\", \"column\": \"Total\", \"scale_quote\": \"Payments due by Period (In thousands)\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The value of Finjan Mobile future commitment due in less than one year is $650 thousand, and the total contractual obligations are $7,478 thousand. The percentage is calculated as (650 / 7478) * 100 = 8.66 percent.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "650",
+          "row": "Finjan Mobile future commitment",
+          "column": "Less Than 1 Year",
+          "scale_quote": "Payments due by Period (In thousands)",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "prose",
+          "printed": "7,478",
+          "row": "Total",
+          "column": "Total",
+          "scale_quote": "Payments due by Period (In thousands)",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The value of Finjan Mobile future commitment due in less than one year is $650 thousand, and the total contractual obligations are $7,478 thousand. The percentage is calculated as (650 / 7478) * 100 = 8.66 percent."
+    },
+    "usage": {
+      "completion_tokens": 240,
+      "prompt_tokens": 2751,
+      "total_tokens": 2991,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 63.105,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 63.105,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

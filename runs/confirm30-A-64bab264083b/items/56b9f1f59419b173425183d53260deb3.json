@@ -1,0 +1,24 @@
+{
+  "question_id": "56b9f1f59419b173425183d53260deb3",
+  "document_id": "28e25b9bfae0cd7a2ba2fd0a90c194e3",
+  "page": 1,
+  "image_path": "data/pages/confirm30/28e25b9bfae0cd7a2ba2fd0a90c194e3.png",
+  "question": "What was the percentage increase in modules sales from 2018 to 2019?",
+  "raw": "{\n  \"working\": \"191%\",\n  \"answer\": 191,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "191",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 26.265,
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 2011,
+    "total_tokens": 2044,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

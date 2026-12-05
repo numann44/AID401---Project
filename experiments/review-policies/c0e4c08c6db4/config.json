@@ -1,0 +1,224 @@
+{
+  "code": {
+    "run_review.py": "080295be49c9ca5071cb072323f9a4a3646deb6a382626f2bcc4747b5785fab5",
+    "review_agent.py": "2861479afaf52555bbe3824f1704b028f2880a4ee0c13cd701f6bdffcbc62084",
+    "review_evidence.py": "a677a6a0632541e85e3abd4732cb3b39e8b920bb2959c0da97dd1bd428af0f04",
+    "run_agent.py": "3c774aee1502ce06ec2ebfb91f52e0957243243f8e38f56d088cf9c3b3b07192",
+    "run_examples.py": "e0b139b783d8332aa7fb51924ec5fce5ce1757281b62b832f9b73f8e83480917",
+    "evidence_tools.py": "442170689a48b43926cb182983dfcc667c2daef7138c77cc603ac3ce3613e180",
+    "financial_tools.py": "a216c7d71d5330d1c99707aec458129ccc2e5475fe972613d2ccf63589475ee9",
+    "document_tools.py": "37df74e02b092e23c9063570eea90775461433b56c3762ddda9f1c9af087b085",
+    "table_evidence.py": "6ab971b012a73840598d016e461c3e0c74cadd22e7d748c6e11bef37003321c4",
+    "ocr_crop.swift": "b683112d467f2a512b76d878d7deeb25e4db9b03d9aa25608ceb769e39357c18",
+    "prepare_examples.py": "bcda8d106f6bd9e09ee4fc12e0abe274aa531a2318298ff4a9bb85001db52627",
+    "agent_loop.py": "cfab0aa9d757b4d276a7d22ad9fffdb375332f0d381dfe228d19049fbd07b2c3"
+  },
+  "budget": 5,
+  "variants": {
+    "A": "original single pass",
+    "B": "one region",
+    "C": "one region plus a feedback-directed second region"
+  },
+  "prompts": [
+    "Look at the full financial report page and the question. Locate the requested row or\nparagraph. Name the visible evidence you need. Choose inspect_table for a table row: point to\nthe row including its values and the tool adds surrounding space above and beside it for column\nheadings and the unit caption. Choose inspect for an exact text region such as a self-contained\nparagraph. Return its bounding box on the FULL page in integer coordinates 0..1000, origin top\nleft, in order [left,top,right,bottom].",
+    "Independently review the question using the crop and its numbered OCR lines. The\nearlier draft can be wrong. Match the exact requested metric, entity, year, row and column.\nA sentence explicitly stating a change or total can be read directly. For each value cite line IDs:\nvalue_id contains the number; row_id is its row label or source sentence; period_id gives the year\nor FY code; column_id names any additional distinguishing column, or -1 when there is none.\nFor prose, row_id may equal value_id. scale_id cites the magnitude caption or the base unit\n(e.g. number of shares, tonnes, dollars for unscaled values). A currency symbol alone does not\nmean thousands. Use -1 and unknown if the magnitude is absent. For a relative change two\nyear columns on the same row and same basis can share an unknown magnitude. Copy each signed\nnumber as printed, excluding currency signs and magnitude words, preserving parentheses.\nUse read for one stated answer; average for a mean; difference=new,old; percent_change=old,new.\nFor a ratio, use ratio with the requested output scale. Prefer 'auto' for all other calculations.\nDo not use a nearby total instead of the requested row. Set need_context if the crop is insufficient.",
+    "Review the proposed answer against the document crop and the original question.\nCheck that the selected cell is from the requested measure, row, column, entity and period and uses\nthe printed scale. A closing balance, acquisition, total and component can have identical year and\nunit. Prefer an explicit sentence when the question asks for the stated value. For a calculation\ncheck its ordered inputs and the provided Python result. Use the candidate only if the evidence\nanswers the exact question. Keep the draft if it is better supported, or request context if necessary.",
+    "Look at the original full page. An inspection failed a source check. Select a new\nregion containing a complete relevant sentence, or a table row AND its column/year headings and\nunit caption. If the previous region is adequate except for a heading above it choose\ninspect_table_heading. For inspect_new_region give [left,top,right,bottom] on the full page,\nintegers 0..1000. Select keep_draft when you cannot improve the evidence."
+  ],
+  "schemas": [
+    {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "supported",
+            "need_context"
+          ]
+        },
+        "operation": {
+          "enum": [
+            "read",
+            "sum",
+            "average",
+            "difference",
+            "ratio",
+            "percent_change",
+            "percentage_point_change"
+          ]
+        },
+        "operands": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "enum": [
+                  "table",
+                  "prose"
+                ]
+              },
+              "printed": {
+                "type": "string"
+              },
+              "value_id": {
+                "type": "integer",
+                "minimum": -1
+              },
+              "row_id": {
+                "type": "integer",
+                "minimum": -1
+              },
+              "period_id": {
+                "type": "integer",
+                "minimum": -1
+              },
+              "column_id": {
+                "type": "integer",
+                "minimum": -1
+              },
+              "scale_id": {
+                "type": "integer",
+                "minimum": -1
+              },
+              "period": {
+                "type": "string"
+              },
+              "unit": {
+                "enum": [
+                  "dollar",
+                  "EUR",
+                  "GBP",
+                  "amount",
+                  "shares",
+                  "count",
+                  "rate",
+                  "ratio"
+                ]
+              },
+              "scale": {
+                "enum": [
+                  "",
+                  "thousand",
+                  "million",
+                  "billion",
+                  "percent",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "kind",
+              "printed",
+              "value_id",
+              "row_id",
+              "period_id",
+              "column_id",
+              "scale_id",
+              "period",
+              "unit",
+              "scale"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 8
+        },
+        "output_scale": {
+          "enum": [
+            "auto",
+            "",
+            "thousand",
+            "million",
+            "billion",
+            "percent"
+          ]
+        },
+        "observation": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "operation",
+        "operands",
+        "output_scale",
+        "observation"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "decision": {
+          "enum": [
+            "use_candidate",
+            "keep_draft",
+            "need_context"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "decision",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "enum": [
+            "inspect_table_heading",
+            "inspect_new_region",
+            "keep_draft"
+          ]
+        },
+        "box": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000
+          }
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "action",
+        "box",
+        "reason"
+      ],
+      "additionalProperties": false
+    }
+  ],
+  "development": "dev30",
+  "confirmation": {
+    "split": "confirm30",
+    "source_split": "dev",
+    "selection": "Same SHA-256 rank and eligibility as dev30; exclude reports in train2, dev30 and test100",
+    "manifest_sha256": "0f858add89766116f646dab1c985714114c1f4f960d88d20e3d69479eac7db0a",
+    "groups": {
+      "arithmetic": 15,
+      "direct": 15
+    },
+    "distinct_documents": 30,
+    "distinct_reports": 22
+  },
+  "generation": {
+    "temperature": 0,
+    "seed": 401,
+    "max_tokens": 320
+  },
+  "model_revision": "f982a07559d4a2f6c8744d840bf6fccab30eea96",
+  "weights": "Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+  "projector": "mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf",
+  "runtime": "version: 0.7.0 (build 11669, commit 620d2225c)\nbuilt with AppleClang 21.0.0.21000334 for Darwin arm64",
+  "dataset_revision": "bc46208b22f0bfe47152c98fd0938d238ce868c2",
+  "swift": "Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)\nTarget: arm64-apple-macosx27.2.0",
+  "python": "3.12.13",
+  "decision": "Retain the single-pass draft unless a checked candidate passes a visual review. Evaluate all questions once on confirmation and do not tune on its answers."
+}

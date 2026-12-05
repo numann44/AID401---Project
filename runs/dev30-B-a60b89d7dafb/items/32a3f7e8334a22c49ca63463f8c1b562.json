@@ -1,0 +1,352 @@
+{
+  "question_id": "32a3f7e8334a22c49ca63463f8c1b562",
+  "document_id": "5564a04e9402d5a3d313fc72a7e028e3",
+  "page": 1,
+  "image_path": "data/pages/dev/5564a04e9402d5a3d313fc72a7e028e3.png",
+  "question": "What was the percentage change in the other assets from 2018 to 2019?",
+  "prediction": [
+    "5.46",
+    "percent"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_calculation",
+  "calls": 4,
+  "tools_used": 3,
+  "crop_attempts": 1,
+  "seconds": 264.017,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            48,
+            147,
+            947,
+            197
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    48,\n    147,\n    947,\n    197\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 78.203,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2044,
+          "total_tokens": 2097,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        0,
+        1000,
+        272
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "5564a04e9402d5a3d313fc72a7e028e3",
+          "page": 1,
+          "box": [
+            0.0,
+            0.0,
+            1.0,
+            0.272
+          ],
+          "crop_path": "runs/dev30-B-a60b89d7dafb/crops/32a3f7e8334a22c49ca63463f8c1b562/1.png",
+          "size_px": [
+            2456,
+            871
+          ],
+          "seconds": 0.361,
+          "sha256": "76945cd40e95dbfb460933bca4a4168ffb313b993d01f6d393b889fe0604a5c5"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"percent_change\",\n  \"evidence\": [\n    {\n      \"label\": \"Other assets\",\n      \"period\": \"2019\",\n      \"period_quote\": \"At December 31, 2019\",\n      \"value\": \"1,911\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"paragraph\"\n    },\n    {\n      \"label\": \"Other assets\",\n      \"period\": \"2018\",\n      \"period_quote\": \"At December 31, 2018\",\n      \"value\": \"1,812\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "percent_change",
+            "evidence": [
+              {
+                "label": "Other assets",
+                "period": "2019",
+                "period_quote": "At December 31, 2019",
+                "value": "1,911",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "paragraph",
+                "region_id": "5564a04e9402d5a3d313fc72a7e028e3:p1:76945cd40e95"
+              },
+              {
+                "label": "Other assets",
+                "period": "2018",
+                "period_quote": "At December 31, 2018",
+                "value": "1,812",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "paragraph",
+                "region_id": "5564a04e9402d5a3d313fc72a7e028e3:p1:76945cd40e95"
+              }
+            ]
+          },
+          "region_id": "5564a04e9402d5a3d313fc72a7e028e3:p1:76945cd40e95",
+          "usage": {
+            "completion_tokens": 197,
+            "prompt_tokens": 2366,
+            "total_tokens": 2563,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 129.13
+        },
+        "ocr": {
+          "region_id": "5564a04e9402d5a3d313fc72a7e028e3:p1:76945cd40e95",
+          "lines": [
+            "2019 Annual Report",
+            "Notes to Consolidated Financial Statements continued",
+            "The balances of deferred contract costs included in our consolidated balance sheets were as follows:",
+            "(dollars in millions)",
+            "Assets",
+            "Prepaid expenses and other",
+            "Other assets",
+            "Total",
+            "At December 31,",
+            "2019",
+            "At December 31,",
+            "2018",
+            "$ 2,578",
+            "1,911",
+            "$ 4,489",
+            "$ 2,083",
+            "1,812",
+            "$ 3,895",
+            "For the years ended December 31, 2019 and 2018, we recognized expense of $2.7 billion and $2.0 billion, respectively, associated",
+            "with the amortization of deferred contract costs, primarily within Selling, general and administrative expense in our consolidated",
+            "statements of income.",
+            "We assess our deferred contract costs for impairment on a quarterly basis. We recognize an impairment charge to the extent the"
+          ],
+          "seconds": 2.011
+        }
+      },
+      "feedback": {
+        "operation_read": "percent_change",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "operand_order",
+              "message": "For percent_change, supply 2018 first, then 2019.",
+              "operand": null
+            }
+          ]
+        },
+        "visible_text_excerpt": "2019 Annual Report | Notes to Consolidated Financial Statements continued | The balances of deferred contract costs included in our consolidated balance sheets were as follows: | (dollars in millions) | Assets | Prepaid expenses and other | Other assets | Total | At December 31, | 2019 | At December 31, | 2018 | $ 2,578 | 1,911 | $ 4,489 | $ 2,083 | 1,812 | $ 3,895 | For the years ended December 31, 2019 and 2018, we recognized expense of $2.7 billion and $2.0 billion, respec"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 209.714,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "5564a04e9402d5a3d313fc72a7e028e3:p1:76945cd40e95",
+            "box": [
+              0,
+              0,
+              1000,
+              272
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Other assets",
+            "period": "2019",
+            "value": "1,911",
+            "unit": "dollar",
+            "scale": "million"
+          },
+          "r1v2": {
+            "label": "Other assets",
+            "period": "2018",
+            "value": "1,812",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "percent_change",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "operand_order",
+                "message": "For percent_change, supply 2018 first, then 2019.",
+                "operand": null
+              }
+            ]
+          },
+          "visible_text_excerpt": "2019 Annual Report | Notes to Consolidated Financial Statements continued | The balances of deferred contract costs included in our consolidated balance sheets were as follows: | (dollars in millions) | Assets | Prepaid expenses and other | Other assets | Total | At December 31, | 2019 | At December 31, | 2018 | $ 2,578 | 1,911 | $ 4,489 | $ 2,083 | 1,812 | $ 3,895 | For the years ended December 31, 2019 and 2018, we recognized expense of $2.7 billion and $2.0 billion, respec"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The percentage change calculation requires the 2018 value as the base and the 2019 value as the new value. The validation error indicates the operand order is incorrect.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v2",
+            "r1v1"
+          ],
+          "operation": "percent_change",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The percentage change calculation requires the 2018 value as the base and the 2019 value as the new value. The validation error indicates the operand order is incorrect.\", \"action\": \"calculate\", \"box\": [], \"ids\": [\"r1v2\", \"r1v1\"], \"operation\": \"percent_change\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 34.659,
+        "usage": {
+          "completion_tokens": 82,
+          "prompt_tokens": 2611,
+          "total_tokens": 2693,
+          "prompt_tokens_details": {
+            "cached_tokens": 1905
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "answer": "5.46",
+        "unit": "rate",
+        "scale": "percent"
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 244.379,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "5564a04e9402d5a3d313fc72a7e028e3:p1:76945cd40e95",
+            "box": [
+              0,
+              0,
+              1000,
+              272
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Other assets",
+            "period": "2019",
+            "value": "1,911",
+            "unit": "dollar",
+            "scale": "million"
+          },
+          "r1v2": {
+            "label": "Other assets",
+            "period": "2018",
+            "value": "1,812",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "ok": true,
+          "answer": "5.46",
+          "unit": "rate",
+          "scale": "percent"
+        },
+        "calculator_result": {
+          "ids": [
+            "r1v2",
+            "r1v1"
+          ],
+          "operation": "percent_change",
+          "ok": true,
+          "answer": "5.46",
+          "unit": "rate",
+          "scale": "percent"
+        },
+        "tools_left": 2,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The percentage change in other assets from 2018 to 2019 was calculated as 5.46%.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v2",
+            "r1v1"
+          ],
+          "operation": "percent_change",
+          "output_scale": "percent"
+        },
+        "raw": "{\n  \"observation\": \"The percentage change in other assets from 2018 to 2019 was calculated as 5.46%.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v2\", \"r1v1\"],\n  \"operation\": \"percent_change\",\n  \"output_scale\": \"percent\"\n}",
+        "finish_reason": "stop",
+        "seconds": 19.631,
+        "usage": {
+          "completion_tokens": 84,
+          "prompt_tokens": 2435,
+          "total_tokens": 2519,
+          "prompt_tokens_details": {
+            "cached_tokens": 2361
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "calculator_result": {
+          "ids": [
+            "r1v2",
+            "r1v1"
+          ],
+          "operation": "percent_change",
+          "ok": true,
+          "answer": "5.46",
+          "unit": "rate",
+          "scale": "percent"
+        }
+      },
+      "tool_cost": 0,
+      "tools_used": 3,
+      "elapsed_seconds": 264.017,
+      "stop_reason": "verified_calculation"
+    }
+  ]
+}

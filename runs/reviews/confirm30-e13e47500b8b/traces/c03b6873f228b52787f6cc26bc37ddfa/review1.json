@@ -1,0 +1,100 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "difference",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "2,303",
+        "row_id": 14,
+        "value_id": 20,
+        "period_id": 13,
+        "column_id": 13,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 12,
+        "scale": "thousand"
+      },
+      {
+        "kind": "table",
+        "printed": "1,780",
+        "row_id": 14,
+        "value_id": 26,
+        "period_id": 25,
+        "column_id": 25,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 12,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "2,303",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Prepaid expenses",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "Prepaid expenses and other consist of the following (in thousands):",
+        "value_text": "2,303",
+        "region_id": "781d78bb470fc4b98f333aecce130885d009c4f4a9f12aa7127f6bc9d3a35811"
+      },
+      {
+        "value": "1,780",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Prepaid expenses",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "Prepaid expenses and other consist of the following (in thousands):",
+        "value_text": "1,780",
+        "region_id": "781d78bb470fc4b98f333aecce130885d009c4f4a9f12aa7127f6bc9d3a35811"
+      }
+    ],
+    "operation": "difference"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 39.128,
+  "calculator": {
+    "ok": true,
+    "answer": "523",
+    "unit": "amount",
+    "scale": "thousand",
+    "prediction": [
+      "523",
+      "thousand"
+    ]
+  },
+  "judge": {
+    "request_sha256": "7be258a7c399f319bd06619a0abc4146a52ace49aebfad88621bfb5d544f1ed4",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2434,
+      "total_tokens": 2442,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 39.128,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "523",
+    "thousand"
+  ],
+  "accepted": true
+}

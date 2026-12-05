@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "6e73293e3af2e9874d96a43a849d785e8b1060ae37231fa0521ebc5c225fa1ef",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 257, 1000, 602], \"reason\": \"The previous region contains the table with the required data, but the feedback indicates that the value cannot be uniquely bound to its row, period, column, and unit. Inspecting the table heading will help verify the context and ensure the correct row and column are identified.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        257,
+        1000,
+        602
+      ],
+      "reason": "The previous region contains the table with the required data, but the feedback indicates that the value cannot be uniquely bound to its row, period, column, and unit. Inspecting the table heading will help verify the context and ensure the correct row and column are identified."
+    },
+    "usage": {
+      "completion_tokens": 89,
+      "prompt_tokens": 2376,
+      "total_tokens": 2465,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 47.443,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    642
+  ]
+}

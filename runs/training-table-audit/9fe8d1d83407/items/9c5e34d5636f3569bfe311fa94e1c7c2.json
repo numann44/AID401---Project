@@ -1,0 +1,11 @@
+{
+  "question_id": "9c5e34d5636f3569bfe311fa94e1c7c2",
+  "document_id": "3b58bbf77fd00001423814d6de281db4",
+  "question": "What is the amount of purchase obligations due in the next 3 years?",
+  "pdf_sha256": "58f68b409d512531f0de11ce22e0c567f4eefee6c4fde81ce424e61328e5f249",
+  "prediction": [
+    null,
+    ""
+  ],
+  "actions": null
+}

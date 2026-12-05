@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "d3070990996eda2861017b4a491b85456fb701c189726780502925da5a838ca7",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 100, 1000, 150], \"reason\": \"The table heading 'Market Information' and the context about the table's purpose (listing high and low sales prices per share) are necessary to correctly interpret the data. The previous region failed because it lacked the explicit context that the table is about quarterly stock prices, which is crucial for understanding the data and its units.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        100,
+        1000,
+        150
+      ],
+      "reason": "The table heading 'Market Information' and the context about the table's purpose (listing high and low sales prices per share) are necessary to correctly interpret the data. The previous region failed because it lacked the explicit context that the table is about quarterly stock prices, which is crucial for understanding the data and its units."
+    },
+    "usage": {
+      "completion_tokens": 99,
+      "prompt_tokens": 2386,
+      "total_tokens": 2485,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 16.45,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    322
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect",
+      "action": "inspect",
+      "box": [
+        82,
+        607,
+        917,
+        637
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect\",\n  \"action\": \"inspect\",\n  \"box\": [\n    82,\n    607,\n    917,\n    637\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 39.572,
+    "usage": {
+      "completion_tokens": 51,
+      "prompt_tokens": 2090,
+      "total_tokens": 2141,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    82,
+    607,
+    917,
+    637
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "5e2992e1d78cef4ae7369ce2eaf8e6e7",
+    "page": 1,
+    "box": [
+      0.082,
+      0.607,
+      0.917,
+      0.637
+    ],
+    "crop_path": "runs/reviews/confirm30-e13e47500b8b/crops/fa658f009ed7e851241310062aa1513a/1.png",
+    "size_px": [
+      2066,
+      97
+    ],
+    "sha256": "3aa9542d0028be2ec29c44c54f9a4d5bb8246f4bd84fb864b819fbf34d793c9f",
+    "seconds": 0.021
+  },
+  "layout": [
+    {
+      "box": [
+        0.06826057321470985,
+        -0.016217768171405744,
+        0.9651604954111341,
+        0.5385390581125747
+      ],
+      "text": "The Company's income before income tax expense of $88,848, $133,514 and $138,668 during the years"
+    },
+    {
+      "box": [
+        -4.2303545852947936e-09,
+        0.4166666583333336,
+        0.9749999839525774,
+        0.9183673515806033
+      ],
+      "text": "ended December 31. 2019, 2018 and 2017, respectively, consisted entirely of income earned in the United States."
+    }
+  ],
+  "ocr_seconds": 0.596
+}

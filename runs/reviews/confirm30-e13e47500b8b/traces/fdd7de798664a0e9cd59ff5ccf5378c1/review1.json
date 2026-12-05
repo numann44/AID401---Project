@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "5dc416fd90d3a5c3f044bcc40b19c1c5224e7e6dc112b0fac50dbc786393dca3",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"72.3\", \"row\": \"We borrowed $72.3 million under our credit facilities during 2019\", \"column\": \"million\", \"scale_quote\": \"million\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"prose\", \"printed\": \"72300\", \"row\": \"We borrowed $72.3 million under our credit facilities during 2019\", \"column\": \"thousand\", \"scale_quote\": \"thousand\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The full-page draft correctly identifies the amount borrowed as $72.3 million, which is equivalent to 72,300 thousand dollars. The OCR text explicitly states this value, confirming the draft's accuracy.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "72.3",
+          "row": "We borrowed $72.3 million under our credit facilities during 2019",
+          "column": "million",
+          "scale_quote": "million",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "prose",
+          "printed": "72300",
+          "row": "We borrowed $72.3 million under our credit facilities during 2019",
+          "column": "thousand",
+          "scale_quote": "thousand",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The full-page draft correctly identifies the amount borrowed as $72.3 million, which is equivalent to 72,300 thousand dollars. The OCR text explicitly states this value, confirming the draft's accuracy."
+    },
+    "usage": {
+      "completion_tokens": 233,
+      "prompt_tokens": 758,
+      "total_tokens": 991,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 28.519,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 28.519,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

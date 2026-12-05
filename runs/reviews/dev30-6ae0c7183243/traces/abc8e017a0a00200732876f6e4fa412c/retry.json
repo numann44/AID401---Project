@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "585b2ef48de4e47bb12602938b08cbbb9e2baded9365d80b24eb3964af39b9f1",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 487, 1000, 550], \"reason\": \"The table row 'Net cash provided by (used in) financing activities' for 2019 is clearly visible with the value $14,775 (in thousands). The column headings '2019', '2018', '2017' and the unit caption '(in thousands)' are also present, allowing for unique binding of the value to its context.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        487,
+        1000,
+        550
+      ],
+      "reason": "The table row 'Net cash provided by (used in) financing activities' for 2019 is clearly visible with the value $14,775 (in thousands). The column headings '2019', '2018', '2017' and the unit caption '(in thousands)' are also present, allowing for unique binding of the value to its context."
+    },
+    "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 2167,
+      "total_tokens": 2285,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 46.411,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    487,
+    1000,
+    550
+  ]
+}

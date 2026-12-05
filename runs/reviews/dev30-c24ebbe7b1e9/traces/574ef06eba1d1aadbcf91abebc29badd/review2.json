@@ -1,0 +1,154 @@
+{
+  "reading": {
+    "request_sha256": "e27bf1e369b1c570eaf1dd64f73965a0718b0aff57237198ae4bbefc1b513fc6",
+    "raw": "{\"status\": \"supported\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2.0\", \"row\": \"maturities and repayments of senior notes during fiscal 2019\", \"column\": \"2019\", \"scale_quote\": \"Dollars in millions\", \"period\": \"fiscal 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"6.0\", \"row\": \"maturities and repayments of senior notes during fiscal 2018\", \"column\": \"2018\", \"scale_quote\": \"Dollars in millions\", \"period\": \"fiscal 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The text explicitly states: '...partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018.' The total is the sum of these two values: $2.0 billion + $6.0 billion = $8.0 billion. Since the table header specifies '(Dollars in millions)', the answer is 8000 million.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "2.0",
+          "row": "maturities and repayments of senior notes during fiscal 2019",
+          "column": "2019",
+          "scale_quote": "Dollars in millions",
+          "period": "fiscal 2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "6.0",
+          "row": "maturities and repayments of senior notes during fiscal 2018",
+          "column": "2018",
+          "scale_quote": "Dollars in millions",
+          "period": "fiscal 2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The text explicitly states: '...partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018.' The total is the sum of these two values: $2.0 billion + $6.0 billion = $8.0 billion. Since the table header specifies '(Dollars in millions)', the answer is 8000 million."
+    },
+    "usage": {
+      "completion_tokens": 308,
+      "prompt_tokens": 2197,
+      "total_tokens": 2505,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 52.578,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "2.0",
+        "scale": "billion",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "notes in November 2017, which was partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of",
+        "period_quote": "senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018.",
+        "column": "",
+        "scale_quote": "notes in November 2017, which was partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of",
+        "value_text": "notes in November 2017, which was partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of",
+        "region_id": "977935ac01f870f8eb5a4a54519ac8a2e5cf857ebfb975dbd6d314ea53f277e2",
+        "inline_quote": "$2.0 billion of senior notes during fiscal 2019"
+      },
+      {
+        "value": "6.0",
+        "scale": "billion",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018.",
+        "period_quote": "senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018.",
+        "column": "",
+        "scale_quote": "senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018.",
+        "value_text": "senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018.",
+        "region_id": "977935ac01f870f8eb5a4a54519ac8a2e5cf857ebfb975dbd6d314ea53f277e2",
+        "inline_quote": "$6.0 billion of senior notes during fiscal 2018"
+      }
+    ],
+    "operation": "sum"
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 78.44,
+  "prose_period_amounts": {
+    "status": "supported",
+    "operation": "sum",
+    "operands": [
+      {
+        "kind": "prose",
+        "printed": "2.0",
+        "scale": "billion",
+        "unit": "dollar",
+        "row_id": 13,
+        "value_id": 13,
+        "scale_id": 13,
+        "column_id": -1,
+        "period_id": 14,
+        "period": "2019",
+        "inline_quote": "$2.0 billion of senior notes during fiscal 2019",
+        "start": 308,
+        "end": 355,
+        "currency": "$"
+      },
+      {
+        "kind": "prose",
+        "printed": "6.0",
+        "scale": "billion",
+        "unit": "dollar",
+        "row_id": 14,
+        "value_id": 14,
+        "scale_id": 14,
+        "column_id": -1,
+        "period_id": 14,
+        "period": "2018",
+        "inline_quote": "$6.0 billion of senior notes during fiscal 2018",
+        "start": 360,
+        "end": 407,
+        "currency": "$"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "initial_validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calculator": {
+    "ok": true,
+    "answer": "8",
+    "unit": "dollar",
+    "scale": "billion",
+    "prediction": [
+      "8",
+      "billion"
+    ]
+  },
+  "judge": {
+    "request_sha256": "cbb6701eb18ca58efe8e77f91f7d5372ed6b872e0af55c237f7ea35b15a14c82",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2206,
+      "total_tokens": 2214,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "seconds": 25.862,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "8",
+    "billion"
+  ],
+  "accepted": true
+}

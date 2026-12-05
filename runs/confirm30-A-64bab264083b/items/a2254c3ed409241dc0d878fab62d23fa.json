@@ -1,0 +1,24 @@
+{
+  "question_id": "a2254c3ed409241dc0d878fab62d23fa",
+  "document_id": "3b849500b1ec818ec9b2dbdf9f114a72",
+  "page": 1,
+  "image_path": "data/pages/confirm30/3b849500b1ec818ec9b2dbdf9f114a72.png",
+  "question": "What is the average accrued payroll and employee benefits for 2018 and 2019?",
+  "raw": "{\n  \"working\": \"($116.9 + $105.9) / 2\",\n  \"answer\": 111.4,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "111.4",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 35.149,
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 2012,
+    "total_tokens": 2059,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

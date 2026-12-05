@@ -1,0 +1,1461 @@
+{
+  "question_id": "4db1602aaf9f7887ddd4f1cfea6609c5",
+  "document_id": "3fa3766530d2f9f7c533e997f5d7a5dd",
+  "page": 1,
+  "image_path": "data/pages/dev/3fa3766530d2f9f7c533e997f5d7a5dd.png",
+  "question": "What is the total goodwill acquired in the Network Software & Systems segment from 2018 to 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "insufficient_evidence",
+  "calls": 4,
+  "tools_used": 4,
+  "crop_attempts": 2,
+  "seconds": 219.889,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            73,
+            637,
+            927,
+            737
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    73,\n    637,\n    927,\n    737\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 46.255,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2098,
+          "total_tokens": 2151,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        487,
+        1000,
+        812
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "3fa3766530d2f9f7c533e997f5d7a5dd",
+          "page": 1,
+          "box": [
+            0.0,
+            0.487,
+            1.0,
+            0.812
+          ],
+          "crop_path": "runs/dev30-C-985d1706171d/crops/4db1602aaf9f7887ddd4f1cfea6609c5/1.png",
+          "size_px": [
+            2473,
+            1041
+          ],
+          "seconds": 0.064,
+          "sha256": "27a6b1d8ee5d32293c9d96c3e5a7124d36d9692c7a1437673d152f84bdc73ede"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Goodwill acquired\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"1,303.6\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    },\n    {\n      \"label\": \"Goodwill acquired\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"1,447.0\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Goodwill acquired",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "1,303.6",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:27a6b1d8ee5d"
+              },
+              {
+                "label": "Goodwill acquired",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "1,447.0",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:27a6b1d8ee5d"
+              }
+            ]
+          },
+          "region_id": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:27a6b1d8ee5d",
+          "usage": {
+            "completion_tokens": 194,
+            "prompt_tokens": 2421,
+            "total_tokens": 2615,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 78.022
+        },
+        "ocr": {
+          "region_id": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:27a6b1d8ee5d",
+          "lines": [
+            "→ 107.7",
+            "P.20.1",
+            "Depreciation and amortization expense related to property, plant and equipment was $49.2, $49.5 and $49.5 for the years ended",
+            "December 31, 2019, 2018 and 2017, respectively.",
+            "(5) GOODWILL AND OTHER INTANGIBLE ASSETS",
+            "The carrying value of goodwill by segment was as follows:",
+            "Balances at December 31, 2017",
+            "Goodwill acquired",
+            "Goodwill related to assets held for sale",
+            "Currency translation adjustments",
+            "Reclassifications and other",
+            "Balances at December 31, 2018",
+            "Goodwill acquired",
+            "Currency translation adjustments",
+            "Reclassifications and other",
+            "Balances at December 31, 2019",
+            "Application",
+            "Software",
+            "$ 4,565.4",
+            "684.4",
+            "(17.0)",
+            "3.3",
+            "$ 5,236.1",
+            "143.4",
+            "8.3",
+            "1.6",
+            "$ 5,389.4",
+            "Network",
+            "Software &",
+            "Systems",
+            "$ 2,591.3",
+            "33.1",
+            "(2.3)",
+            "1.6",
+            "$ 2,623.7",
+            "1,303.6",
+            "8.8",
+            "(2.6)",
+            "$ 3,933.5",
+            "Measurement &",
+            "Analytical",
+            "Solutions",
+            "$ 1,345.4",
+            "(156.2)",
+            "(14.5)",
+            "$ 1,174.7",
+            "3.3",
+            "—",
+            "$ 1,178.0",
+            "Process",
+            "Technologies",
+            "$ 318.2",
+            "(5.9)",
+            "$ 312.3",
+            "2.2",
+            "—",
+            "$ 314.5",
+            "Total",
+            "$ 8,820.3",
+            "717.5",
+            "(156.2)",
+            "(39.7)",
+            "4.9",
+            "$ 9,346.8",
+            "1,447.0",
+            "22.6",
+            "(1.0)",
+            "$ 10,815.4",
+            "Reclassifications and other during the year ended December 31, 2019 were due primarily to tax adjustments for acquisitions in 2019"
+          ],
+          "layout": [
+            {
+              "box": [
+                0.7790697670464597,
+                5.349665155307548e-11,
+                0.8241279072267962,
+                0.013793103350285385
+              ],
+              "text": "→ 107.7"
+            },
+            {
+              "box": [
+                0.8749999999631842,
+                5.2755022572625876e-11,
+                0.9186046510542579,
+                0.013793103349543867
+              ],
+              "text": "P.20.1"
+            },
+            {
+              "box": [
+                0.07699417368453246,
+                0.05638658477814884,
+                0.9215650151229925,
+                0.11030579486431968
+              ],
+              "text": "Depreciation and amortization expense related to property, plant and equipment was $49.2, $49.5 and $49.5 for the years ended"
+            },
+            {
+              "box": [
+                0.0769816949326157,
+                0.10305166848020963,
+                0.38959347758943413,
+                0.15457599002348765
+              ],
+              "text": "December 31, 2019, 2018 and 2017, respectively."
+            },
+            {
+              "box": [
+                0.07703488852771247,
+                0.1965517234231543,
+                0.44476743691373966,
+                0.23448275931979246
+              ],
+              "text": "(5) GOODWILL AND OTHER INTANGIBLE ASSETS"
+            },
+            {
+              "box": [
+                0.0770348836554103,
+                0.2619961615955113,
+                0.4520348836554103,
+                0.3071017278143213
+              ],
+              "text": "The carrying value of goodwill by segment was as follows:"
+            },
+            {
+              "box": [
+                0.08133635935886997,
+                0.4619009918563979,
+                0.27047680870393365,
+                0.5065024981829671
+              ],
+              "text": "Balances at December 31, 2017"
+            },
+            {
+              "box": [
+                0.09447674151607323,
+                0.5034482760231632,
+                0.2049418629587647,
+                0.5383877161298681
+              ],
+              "text": "Goodwill acquired"
+            },
+            {
+              "box": [
+                0.09584891268228768,
+                0.5381724924050462,
+                0.33148475493389185,
+                0.5763200434894804
+              ],
+              "text": "Goodwill related to assets held for sale"
+            },
+            {
+              "box": [
+                0.09582053843384455,
+                0.5791501721108067,
+                0.29949702585616167,
+                0.6200740558381311
+              ],
+              "text": "Currency translation adjustments"
+            },
+            {
+              "box": [
+                0.09593023051446564,
+                0.617082532890954,
+                0.2601744174215809,
+                0.6517241373968481
+              ],
+              "text": "Reclassifications and other"
+            },
+            {
+              "box": [
+                0.08284883713662791,
+                0.6756238006608619,
+                0.27034883713662794,
+                0.7103448273834826
+              ],
+              "text": "Balances at December 31, 2018"
+            },
+            {
+              "box": [
+                0.09447674151607323,
+                0.731034482919715,
+                0.2049418629587647,
+                0.7658349336895311
+              ],
+              "text": "Goodwill acquired"
+            },
+            {
+              "box": [
+                0.095930231561877,
+                0.7687140119076168,
+                0.2994186053761075,
+                0.807101727838519
+              ],
+              "text": "Currency translation adjustments"
+            },
+            {
+              "box": [
+                0.09593023191726825,
+                0.8068965509395386,
+                0.2601744188243835,
+                0.8379310351877823
+              ],
+              "text": "Reclassifications and other"
+            },
+            {
+              "box": [
+                0.08284883986187272,
+                0.8655172406577818,
+                0.27180232278347616,
+                0.9034482765544198
+              ],
+              "text": "Balances at December 31, 2019"
+            },
+            {
+              "box": [
+                0.4054564520521405,
+                0.36826154737480665,
+                0.47535750133381044,
+                0.40760052140311753
+              ],
+              "text": "Application"
+            },
+            {
+              "box": [
+                0.4113009683150408,
+                0.40312526474154886,
+                0.4709664724683919,
+                0.4417023207184019
+              ],
+              "text": "Software"
+            },
+            {
+              "box": [
+                0.40982224270575934,
+                0.45816781809758345,
+                0.46808473389340777,
+                0.5039011454689575
+              ],
+              "text": "$ 4,565.4"
+            },
+            {
+              "box": [
+                0.43023255801651833,
+                0.49655172424345784,
+                0.4680232558343709,
+                0.5379310341338241
+              ],
+              "text": "684.4"
+            },
+            {
+              "box": [
+                0.4316860464560608,
+                0.5482758620645414,
+                0.4694767442739133,
+                0.6172413785484853
+              ],
+              "text": "(17.0)"
+            },
+            {
+              "box": [
+                0.44476744180572003,
+                0.6137931025954475,
+                0.4665697673512569,
+                0.6517241384920855
+              ],
+              "text": "3.3"
+            },
+            {
+              "box": [
+                0.4098274608900506,
+                0.6685275264541161,
+                0.466626027308932,
+                0.7107828164068389
+              ],
+              "text": "$ 5,236.1"
+            },
+            {
+              "box": [
+                0.4316370588936217,
+                0.7239045023352108,
+                0.4666187548844655,
+                0.7657506696671333
+              ],
+              "text": "143.4"
+            },
+            {
+              "box": [
+                0.4447674417451579,
+                0.7620689663246787,
+                0.46656976729069477,
+                0.799999998560379
+              ],
+              "text": "8.3"
+            },
+            {
+              "box": [
+                0.4447674422125022,
+                0.8034482750092408,
+                0.46802325530538696,
+                0.8413793109058788
+              ],
+              "text": "1.6"
+            },
+            {
+              "box": [
+                0.4081861477564227,
+                0.8623113012791322,
+                0.4653763667073404,
+                0.9019531776462729
+              ],
+              "text": "$ 5,389.4"
+            },
+            {
+              "box": [
+                0.5129932481713191,
+                0.3234478093589179,
+                0.5698555881871715,
+                0.36620736238593365
+              ],
+              "text": "Network"
+            },
+            {
+              "box": [
+                0.5058139545404902,
+                0.36852207339420806,
+                0.5755813938191444,
+                0.4034482755495574
+              ],
+              "text": "Software &"
+            },
+            {
+              "box": [
+                0.5115041511734814,
+                0.4091616894832586,
+                0.5684377091510575,
+                0.4460107242081621
+              ],
+              "text": "Systems"
+            },
+            {
+              "box": [
+                0.511591210408964,
+                0.4583513628790723,
+                0.5698041382866261,
+                0.5037176025183253
+              ],
+              "text": "$ 2,591.3"
+            },
+            {
+              "box": [
+                0.540697675072761,
+                0.4965517239513686,
+                0.5697674414388669,
+                0.5379310338417349
+              ],
+              "text": "33.1"
+            },
+            {
+              "box": [
+                0.5450581396551283,
+                0.575862068140043,
+                0.5755813951104969,
+                0.6137931040366811
+              ],
+              "text": "(2.3)"
+            },
+            {
+              "box": [
+                0.5494186050567467,
+                0.6137931041924947,
+                0.5697674415130208,
+                0.6517241364281949
+              ],
+              "text": "1.6"
+            },
+            {
+              "box": [
+                0.5116279079798243,
+                0.6689059502940012,
+                0.5697674407120362,
+                0.7103448273045297
+              ],
+              "text": "$ 2,623.7"
+            },
+            {
+              "box": [
+                0.5259761048930628,
+                0.7230959851234393,
+                0.5699541275740624,
+                0.7700074627084246
+              ],
+              "text": "1,303.6"
+            },
+            {
+              "box": [
+                0.5450581395520949,
+                0.7620689646522556,
+                0.5697674417342423,
+                0.8000000005488938
+              ],
+              "text": "8.8"
+            },
+            {
+              "box": [
+                0.5406976745215889,
+                0.8034482750603016,
+                0.5712209299769576,
+                0.8413793109569397
+              ],
+              "text": "(2.6)"
+            },
+            {
+              "box": [
+                0.511559749537518,
+                0.8614874522346825,
+                0.5683821107859075,
+                0.9005815131801018
+              ],
+              "text": "$ 3,933.5"
+            },
+            {
+              "box": [
+                0.6061046509216156,
+                0.32725527899203977,
+                0.7034883705609427,
+                0.36564299492294183
+              ],
+              "text": "Measurement &"
+            },
+            {
+              "box": [
+                0.6234552757254213,
+                0.3646901331773913,
+                0.6890447241037906,
+                0.4077236598121494
+              ],
+              "text": "Analytical"
+            },
+            {
+              "box": [
+                0.6263907544490175,
+                0.40629124284826723,
+                0.6846557558739934,
+                0.4419846183313939
+              ],
+              "text": "Solutions"
+            },
+            {
+              "box": [
+                0.633640671459748,
+                0.4579768553060235,
+                0.691940723692421,
+                0.5006438341969972
+              ],
+              "text": "$ 1,345.4"
+            },
+            {
+              "box": [
+                0.648255814697813,
+                0.53793103432729,
+                0.6947674408835824,
+                0.5724137925692618
+              ],
+              "text": "(156.2)"
+            },
+            {
+              "box": [
+                0.6569767439689808,
+                0.5793103448445313,
+                0.6947674417868333,
+                0.6137931030865031
+              ],
+              "text": "(14.5)"
+            },
+            {
+              "box": [
+                0.6336241822485825,
+                0.6681870574129719,
+                0.6919572129554338,
+                0.7111232873018294
+              ],
+              "text": "$ 1,174.7"
+            },
+            {
+              "box": [
+                0.672965116176593,
+                0.7689655163672574,
+                0.6918604650855193,
+                0.8000000006155011
+              ],
+              "text": "3.3"
+            },
+            {
+              "box": [
+                0.6787790699099183,
+                0.8137931033032705,
+                0.6904069764563607,
+                0.8344827582484536
+              ],
+              "text": "—"
+            },
+            {
+              "box": [
+                0.6349201773728141,
+                0.863064379852823,
+                0.690540683862968,
+                0.9012585786076589
+              ],
+              "text": "$ 1,178.0"
+            },
+            {
+              "box": [
+                0.752711988628612,
+                0.3738356174041574,
+                0.801009682595082,
+                0.3989427631712228
+              ],
+              "text": "Process"
+            },
+            {
+              "box": [
+                0.7352442742923496,
+                0.4093107175513202,
+                0.8169706260557672,
+                0.4441818463877487
+              ],
+              "text": "Technologies"
+            },
+            {
+              "box": [
+                0.7587209298371574,
+                0.46545105631907213,
+                0.8037790700174938,
+                0.49655172483268695
+              ],
+              "text": "$ 318.2"
+            },
+            {
+              "box": [
+                0.7790697679174454,
+                0.5758620690317233,
+                0.8081395342835513,
+                0.6103448272736953
+              ],
+              "text": "(5.9)"
+            },
+            {
+              "box": [
+                0.7587016230669934,
+                0.6722712652317641,
+                0.8037983758782619,
+                0.7070390787404256
+              ],
+              "text": "$ 312.3"
+            },
+            {
+              "box": [
+                0.7863372096061653,
+                0.7689655163672574,
+                0.8066860460624394,
+                0.8000000006155011
+              ],
+              "text": "2.2"
+            },
+            {
+              "box": [
+                0.790697674575616,
+                0.8137931033549946,
+                0.8023255811220583,
+                0.8344827583001778
+              ],
+              "text": "—"
+            },
+            {
+              "box": [
+                0.7572013546400183,
+                0.8615604613747925,
+                0.8038451568480206,
+                0.8970602281584061
+              ],
+              "text": "$ 314.5"
+            },
+            {
+              "box": [
+                0.8662790695154751,
+                0.4103448267708625,
+                0.8982558140601065,
+                0.4413793110191062
+              ],
+              "text": "Total"
+            },
+            {
+              "box": [
+                0.8487480759144891,
+                0.46109092373438987,
+                0.9143333179492285,
+                0.4975297650141648
+              ],
+              "text": "$ 8,820.3"
+            },
+            {
+              "box": [
+                0.8793604645090308,
+                0.5034482750467245,
+                0.9127906981429248,
+                0.5344827592949682
+              ],
+              "text": "717.5"
+            },
+            {
+              "box": [
+                0.874999999963184,
+                0.5448275863091225,
+                0.9186046510542577,
+                0.5724137929027001
+              ],
+              "text": "(156.2)"
+            },
+            {
+              "box": [
+                0.8822674426512667,
+                0.5793103445859106,
+                0.9171511622905938,
+                0.6137931028278826
+              ],
+              "text": "(39.7)"
+            },
+            {
+              "box": [
+                0.8924418607745462,
+                0.620689654308239,
+                0.9127906972308204,
+                0.6517241385564826
+              ],
+              "text": "4.9"
+            },
+            {
+              "box": [
+                0.8500450470155247,
+                0.6732155432245953,
+                0.9143890476198566,
+                0.7114937421989704
+              ],
+              "text": "$ 9,346.8"
+            },
+            {
+              "box": [
+                0.8705736966232563,
+                0.7306042503991836,
+                0.914310024156161,
+                0.7693957494729957
+              ],
+              "text": "1,447.0"
+            },
+            {
+              "box": [
+                0.8866279068061553,
+                0.768965518016692,
+                0.9127906980775655,
+                0.7999999986039977
+              ],
+              "text": "22.6"
+            },
+            {
+              "box": [
+                0.8895348841823081,
+                0.8103448267597257,
+                0.918604650548414,
+                0.8413793110079694
+              ],
+              "text": "(1.0)"
+            },
+            {
+              "box": [
+                0.8501147900226479,
+                0.8635183088831873,
+                0.9129061317441295,
+                0.900410707417219
+              ],
+              "text": "$ 10,815.4"
+            },
+            {
+              "box": [
+                0.07703490315527126,
+                0.9448275864305599,
+                0.9229650966993801,
+                0.9865642990418992
+              ],
+              "text": "Reclassifications and other during the year ended December 31, 2019 were due primarily to tax adjustments for acquisitions in 2019"
+            }
+          ],
+          "seconds": 0.91
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "→ 107.7 | P.20.1 | Depreciation and amortization expense related to property, plant and equipment was $49.2, $49.5 and $49.5 for the years ended | December 31, 2019, 2018 and 2017, respectively. | (5) GOODWILL AND OTHER INTANGIBLE ASSETS | The carrying value of goodwill by segment was as follows: | Balances at December 31, 2017 | Goodwill acquired | Goodwill related to assets held for sale | Currency translation adjustments | Reclassifications and other | Balances at December"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 0.0,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:27a6b1d8ee5d",
+            "box": [
+              0,
+              487,
+              1000,
+              812
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Goodwill acquired",
+            "period": "2018",
+            "value": "1,303.6",
+            "unit": "dollar",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Goodwill acquired",
+            "period": "2019",
+            "value": "1,447.0",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "difference",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 1
+              }
+            ]
+          },
+          "visible_text_excerpt": "→ 107.7 | P.20.1 | Depreciation and amortization expense related to property, plant and equipment was $49.2, $49.5 and $49.5 for the years ended | December 31, 2019, 2018 and 2017, respectively. | (5) GOODWILL AND OTHER INTANGIBLE ASSETS | The carrying value of goodwill by segment was as follows: | Balances at December 31, 2017 | Goodwill acquired | Goodwill related to assets held for sale | Currency translation adjustments | Reclassifications and other | Balances at December"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "raw": "{\"observation\": \"The total goodwill acquired in the Network Software & Systems segment from 2018 to 2019 is $1,303.6 + $1,447.0 = $2,750.6.\", \"action\": \"inspect_excerpt\", \"box\": [0, 587, 1000, 700]}",
+        "parsed": {
+          "action": "inspect",
+          "observation": "The total goodwill acquired in the Network Software & Systems segment from 2018 to 2019 is $1,303.6 + $1,447.0 = $2,750.6.",
+          "box": [
+            0,
+            587,
+            1000,
+            700
+          ]
+        },
+        "available_actions": [
+          "inspect_headers",
+          "inspect_excerpt",
+          "abstain"
+        ],
+        "usage": {
+          "completion_tokens": 85,
+          "prompt_tokens": 2604,
+          "total_tokens": 2689,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        },
+        "seconds": 65.781,
+        "finish_reason": "stop",
+        "model_action": "inspect_excerpt"
+      },
+      "render_box": [
+        0,
+        587,
+        1000,
+        700
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "3fa3766530d2f9f7c533e997f5d7a5dd",
+          "page": 1,
+          "box": [
+            0.0,
+            0.587,
+            1.0,
+            0.7
+          ],
+          "crop_path": "runs/dev-recovery/00acadfa7d19/crops/4db1602aaf9f7887ddd4f1cfea6609c5/2.png",
+          "size_px": [
+            2473,
+            362
+          ],
+          "seconds": 0.044,
+          "sha256": "c32bddf660cc093ff36935f58c43631c16e93551bf6ac0621b03bb0f0cb1fce4"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Goodwill acquired\",\n      \"period\": \"2017\",\n      \"period_quote\": \"2017\",\n      \"value\": \"33.1\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Goodwill acquired",
+                "period": "2017",
+                "period_quote": "2017",
+                "value": "33.1",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "table_header",
+                "region_id": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:c32bddf660cc"
+              }
+            ]
+          },
+          "region_id": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:c32bddf660cc",
+          "usage": {
+            "completion_tokens": 101,
+            "prompt_tokens": 1348,
+            "total_tokens": 1449,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 28.058
+        },
+        "ocr": {
+          "region_id": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:c32bddf660cc",
+          "layout": [
+            {
+              "box": [
+                0.08275430728607049,
+                0.4450628738838085,
+                0.270453263639174,
+                0.5632276529567756
+              ],
+              "text": "Balances at December 31, 2017"
+            },
+            {
+              "box": [
+                0.09713708471505537,
+                0.5569864328335055,
+                0.20367975988447357,
+                0.6587207417401871
+              ],
+              "text": "Goodwill acquired"
+            },
+            {
+              "box": [
+                0.09593023110769666,
+                0.67326732907597,
+                0.32994185729346615,
+                0.7624309406829683
+              ],
+              "text": "Goodwill related to assets held for sale"
+            },
+            {
+              "box": [
+                0.09729070787149648,
+                0.7817950428205294,
+                0.29804362611182084,
+                0.8844103465766531
+              ],
+              "text": "Currency translation adjustments"
+            },
+            {
+              "box": [
+                0.09738372386254587,
+                0.9005524855800286,
+                0.2601744155127391,
+                0.9702970303732578
+              ],
+              "text": "Reclassifications and other"
+            },
+            {
+              "box": [
+                0.40548669821150424,
+                0.18690931159544644,
+                0.475327255090941,
+                0.2883382128884475
+              ],
+              "text": "Application"
+            },
+            {
+              "box": [
+                0.4112875821232317,
+                0.2955022726800258,
+                0.4695263709962612,
+                0.3876660435769794
+              ],
+              "text": "Software"
+            },
+            {
+              "box": [
+                0.4098532790190839,
+                0.44488459299965655,
+                0.46514672070519764,
+                0.5650163964806163
+              ],
+              "text": "$ 4,565.4"
+            },
+            {
+              "box": [
+                0.43168604590437964,
+                0.5643564334065111,
+                0.46511627953827367,
+                0.6534653483666663
+              ],
+              "text": "684.4"
+            },
+            {
+              "box": [
+                0.43313953545965894,
+                0.7821782188585635,
+                0.46802325509898607,
+                0.8811881173446219
+              ],
+              "text": "(17.0)"
+            },
+            {
+              "box": [
+                0.4447674418117762,
+                0.8811881176277407,
+                0.4665697673573131,
+                0.99009901017754
+              ],
+              "text": "3.3"
+            },
+            {
+              "box": [
+                0.5130813939852574,
+                0.07920792062990067,
+                0.5683139547066032,
+                0.15841584152631494
+              ],
+              "text": "Network"
+            },
+            {
+              "box": [
+                0.5057899690366101,
+                0.1872575575412544,
+                0.5741518912798934,
+                0.2780889769222432
+              ],
+              "text": "Software &"
+            },
+            {
+              "box": [
+                0.5142699509652175,
+                0.29007613750162653,
+                0.5671253971169139,
+                0.4029931682154614
+              ],
+              "text": "Systems"
+            },
+            {
+              "box": [
+                0.5116279082190155,
+                0.44475138082650223,
+                0.5683139518619647,
+                0.5552486183955629
+              ],
+              "text": "$ 2,591.3"
+            },
+            {
+              "box": [
+                0.5406976740633374,
+                0.5643564333469462,
+                0.5668604653347474,
+                0.6534653483071013
+              ],
+              "text": "33.1"
+            },
+            {
+              "box": [
+                0.5450581396608816,
+                0.7722772286447595,
+                0.5755813951162502,
+                0.8712871271308178
+              ],
+              "text": "(2.3)"
+            },
+            {
+              "box": [
+                0.5494186046698102,
+                0.8910891089252877,
+                0.5683139535787364,
+                0.990099007411346
+              ],
+              "text": "1.6"
+            },
+            {
+              "box": [
+                0.6059597462160863,
+                0.068157461468491,
+                0.7051174511915814,
+                0.17210307766897492
+              ],
+              "text": "Measurement &"
+            },
+            {
+              "box": [
+                0.6249270827773813,
+                0.18593738048660757,
+                0.687572917081093,
+                0.28931014402022615
+              ],
+              "text": "Analytical"
+            },
+            {
+              "box": [
+                0.6264330524488921,
+                0.2964069508547166,
+                0.6846134582591628,
+                0.3867613644720982
+              ],
+              "text": "Solutions"
+            },
+            {
+              "box": [
+                0.6291666664583334,
+                0.45580110349770386,
+                0.6916666664583334,
+                0.6298342526689745
+              ],
+              "text": "$ 1,345.4"
+            },
+            {
+              "box": [
+                0.6482558147817923,
+                0.6732673244506155,
+                0.6947674409675617,
+                0.7623762394107707
+              ],
+              "text": "(156.2)"
+            },
+            {
+              "box": [
+                0.6598837215030109,
+                0.782178215584729,
+                0.694767441142338,
+                0.8712871305448842
+              ],
+              "text": "(14.5)"
+            },
+            {
+              "box": [
+                0.752690621029709,
+                0.19045656633298358,
+                0.8011069653416074,
+                0.271358397227496
+              ],
+              "text": "Process"
+            },
+            {
+              "box": [
+                0.7352433304585109,
+                0.29469783743985056,
+                0.8170097288336435,
+                0.3938841077163364
+              ],
+              "text": "Technologies"
+            },
+            {
+              "box": [
+                0.7586671211828311,
+                0.4443962726079296,
+                0.8038328777661413,
+                0.5457027347641095
+              ],
+              "text": "$ 318.2"
+            },
+            {
+              "box": [
+                0.7790697667277708,
+                0.782178218798775,
+                0.8066860470884437,
+                0.8811881172848334
+              ],
+              "text": "(5.9)"
+            },
+            {
+              "box": [
+                0.8648255807847972,
+                0.2970297007235998,
+                0.8982558144186913,
+                0.38613861568375507
+              ],
+              "text": "Total"
+            },
+            {
+              "box": [
+                0.8500748708997125,
+                0.44870374677189684,
+                0.9144016699023082,
+                0.5564968276444905
+              ],
+              "text": "$ 8,820.3"
+            },
+            {
+              "box": [
+                0.878990601444135,
+                0.5570548700333229,
+                0.9131382016967229,
+                0.6536077451938352
+              ],
+              "text": "717.5"
+            },
+            {
+              "box": [
+                0.876453489058503,
+                0.6732673245124966,
+                0.9171511619710513,
+                0.7623762394726518
+              ],
+              "text": "(156.2)"
+            },
+            {
+              "box": [
+                0.8822674424477782,
+                0.7821782168191598,
+                0.9171511620871053,
+                0.8910891093689591
+              ],
+              "text": "(39.7)"
+            },
+            {
+              "box": [
+                0.892441860768956,
+                0.891089106505071,
+                0.9127906972252302,
+                0.9801980214652262
+              ],
+              "text": "4.9"
+            }
+          ],
+          "lines": [
+            "Balances at December 31, 2017",
+            "Goodwill acquired",
+            "Goodwill related to assets held for sale",
+            "Currency translation adjustments",
+            "Reclassifications and other",
+            "Application",
+            "Software",
+            "$ 4,565.4",
+            "684.4",
+            "(17.0)",
+            "3.3",
+            "Network",
+            "Software &",
+            "Systems",
+            "$ 2,591.3",
+            "33.1",
+            "(2.3)",
+            "1.6",
+            "Measurement &",
+            "Analytical",
+            "Solutions",
+            "$ 1,345.4",
+            "(156.2)",
+            "(14.5)",
+            "Process",
+            "Technologies",
+            "$ 318.2",
+            "(5.9)",
+            "Total",
+            "$ 8,820.3",
+            "717.5",
+            "(156.2)",
+            "(39.7)",
+            "4.9"
+          ],
+          "seconds": 0.747
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r2v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Balances at December 31, 2017 | Goodwill acquired | Goodwill related to assets held for sale | Currency translation adjustments | Reclassifications and other | Application | Software | $ 4,565.4 | 684.4 | (17.0) | 3.3 | Network | Software & | Systems | $ 2,591.3 | 33.1 | (2.3) | 1.6 | Measurement & | Analytical | Solutions | $ 1,345.4 | (156.2) | (14.5) | Process | Technologies | $ 318.2 | (5.9) | Total | $ 8,820.3 | 717.5 | (156.2) | (39.7) | 4.9"
+      },
+      "tool_cost": 2,
+      "tools_used": 4,
+      "elapsed_seconds": 94.633,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:27a6b1d8ee5d",
+            "box": [
+              0,
+              487,
+              1000,
+              812
+            ]
+          },
+          {
+            "region": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:c32bddf660cc",
+            "box": [
+              0,
+              587,
+              1000,
+              700
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Goodwill acquired",
+            "period": "2018",
+            "value": "1,303.6",
+            "unit": "dollar",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Goodwill acquired",
+            "period": "2019",
+            "value": "1,447.0",
+            "unit": "dollar",
+            "scale": "thousand"
+          },
+          "r2v1": {
+            "label": "Goodwill acquired",
+            "period": "2017",
+            "value": "33.1",
+            "unit": "dollar",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r2v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Balances at December 31, 2017 | Goodwill acquired | Goodwill related to assets held for sale | Currency translation adjustments | Reclassifications and other | Application | Software | $ 4,565.4 | 684.4 | (17.0) | 3.3 | Network | Software & | Systems | $ 2,591.3 | 33.1 | (2.3) | 1.6 | Measurement & | Analytical | Solutions | $ 1,345.4 | (156.2) | (14.5) | Process | Technologies | $ 318.2 | (5.9) | Total | $ 8,820.3 | 717.5 | (156.2) | (39.7) | 4.9"
+        },
+        "calculator_result": null,
+        "tools_left": 1,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "action": "abstain"
+        },
+        "local_stop": true,
+        "available_actions": [
+          "abstain"
+        ],
+        "reason": "No supported submission or funded crop plus OCR remains."
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r2v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Balances at December 31, 2017 | Goodwill acquired | Goodwill related to assets held for sale | Currency translation adjustments | Reclassifications and other | Application | Software | $ 4,565.4 | 684.4 | (17.0) | 3.3 | Network | Software & | Systems | $ 2,591.3 | 33.1 | (2.3) | 1.6 | Measurement & | Analytical | Solutions | $ 1,345.4 | (156.2) | (14.5) | Process | Technologies | $ 318.2 | (5.9) | Total | $ 8,820.3 | 717.5 | (156.2) | (39.7) | 4.9"
+      },
+      "tool_cost": 0,
+      "tools_used": 4,
+      "elapsed_seconds": 94.633,
+      "stop_reason": "insufficient_evidence"
+    }
+  ],
+  "cached_first_step": true,
+  "suggested_header_box": null
+}

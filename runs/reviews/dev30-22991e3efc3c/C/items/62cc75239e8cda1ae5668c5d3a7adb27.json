@@ -1,0 +1,58 @@
+{
+  "question_id": "62cc75239e8cda1ae5668c5d3a7adb27",
+  "document_id": "e0e37989c1b2a2a688220c3057f07276",
+  "page": 1,
+  "image_path": "data/pages/dev/e0e37989c1b2a2a688220c3057f07276.png",
+  "question": "What was the Basic weighted average common shares outstanding in 2018?",
+  "prediction": [
+    "439606",
+    ""
+  ],
+  "draft": [
+    "439606",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 211.339,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/62cc75239e8cda1ae5668c5d3a7adb27/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.756
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/62cc75239e8cda1ae5668c5d3a7adb27/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 64.959
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/62cc75239e8cda1ae5668c5d3a7adb27/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 40.848
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/62cc75239e8cda1ae5668c5d3a7adb27/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.463
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/62cc75239e8cda1ae5668c5d3a7adb27/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 38.226
+    }
+  ]
+}

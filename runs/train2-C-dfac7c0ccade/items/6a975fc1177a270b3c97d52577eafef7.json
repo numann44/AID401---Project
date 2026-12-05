@@ -1,0 +1,237 @@
+{
+  "question_id": "6a975fc1177a270b3c97d52577eafef7",
+  "document_id": "5234f98bb83149f43344086a551cb9b2",
+  "page": 1,
+  "image_path": "data/examples/5234f98bb83149f43344086a551cb9b2.png",
+  "question": "What were the amount of contract assets in 2019?",
+  "prediction": [
+    "37.8",
+    "million"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_read",
+  "calls": 3,
+  "tools_used": 2,
+  "crop_attempts": 1,
+  "seconds": 79.085,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            77,
+            397,
+            917,
+            427
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    77,\n    397,\n    917,\n    427\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 28.206,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2086,
+          "total_tokens": 2139,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      "render_box": [
+        0,
+        247,
+        1000,
+        502
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "5234f98bb83149f43344086a551cb9b2",
+          "page": 1,
+          "box": [
+            0.0,
+            0.247,
+            1.0,
+            0.502
+          ],
+          "crop_path": "runs/train2-C-dfac7c0ccade/crops/6a975fc1177a270b3c97d52577eafef7/1.png",
+          "size_px": [
+            2473,
+            817
+          ],
+          "seconds": 0.057,
+          "sha256": "d241844d9eed505ef3e4793e1053aff6c85803fa3802d261d401c44b6ef8da8e"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Contract assets\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"37.8\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Contract assets",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "37.8",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "paragraph",
+                "region_id": "5234f98bb83149f43344086a551cb9b2:p1:d241844d9eed"
+              }
+            ]
+          },
+          "region_id": "5234f98bb83149f43344086a551cb9b2:p1:d241844d9eed",
+          "usage": {
+            "completion_tokens": 99,
+            "prompt_tokens": 2410,
+            "total_tokens": 2509,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 38.03
+        },
+        "ocr": {
+          "region_id": "5234f98bb83149f43344086a551cb9b2:p1:d241844d9eed",
+          "lines": [
+            "Dalance, Decemoer 31, Lo1e",
+            "L,109.2",
+            "/2.1",
+            "4,001.4",
+            "The increase in Goodwill related to our Compass Analytics acquisition is deductible for tax purposes. For the 2018 increase",
+            "in Goodwill, $19.7 million is deductible for tax purposes and $3.2 million is not deductible for tax purposes.",
+            "(11) Other Non-Current Assets",
+            "Other non-current assets consist of the following (in millions):",
+            "Property records database",
+            "Contract assets",
+            "Right-of-use assets",
+            "Deferred compensation plan related assets",
+            "Unbilled receivables",
+            "Prepaid expenses",
+            "$",
+            "December 31,",
+            "2019",
+            "60.1",
+            "37.8",
+            "26.4",
+            "15.2",
+            "3.5",
+            "8.1",
+            "$",
+            "2018",
+            "59.9",
+            "17.0",
+            "11.1",
+            "5.0",
+            "18.3"
+          ],
+          "seconds": 0.623
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "Dalance, Decemoer 31, Lo1e | L,109.2 | /2.1 | 4,001.4 | The increase in Goodwill related to our Compass Analytics acquisition is deductible for tax purposes. For the 2018 increase | in Goodwill, $19.7 million is deductible for tax purposes and $3.2 million is not deductible for tax purposes. | (11) Other Non-Current Assets | Other non-current assets consist of the following (in millions): | Property records database | Contract assets | Right-of-use assets | Deferred compensat"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 66.922,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "5234f98bb83149f43344086a551cb9b2:p1:d241844d9eed",
+            "box": [
+              0,
+              247,
+              1000,
+              502
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Contract assets",
+            "period": "2019",
+            "value": "37.8",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "Dalance, Decemoer 31, Lo1e | L,109.2 | /2.1 | 4,001.4 | The increase in Goodwill related to our Compass Analytics acquisition is deductible for tax purposes. For the 2018 increase | in Goodwill, $19.7 million is deductible for tax purposes and $3.2 million is not deductible for tax purposes. | (11) Other Non-Current Assets | Other non-current assets consist of the following (in millions): | Property records database | Contract assets | Right-of-use assets | Deferred compensat"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The amount of contract assets in 2019 was $37.8 million.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The amount of contract assets in 2019 was $37.8 million.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 12.163,
+        "usage": {
+          "completion_tokens": 68,
+          "prompt_tokens": 2547,
+          "total_tokens": 2615,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "source_ids": [
+          "r1v1"
+        ],
+        "prediction": [
+          "37.8",
+          "million"
+        ]
+      },
+      "tool_cost": 0,
+      "tools_used": 2,
+      "elapsed_seconds": 79.085,
+      "stop_reason": "verified_read"
+    }
+  ]
+}

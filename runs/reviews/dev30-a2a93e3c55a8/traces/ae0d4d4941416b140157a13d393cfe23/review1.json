@@ -1,0 +1,190 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "difference",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "18,111",
+        "row_id": 22,
+        "value_id": 26,
+        "period_id": 17,
+        "column_id": 17,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 4,
+        "scale": "thousand"
+      },
+      {
+        "kind": "table",
+        "printed": "9,521",
+        "row_id": 22,
+        "value_id": 30,
+        "period_id": 18,
+        "column_id": 18,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 4,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "18,111",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Other assets(1) ....",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "Other assets consist of the following (in thousands):",
+        "value_text": "18,111",
+        "region_id": "d475489e559c1adaa6fa88503ef717912e5903e40803015f9c9179d1ff6480d6"
+      },
+      {
+        "value": "9,521",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Other assets(1) ....",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "Other assets consist of the following (in thousands):",
+        "value_text": "9,521",
+        "region_id": "d475489e559c1adaa6fa88503ef717912e5903e40803015f9c9179d1ff6480d6"
+      }
+    ],
+    "operation": "difference"
+  },
+  "calls": 1,
+  "tools": 2,
+  "seconds": 38.06,
+  "calculator": {
+    "ok": true,
+    "answer": "8590",
+    "unit": "amount",
+    "scale": "thousand",
+    "prediction": [
+      "8590",
+      "thousand"
+    ]
+  },
+  "judge": {
+    "request_sha256": "ce4e9c84f3088eb075222f2d32f123bbf1e6faed103da88ef2f75c2e8b557250",
+    "raw": "{\"verdict\": \"insufficient_context\"}",
+    "parsed": {
+      "verdict": "insufficient_context"
+    },
+    "usage": {
+      "completion_tokens": 14,
+      "prompt_tokens": 2463,
+      "total_tokens": 2477,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 38.058,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "8590",
+    "thousand"
+  ],
+  "pdf_source_check": {
+    "ok": true,
+    "witnesses": [
+      {
+        "row": {
+          "pdf_box": [
+            103.95862381695936,
+            433.91336008171766,
+            207.82264104309056,
+            447.75623932461144
+          ],
+          "text": "Other assets(1) .....",
+          "ocr": "Other assets(1) ...."
+        },
+        "value": {
+          "pdf_box": [
+            402.24127445009736,
+            433.64175770341586,
+            440.5203998836851,
+            446.7995238820836
+          ],
+          "text": "18,111",
+          "ocr": "18,111"
+        },
+        "period": {
+          "pdf_box": [
+            403.0930865313814,
+            488.20265734734613,
+            430.3234479497525,
+            498.06872148591714
+          ],
+          "text": "2019",
+          "ocr": "2019"
+        },
+        "scale": {
+          "pdf_box": [
+            84.52763317536612,
+            517.3813566640792,
+            322.41071557250484,
+            531.5914254463672
+          ],
+          "text": "Other assets consist of the following (in thousands):",
+          "ocr": "Other assets consist of the following (in thousands):"
+        }
+      },
+      {
+        "row": {
+          "pdf_box": [
+            103.95862381695936,
+            433.91336008171766,
+            207.82264104309056,
+            447.75623932461144
+          ],
+          "text": "Other assets(1) .....",
+          "ocr": "Other assets(1) ...."
+        },
+        "value": {
+          "pdf_box": [
+            456.53310090490197,
+            432.2642265678176,
+            490.72422457634565,
+            449.0236958243689
+          ],
+          "text": ",\r\n9,521",
+          "ocr": "9,521"
+        },
+        "period": {
+          "pdf_box": [
+            452.33957108351683,
+            488.1182486238477,
+            479.6257075803703,
+            498.1531302024195
+          ],
+          "text": "2018",
+          "ocr": "2018"
+        },
+        "scale": {
+          "pdf_box": [
+            84.52763317536612,
+            517.3813566640792,
+            322.41071557250484,
+            531.5914254463672
+          ],
+          "text": "Other assets consist of the following (in thousands):",
+          "ocr": "Other assets consist of the following (in thousands):"
+        }
+      }
+    ]
+  },
+  "accepted": true,
+  "completion_evidence": "matching PDF text in every cited cell"
+}

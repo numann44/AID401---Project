@@ -1,0 +1,24 @@
+{
+  "question_id": "4810281f74f5079307200ffcef6b72f3",
+  "document_id": "d7046a455688707967b8cdc411c16b2d",
+  "page": 1,
+  "image_path": "data/pages/confirm30/d7046a455688707967b8cdc411c16b2d.png",
+  "question": "What is the total net sales in 2019?",
+  "raw": "{\n  \"working\": \"The table shows 'Total Net Sales' for 2019 as $1,791,790 (in thousands).\",\n  \"answer\": 1791790,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "1791790",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 41.084,
+  "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 2053,
+    "total_tokens": 2117,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,52 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "1,791,790",
+        "row_id": 12,
+        "value_id": 28,
+        "period_id": 22,
+        "column_id": 22,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 6,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "1,791,790",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Total Net Sales",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "Net sales (in thousands)",
+        "value_text": "1,791,790",
+        "region_id": "c3d7c935d24eb7bc5976a8ee6386045a8aa34e009bbe1538041b27886815acb7"
+      }
+    ],
+    "prediction": [
+      "1791790",
+      "thousand"
+    ]
+  },
+  "calls": 0,
+  "tools": 0,
+  "seconds": 0.0,
+  "candidate": [
+    "1791790",
+    "thousand"
+  ],
+  "accepted": true,
+  "corroborated_draft": true
+}

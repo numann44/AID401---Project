@@ -1,0 +1,18 @@
+{
+  "question_id": "abc8e017a0a00200732876f6e4fa412c",
+  "document_id": "4b528eb35807a61dcad7b7f9c3b994a2",
+  "page": 1,
+  "image_path": "data/pages/dev/4b528eb35807a61dcad7b7f9c3b994a2.png",
+  "question": "What was the net cash provided by financing activites in 2019?",
+  "prediction": [
+    "14775",
+    "thousand"
+  ],
+  "answer_source": "agent",
+  "fallback_attempted": false,
+  "strict_stop": "verified_read",
+  "trace_path": "runs/dev30-C-985d1706171d/items/abc8e017a0a00200732876f6e4fa412c.json",
+  "baseline_item": null,
+  "calls": 3,
+  "seconds": 124.955
+}

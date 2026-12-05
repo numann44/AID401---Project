@@ -1,0 +1,219 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "a956b9e636892385294674ee71b0996f",
+    "page": 1,
+    "box": [
+      0.0,
+      0.372,
+      1.0,
+      0.57
+    ],
+    "crop_path": "runs/reviews/dev30-4e698a8b7d6f/crops/574ef06eba1d1aadbcf91abebc29badd/2.png",
+    "size_px": [
+      2473,
+      634
+    ],
+    "sha256": "977935ac01f870f8eb5a4a54519ac8a2e5cf857ebfb975dbd6d314ea53f277e2",
+    "seconds": 0.023
+  },
+  "layout": [
+    {
+      "box": [
+        0.6926360728155705,
+        0.028391167665887895,
+        0.7865528278195651,
+        0.07570977965326964
+      ],
+      "text": "Year Ended May 31,"
+    },
+    {
+      "box": [
+        0.7063605382778462,
+        0.09240000013596639,
+        0.7802733970481195,
+        0.13829999901442136
+      ],
+      "text": "Percent Change"
+    },
+    {
+      "box": [
+        0.7150480253539473,
+        0.22083333390798698,
+        0.736392742961006,
+        0.2666666658373834
+      ],
+      "text": "3%"
+    },
+    {
+      "box": [
+        0.0266808970746547,
+        0.1577287068057408,
+        0.1184631793927946,
+        0.2003154575943844
+      ],
+      "text": "(Dollars in millions)"
+    },
+    {
+      "box": [
+        0.0275312026389343,
+        0.2254356458464074,
+        0.12611140500526288,
+        0.2777729614027862
+      ],
+      "text": "Interest expense"
+    },
+    {
+      "box": [
+        0.5527849563041702,
+        0.15789871951282242,
+        0.5774178180590973,
+        0.1962679464197763
+      ],
+      "text": "2019"
+    },
+    {
+      "box": [
+        0.6691568843906367,
+        0.15833333316542697,
+        0.7011739592593099,
+        0.1958333325637397
+      ],
+      "text": "Actual"
+    },
+    {
+      "box": [
+        0.7790402975956578,
+        0.15757538469107413,
+        0.8228807259657458,
+        0.196591281003896
+      ],
+      "text": "Constant"
+    },
+    {
+      "box": [
+        0.8996649242733183,
+        0.1581844141580827,
+        0.9242411592064668,
+        0.19598225176143824
+      ],
+      "text": "2018"
+    },
+    {
+      "box": [
+        0.5773745997019248,
+        0.22083333303554864,
+        0.6115261472564529,
+        0.2791666667700068
+      ],
+      "text": "2,082"
+    },
+    {
+      "box": [
+        0.8335112061880108,
+        0.22083333389207271,
+        0.8527214511092147,
+        0.26666666582146903
+      ],
+      "text": "3%"
+    },
+    {
+      "box": [
+        0.9241062420617036,
+        0.219822955901668,
+        0.9584978133286611,
+        0.2843437105503519
+      ],
+      "text": "2,025"
+    },
+    {
+      "box": [
+        0.027731133649801096,
+        0.33574763821294473,
+        0.9680013501514179,
+        0.3965176910536017
+      ],
+      "text": "Interest expense increased in fiscal 2019 compared to fiscal 2018 primarily due to higher average borrowings resulting from our issuance of $10.0 billion of senior"
+    },
+    {
+      "box": [
+        0.02881536935623815,
+        0.4083333331293315,
+        0.9690501588229418,
+        0.4668769716053933
+      ],
+      "text": "notes in November 2017, which was partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of"
+    },
+    {
+      "box": [
+        0.02771404327207448,
+        0.4719406068505885,
+        0.4995101761793097,
+        0.5344248396357864
+      ],
+      "text": "senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018."
+    },
+    {
+      "box": [
+        0.028815377339517403,
+        0.5788643546930917,
+        0.9679829150441456,
+        0.6375000001774144
+      ],
+      "text": "Non-Operating Income, net: Non-operating income, net consists primarily of interest income, net foreign currency exchange losses, the noncontrolling interests"
+    },
+    {
+      "box": [
+        0.02668088173042309,
+        0.649842270287343,
+        0.9690501747212779,
+        0.7041666670645712
+      ],
+      "text": "in the net profits of our majority-owned subsidiaries (primarily Oracle Financial Services Software Limited and Oracle Corporation Japan) and net other income,"
+    },
+    {
+      "box": [
+        0.0266808896832589,
+        0.7160883276711975,
+        0.9679829309120384,
+        0.775000000197175
+      ],
+      "text": "including net recognized gains and losses related to all of our investments, net unrealized gains and losses related to the small portion of our investment portfolio"
+    },
+    {
+      "box": [
+        0.02916666645833327,
+        0.7580645162081574,
+        0.9666666664583333,
+        0.8391167187397494
+      ],
+      "text": "related to our deferred compensation plan, net unrealized gains and losses related to certain equity securities and non-service net periodic pension income"
+    },
+    {
+      "box": [
+        0.02769665203476742,
+        0.8574795397484338,
+        0.0768924620428357,
+        0.9050204601383735
+      ],
+      "text": "(losses)."
+    },
+    {
+      "box": [
+        0.6926360728155705,
+        0.9666666665486009,
+        0.7865528278195651,
+        0.99583333341583
+      ],
+      "text": "Year Ended Mav 31."
+    }
+  ],
+  "ocr_seconds": 0.428,
+  "box": [
+    0,
+    372,
+    1000,
+    570
+  ],
+  "reinspection": true
+}

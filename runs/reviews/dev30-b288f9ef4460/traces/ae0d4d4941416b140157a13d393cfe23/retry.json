@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "758d14bfe6275cc33f965df31be08c8271c7ad81d08facfbee707b5a98aed076",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 207, 984, 545], \"reason\": \"The previous region is adequate except for a heading above it. The heading 'Other assets consist of the following (in thousands):' is necessary to understand the context of the table data.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        207,
+        984,
+        545
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The heading 'Other assets consist of the following (in thousands):' is necessary to understand the context of the table data."
+    },
+    "usage": {
+      "completion_tokens": 72,
+      "prompt_tokens": 2266,
+      "total_tokens": 2338,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 54.565,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    585
+  ]
+}

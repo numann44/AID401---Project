@@ -1,0 +1,74 @@
+{
+  "question_id": "6ff4fcedf390d9f0984239dab08b67e2",
+  "document_id": "e7c924fa95c47f8e1924bfc4d415871b",
+  "question": "What were the Share-based payment expenses in 2019?",
+  "pdf_sha256": "340afd6e3047ca6e2d103624b7ea6e94611f90364d97d8d5f091a6a9742be9e3",
+  "prediction": [
+    "1835",
+    ""
+  ],
+  "actions": {
+    "proposal": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "1,835",
+          "row_id": 54,
+          "value_id": 55,
+          "period_id": 31,
+          "column_id": 31,
+          "period": "2019",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 19,
+          "scale": ""
+        }
+      ],
+      "output_scale": "auto"
+    },
+    "verification": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "1,835",
+          "scale": "",
+          "unit": "amount",
+          "period": "2019",
+          "label": "Share-based payment expenses",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "Unlike in previous years, we present the payments of our share-",
+          "value_text": "1,835",
+          "region_id": "4cd8adcabad04b825788deaadf041154f84229e177609b4cb9f7c3eee01ec78b"
+        }
+      ],
+      "prediction": [
+        "1835",
+        ""
+      ]
+    },
+    "result": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "1,835",
+          "scale": "",
+          "unit": "amount",
+          "period": "2019",
+          "label": "Share-based payment expenses",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "Unlike in previous years, we present the payments of our share-",
+          "value_text": "1,835",
+          "region_id": "4cd8adcabad04b825788deaadf041154f84229e177609b4cb9f7c3eee01ec78b"
+        }
+      ],
+      "prediction": [
+        "1835",
+        ""
+      ]
+    }
+  }
+}

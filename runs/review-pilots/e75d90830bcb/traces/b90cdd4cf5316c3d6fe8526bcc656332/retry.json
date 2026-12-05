@@ -1,0 +1,31 @@
+{
+  "decision": {
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 342, 1000, 490], \"reason\": \"The previous region is inadequate because it does not include the complete table showing the income tax expense for 2019 and 2018, which is necessary to calculate the percentage change. The new region includes the full table with the required data points.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        342,
+        1000,
+        490
+      ],
+      "reason": "The previous region is inadequate because it does not include the complete table showing the income tax expense for 2019 and 2018, which is necessary to calculate the percentage change. The new region includes the full table with the required data points."
+    },
+    "usage": {
+      "completion_tokens": 89,
+      "prompt_tokens": 2161,
+      "total_tokens": 2250,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 75.262,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    342,
+    1000,
+    490
+  ]
+}

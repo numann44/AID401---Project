@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "3f4222aada7a2728776071c08457babae2c56517328effe7dd12b227668b120a",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 437, 1000, 537], \"reason\": \"The table row 'Outstanding at end of period' and its corresponding column '2019 NO. OF RIGHTS' are clearly visible and contain the required data. Adding the heading row and column labels provides complete context for the value.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        437,
+        1000,
+        537
+      ],
+      "reason": "The table row 'Outstanding at end of period' and its corresponding column '2019 NO. OF RIGHTS' are clearly visible and contain the required data. Adding the heading row and column labels provides complete context for the value."
+    },
+    "usage": {
+      "completion_tokens": 84,
+      "prompt_tokens": 1970,
+      "total_tokens": 2054,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 40.224,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    437,
+    1000,
+    537
+  ]
+}

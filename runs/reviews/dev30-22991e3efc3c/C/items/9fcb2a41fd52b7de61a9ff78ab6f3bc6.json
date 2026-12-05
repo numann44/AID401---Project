@@ -1,0 +1,58 @@
+{
+  "question_id": "9fcb2a41fd52b7de61a9ff78ab6f3bc6",
+  "document_id": "2eb8a980ff3bad122310a5878d3dab80",
+  "page": 1,
+  "image_path": "data/pages/dev/2eb8a980ff3bad122310a5878d3dab80.png",
+  "question": "How much is the 2019 salaries and fees ?",
+  "prediction": [
+    "4",
+    "million"
+  ],
+  "draft": [
+    "4",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 274.643,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/9fcb2a41fd52b7de61a9ff78ab6f3bc6/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 52.074999999999996
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/9fcb2a41fd52b7de61a9ff78ab6f3bc6/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 94.521
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/9fcb2a41fd52b7de61a9ff78ab6f3bc6/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 43.986
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/9fcb2a41fd52b7de61a9ff78ab6f3bc6/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.768
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/9fcb2a41fd52b7de61a9ff78ab6f3bc6/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 49.917
+    }
+  ]
+}

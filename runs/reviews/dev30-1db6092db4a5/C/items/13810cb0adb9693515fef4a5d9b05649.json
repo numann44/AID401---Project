@@ -1,0 +1,58 @@
+{
+  "question_id": "13810cb0adb9693515fef4a5d9b05649",
+  "document_id": "fa6d3bb564fd09c1211f53e9836af30d",
+  "page": 1,
+  "image_path": "data/pages/dev/fa6d3bb564fd09c1211f53e9836af30d.png",
+  "question": "What was the increase in valuation allowance in current fiscal year?",
+  "prediction": [
+    "2900",
+    "thousand"
+  ],
+  "draft": [
+    "2900",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The draft answer correctly identifies the value as $2.9 million and explicitly states it relates to the current fiscal year, matching the question. The evidence provided in the checked evidence section confirms this value and context. However, the draft answer is more explicit and complete, stating the value and unit clearly, which is preferred when the question asks for a stated value. The draft answer is therefore better supported and should be kept.",
+  "calls": 6,
+  "seconds": 248.918,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-1db6092db4a5/traces/13810cb0adb9693515fef4a5d9b05649/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 28.061
+    },
+    {
+      "record": "runs/reviews/dev30-1db6092db4a5/traces/13810cb0adb9693515fef4a5d9b05649/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 67.995
+    },
+    {
+      "record": "runs/reviews/dev30-1db6092db4a5/traces/13810cb0adb9693515fef4a5d9b05649/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 46.556
+    },
+    {
+      "record": "runs/reviews/dev30-1db6092db4a5/traces/13810cb0adb9693515fef4a5d9b05649/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.445
+    },
+    {
+      "record": "runs/reviews/dev30-1db6092db4a5/traces/13810cb0adb9693515fef4a5d9b05649/review2.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 0,
+      "seconds": 82.406
+    }
+  ]
+}

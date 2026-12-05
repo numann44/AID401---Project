@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "0fa4a8d154126d08ff273e374394755647ed329d3c677b4dc3328837f484f022",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 157, 1000, 442], \"reason\": \"The table heading 'Contractual Obligations' and its unit caption 'in thousands' are necessary to correctly interpret the table values. The previous region lacks this critical context for unit verification.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        157,
+        1000,
+        442
+      ],
+      "reason": "The table heading 'Contractual Obligations' and its unit caption 'in thousands' are necessary to correctly interpret the table values. The previous region lacks this critical context for unit verification."
+    },
+    "usage": {
+      "completion_tokens": 74,
+      "prompt_tokens": 2558,
+      "total_tokens": 2632,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 16.15,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    482
+  ]
+}

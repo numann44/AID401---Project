@@ -1,0 +1,18 @@
+{
+  "question_id": "9fcb2a41fd52b7de61a9ff78ab6f3bc6",
+  "document_id": "2eb8a980ff3bad122310a5878d3dab80",
+  "page": 1,
+  "image_path": "data/pages/dev/2eb8a980ff3bad122310a5878d3dab80.png",
+  "question": "How much is the 2019 salaries and fees ?",
+  "prediction": [
+    "4",
+    "million"
+  ],
+  "answer_source": "agent",
+  "fallback_attempted": false,
+  "strict_stop": "verified_read",
+  "trace_path": "runs/dev30-C-985d1706171d/items/9fcb2a41fd52b7de61a9ff78ab6f3bc6.json",
+  "baseline_item": null,
+  "calls": 3,
+  "seconds": 139.05
+}

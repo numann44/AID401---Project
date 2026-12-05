@@ -1,0 +1,42 @@
+{
+  "reading": {
+    "request_sha256": "4386787262a8a486a62d7f33ddedbb16d047c743ef1f2be86b780bf0bb0c237e",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"49\", \"row\": \"The ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019.\", \"column\": \"The ten largest customers represented\", \"scale_quote\": \"of the total trade receivables and contract assets in 2019.\",\"period\": \"2019\", \"unit\": \"ratio\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The text explicitly states that the ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019. The proportion requested is 49%.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "49",
+          "row": "The ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019.",
+          "column": "The ten largest customers represented",
+          "scale_quote": "of the total trade receivables and contract assets in 2019.",
+          "period": "2019",
+          "unit": "ratio",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The text explicitly states that the ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019. The proportion requested is 49%."
+    },
+    "usage": {
+      "completion_tokens": 179,
+      "prompt_tokens": 381,
+      "total_tokens": 560,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 19.079,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 19.079,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

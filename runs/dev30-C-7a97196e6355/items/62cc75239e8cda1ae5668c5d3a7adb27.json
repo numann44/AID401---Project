@@ -1,0 +1,248 @@
+{
+  "question_id": "62cc75239e8cda1ae5668c5d3a7adb27",
+  "document_id": "e0e37989c1b2a2a688220c3057f07276",
+  "page": 1,
+  "image_path": "data/pages/dev/e0e37989c1b2a2a688220c3057f07276.png",
+  "question": "What was the Basic weighted average common shares outstanding in 2018?",
+  "prediction": [
+    "439606",
+    "thousand"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_read",
+  "calls": 3,
+  "tools_used": 2,
+  "crop_attempts": 1,
+  "seconds": 188.73,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            62,
+            223,
+            937,
+            252
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    62,\n    223,\n    937,\n    252\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 83.718,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2038,
+          "total_tokens": 2091,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        73,
+        1000,
+        327
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "e0e37989c1b2a2a688220c3057f07276",
+          "page": 1,
+          "box": [
+            0.0,
+            0.073,
+            1.0,
+            0.327
+          ],
+          "crop_path": "runs/dev30-C-7a97196e6355/crops/62cc75239e8cda1ae5668c5d3a7adb27/1.png",
+          "size_px": [
+            2456,
+            814
+          ],
+          "seconds": 0.169,
+          "sha256": "2ff39e78754a29a9b428f8f1a5cf3a39466f298317c4942676c679bf9a6d4d63"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Basic weighted average common shares outstanding\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"439,606\",\n      \"unit\": \"shares\",\n      \"unit_quote\": \"shares\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Basic weighted average common shares outstanding",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "439,606",
+                "unit": "shares",
+                "unit_quote": "shares",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "e0e37989c1b2a2a688220c3057f07276:p1:2ff39e78754a"
+              }
+            ]
+          },
+          "region_id": "e0e37989c1b2a2a688220c3057f07276:p1:2ff39e78754a",
+          "usage": {
+            "completion_tokens": 108,
+            "prompt_tokens": 2335,
+            "total_tokens": 2443,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 82.61
+        },
+        "ocr": {
+          "region_id": "e0e37989c1b2a2a688220c3057f07276:p1:2ff39e78754a",
+          "lines": [
+            "1O. LARNINGS TER COMMON SHARE",
+            "The following table sets forth basic and diluted net income per common share computational data for the years ended",
+            "December 31, (shares in thousands, except per share data):",
+            "Net income attributable to American Tower Corporation stockholders",
+            "Dividends on preferred stock",
+            "Net income attributable to American Tower Corporation common stockholders",
+            "$",
+            "2019",
+            "1,887.8",
+            "1,887.8",
+            "Basic weighted average common shares outstanding",
+            "Dilutive securities",
+            "Diluted weighted average common shares outstanding",
+            "Basic net income attributable to American Tower Corporation common",
+            "stockholders per common share",
+            "Diluted net income attributable to American Tower Corporation common",
+            "442,319",
+            "3,201",
+            "445,520",
+            "4.27",
+            "$",
+            "$",
+            "2018",
+            "1,236.4",
+            "(9.4)",
+            "1,227.0",
+            "$",
+            "$",
+            "439,606ł",
+            "3,354",
+            "442,960",
+            "2.79",
+            "$",
+            "2017",
+            "1,238.9",
+            "(87.4)",
+            "1,151.5",
+            "428,181",
+            "3,507",
+            "431,688ł",
+            "2.69"
+          ],
+          "seconds": 1.112
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "1O. LARNINGS TER COMMON SHARE | The following table sets forth basic and diluted net income per common share computational data for the years ended | December 31, (shares in thousands, except per share data): | Net income attributable to American Tower Corporation stockholders | Dividends on preferred stock | Net income attributable to American Tower Corporation common stockholders | $ | 2019 | 1,887.8 | 1,887.8 | Basic weighted average common shares outstanding | Dilutive se"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 167.621,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "e0e37989c1b2a2a688220c3057f07276:p1:2ff39e78754a",
+            "box": [
+              0,
+              73,
+              1000,
+              327
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Basic weighted average common shares outstanding",
+            "period": "2018",
+            "value": "439,606",
+            "unit": "shares",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "1O. LARNINGS TER COMMON SHARE | The following table sets forth basic and diluted net income per common share computational data for the years ended | December 31, (shares in thousands, except per share data): | Net income attributable to American Tower Corporation stockholders | Dividends on preferred stock | Net income attributable to American Tower Corporation common stockholders | $ | 2019 | 1,887.8 | 1,887.8 | Basic weighted average common shares outstanding | Dilutive se"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The Basic weighted average common shares outstanding in 2018 was 439,606 (in thousands).",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The Basic weighted average common shares outstanding in 2018 was 439,606 (in thousands).\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 21.105,
+        "usage": {
+          "completion_tokens": 76,
+          "prompt_tokens": 2490,
+          "total_tokens": 2566,
+          "prompt_tokens_details": {
+            "cached_tokens": 1905
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "source_ids": [
+          "r1v1"
+        ],
+        "prediction": [
+          "439606",
+          "thousand"
+        ]
+      },
+      "tool_cost": 0,
+      "tools_used": 2,
+      "elapsed_seconds": 188.73,
+      "stop_reason": "verified_read"
+    }
+  ]
+}

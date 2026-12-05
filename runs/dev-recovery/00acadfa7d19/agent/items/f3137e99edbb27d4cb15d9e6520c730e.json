@@ -1,0 +1,18 @@
+{
+  "question_id": "f3137e99edbb27d4cb15d9e6520c730e",
+  "document_id": "db42f6e5a29d64137be36d103f88f114",
+  "page": 1,
+  "image_path": "data/pages/dev/db42f6e5a29d64137be36d103f88f114.png",
+  "question": "What is the average investment income between 2018 and 2019? ",
+  "prediction": [
+    "559",
+    "million"
+  ],
+  "answer_source": "agent",
+  "fallback_attempted": false,
+  "strict_stop": "verified_calculation",
+  "trace_path": "runs/dev30-C-985d1706171d/items/f3137e99edbb27d4cb15d9e6520c730e.json",
+  "baseline_item": null,
+  "calls": 4,
+  "seconds": 125.073
+}

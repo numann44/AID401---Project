@@ -1,0 +1,99 @@
+{
+  "draft_formula": {
+    "status": "supported",
+    "operation": "percent_change",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "1164000",
+        "value_id": 23,
+        "row_id": 6,
+        "period_id": 15,
+        "column_id": 15,
+        "period": "2018",
+        "scale": "unknown",
+        "scale_id": -1,
+        "unit": "amount"
+      },
+      {
+        "kind": "table",
+        "printed": "1609000",
+        "value_id": 14,
+        "row_id": 6,
+        "period_id": 7,
+        "column_id": 7,
+        "period": "2019",
+        "scale": "unknown",
+        "scale_id": -1,
+        "unit": "amount"
+      }
+    ],
+    "output_scale": "percent",
+    "observation": "The draft specifies the operation and operands; OCR locates both under annual headings on the requested row."
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "1164000",
+        "scale": "",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Income tax expense",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "",
+        "value_text": "1,164,000",
+        "region_id": "c07759181bac203ba20fbc82bb7c671cbd76474f71283d7ff8fd41aebfab0110"
+      },
+      {
+        "value": "1609000",
+        "scale": "",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Income tax expense",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "",
+        "value_text": "$ 1,609,000",
+        "region_id": "c07759181bac203ba20fbc82bb7c671cbd76474f71283d7ff8fd41aebfab0110"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 28.911,
+  "calculator": {
+    "ok": true,
+    "answer": "38.23",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "38.23",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "fd85abaa8ab9d4155c9c545dab0f405b35a6522751ebdc962072536696fb6a29",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2461,
+      "total_tokens": 2469,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "seconds": 28.911,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "38.23",
+    "percent"
+  ],
+  "accepted": true
+}

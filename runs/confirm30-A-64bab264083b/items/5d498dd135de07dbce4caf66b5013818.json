@@ -1,0 +1,24 @@
+{
+  "question_id": "5d498dd135de07dbce4caf66b5013818",
+  "document_id": "9628b6f3810590dd49e225f5d057920c",
+  "page": 1,
+  "image_path": "data/pages/confirm30/9628b6f3810590dd49e225f5d057920c.png",
+  "question": "What is the company's total purchase obligations that are due within 5 years? ",
+  "raw": "{\n  \"working\": \"Sum of 'Purchase obligations' for 'Up to 1 year', '1 to 3 years', and '3 to 5 years' columns: 55,755 + 16,220 + 7,595 = 79,570\",\n  \"answer\": 79570,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "79570",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 25.831,
+  "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 2057,
+    "total_tokens": 2148,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

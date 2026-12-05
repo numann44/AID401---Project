@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "650c55c3a2d59d4b033d5f9ef9e2636880aa4cc286177eb4390671dce58b9e5f",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 367, 1000, 632], \"reason\": \"The table heading 'The following table sets forth a summary of our cash flows for the periods indicated (in thousands):' is necessary to confirm the unit 'in thousands' for all values in the table, including the 2019 financing activities line item.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        367,
+        1000,
+        632
+      ],
+      "reason": "The table heading 'The following table sets forth a summary of our cash flows for the periods indicated (in thousands):' is necessary to confirm the unit 'in thousands' for all values in the table, including the 2019 financing activities line item."
+    },
+    "usage": {
+      "completion_tokens": 89,
+      "prompt_tokens": 2473,
+      "total_tokens": 2562,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 46.88,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    102,
+    1000,
+    672
+  ]
+}

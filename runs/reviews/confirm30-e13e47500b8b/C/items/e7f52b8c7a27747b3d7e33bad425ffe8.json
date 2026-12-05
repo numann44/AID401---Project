@@ -1,0 +1,58 @@
+{
+  "question_id": "e7f52b8c7a27747b3d7e33bad425ffe8",
+  "document_id": "5e3ec8d852eee5c35e5e763adf436adb",
+  "page": 1,
+  "image_path": "data/pages/confirm30/5e3ec8d852eee5c35e5e763adf436adb.png",
+  "question": "What is the value of Finjan Mobile future commitment that are due in less than one year as a percentage of the total contractual obligations?",
+  "prediction": [
+    "8.66",
+    "percent"
+  ],
+  "draft": [
+    "8.66",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 229.863,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/e7f52b8c7a27747b3d7e33bad425ffe8/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.111999999999995
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/e7f52b8c7a27747b3d7e33bad425ffe8/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 63.105
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/e7f52b8c7a27747b3d7e33bad425ffe8/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 11.259
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/e7f52b8c7a27747b3d7e33bad425ffe8/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.605
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/e7f52b8c7a27747b3d7e33bad425ffe8/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 71.992
+    }
+  ]
+}

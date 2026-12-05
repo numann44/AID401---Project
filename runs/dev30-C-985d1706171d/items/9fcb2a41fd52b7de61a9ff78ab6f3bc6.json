@@ -1,0 +1,469 @@
+{
+  "question_id": "9fcb2a41fd52b7de61a9ff78ab6f3bc6",
+  "document_id": "2eb8a980ff3bad122310a5878d3dab80",
+  "page": 1,
+  "image_path": "data/pages/dev/2eb8a980ff3bad122310a5878d3dab80.png",
+  "question": "How much is the 2019 salaries and fees ?",
+  "prediction": [
+    "4",
+    "million"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_read",
+  "calls": 3,
+  "tools_used": 2,
+  "crop_attempts": 1,
+  "seconds": 139.05,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            47,
+            214,
+            887,
+            276
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    47,\n    214,\n    887,\n    276\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 49.716,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 1885,
+          "total_tokens": 1938,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        64,
+        1000,
+        351
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "2eb8a980ff3bad122310a5878d3dab80",
+          "page": 1,
+          "box": [
+            0.0,
+            0.064,
+            1.0,
+            0.351
+          ],
+          "crop_path": "runs/dev30-C-985d1706171d/crops/9fcb2a41fd52b7de61a9ff78ab6f3bc6/1.png",
+          "size_px": [
+            2263,
+            920
+          ],
+          "seconds": 0.053,
+          "sha256": "5baca75f4c605c71ade0773caf8241df867f42b12df6b9f8a5dd1c75d1f70e4b"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Salaries and fees\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"4\",\n      \"unit\": \"€m\",\n      \"unit_quote\": \"€m\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Salaries and fees",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "4",
+                "unit": "€m",
+                "unit_quote": "€m",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "paragraph",
+                "region_id": "2eb8a980ff3bad122310a5878d3dab80:p1:5baca75f4c60"
+              }
+            ]
+          },
+          "region_id": "2eb8a980ff3bad122310a5878d3dab80:p1:5baca75f4c60",
+          "usage": {
+            "completion_tokens": 100,
+            "prompt_tokens": 2367,
+            "total_tokens": 2467,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 68.009
+        },
+        "ocr": {
+          "region_id": "2eb8a980ff3bad122310a5878d3dab80:p1:5baca75f4c60",
+          "lines": [
+            "Notes to the consolidated Tinancial statements (continued)",
+            "22. Directors and key management compensation",
+            "This note details the total amounts earned by the Company's Directors and members of the Executive Committee.",
+            "Directors",
+            "Aggregate emoluments of the Directors of the Company were as follows:",
+            "2019",
+            "€m",
+            "4",
+            "2018",
+            "€m",
+            "4",
+            "Salaries and fees",
+            "Incentive schemes'",
+            "Other benefits?",
+            "2017",
+            "€m",
+            "4",
+            "2",
+            "6",
+            "1",
+            "8",
+            "Notes:",
+            "1 Excludes gains from long-term incentive plans.",
+            "2 Includes the value of the cash allowance taken by some individuals in lieu of pension contributions.",
+            "No Directors serving during the year exercised share options in the year ended 31 March 2019 (2018: one Director, gain €0.1 million; gain 2017:",
+            "one Director, €0.7 million)."
+          ],
+          "layout": [
+            {
+              "box": [
+                0.05813954735011217,
+                2.909059659828017e-10,
+                0.6002906850626785,
+                0.03928571398427594
+              ],
+              "text": "Notes to the consolidated Tinancial statements (continued)"
+            },
+            {
+              "box": [
+                0.0583333376160608,
+                0.14239130410535306,
+                0.474999995296397,
+                0.20434782584448352
+              ],
+              "text": "22. Directors and key management compensation"
+            },
+            {
+              "box": [
+                0.05416667902077976,
+                0.24456521813597698,
+                0.8833333205257212,
+                0.30652173987510745
+              ],
+              "text": "This note details the total amounts earned by the Company's Directors and members of the Executive Committee."
+            },
+            {
+              "box": [
+                0.0566579050297055,
+                0.34967685151357164,
+                0.130842093602889,
+                0.38960886199835
+              ],
+              "text": "Directors"
+            },
+            {
+              "box": [
+                0.05523256922917682,
+                0.4107142860670878,
+                0.46656975784204396,
+                0.4535714271471978
+              ],
+              "text": "Aggregate emoluments of the Directors of the Company were as follows:"
+            },
+            {
+              "box": [
+                0.6874011180448096,
+                0.4708627376983918,
+                0.7108546957132321,
+                0.4969944049599302
+              ],
+              "text": "2019"
+            },
+            {
+              "box": [
+                0.6947674418340938,
+                0.5000000001764011,
+                0.710755813652825,
+                0.5214285707164561
+              ],
+              "text": "€m"
+            },
+            {
+              "box": [
+                0.7020348840153456,
+                0.5392857144018681,
+                0.7107558135621735,
+                0.567857141788608
+              ],
+              "text": "4"
+            },
+            {
+              "box": [
+                0.7752056157530447,
+                0.4694677877365121,
+                0.7974688006273468,
+                0.4983893525021106
+              ],
+              "text": "2018"
+            },
+            {
+              "box": [
+                0.7819767444232785,
+                0.5000000000871154,
+                0.796511627282148,
+                0.5214285706271704
+              ],
+              "text": "€m"
+            },
+            {
+              "box": [
+                0.7863372092786319,
+                0.5392857141123718,
+                0.7965116277853217,
+                0.5714285709590567
+              ],
+              "text": "4"
+            },
+            {
+              "box": [
+                0.05509002793148408,
+                0.5360107599556094,
+                0.15282637309456656,
+                0.5752917301558579
+              ],
+              "text": "Salaries and fees"
+            },
+            {
+              "box": [
+                0.056686049531415095,
+                0.5782608690295032,
+                0.1686046505775965,
+                0.6217391298990684
+              ],
+              "text": "Incentive schemes'"
+            },
+            {
+              "box": [
+                0.05659099033268686,
+                0.63078046479874,
+                0.1468973835819829,
+                0.6727909628456149
+              ],
+              "text": "Other benefits?"
+            },
+            {
+              "box": [
+                0.8619186045747057,
+                0.4714285711785714,
+                0.8822674415880851,
+                0.4964285711785714
+              ],
+              "text": "2017"
+            },
+            {
+              "box": [
+                0.8677325584898159,
+                0.5035714283241361,
+                0.8822674413486853,
+                0.5214285714774511
+              ],
+              "text": "€m"
+            },
+            {
+              "box": [
+                0.8706395349873771,
+                0.5428571432113918,
+                0.8822674416114601,
+                0.5714285705981318
+              ],
+              "text": "4"
+            },
+            {
+              "box": [
+                0.8735465114768634,
+                0.5892857145209157,
+                0.8822674418661598,
+                0.6178571419076557
+              ],
+              "text": "2"
+            },
+            {
+              "box": [
+                0.7005813953251435,
+                0.6857142850609708,
+                0.7107558138318333,
+                0.7214285713676007
+              ],
+              "text": "6"
+            },
+            {
+              "box": [
+                0.7877906978172594,
+                0.6357142858304394,
+                0.7950581392466942,
+                0.6642857132171794
+              ],
+              "text": "1"
+            },
+            {
+              "box": [
+                0.7848837210338887,
+                0.6892857141659432,
+                0.7965116276579717,
+                0.7214285710126281
+              ],
+              "text": "8"
+            },
+            {
+              "box": [
+                0.0552325577925684,
+                0.7642857137734288,
+                0.08575581415510601,
+                0.7928571432333738
+              ],
+              "text": "Notes:"
+            },
+            {
+              "box": [
+                0.05523255837883352,
+                0.7964285714199507,
+                0.2703488368216477,
+                0.8217391302780758
+              ],
+              "text": "1 Excludes gains from long-term incentive plans."
+            },
+            {
+              "box": [
+                0.055198021573255686,
+                0.8213557281375823,
+                0.491318610866611,
+                0.8536321678043304
+              ],
+              "text": "2 Includes the value of the cash allowance taken by some individuals in lieu of pension contributions."
+            },
+            {
+              "box": [
+                0.05668604267723381,
+                0.8857142865988485,
+                0.850290701363464,
+                0.9285714276789585
+              ],
+              "text": "No Directors serving during the year exercised share options in the year ended 31 March 2019 (2018: one Director, gain €0.1 million; gain 2017:"
+            },
+            {
+              "box": [
+                0.056686048490394436,
+                0.9321428574156448,
+                0.20494185836868645,
+                0.9717391310037424
+              ],
+              "text": "one Director, €0.7 million)."
+            }
+          ],
+          "seconds": 2.306
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "Notes to the consolidated Tinancial statements (continued) | 22. Directors and key management compensation | This note details the total amounts earned by the Company's Directors and members of the Executive Committee. | Directors | Aggregate emoluments of the Directors of the Company were as follows: | 2019 | €m | 4 | 2018 | €m | 4 | Salaries and fees | Incentive schemes' | Other benefits? | 2017 | €m | 4 | 2 | 6 | 1 | 8 | Notes: | 1 Excludes gains from long-term incentive p"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 120.098,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "2eb8a980ff3bad122310a5878d3dab80:p1:5baca75f4c60",
+            "box": [
+              0,
+              64,
+              1000,
+              351
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Salaries and fees",
+            "period": "2019",
+            "value": "4",
+            "unit": "€m",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "Notes to the consolidated Tinancial statements (continued) | 22. Directors and key management compensation | This note details the total amounts earned by the Company's Directors and members of the Executive Committee. | Directors | Aggregate emoluments of the Directors of the Company were as follows: | 2019 | €m | 4 | 2018 | €m | 4 | Salaries and fees | Incentive schemes' | Other benefits? | 2017 | €m | 4 | 2 | 6 | 1 | 8 | Notes: | 1 Excludes gains from long-term incentive p"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The 2019 salaries and fees for Directors are listed as 4 million euros.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The 2019 salaries and fees for Directors are listed as 4 million euros.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 18.937,
+        "usage": {
+          "completion_tokens": 68,
+          "prompt_tokens": 2363,
+          "total_tokens": 2431,
+          "prompt_tokens_details": {
+            "cached_tokens": 1755
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "source_ids": [
+          "r1v1"
+        ],
+        "prediction": [
+          "4",
+          "million"
+        ]
+      },
+      "tool_cost": 0,
+      "tools_used": 2,
+      "elapsed_seconds": 139.05,
+      "stop_reason": "verified_read"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "e49688993057517cb12e526a6fc70b32652289d582e68dcd8aa0679eafcc182c",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 477, 1000, 667], \"reason\": \"The previous region is inadequate because it does not include the column headers and period information necessary to uniquely bind the values. The new region includes the table with its headers and the period 'As of February 28, 2019', which allows for accurate verification of the total Assets as reported.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        477,
+        1000,
+        667
+      ],
+      "reason": "The previous region is inadequate because it does not include the column headers and period information necessary to uniquely bind the values. The new region includes the table with its headers and the period 'As of February 28, 2019', which allows for accurate verification of the total Assets as reported."
+    },
+    "usage": {
+      "completion_tokens": 97,
+      "prompt_tokens": 2513,
+      "total_tokens": 2610,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 35.616,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    477,
+    1000,
+    667
+  ]
+}

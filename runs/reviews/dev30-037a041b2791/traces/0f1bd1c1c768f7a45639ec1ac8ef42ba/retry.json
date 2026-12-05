@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "b1cba9ad60c705f21ed5cec46556f6d6c119dd20e67c44bdb68ac57222113682",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 325, 1000, 530], \"reason\": \"The previous region is inadequate because it does not include the necessary context to calculate the year-on-year percentage change. The table row for 'Discount rate' and its corresponding column headings for 'Domestic' (2019 and 2018) are required to perform the calculation. The new region includes the complete table row and column headings needed for the calculation.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        325,
+        1000,
+        530
+      ],
+      "reason": "The previous region is inadequate because it does not include the necessary context to calculate the year-on-year percentage change. The table row for 'Discount rate' and its corresponding column headings for 'Domestic' (2019 and 2018) are required to perform the calculation. The new region includes the complete table row and column headings needed for the calculation."
+    },
+    "usage": {
+      "completion_tokens": 111,
+      "prompt_tokens": 2150,
+      "total_tokens": 2261,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 45.153,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    325,
+    1000,
+    530
+  ]
+}

@@ -1,0 +1,15 @@
+question_id,answer,scale,reference,reference_scale,group,matching_scales_with_same_number
+57a4cd6f338a31c541e3a8489caf7bea,,,64509,thousand,arithmetic,[]
+bdfc0977405c56bdb17094d78bd52243,,,25.07,percent,arithmetic,[]
+ae0d4d4941416b140157a13d393cfe23,29215,thousand,8590,thousand,arithmetic,[]
+15ede3fecadee1ac93c2d58fd4c72d6e,148599,thousand,['$148.6 million'],,direct,[]
+0364f014a75c0374597390eeb92ab029,,,30,thousand,arithmetic,[]
+55617a737b8427b0ff73d9b23a71da76,,,"['87,128']",,direct,[]
+574ef06eba1d1aadbcf91abebc29badd,,,8,billion,arithmetic,[]
+56cd1a7ae45aeebbbf8da9d0e9f72134,,,"['268,000']",,direct,[]
+b4b5fe81716ce629e10bf92f968e95a4,7155,million,"['1,758']",million,direct,[]
+0f1bd1c1c768f7a45639ec1ac8ef42ba,,,6.67,percent,arithmetic,[]
+e685771734523370230eeb258d94c3dd,8620,thousand,"['$8,620']",,direct,"[""""]"
+4db1602aaf9f7887ddd4f1cfea6609c5,,,1336.7,,arithmetic,[]
+96dde315bd8f1c357ae6751f62648fe9,,,"['13,477,758']",,direct,[]
+d534bc8beaefb6a159e37407fcd17ee9,,,"['41,837']",thousand,direct,[]

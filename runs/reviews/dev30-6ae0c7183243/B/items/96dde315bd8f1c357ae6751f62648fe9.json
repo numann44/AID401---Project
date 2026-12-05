@@ -1,0 +1,37 @@
+{
+  "question_id": "96dde315bd8f1c357ae6751f62648fe9",
+  "document_id": "ee28934335672ebab5b099ae67bbd83c",
+  "page": 1,
+  "image_path": "data/pages/dev/ee28934335672ebab5b099ae67bbd83c.png",
+  "question": "What is the outstanding number of rights at end of period in 2019?",
+  "prediction": [
+    "13477758",
+    ""
+  ],
+  "draft": [
+    "13477758",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 193.107,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-6ae0c7183243/traces/96dde315bd8f1c357ae6751f62648fe9/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 56.048
+    },
+    {
+      "record": "runs/reviews/dev30-6ae0c7183243/traces/96dde315bd8f1c357ae6751f62648fe9/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 101.737
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "4",
+        "row_id": 11,
+        "value_id": 7,
+        "period_id": 5,
+        "column_id": 5,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 6,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "4",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Salaries and fees",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "€m",
+        "value_text": "4",
+        "region_id": "5baca75f4c605c71ade0773caf8241df867f42b12df6b9f8a5dd1c75d1f70e4b"
+      }
+    ],
+    "prediction": [
+      "4",
+      "million"
+    ]
+  },
+  "calls": 0,
+  "tools": 0,
+  "seconds": 0.0,
+  "candidate": [
+    "4",
+    "million"
+  ],
+  "accepted": true,
+  "corroborated_draft": true
+}

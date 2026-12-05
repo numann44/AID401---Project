@@ -1,0 +1,695 @@
+{
+  "question_id": "bdfc0977405c56bdb17094d78bd52243",
+  "document_id": "a439e497dcd9dba6faef30e08235b44a",
+  "page": 1,
+  "image_path": "data/pages/dev/a439e497dcd9dba6faef30e08235b44a.png",
+  "question": "What is the percentage change in the fair value for real estate in 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "tool_budget",
+  "calls": 6,
+  "tools_used": 5,
+  "crop_attempts": 2,
+  "seconds": 250.034,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            85,
+            213,
+            927,
+            320
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    85,\n    213,\n    927,\n    320\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 46.446,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2141,
+          "total_tokens": 2194,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        63,
+        1000,
+        395
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "a439e497dcd9dba6faef30e08235b44a",
+          "page": 1,
+          "box": [
+            0.0,
+            0.063,
+            1.0,
+            0.395
+          ],
+          "crop_path": "runs/dev30-C-2be7afa2d141/crops/bdfc0977405c56bdb17094d78bd52243/1.png",
+          "size_px": [
+            2537,
+            1063
+          ],
+          "seconds": 0.035,
+          "sha256": "ab710575ef601ffb68eb786817023fe6ba23d26259589decf03dbd4d1a8a742c"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"percent_change\",\n  \"evidence\": [\n    {\n      \"label\": \"Real estate\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"948\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"table_header\"\n    },\n    {\n      \"label\": \"Real estate\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"758\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "percent_change",
+            "evidence": [
+              {
+                "label": "Real estate",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "948",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "table_header",
+                "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60"
+              },
+              {
+                "label": "Real estate",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "758",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "table_header",
+                "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60"
+              }
+            ]
+          },
+          "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60",
+          "usage": {
+            "completion_tokens": 177,
+            "prompt_tokens": 2414,
+            "total_tokens": 2591,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 69.593
+        },
+        "ocr": {
+          "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60",
+          "lines": [
+            "FOR THE YEAR ENDED DECEMBER 31",
+            "Observable markets data",
+            "Equity securities",
+            "Canadian",
+            "Foreign",
+            "Debt securities",
+            "Canadian",
+            "Foreign",
+            "Money m1rket",
+            "Non-observable markets inputs",
+            "Alternative investments",
+            "Private equities",
+            "Hedge funds",
+            "Real estate",
+            "Other",
+            "2019",
+            "2018",
+            "1,017",
+            "4,534",
+            "13,216",
+            "2,385",
+            "219",
+            "844",
+            "3,770",
+            "12,457",
+            "2,004",
+            "327",
+            "Total",
+            "2,119",
+            "1,001",
+            "948",
+            "91",
+            "25,530",
+            "1,804",
+            "1,014",
+            "758",
+            "93",
+            "23,071",
+            "Equity securities included approximately $15 million of BCE common",
+            "The fair value of the arrangement is included within other alternative",
+            "shares, or 0.06% of total plan assets, at December 31, 2019 and",
+            "investments. As a hedging arrangement of the pension plan, the",
+            "approximately $8 million of BCE common shares, or 0.03% of total plan transaction requires no cash contributions from BСE.",
+            "assets. at December 31. 2018."
+          ],
+          "seconds": 0.915
+        }
+      },
+      "feedback": {
+        "operation_read": "percent_change",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 1
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "FOR THE YEAR ENDED DECEMBER 31 | Observable markets data | Equity securities | Canadian | Foreign | Debt securities | Canadian | Foreign | Money m1rket | Non-observable markets inputs | Alternative investments | Private equities | Hedge funds | Real estate | Other | 2019 | 2018 | 1,017 | 4,534 | 13,216 | 2,385 | 219 | 844 | 3,770 | 12,457 | 2,004 | 327 | Total | 2,119 | 1,001 | 948 | 91 | 25,530 | 1,804 | 1,014 | 758 | 93 | 23,071 | Equity securities included approximately $1"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 116.994,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60",
+            "box": [
+              0,
+              63,
+              1000,
+              395
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Real estate",
+            "period": "2019",
+            "value": "948",
+            "unit": "amount",
+            "scale": "unknown"
+          },
+          "r1v2": {
+            "label": "Real estate",
+            "period": "2018",
+            "value": "758",
+            "unit": "amount",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "operation_read": "percent_change",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 0
+              },
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 0
+              },
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 1
+              },
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 1
+              }
+            ]
+          },
+          "visible_text_excerpt": "FOR THE YEAR ENDED DECEMBER 31 | Observable markets data | Equity securities | Canadian | Foreign | Debt securities | Canadian | Foreign | Money m1rket | Non-observable markets inputs | Alternative investments | Private equities | Hedge funds | Real estate | Other | 2019 | 2018 | 1,017 | 4,534 | 13,216 | 2,385 | 219 | 844 | 3,770 | 12,457 | 2,004 | 327 | Total | 2,119 | 1,001 | 948 | 91 | 25,530 | 1,804 | 1,014 | 758 | 93 | 23,071 | Equity securities included approximately $1"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table shows the fair value of DB pension plan assets, including real estate, with values of $948 million in 2019 and $758 million in 2018. The unit is in millions of dollars, as inferred from context.",
+          "action": "calculate",
+          "box": [
+            0,
+            63,
+            1000,
+            395
+          ],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "percent_change",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The table shows the fair value of DB pension plan assets, including real estate, with values of $948 million in 2019 and $758 million in 2018. The unit is in millions of dollars, as inferred from context.\", \"action\": \"calculate\", \"box\": [0, 63, 1000, 395], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"percent_change\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 31.215,
+        "usage": {
+          "completion_tokens": 117,
+          "prompt_tokens": 2800,
+          "total_tokens": 2917,
+          "prompt_tokens_details": {
+            "cached_tokens": 2005
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 0
+          },
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 1
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 1
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 148.212,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60",
+            "box": [
+              0,
+              63,
+              1000,
+              395
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Real estate",
+            "period": "2019",
+            "value": "948",
+            "unit": "amount",
+            "scale": "unknown"
+          },
+          "r1v2": {
+            "label": "Real estate",
+            "period": "2018",
+            "value": "758",
+            "unit": "amount",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 1
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 1
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table shows the fair value of DB pension plan assets, including real estate values for 2019 and 2018, but lacks unit information and scale context.",
+          "action": "inspect",
+          "box": [
+            0,
+            395,
+            1000,
+            630
+          ],
+          "ids": [],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The table shows the fair value of DB pension plan assets, including real estate values for 2019 and 2018, but lacks unit information and scale context.\", \"action\": \"inspect\", \"box\": [0, 395, 1000, 630], \"ids\": [],\"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 13.116,
+        "usage": {
+          "completion_tokens": 87,
+          "prompt_tokens": 2567,
+          "total_tokens": 2654,
+          "prompt_tokens_details": {
+            "cached_tokens": 2448
+          }
+        }
+      },
+      "render_box": [
+        0,
+        395,
+        1000,
+        630
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "a439e497dcd9dba6faef30e08235b44a",
+          "page": 1,
+          "box": [
+            0.0,
+            0.395,
+            1.0,
+            0.63
+          ],
+          "crop_path": "runs/dev30-C-2be7afa2d141/crops/bdfc0977405c56bdb17094d78bd52243/2.png",
+          "size_px": [
+            2537,
+            752
+          ],
+          "seconds": 0.061,
+          "sha256": "c69723488d92ed1415a1a20d302329b12ef326765a42a87694ed9a27e272175c"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"unknown\",\n  \"evidence\": [\n    {\n      \"label\": \"The following table shows the amounts we contributed to the DB and DC pension plans and the payments made to beneficiaries under OPEB plans.\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"unknown\",\n      \"unit\": \"unknown\",\n      \"unit_quote\": \"unknown\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"unknown\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "unknown",
+            "evidence": [
+              {
+                "label": "The following table shows the amounts we contributed to the DB and DC pension plans and the payments made to beneficiaries under OPEB plans.",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "unknown",
+                "unit": "unknown",
+                "unit_quote": "unknown",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "unknown",
+                "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:c69723488d92"
+              }
+            ]
+          },
+          "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:c69723488d92",
+          "usage": {
+            "completion_tokens": 120,
+            "prompt_tokens": 2309,
+            "total_tokens": 2429,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 66.407
+        },
+        "ocr": {
+          "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:c69723488d92",
+          "lines": [
+            "Debt securities included approximately $53 million of Bell Canada",
+            "debentures, or 0.21% of total plan assets, at December 31, 2019 and",
+            "approximately $68 million of Bell Canddo debentures, or 0.30% of total",
+            "plon assets, at December 31, 2018.",
+            "Alternative investments included an investment in MLSE of $135 million,",
+            "or 0.53% of total plan assets, at December 31, 2019 and $135 million, or",
+            "0.59% of total plon assets, at December 31, 2018.",
+            "The Bell Canada pension plan has an investment arrangement which",
+            "hedges part of its exposure to potential increases in longevity, which",
+            "covers approximately $4 billion of post-employment benefit obligations.",
+            "CASH FLOWS",
+            "We are responsible for adequately funding our DB pension plans. We",
+            "make contributions to them based on various actuarial cost methods",
+            "that are permitted by pension regulotory authorities. Contributions",
+            "eflect actugrial assumptions about future investment returns, salary",
+            "projections and future service benefits. Chonges in these factors could",
+            "cause actual future contributions to differ from our current estimates",
+            "and could require us to increase contributions to our post-employment",
+            "benefit plons in the future, which could have a negative effect on our",
+            "liquidity and financial performance.",
+            "We contribute to the DC pension plns as employees provide service.",
+            "The following table shows the amounts we contributed to the DB and DC pension plans and the payments made to beneficiaries under OPEB plans.",
+            "DB PLANS (1)",
+            "DC PLANS",
+            "OPEB PLANS",
+            "FOR THE YEAR ENDED DECEMBER 31",
+            "2019",
+            "2018",
+            "2019",
+            "2018",
+            "2019",
+            "2018"
+          ],
+          "seconds": 0.847
+        }
+      },
+      "feedback": {
+        "operation_read": "unknown",
+        "source_ids_in_order": [
+          "r2v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_operation",
+              "message": "Identify the operation required by the question.",
+              "operand": null
+            },
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "missing_value",
+              "message": "Read the signed numeric value from the source.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Debt securities included approximately $53 million of Bell Canada | debentures, or 0.21% of total plan assets, at December 31, 2019 and | approximately $68 million of Bell Canddo debentures, or 0.30% of total | plon assets, at December 31, 2018. | Alternative investments included an investment in MLSE of $135 million, | or 0.53% of total plan assets, at December 31, 2019 and $135 million, or | 0.59% of total plon assets, at December 31, 2018. | The Bell Canada pension plan ha"
+      },
+      "tool_cost": 2,
+      "tools_used": 5,
+      "elapsed_seconds": 228.65,
+      "stop_reason": null
+    },
+    {
+      "step": 4,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60",
+            "box": [
+              0,
+              63,
+              1000,
+              395
+            ]
+          },
+          {
+            "region": "a439e497dcd9dba6faef30e08235b44a:p1:c69723488d92",
+            "box": [
+              0,
+              395,
+              1000,
+              630
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Real estate",
+            "period": "2019",
+            "value": "948",
+            "unit": "amount",
+            "scale": "unknown"
+          },
+          "r1v2": {
+            "label": "Real estate",
+            "period": "2018",
+            "value": "758",
+            "unit": "amount",
+            "scale": "unknown"
+          },
+          "r2v1": {
+            "label": "The following table shows the amounts we contributed to the DB and DC pension plans and the payments made to beneficiaries under OPEB plans.",
+            "period": "2019",
+            "value": "unknown",
+            "unit": "unknown",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "operation_read": "unknown",
+          "source_ids_in_order": [
+            "r2v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_operation",
+                "message": "Identify the operation required by the question.",
+                "operand": null
+              },
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 0
+              },
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 0
+              },
+              {
+                "code": "missing_value",
+                "message": "Read the signed numeric value from the source.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Debt securities included approximately $53 million of Bell Canada | debentures, or 0.21% of total plan assets, at December 31, 2019 and | approximately $68 million of Bell Canddo debentures, or 0.30% of total | plon assets, at December 31, 2018. | Alternative investments included an investment in MLSE of $135 million, | or 0.53% of total plan assets, at December 31, 2019 and $135 million, or | 0.59% of total plon assets, at December 31, 2018. | The Bell Canada pension plan ha"
+        },
+        "calculator_result": null,
+        "tools_left": 0,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The fair value for real estate in 2019 is $948 million, and in 2018 it was $758 million. The percentage change can be calculated using the formula: ((New Value - Old Value) / Old Value) * 100.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "percent_change",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The fair value for real estate in 2019 is $948 million, and in 2018 it was $758 million. The percentage change can be calculated using the formula: ((New Value - Old Value) / Old Value) * 100.\", \"action\": \"calculate\", \"box\": [], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"percent_change\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 21.381,
+        "usage": {
+          "completion_tokens": 105,
+          "prompt_tokens": 2860,
+          "total_tokens": 2965,
+          "prompt_tokens_details": {
+            "cached_tokens": 2379
+          }
+        }
+      },
+      "feedback": {
+        "operation_read": "unknown",
+        "source_ids_in_order": [
+          "r2v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_operation",
+              "message": "Identify the operation required by the question.",
+              "operand": null
+            },
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "missing_value",
+              "message": "Read the signed numeric value from the source.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Debt securities included approximately $53 million of Bell Canada | debentures, or 0.21% of total plan assets, at December 31, 2019 and | approximately $68 million of Bell Canddo debentures, or 0.30% of total | plon assets, at December 31, 2018. | Alternative investments included an investment in MLSE of $135 million, | or 0.53% of total plan assets, at December 31, 2019 and $135 million, or | 0.59% of total plon assets, at December 31, 2018. | The Bell Canada pension plan ha"
+      },
+      "tool_cost": 0,
+      "tools_used": 5,
+      "elapsed_seconds": 250.034,
+      "stop_reason": "tool_budget"
+    }
+  ]
+}

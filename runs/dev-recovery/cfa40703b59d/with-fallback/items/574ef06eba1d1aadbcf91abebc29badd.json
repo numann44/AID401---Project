@@ -1,0 +1,19 @@
+{
+  "question_id": "574ef06eba1d1aadbcf91abebc29badd",
+  "document_id": "a956b9e636892385294674ee71b0996f",
+  "page": 1,
+  "image_path": "data/pages/dev/a956b9e636892385294674ee71b0996f.png",
+  "question": "What was the total maturities and repayments of senior notes in fiscal 2019 and fiscal 2018?",
+  "prediction": [
+    "2000",
+    "million"
+  ],
+  "answer_source": "unverified_full_page",
+  "fallback_attempted": true,
+  "strict_stop": "no_progress",
+  "trace_path": "runs/dev-recovery/00acadfa7d19/rereads/574ef06eba1d1aadbcf91abebc29badd.json",
+  "baseline_item": "runs/dev30-A-500dd8f158ff/items/574ef06eba1d1aadbcf91abebc29badd.json",
+  "calls": 4,
+  "seconds": 175.467,
+  "selected_policy": "runs/dev-recovery/00acadfa7d19"
+}

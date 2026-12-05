@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "8f36a69058b530957f125cf25e1162d0347c9d6fc70aa44bda7726261826e35d",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"439,606\", \"row\": \"Basic weighted average common shares outstanding\", \"column\": \"2018\", \"scale_quote\": \"shares in thousands, except per share data:\",\"period\": \"2018\", \"unit\": \"shares\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"439606\", \"row\": \"Basic weighted average common shares outstanding\", \"column\": \"2018\", \"scale_quote\": \"shares in thousands, except per share data:\", \"period\": \"2018\", \"unit\": \"shares\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The Basic weighted average common shares outstanding in 2018 is explicitly stated as 439,606 in the table. The OCR output '439,606ł' includes an erroneous character 'ł' at the end, but the numeric value is correct. The full-page draft '439606' is also correct and matches the table value without the comma or the erroneous character. The table clearly shows the value as 439,606 for the 2018 column under 'Basic weighted average common shares outstanding'.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "439,606",
+          "row": "Basic weighted average common shares outstanding",
+          "column": "2018",
+          "scale_quote": "shares in thousands, except per share data:",
+          "period": "2018",
+          "unit": "shares",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "439606",
+          "row": "Basic weighted average common shares outstanding",
+          "column": "2018",
+          "scale_quote": "shares in thousands, except per share data:",
+          "period": "2018",
+          "unit": "shares",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The Basic weighted average common shares outstanding in 2018 is explicitly stated as 439,606 in the table. The OCR output '439,606ł' includes an erroneous character 'ł' at the end, but the numeric value is correct. The full-page draft '439606' is also correct and matches the table value without the comma or the erroneous character. The table clearly shows the value as 439,606 for the 2018 column under 'Basic weighted average common shares outstanding'."
+    },
+    "usage": {
+      "completion_tokens": 310,
+      "prompt_tokens": 2572,
+      "total_tokens": 2882,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 64.959,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The operation and number of selected source values disagree."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 64.959,
+  "reason": "The operation and number of selected source values disagree."
+}

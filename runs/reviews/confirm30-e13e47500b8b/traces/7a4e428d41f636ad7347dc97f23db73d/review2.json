@@ -1,0 +1,72 @@
+{
+  "reading": {
+    "request_sha256": "d3aa5f4bb5133c0e4ce801a319da79455703a425e29515491230317e2f2df273",
+    "raw": "{\"status\": \"supported\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"9.47\", \"row\": \"Fourth Quarter\", \"column\": \"Low\", \"scale_quote\": \"Low sales prices per share of our common stock as reported by NASDAQ.\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"10.26\", \"row\": \"Third Quarter\", \"column\": \"Low\", \"scale_quote\": \"Low sales prices per share of our common stock as reported by NASDAQ.\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"12.61\", \"row\": \"Second Quarter\", \"column\": \"Low\", \"scale_quote\": \"Low sales prices per share of our common stock as reported by NASDAQ.\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"8.87\", \"row\": \"First Quarter\", \"column\": \"Low\", \"scale_quote\": \"Low sales prices per share of our common stock as reported by NASDAQ.\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The average quarterly low price for 2019 is calculated by summing the low prices for all four quarters and dividing by four: (9.47 + 10.26 + 12.61 + 8.87) / 4 = 10.3025. The full-page draft correctly identifies this value as 10.3025 percent, though the unit should be dollars, not percent. The draft's operation is correct, but the unit in the answer is misstated. The correct answer is 10.3025 dollars.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "9.47",
+          "row": "Fourth Quarter",
+          "column": "Low",
+          "scale_quote": "Low sales prices per share of our common stock as reported by NASDAQ.",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "10.26",
+          "row": "Third Quarter",
+          "column": "Low",
+          "scale_quote": "Low sales prices per share of our common stock as reported by NASDAQ.",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "12.61",
+          "row": "Second Quarter",
+          "column": "Low",
+          "scale_quote": "Low sales prices per share of our common stock as reported by NASDAQ.",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "8.87",
+          "row": "First Quarter",
+          "column": "Low",
+          "scale_quote": "Low sales prices per share of our common stock as reported by NASDAQ.",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The average quarterly low price for 2019 is calculated by summing the low prices for all four quarters and dividing by four: (9.47 + 10.26 + 12.61 + 8.87) / 4 = 10.3025. The full-page draft correctly identifies this value as 10.3025 percent, though the unit should be dollars, not percent. The draft's operation is correct, but the unit in the answer is misstated. The correct answer is 10.3025 dollars."
+    },
+    "usage": {
+      "completion_tokens": 454,
+      "prompt_tokens": 2706,
+      "total_tokens": 3160,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 84.511,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 84.511,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

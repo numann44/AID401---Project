@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "fbd8623c032f74e9fb6e7882971d73470f000e5862504decf56a49d56b940755",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"3.00\", \"row\": \"Discount rate\", \"column\": \"Domestic September 30, 2019\", \"scale_quote\": \"Discount rate:\",\"period\": \"2019\", \"unit\": \"ratio\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"4.00\", \"row\": \"Discount rate\", \"column\": \"Domestic September 30, 2018\", \"scale_quote\": \"Discount rate:\", \"period\": \"2018\", \"unit\": \"ratio\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The full-page draft incorrectly states the 2019 domestic discount rate as 3.75%, but the OCR confirms it is 3.00%. The correct calculation is 3.00% - 4.00% = -1.00%, which is a 1.00 percentage point decrease, not a 0.25% increase as claimed.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "3.00",
+          "row": "Discount rate",
+          "column": "Domestic September 30, 2019",
+          "scale_quote": "Discount rate:",
+          "period": "2019",
+          "unit": "ratio",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "4.00",
+          "row": "Discount rate",
+          "column": "Domestic September 30, 2018",
+          "scale_quote": "Discount rate:",
+          "period": "2018",
+          "unit": "ratio",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The full-page draft incorrectly states the 2019 domestic discount rate as 3.75%, but the OCR confirms it is 3.00%. The correct calculation is 3.00% - 4.00% = -1.00%, which is a 1.00 percentage point decrease, not a 0.25% increase as claimed."
+    },
+    "usage": {
+      "completion_tokens": 257,
+      "prompt_tokens": 2478,
+      "total_tokens": 2735,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 62.134,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 62.134,
+  "reason": "The visual reader requests additional source context."
+}

@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "fcd1fb705f3d887ee0d8f8c3e68d81a90db4167fcc36e194ddc4ed0147da2774",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 673, 1000, 767], \"reason\": \"The previous region includes the table but not its clear column headings and unit caption. The new region specifically includes the table row for 'Loss allowance provision' and its corresponding column headings ('Current', '0 to 30 days past due', etc.) and the unit caption '$'000'. This ensures the selected region contains a complete relevant sentence or table row with its context.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        673,
+        1000,
+        767
+      ],
+      "reason": "The previous region includes the table but not its clear column headings and unit caption. The new region specifically includes the table row for 'Loss allowance provision' and its corresponding column headings ('Current', '0 to 30 days past due', etc.) and the unit caption '$'000'. This ensures the selected region contains a complete relevant sentence or table row with its context."
+    },
+    "usage": {
+      "completion_tokens": 113,
+      "prompt_tokens": 1965,
+      "total_tokens": 2078,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 41.846,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    673,
+    1000,
+    767
+  ]
+}

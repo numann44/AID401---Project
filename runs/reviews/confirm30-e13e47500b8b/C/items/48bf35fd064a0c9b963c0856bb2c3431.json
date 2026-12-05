@@ -1,0 +1,58 @@
+{
+  "question_id": "48bf35fd064a0c9b963c0856bb2c3431",
+  "document_id": "2385630b7fc9cda435bcc112729ce455",
+  "page": 1,
+  "image_path": "data/pages/confirm30/2385630b7fc9cda435bcc112729ce455.png",
+  "question": "How much was the income tax expense from continuing operations in 2019?",
+  "prediction": [
+    "39000",
+    "thousand"
+  ],
+  "draft": [
+    "39000",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 251.683,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/48bf35fd064a0c9b963c0856bb2c3431/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.018
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/48bf35fd064a0c9b963c0856bb2c3431/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 74.415
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/48bf35fd064a0c9b963c0856bb2c3431/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 18.583
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/48bf35fd064a0c9b963c0856bb2c3431/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.611
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/48bf35fd064a0c9b963c0856bb2c3431/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 80.414
+    }
+  ]
+}

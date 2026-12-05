@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "1f122e8df33c86878d3ed414cdcfe9d1e2e3d5b4fdd5edd14823b2dded0b28fd",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"577\", \"row\": \"Other\", \"column\": \"Current period\", \"scale_quote\": \"(Dollars in millions)\",\"period\": \"Current period\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"553\", \"row\": \"Other\", \"column\": \"Prior period\", \"scale_quote\": \"(Dollars in millions)\", \"period\": \"Prior period\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"percent\", \"observation\": \"The full-page draft incorrectly uses 134 and 162, which are values for 'Other employee benefits', not 'Other'. The correct values for 'Other' are 577 and 553. The percentage change is calculated as (577 - 553) / 553 * 100 = 4.34% increase, not a decrease. The draft's calculation is therefore incorrect.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "577",
+          "row": "Other",
+          "column": "Current period",
+          "scale_quote": "(Dollars in millions)",
+          "period": "Current period",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "553",
+          "row": "Other",
+          "column": "Prior period",
+          "scale_quote": "(Dollars in millions)",
+          "period": "Prior period",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The full-page draft incorrectly uses 134 and 162, which are values for 'Other employee benefits', not 'Other'. The correct values for 'Other' are 577 and 553. The percentage change is calculated as (577 - 553) / 553 * 100 = 4.34% increase, not a decrease. The draft's calculation is therefore incorrect."
+    },
+    "usage": {
+      "completion_tokens": 253,
+      "prompt_tokens": 1508,
+      "total_tokens": 1761,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 43.33,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 43.33,
+  "reason": "The visual reader requests additional source context."
+}

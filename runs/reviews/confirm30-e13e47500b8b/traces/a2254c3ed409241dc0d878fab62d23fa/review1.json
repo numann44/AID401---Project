@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "d650719eafd75587e2e767cb1bf91f46d6e65d7c52baa2aec19533a8d7973467",
+    "raw": "{\"status\": \"supported\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"116.9\", \"row\": \"Accrued payroll and employee benefits\", \"column\": \"2019\", \"scale_quote\": \"December 31,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"105.9\", \"row\": \"Accrued payroll and employee benefits\", \"column\": \"2018\", \"scale_quote\": \"December 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The average accrued payroll and employee benefits for 2018 and 2019 is $111.4.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "116.9",
+          "row": "Accrued payroll and employee benefits",
+          "column": "2019",
+          "scale_quote": "December 31,",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "105.9",
+          "row": "Accrued payroll and employee benefits",
+          "column": "2018",
+          "scale_quote": "December 31,",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The average accrued payroll and employee benefits for 2018 and 2019 is $111.4."
+    },
+    "usage": {
+      "completion_tokens": 199,
+      "prompt_tokens": 2653,
+      "total_tokens": 2852,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 59.331,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The cited caption or sentence does not establish the magnitude."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 59.331,
+  "reason": "The cited caption or sentence does not establish the magnitude."
+}

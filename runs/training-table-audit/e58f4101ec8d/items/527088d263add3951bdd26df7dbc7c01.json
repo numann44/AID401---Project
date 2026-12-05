@@ -1,0 +1,110 @@
+{
+  "question_id": "527088d263add3951bdd26df7dbc7c01",
+  "document_id": "8b16f8247d22d45be37190efbd0a8dcf",
+  "question": "What is the average value for the Cash and cash equivalents for fiscal years 2019, 2018 and 2017?",
+  "pdf_sha256": "c5a210c715eccd14bef2557ad347028525c89b6a01f63112aef13a46ca503a16",
+  "prediction": [
+    "74715.67",
+    "thousand"
+  ],
+  "actions": {
+    "proposal": {
+      "status": "supported",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "41,504",
+          "row_id": 5,
+          "value_id": 24,
+          "period_id": 23,
+          "column_id": 23,
+          "period": "2017",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 1,
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "42,410",
+          "row_id": 5,
+          "value_id": 17,
+          "period_id": 4,
+          "column_id": 4,
+          "period": "2018",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 1,
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "140,233",
+          "row_id": 5,
+          "value_id": 11,
+          "period_id": 3,
+          "column_id": 3,
+          "period": "2019",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 1,
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "auto"
+    },
+    "verification": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "41,504",
+          "scale": "thousand",
+          "unit": "amount",
+          "period": "2017",
+          "label": "Cash and cash equivalents",
+          "period_quote": "December 29, 2017",
+          "column": "December 29, 2017",
+          "scale_quote": "The following table presents selected financial information on liquidity (in thousands):",
+          "value_text": "41,504",
+          "region_id": "37d75647268ad99aebf70f68450773b20598d37ea21e66a09e744a73c355f539"
+        },
+        {
+          "value": "42,410",
+          "scale": "thousand",
+          "unit": "amount",
+          "period": "2018",
+          "label": "Cash and cash equivalents",
+          "period_quote": "December 28, 2018",
+          "column": "December 28, 2018",
+          "scale_quote": "The following table presents selected financial information on liquidity (in thousands):",
+          "value_text": "42,410",
+          "region_id": "37d75647268ad99aebf70f68450773b20598d37ea21e66a09e744a73c355f539"
+        },
+        {
+          "value": "140,233",
+          "scale": "thousand",
+          "unit": "amount",
+          "period": "2019",
+          "label": "Cash and cash equivalents",
+          "period_quote": "December 27, 2019",
+          "column": "December 27, 2019",
+          "scale_quote": "The following table presents selected financial information on liquidity (in thousands):",
+          "value_text": "140,233",
+          "region_id": "37d75647268ad99aebf70f68450773b20598d37ea21e66a09e744a73c355f539"
+        }
+      ],
+      "operation": "average"
+    },
+    "result": {
+      "ok": true,
+      "answer": "74715.67",
+      "unit": "amount",
+      "scale": "thousand",
+      "prediction": [
+        "74715.67",
+        "thousand"
+      ]
+    }
+  }
+}

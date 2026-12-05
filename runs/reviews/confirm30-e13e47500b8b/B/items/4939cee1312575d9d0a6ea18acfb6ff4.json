@@ -1,0 +1,37 @@
+{
+  "question_id": "4939cee1312575d9d0a6ea18acfb6ff4",
+  "document_id": "30e46d073b61081f322200a8a8502b41",
+  "page": 1,
+  "image_path": "data/pages/confirm30/30e46d073b61081f322200a8a8502b41.png",
+  "question": "What is the change in the Selling, general and administrative expense from 2018 to 2019?",
+  "prediction": [
+    "-2315",
+    "thousand"
+  ],
+  "draft": [
+    "2315",
+    ""
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 4,
+  "seconds": 171.738,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/4939cee1312575d9d0a6ea18acfb6ff4/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.441
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/4939cee1312575d9d0a6ea18acfb6ff4/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 73.853
+    }
+  ]
+}

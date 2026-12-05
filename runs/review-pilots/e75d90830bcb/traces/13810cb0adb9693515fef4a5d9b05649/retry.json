@@ -1,0 +1,31 @@
+{
+  "decision": {
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 741, 1000, 840], \"reason\": \"The previous region is inadequate because it does not include the specific sentence that states the increase in valuation allowance. The new region contains the relevant text: 'The increase of $2.9 million in the valuation allowance in the current fiscal year relates primarily to net operating losses and income tax credits incurred in certain tax jurisdictions for which no tax benefit was recognized.' This sentence directly answers the question.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        741,
+        1000,
+        840
+      ],
+      "reason": "The previous region is inadequate because it does not include the specific sentence that states the increase in valuation allowance. The new region contains the relevant text: 'The increase of $2.9 million in the valuation allowance in the current fiscal year relates primarily to net operating losses and income tax credits incurred in certain tax jurisdictions for which no tax benefit was recognized.' This sentence directly answers the question."
+    },
+    "usage": {
+      "completion_tokens": 113,
+      "prompt_tokens": 2164,
+      "total_tokens": 2277,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 92.153,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    741,
+    1000,
+    840
+  ]
+}

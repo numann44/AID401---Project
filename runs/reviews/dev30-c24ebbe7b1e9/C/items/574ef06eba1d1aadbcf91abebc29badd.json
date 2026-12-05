@@ -1,0 +1,58 @@
+{
+  "question_id": "574ef06eba1d1aadbcf91abebc29badd",
+  "document_id": "a956b9e636892385294674ee71b0996f",
+  "page": 1,
+  "image_path": "data/pages/dev/a956b9e636892385294674ee71b0996f.png",
+  "question": "What was the total maturities and repayments of senior notes in fiscal 2019 and fiscal 2018?",
+  "prediction": [
+    "8",
+    "billion"
+  ],
+  "draft": [
+    "2000",
+    "million"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 6,
+  "seconds": 248.398,
+  "tools_used": 5,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/574ef06eba1d1aadbcf91abebc29badd/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 46.33
+    },
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/574ef06eba1d1aadbcf91abebc29badd/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 31.202
+    },
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/574ef06eba1d1aadbcf91abebc29badd/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 50.683
+    },
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/574ef06eba1d1aadbcf91abebc29badd/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.47400000000000003
+    },
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/574ef06eba1d1aadbcf91abebc29badd/review2.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 78.44
+    }
+  ]
+}

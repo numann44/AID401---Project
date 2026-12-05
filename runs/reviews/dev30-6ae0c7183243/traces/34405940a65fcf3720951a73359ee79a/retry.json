@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "5d8ae81a9bd3c3508d866fc9f81a76e8516eba07e72b442c9e77e9e75da08b3a",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 373, 1000, 535], \"reason\": \"The previous region is too broad and includes multiple tables. The specific row for 'Total assets' in the 'Segment Assets Fiscal Year End' table for 2019 needs to be isolated with its column headings and unit caption to ensure the value can be uniquely bound.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        373,
+        1000,
+        535
+      ],
+      "reason": "The previous region is too broad and includes multiple tables. The specific row for 'Total assets' in the 'Segment Assets Fiscal Year End' table for 2019 needs to be isolated with its column headings and unit caption to ensure the value can be uniquely bound."
+    },
+    "usage": {
+      "completion_tokens": 91,
+      "prompt_tokens": 2112,
+      "total_tokens": 2203,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 42.678,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    373,
+    1000,
+    535
+  ]
+}

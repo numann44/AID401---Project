@@ -1,0 +1,74 @@
+{
+  "question_id": "80df07c09e06963fbe7a62098673e38e",
+  "document_id": "df1c80666c71ffd5eec12d5d0bdc2f0a",
+  "question": "What is the IPO India Plan value in 2019?",
+  "pdf_sha256": "63e3d516edf940e3c41ac946138fb8af14d1d29468b06f7323c720bfa8b2ab3b",
+  "prediction": [
+    "1198",
+    "thousand"
+  ],
+  "actions": {
+    "proposal": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "1,198",
+          "row_id": 34,
+          "value_id": 42,
+          "period_id": 33,
+          "column_id": 33,
+          "period": "2019",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 51,
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "auto"
+    },
+    "verification": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "1,198",
+          "scale": "thousand",
+          "unit": "amount",
+          "period": "2019",
+          "label": "IPO India Plan",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "(in thousands)",
+          "value_text": "1,198",
+          "region_id": "cf3b91399dfb227f73ae6933fc5ee7a62249d4faffa214df2c83d16e36f2500b"
+        }
+      ],
+      "prediction": [
+        "1198",
+        "thousand"
+      ]
+    },
+    "result": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "1,198",
+          "scale": "thousand",
+          "unit": "amount",
+          "period": "2019",
+          "label": "IPO India Plan",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "(in thousands)",
+          "value_text": "1,198",
+          "region_id": "cf3b91399dfb227f73ae6933fc5ee7a62249d4faffa214df2c83d16e36f2500b"
+        }
+      ],
+      "prediction": [
+        "1198",
+        "thousand"
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "69c49833e848291d68baf1c593355b91",
+  "document_id": "f61a41683f7f540de066fccee869deee",
+  "page": 1,
+  "image_path": "data/pages/confirm30/f61a41683f7f540de066fccee869deee.png",
+  "question": "What is the number of shares outstanding as of September 30, 2018?",
+  "raw": "{\n  \"working\": \"Read the row 'Outstanding at September 30, 2018' under 'Number of Shares' column.\",\n  \"answer\": 2806364,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "2806364",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 37.07,
+  "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 2060,
+    "total_tokens": 2117,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

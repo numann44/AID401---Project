@@ -1,0 +1,100 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "percent_change",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "1,812",
+        "row_id": 6,
+        "value_id": 16,
+        "period_id": 11,
+        "column_id": 11,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 3,
+        "scale": "million"
+      },
+      {
+        "kind": "table",
+        "printed": "1,911",
+        "row_id": 6,
+        "value_id": 13,
+        "period_id": 9,
+        "column_id": 9,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 3,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "1,812",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Other assets",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(dollars in millions)",
+        "value_text": "1,812",
+        "region_id": "76945cd40e95dbfb460933bca4a4168ffb313b993d01f6d393b889fe0604a5c5"
+      },
+      {
+        "value": "1,911",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Other assets",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(dollars in millions)",
+        "value_text": "1,911",
+        "region_id": "76945cd40e95dbfb460933bca4a4168ffb313b993d01f6d393b889fe0604a5c5"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 37.157,
+  "calculator": {
+    "ok": true,
+    "answer": "5.46",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "5.46",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "c5cb9ec784458b3e74d5faaeb7d5923645aaecac0b1cca1388355959a9fcbcb5",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2377,
+      "total_tokens": 2385,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 37.157,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "5.46",
+    "percent"
+  ],
+  "accepted": true
+}

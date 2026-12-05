@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "1e5ce13a9815d301e24ed6723c396dc378ef0874e77b2ef4364f91982708c2c5",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 103, 1000, 375], \"reason\": \"The table heading and column headings are needed to correctly associate the data with the fiscal years. The current region includes the table but lacks the explicit heading that defines the data scope, which is necessary for accurate interpretation.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        103,
+        1000,
+        375
+      ],
+      "reason": "The table heading and column headings are needed to correctly associate the data with the fiscal years. The current region includes the table but lacks the explicit heading that defines the data scope, which is necessary for accurate interpretation."
+    },
+    "usage": {
+      "completion_tokens": 78,
+      "prompt_tokens": 2693,
+      "total_tokens": 2771,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 15.354,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    415
+  ]
+}

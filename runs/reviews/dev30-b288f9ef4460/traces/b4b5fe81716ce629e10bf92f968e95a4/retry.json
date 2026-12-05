@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "ebc61edf3e852d9dc4a9860082aed9c09c2b10722f693a8ba36d210cf5286644",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 334, 1000, 375], \"reason\": \"The table heading 'NOTE 12: GOODWILL' is necessary to provide context for the data below it, which includes the goodwill acquisitions for the Data Center Group in 2019. The heading is visible and correctly identifies the table's purpose.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        334,
+        1000,
+        375
+      ],
+      "reason": "The table heading 'NOTE 12: GOODWILL' is necessary to provide context for the data below it, which includes the goodwill acquisitions for the Data Center Group in 2019. The heading is visible and correctly identifies the table's purpose."
+    },
+    "usage": {
+      "completion_tokens": 89,
+      "prompt_tokens": 2242,
+      "total_tokens": 2331,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 45.866,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    681
+  ]
+}

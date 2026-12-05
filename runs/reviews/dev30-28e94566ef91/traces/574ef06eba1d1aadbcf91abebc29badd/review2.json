@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "e27bf1e369b1c570eaf1dd64f73965a0718b0aff57237198ae4bbefc1b513fc6",
+    "raw": "{\"status\": \"supported\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2.0\", \"row\": \"maturities and repayments of senior notes during fiscal 2019\", \"column\": \"2019\", \"scale_quote\": \"Dollars in millions\", \"period\": \"fiscal 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"6.0\", \"row\": \"maturities and repayments of senior notes during fiscal 2018\", \"column\": \"2018\", \"scale_quote\": \"Dollars in millions\", \"period\": \"fiscal 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The text explicitly states: '...partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018.' The total is the sum of these two values: $2.0 billion + $6.0 billion = $8.0 billion. Since the table header specifies '(Dollars in millions)', the answer is 8000 million.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "2.0",
+          "row": "maturities and repayments of senior notes during fiscal 2019",
+          "column": "2019",
+          "scale_quote": "Dollars in millions",
+          "period": "fiscal 2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "6.0",
+          "row": "maturities and repayments of senior notes during fiscal 2018",
+          "column": "2018",
+          "scale_quote": "Dollars in millions",
+          "period": "fiscal 2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The text explicitly states: '...partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018.' The total is the sum of these two values: $2.0 billion + $6.0 billion = $8.0 billion. Since the table header specifies '(Dollars in millions)', the answer is 8000 million."
+    },
+    "usage": {
+      "completion_tokens": 308,
+      "prompt_tokens": 2197,
+      "total_tokens": 2505,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 52.578,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 52.578,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

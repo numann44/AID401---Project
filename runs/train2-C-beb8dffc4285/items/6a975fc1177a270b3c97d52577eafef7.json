@@ -1,0 +1,241 @@
+{
+  "question_id": "6a975fc1177a270b3c97d52577eafef7",
+  "document_id": "5234f98bb83149f43344086a551cb9b2",
+  "page": 1,
+  "image_path": "data/examples/5234f98bb83149f43344086a551cb9b2.png",
+  "question": "What were the amount of contract assets in 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "no_progress",
+  "calls": 3,
+  "tools_used": 3,
+  "crop_attempts": 2,
+  "seconds": 55.673,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table under section (11) Other Non-Current Assets shows the breakdown of assets for December 31, 2019 and 2018. The row labeled 'Contract assets' has the value $37.8 million for 2019, which is the requested information.",
+          "box": [
+            76,
+            397,
+            916,
+            420
+          ],
+          "action": "inspect"
+        },
+        "raw": "{\n  \"observation\": \"The table under section (11) Other Non-Current Assets shows the breakdown of assets for December 31, 2019 and 2018. The row labeled 'Contract assets' has the value $37.8 million for 2019, which is the requested information.\",\n  \"box\": [76, 397, 916, 420]\n}",
+        "finish_reason": "stop",
+        "seconds": 33.277,
+        "usage": {
+          "completion_tokens": 100,
+          "prompt_tokens": 2072,
+          "total_tokens": 2172,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      "requested_crop_box": [
+        76,
+        397,
+        916,
+        420
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "5234f98bb83149f43344086a551cb9b2",
+          "page": 1,
+          "box": [
+            0.076,
+            0.397,
+            0.916,
+            0.42
+          ],
+          "crop_path": "runs/train2-C-beb8dffc4285/crops/6a975fc1177a270b3c97d52577eafef7/1.png",
+          "size_px": [
+            2079,
+            74
+          ],
+          "seconds": 0.024,
+          "sha256": "e90a5a0487ac3460aa00b9868df3cb1a0663421875da38e941b03379f41000c4"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Contract assets\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"37.8\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Contract assets",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "37.8",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "5234f98bb83149f43344086a551cb9b2:p1:e90a5a0487ac"
+              }
+            ]
+          },
+          "region_id": "5234f98bb83149f43344086a551cb9b2:p1:e90a5a0487ac",
+          "usage": {
+            "completion_tokens": 102,
+            "prompt_tokens": 538,
+            "total_tokens": 640,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 11.374
+        },
+        "ocr": {
+          "region_id": "5234f98bb83149f43344086a551cb9b2:p1:e90a5a0487ac",
+          "lines": [
+            "Property records database",
+            "60.1",
+            "59.9",
+            "170"
+          ],
+          "seconds": 0.424
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Property records database | 60.1 | 59.9 | 170"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 45.103,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "5234f98bb83149f43344086a551cb9b2:p1:e90a5a0487ac",
+            "box": [
+              76,
+              397,
+              916,
+              420
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Contract assets",
+            "period": "2019",
+            "value": "37.8",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "unconfirmed_year",
+                "message": "The crop OCR could not confirm the claimed year.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Property records database | 60.1 | 59.9 | 170"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The OCR result for 'Contract assets' in 2019 is $37.8 million, but the validation failed due to unconfirmed year and scale.",
+          "action": "inspect",
+          "box": [
+            76,
+            397,
+            916,
+            420
+          ],
+          "ids": [],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The OCR result for 'Contract assets' in 2019 is $37.8 million, but the validation failed due to unconfirmed year and scale.\", \"action\": \"inspect\", \"box\": [76, 397, 916, 420], \"ids\": [],\"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 10.569,
+        "usage": {
+          "completion_tokens": 84,
+          "prompt_tokens": 2463,
+          "total_tokens": 2547,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "requested_crop_box": [
+        76,
+        397,
+        916,
+        420
+      ],
+      "feedback": {
+        "error": "unchanged_region",
+        "box": [
+          76,
+          397,
+          916,
+          420
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 55.673,
+      "stop_reason": "no_progress"
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "question_id": "28e65b6770f0908e3049b919714bffdd",
+  "document_id": "0069c940cfca223b2789cbbcc846b038",
+  "page": 1,
+  "image_path": "data/pages/dev/0069c940cfca223b2789cbbcc846b038.png",
+  "question": "What was the Free Cash flow in 2019?",
+  "prediction": [
+    "497",
+    "million"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_read",
+  "calls": 3,
+  "tools_used": 2,
+  "crop_attempts": 1,
+  "seconds": 178.438,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            187,
+            467,
+            800,
+            487
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    187,\n    467,\n    800,\n    487\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 82.124,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 1885,
+          "total_tokens": 1939,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        34,
+        317,
+        953,
+        562
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "0069c940cfca223b2789cbbcc846b038",
+          "page": 1,
+          "box": [
+            0.034,
+            0.317,
+            0.953,
+            0.562
+          ],
+          "crop_path": "runs/dev30-B-a60b89d7dafb/crops/28e65b6770f0908e3049b919714bffdd/1.png",
+          "size_px": [
+            2082,
+            785
+          ],
+          "seconds": 0.068,
+          "sha256": "63119af89cac96c4d653d2aea5c87b11847927641ab86de82a36dcc7c2b561d3"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Free Cash Flow (non-U.S. GAAP measure)\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"$ 497\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Free Cash Flow (non-U.S. GAAP measure)",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "$ 497",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "0069c940cfca223b2789cbbcc846b038:p1:63119af89cac"
+              }
+            ]
+          },
+          "region_id": "0069c940cfca223b2789cbbcc846b038:p1:63119af89cac",
+          "usage": {
+            "completion_tokens": 109,
+            "prompt_tokens": 2032,
+            "total_tokens": 2141,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 76.943
+        },
+        "ocr": {
+          "region_id": "0069c940cfca223b2789cbbcc846b038:p1:63119af89cac",
+          "lines": [
+            "(1)",
+            "2019",
+            "Net cash from operating activities",
+            "Net cash used in investing activities",
+            "Excluding:",
+            "Payment for purchase and proceeds from sale of",
+            "marketable securities, and net cash variation for",
+            "joint ventures deconsolidation",
+            "Payment for purchase and proceeds from sale of",
+            "tangible and intangible assets, payment for",
+            "business acquisitions(!)",
+            "Free Cash Flow (non-U.S. GAAP measure)",
+            "$",
+            "1,869",
+            "(1,172)",
+            "2018",
+            "(In millions)",
+            "$",
+            "1,845",
+            "(1,212)",
+            "2017",
+            "(200)",
+            "(100)",
+            "(1,372)",
+            "497",
+            "$",
+            "(1,312)",
+            "533",
+            "1,677",
+            "(1,468)",
+            "99",
+            "(1,369)",
+            "308",
+            "Reflects the total of the following line items reconciled with our Consolidated Statements of Cash Flows relating to the investing",
+            "activities: Payment for purchase of tangible assets, Proceeds from sale of tangible assets, Payment for purchase of intangible assets,",
+            "Payment for purchase of financial assets, Proceeds from sale of financial assets, Payment for disposal of equity investment, Proceeds",
+            "received in sale of businesses, Payment for business acquisitions, net of cash and cash equivalents acquired."
+          ],
+          "seconds": 1.078
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "(1) | 2019 | Net cash from operating activities | Net cash used in investing activities | Excluding: | Payment for purchase and proceeds from sale of | marketable securities, and net cash variation for | joint ventures deconsolidation | Payment for purchase and proceeds from sale of | tangible and intangible assets, payment for | business acquisitions(!) | Free Cash Flow (non-U.S. GAAP measure) | $ | 1,869 | (1,172) | 2018 | (In millions) | $ | 1,845 | (1,212) | 2017 | (200) "
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 160.22,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "0069c940cfca223b2789cbbcc846b038:p1:63119af89cac",
+            "box": [
+              34,
+              317,
+              953,
+              562
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Free Cash Flow (non-U.S. GAAP measure)",
+            "period": "2019",
+            "value": "$ 497",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "(1) | 2019 | Net cash from operating activities | Net cash used in investing activities | Excluding: | Payment for purchase and proceeds from sale of | marketable securities, and net cash variation for | joint ventures deconsolidation | Payment for purchase and proceeds from sale of | tangible and intangible assets, payment for | business acquisitions(!) | Free Cash Flow (non-U.S. GAAP measure) | $ | 1,869 | (1,172) | 2018 | (In millions) | $ | 1,845 | (1,212) | 2017 | (200) "
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The Free Cash Flow for 2019 is explicitly stated in the table as $497 million.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The Free Cash Flow for 2019 is explicitly stated in the table as $497 million.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 18.215,
+        "usage": {
+          "completion_tokens": 72,
+          "prompt_tokens": 2371,
+          "total_tokens": 2443,
+          "prompt_tokens_details": {
+            "cached_tokens": 1755
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "source_ids": [
+          "r1v1"
+        ],
+        "prediction": [
+          "497",
+          "million"
+        ]
+      },
+      "tool_cost": 0,
+      "tools_used": 2,
+      "elapsed_seconds": 178.438,
+      "stop_reason": "verified_read"
+    }
+  ]
+}

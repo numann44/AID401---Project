@@ -1,0 +1,330 @@
+{
+  "question_id": "4db1602aaf9f7887ddd4f1cfea6609c5",
+  "document_id": "3fa3766530d2f9f7c533e997f5d7a5dd",
+  "page": 1,
+  "image_path": "data/pages/dev/3fa3766530d2f9f7c533e997f5d7a5dd.png",
+  "question": "What is the total goodwill acquired in the Network Software & Systems segment from 2018 to 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "model_abstained",
+  "calls": 3,
+  "tools_used": 2,
+  "crop_attempts": 1,
+  "seconds": 110.554,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            73,
+            637,
+            927,
+            737
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    73,\n    637,\n    927,\n    737\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 38.362,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2098,
+          "total_tokens": 2151,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        487,
+        1000,
+        812
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "3fa3766530d2f9f7c533e997f5d7a5dd",
+          "page": 1,
+          "box": [
+            0.0,
+            0.487,
+            1.0,
+            0.812
+          ],
+          "crop_path": "runs/dev30-C-7a97196e6355/crops/4db1602aaf9f7887ddd4f1cfea6609c5/1.png",
+          "size_px": [
+            2473,
+            1041
+          ],
+          "seconds": 0.038,
+          "sha256": "27a6b1d8ee5d32293c9d96c3e5a7124d36d9692c7a1437673d152f84bdc73ede"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Goodwill acquired\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"1,303.6\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    },\n    {\n      \"label\": \"Goodwill acquired\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"1,447.0\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Goodwill acquired",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "1,303.6",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:27a6b1d8ee5d"
+              },
+              {
+                "label": "Goodwill acquired",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "1,447.0",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:27a6b1d8ee5d"
+              }
+            ]
+          },
+          "region_id": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:27a6b1d8ee5d",
+          "usage": {
+            "completion_tokens": 194,
+            "prompt_tokens": 2421,
+            "total_tokens": 2615,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 58.624
+        },
+        "ocr": {
+          "region_id": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:27a6b1d8ee5d",
+          "lines": [
+            "→ 107.7",
+            "P.20.1",
+            "Depreciation and amortization expense related to property, plant and equipment was $49.2, $49.5 and $49.5 for the years ended",
+            "December 31, 2019, 2018 and 2017, respectively.",
+            "(5) GOODWILL AND OTHER INTANGIBLE ASSETS",
+            "The carrying value of goodwill by segment was as follows:",
+            "Balances at December 31, 2017",
+            "Goodwill acquired",
+            "Goodwill related to assets held for sale",
+            "Currency translation adjustments",
+            "Reclassifications and other",
+            "Balances at December 31, 2018",
+            "Goodwill acquired",
+            "Currency translation adjustments",
+            "Reclassifications and other",
+            "Balances at December 31, 2019",
+            "Application",
+            "Software",
+            "$ 4,565.4",
+            "684.4",
+            "(17.0)",
+            "3.3",
+            "$ 5,236.1",
+            "143.4",
+            "8.3",
+            "1.6",
+            "$ 5,389.4",
+            "Network",
+            "Software &",
+            "Systems",
+            "$ 2,591.3",
+            "33.1",
+            "(2.3)",
+            "1.6",
+            "$ 2,623.7",
+            "1,303.6",
+            "8.8",
+            "(2.6)",
+            "$ 3,933.5",
+            "Measurement &",
+            "Analytical",
+            "Solutions",
+            "$ 1,345.4",
+            "(156.2)",
+            "(14.5)",
+            "$ 1,174.7",
+            "3.3",
+            "—",
+            "$ 1,178.0",
+            "Process",
+            "Technologies",
+            "$ 318.2",
+            "(5.9)",
+            "$ 312.3",
+            "2.2",
+            "—",
+            "$ 314.5",
+            "Total",
+            "$ 8,820.3",
+            "717.5",
+            "(156.2)",
+            "(39.7)",
+            "4.9",
+            "$ 9,346.8",
+            "1,447.0",
+            "22.6",
+            "(1.0)",
+            "$ 10,815.4",
+            "Reclassifications and other during the year ended December 31, 2019 were due primarily to tax adjustments for acquisitions in 2019"
+          ],
+          "seconds": 1.071
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "→ 107.7 | P.20.1 | Depreciation and amortization expense related to property, plant and equipment was $49.2, $49.5 and $49.5 for the years ended | December 31, 2019, 2018 and 2017, respectively. | (5) GOODWILL AND OTHER INTANGIBLE ASSETS | The carrying value of goodwill by segment was as follows: | Balances at December 31, 2017 | Goodwill acquired | Goodwill related to assets held for sale | Currency translation adjustments | Reclassifications and other | Balances at December"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 98.1,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "3fa3766530d2f9f7c533e997f5d7a5dd:p1:27a6b1d8ee5d",
+            "box": [
+              0,
+              487,
+              1000,
+              812
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Goodwill acquired",
+            "period": "2018",
+            "value": "1,303.6",
+            "unit": "dollar",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Goodwill acquired",
+            "period": "2019",
+            "value": "1,447.0",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "difference",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 1
+              }
+            ]
+          },
+          "visible_text_excerpt": "→ 107.7 | P.20.1 | Depreciation and amortization expense related to property, plant and equipment was $49.2, $49.5 and $49.5 for the years ended | December 31, 2019, 2018 and 2017, respectively. | (5) GOODWILL AND OTHER INTANGIBLE ASSETS | The carrying value of goodwill by segment was as follows: | Balances at December 31, 2017 | Goodwill acquired | Goodwill related to assets held for sale | Currency translation adjustments | Reclassifications and other | Balances at December"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The OCR failed to confirm the scale for the goodwill values, making direct calculation impossible.",
+          "action": "abstain",
+          "box": [],
+          "ids": [],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The OCR failed to confirm the scale for the goodwill values, making direct calculation impossible.\", \"action\": \"abstain\", \"box\": [],\"ids\": [],\"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 12.453,
+        "usage": {
+          "completion_tokens": 51,
+          "prompt_tokens": 2674,
+          "total_tokens": 2725,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "→ 107.7 | P.20.1 | Depreciation and amortization expense related to property, plant and equipment was $49.2, $49.5 and $49.5 for the years ended | December 31, 2019, 2018 and 2017, respectively. | (5) GOODWILL AND OTHER INTANGIBLE ASSETS | The carrying value of goodwill by segment was as follows: | Balances at December 31, 2017 | Goodwill acquired | Goodwill related to assets held for sale | Currency translation adjustments | Reclassifications and other | Balances at December"
+      },
+      "tool_cost": 0,
+      "tools_used": 2,
+      "elapsed_seconds": 110.554,
+      "stop_reason": "model_abstained"
+    }
+  ]
+}

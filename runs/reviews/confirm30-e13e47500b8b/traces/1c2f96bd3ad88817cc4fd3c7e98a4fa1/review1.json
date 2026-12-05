@@ -1,0 +1,52 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "3,376",
+        "row_id": 17,
+        "value_id": 18,
+        "period_id": 1,
+        "column_id": 1,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 0,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "3,376",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "In-game net revenues (1)",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "recognized, and in-game net revenues (amounts in millions):",
+        "value_text": "3,376",
+        "region_id": "993beea63026ba5e0af9ae6898454cd047835790e06877c55d70b35374d93d8b"
+      }
+    ],
+    "prediction": [
+      "3376",
+      "million"
+    ]
+  },
+  "calls": 0,
+  "tools": 0,
+  "seconds": 0.0,
+  "candidate": [
+    "3376",
+    "million"
+  ],
+  "accepted": true,
+  "corroborated_draft": true
+}

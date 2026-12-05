@@ -1,0 +1,58 @@
+{
+  "question_id": "69c49833e848291d68baf1c593355b91",
+  "document_id": "f61a41683f7f540de066fccee869deee",
+  "page": 1,
+  "image_path": "data/pages/confirm30/f61a41683f7f540de066fccee869deee.png",
+  "question": "What is the number of shares outstanding as of September 30, 2018?",
+  "prediction": [
+    "2806364",
+    ""
+  ],
+  "draft": [
+    "2806364",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 234.622,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/69c49833e848291d68baf1c593355b91/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.021
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/69c49833e848291d68baf1c593355b91/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 62.775
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/69c49833e848291d68baf1c593355b91/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 14.633
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/69c49833e848291d68baf1c593355b91/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.821
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/69c49833e848291d68baf1c593355b91/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 79.302
+    }
+  ]
+}

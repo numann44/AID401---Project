@@ -1,0 +1,18 @@
+{
+  "question_id": "32a3f7e8334a22c49ca63463f8c1b562",
+  "document_id": "5564a04e9402d5a3d313fc72a7e028e3",
+  "page": 1,
+  "image_path": "data/pages/dev/5564a04e9402d5a3d313fc72a7e028e3.png",
+  "question": "What was the percentage change in the other assets from 2018 to 2019?",
+  "prediction": [
+    "5.46",
+    "percent"
+  ],
+  "answer_source": "agent",
+  "fallback_attempted": false,
+  "strict_stop": "verified_calculation",
+  "trace_path": "runs/dev30-C-985d1706171d/items/32a3f7e8334a22c49ca63463f8c1b562.json",
+  "baseline_item": null,
+  "calls": 4,
+  "seconds": 130.271
+}

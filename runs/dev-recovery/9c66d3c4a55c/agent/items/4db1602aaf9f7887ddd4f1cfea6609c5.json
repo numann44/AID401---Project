@@ -1,0 +1,18 @@
+{
+  "question_id": "4db1602aaf9f7887ddd4f1cfea6609c5",
+  "document_id": "3fa3766530d2f9f7c533e997f5d7a5dd",
+  "page": 1,
+  "image_path": "data/pages/dev/3fa3766530d2f9f7c533e997f5d7a5dd.png",
+  "question": "What is the total goodwill acquired in the Network Software & Systems segment from 2018 to 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "answer_source": "unanswered",
+  "fallback_attempted": false,
+  "strict_stop": "model_abstained",
+  "trace_path": "runs/dev30-C-985d1706171d/items/4db1602aaf9f7887ddd4f1cfea6609c5.json",
+  "baseline_item": null,
+  "calls": 3,
+  "seconds": 137.292
+}

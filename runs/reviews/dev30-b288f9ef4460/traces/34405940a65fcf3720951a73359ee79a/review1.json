@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "8b40f237326d60e2ce0234b2acf7b4c21d97fcb398376e12bbbd35f6b13925ce",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"19694\", \"row\": \"Total assets\", \"column\": \"2019\", \"scale_quote\": \"in millions\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"19694\", \"row\": \"Total assets\", \"column\": \"2019\", \"scale_quote\": \"in millions\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The value for 'Total assets' in the 'Segment Assets Fiscal Year End' table for the year 2019 is explicitly stated as $19,694 million. The OCR error in the indexed text ('19,69ął') does not affect the correct value read from the table.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "19694",
+          "row": "Total assets",
+          "column": "2019",
+          "scale_quote": "in millions",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "19694",
+          "row": "Total assets",
+          "column": "2019",
+          "scale_quote": "in millions",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The value for 'Total assets' in the 'Segment Assets Fiscal Year End' table for the year 2019 is explicitly stated as $19,694 million. The OCR error in the indexed text ('19,69ął') does not affect the correct value read from the table."
+    },
+    "usage": {
+      "completion_tokens": 228,
+      "prompt_tokens": 2829,
+      "total_tokens": 3057,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 64.577,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 64.577,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

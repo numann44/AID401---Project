@@ -1,0 +1,61 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect",
+      "action": "inspect",
+      "box": [
+        37,
+        537,
+        963,
+        560
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect\",\n  \"action\": \"inspect\",\n  \"box\": [\n    37,\n    537,\n    963,\n    560\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 38.218,
+    "usage": {
+      "completion_tokens": 51,
+      "prompt_tokens": 2102,
+      "total_tokens": 2153,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    37,
+    537,
+    963,
+    560
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "2f953cd75c08f708a2e239ce7a81bdd7",
+    "page": 1,
+    "box": [
+      0.037,
+      0.537,
+      0.963,
+      0.56
+    ],
+    "crop_path": "runs/reviews/confirm30-e13e47500b8b/crops/401e530166050ab76833ef32249a987e/1.png",
+    "size_px": [
+      2291,
+      75
+    ],
+    "sha256": "91ba8122f98a69bfa31bda76376862a8f2177e33aab2df6671d4ed2634c75f12",
+    "seconds": 0.016
+  },
+  "layout": [
+    {
+      "text": "As of December 31, 2019, total compensation cost not yet recognized related to unvested RSUs was approximately D.8 million, which is expected to be recognized over a",
+      "box": [
+        -1.7415863549834095e-08,
+        0.47368420067190353,
+        0.9767442033111216,
+        0.9130434891385076
+      ]
+    }
+  ],
+  "ocr_seconds": 0.471
+}

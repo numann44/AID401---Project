@@ -1,0 +1,58 @@
+{
+  "question_id": "0f1bd1c1c768f7a45639ec1ac8ef42ba",
+  "document_id": "655b1f6aa9c1e5daf366f0ab9014687b",
+  "page": 1,
+  "image_path": "data/pages/dev/655b1f6aa9c1e5daf366f0ab9014687b.png",
+  "question": "What is the year on year percentage change in domestic discount rate between 2018 and 2019?",
+  "prediction": [
+    "0.25",
+    "percent"
+  ],
+  "draft": [
+    "0.25",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Incomplete model judgment.",
+  "calls": 6,
+  "seconds": 275.413,
+  "tools_used": 5,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-d3a968cd2de5/traces/0f1bd1c1c768f7a45639ec1ac8ef42ba/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 45.147
+    },
+    {
+      "record": "runs/reviews/dev30-d3a968cd2de5/traces/0f1bd1c1c768f7a45639ec1ac8ef42ba/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 62.134
+    },
+    {
+      "record": "runs/reviews/dev30-d3a968cd2de5/traces/0f1bd1c1c768f7a45639ec1ac8ef42ba/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 45.153
+    },
+    {
+      "record": "runs/reviews/dev30-d3a968cd2de5/traces/0f1bd1c1c768f7a45639ec1ac8ef42ba/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.498
+    },
+    {
+      "record": "runs/reviews/dev30-d3a968cd2de5/traces/0f1bd1c1c768f7a45639ec1ac8ef42ba/review2.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 80.487
+    }
+  ]
+}

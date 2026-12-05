@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "83bcf0fa5e62e4fec1217bed35fbec5622462f771187c3cf4783a63e5ad339f2",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 327, 1000, 400], \"reason\": \"The previous region includes the table but not its heading. The heading 'Shares Excluded From Dilutive Effect' is part of the table's context and should be included for completeness. The new region will include the heading and the table row for 2018.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        327,
+        1000,
+        400
+      ],
+      "reason": "The previous region includes the table but not its heading. The heading 'Shares Excluded From Dilutive Effect' is part of the table's context and should be included for completeness. The new region will include the heading and the table row for 2018."
+    },
+    "usage": {
+      "completion_tokens": 90,
+      "prompt_tokens": 2082,
+      "total_tokens": 2172,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 40.848,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    327,
+    1000,
+    400
+  ]
+}

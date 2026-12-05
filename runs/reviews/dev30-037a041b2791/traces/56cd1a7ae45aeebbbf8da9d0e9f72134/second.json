@@ -1,0 +1,47 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "13c5057e813cedb2666f3422749a2070",
+    "page": 1,
+    "box": [
+      0.0,
+      0.247,
+      1.0,
+      0.275
+    ],
+    "crop_path": "runs/reviews/dev30-037a041b2791/crops/56cd1a7ae45aeebbbf8da9d0e9f72134/2.png",
+    "size_px": [
+      2473,
+      91
+    ],
+    "sha256": "0f4fb7117d202d50ac97878475335d2d92baa29ffe499d6503d654bb0709255c",
+    "seconds": 0.006
+  },
+  "layout": [
+    {
+      "box": [
+        0.03924417966503898,
+        3.94644694701185e-09,
+        0.6148255876360627,
+        0.3076923036648891
+      ],
+      "text": "consıdered antıdılutıve in nature. No shares were consıdered antidılutıve for the year ended September 30, 201T."
+    },
+    {
+      "box": [
+        0.04069768237062221,
+        0.7282608655574571,
+        0.9331395267711377,
+        0.9615384663019533
+      ],
+      "text": "Ise of Estimates• The nrenaration of financial statements in conformitv with accountino princinles oenerallv accented in the United States of America requires management"
+    }
+  ],
+  "ocr_seconds": 0.389,
+  "box": [
+    0,
+    247,
+    1000,
+    275
+  ]
+}

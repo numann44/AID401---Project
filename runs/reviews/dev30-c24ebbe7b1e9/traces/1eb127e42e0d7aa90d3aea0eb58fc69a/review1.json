@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "98c42744412c6eb667730bbade43145625c7127c864ec7b10329f30e4c3c274f",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"83.2\", \"row\": \"UK\", \"column\": \"Year-ended 31 March 2019\", \"scale_quote\": \"$M\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"73.5\", \"row\": \"UK\", \"column\": \"Year-ended 31 March 2018 Restated\", \"scale_quote\": \"$M\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The change in revenue from external customers from UK in 2019 from 2018 is explicitly stated as 83.2 - 73.5 = 9.7 million dollars in the table. The full-page draft correctly identifies this value as 9.7 million, matching the literal evidence.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "83.2",
+          "row": "UK",
+          "column": "Year-ended 31 March 2019",
+          "scale_quote": "$M",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "73.5",
+          "row": "UK",
+          "column": "Year-ended 31 March 2018 Restated",
+          "scale_quote": "$M",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The change in revenue from external customers from UK in 2019 from 2018 is explicitly stated as 83.2 - 73.5 = 9.7 million dollars in the table. The full-page draft correctly identifies this value as 9.7 million, matching the literal evidence."
+    },
+    "usage": {
+      "completion_tokens": 240,
+      "prompt_tokens": 2693,
+      "total_tokens": 2933,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 62.574,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 62.574,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

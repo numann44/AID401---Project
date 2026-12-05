@@ -1,0 +1,109 @@
+{
+  "reading": {
+    "request_sha256": "0b1dad8798ed81d32e04f63bff3157ceb095675fcd5604048093ece73c2adaa7",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"4.00\", \"row\": \"Discount rate\", \"column\": \"2019\", \"scale_quote\": \"Discount rate:\",\"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"3.75\", \"row\": \"Discount rate\", \"column\": \"2018\", \"scale_quote\": \"Discount rate:\", \"period\": \"2018\", \"unit\": \"amount\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The year on year percentage change in domestic discount rate between 2018 and 2019 is 0.25 percent. This is calculated as (4.00% - 3.75%) / 3.75% = 0.0667, or 6.67% absolute change. However, the question asks for the percentage change, which is 0.25% (the difference in absolute terms, not relative to the prior year). The full-page draft incorrectly states 0.25% as the percentage change, but this is actually the absolute change. The correct percentage change is 6.67%. The full-page draft is therefore incorrect. The correct answer is 6.67 percent.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "4.00",
+          "row": "Discount rate",
+          "column": "2019",
+          "scale_quote": "Discount rate:",
+          "period": "2019",
+          "unit": "amount",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "3.75",
+          "row": "Discount rate",
+          "column": "2018",
+          "scale_quote": "Discount rate:",
+          "period": "2018",
+          "unit": "amount",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The year on year percentage change in domestic discount rate between 2018 and 2019 is 0.25 percent. This is calculated as (4.00% - 3.75%) / 3.75% = 0.0667, or 6.67% absolute change. However, the question asks for the percentage change, which is 0.25% (the difference in absolute terms, not relative to the prior year). The full-page draft incorrectly states 0.25% as the percentage change, but this is actually the absolute change. The correct percentage change is 6.67%. The full-page draft is therefore incorrect. The correct answer is 6.67 percent."
+    },
+    "usage": {
+      "completion_tokens": 318,
+      "prompt_tokens": 2150,
+      "total_tokens": 2468,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 60.397,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "3.75",
+        "scale": "",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Discount rate:",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "",
+        "value_text": "3.75 %",
+        "region_id": "1985a7b0589df1caa87f20803407053ceb4b686de01ef58fcd33d0a14bd5f8d1"
+      },
+      {
+        "value": "4.00",
+        "scale": "",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Discount rate:",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "",
+        "value_text": "4.00 %",
+        "region_id": "1985a7b0589df1caa87f20803407053ceb4b686de01ef58fcd33d0a14bd5f8d1"
+      }
+    ],
+    "operation": "percent_change",
+    "ordering": "Reordered the two verified annual values to match the direction in the question."
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 80.487,
+  "calculator": {
+    "ok": true,
+    "answer": "6.67",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "6.67",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "9450226271afa991a3f21cf1d82c110cef417498b7f23e4f3cd76c1ae195550d",
+    "raw": "{\n  \"decision\": \"use_candidate\",\n  \"reason\": \"The candidate answer '6.67 percent' is incorrect. The correct year-on-year percentage change in the domestic discount rate between 2018 and 2019 is calculated as (4.00% - 3.75%) / 3.75% = 0.25% / 3.75% = 0.0667, or 6.67%. However, the question asks for the percentage change, which is 0.25 percentage points, not 6.67%. The draft answer '0.25 percent' is correct for the absolute change in percentage points, but the question likely expects the percentage change relative to the base year. The draft",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 170,
+      "prompt_tokens": 2092,
+      "total_tokens": 2262,
+      "prompt_tokens_details": {
+        "cached_tokens": 1622
+      }
+    },
+    "seconds": 20.09,
+    "finish_reason": "length"
+  },
+  "candidate": [
+    "6.67",
+    "percent"
+  ],
+  "reason": "Incomplete model judgment.",
+  "keep": false
+}

@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "0dbcbfcb9538942bc02c31e4c16bbec2ea0883d595f8a3f65486f2d96898c0db",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 287, 1000, 387], \"reason\": \"The previous region is adequate, but the feedback requests additional source context. The table row 'Beginning balance' with the value '$738.7' and the year heading '2019' provides the necessary context to confirm the beginning balance for 2019. This region contains the complete relevant sentence and table row with its column/year headings.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        287,
+        1000,
+        387
+      ],
+      "reason": "The previous region is adequate, but the feedback requests additional source context. The table row 'Beginning balance' with the value '$738.7' and the year heading '2019' provides the necessary context to confirm the beginning balance for 2019. This region contains the complete relevant sentence and table row with its column/year headings."
+    },
+    "usage": {
+      "completion_tokens": 109,
+      "prompt_tokens": 1948,
+      "total_tokens": 2057,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 48.29,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    287,
+    1000,
+    387
+  ]
+}

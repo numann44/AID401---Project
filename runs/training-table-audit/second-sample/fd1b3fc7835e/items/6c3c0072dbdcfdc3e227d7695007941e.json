@@ -1,0 +1,85 @@
+{
+  "question_id": "6c3c0072dbdcfdc3e227d7695007941e",
+  "document_id": "b35a0d6690a4b84a8e68c854f51b9748",
+  "question": "What was the percentage change in total equity investments from 2018 to 2019?",
+  "pdf_sha256": "9484ea0c7815a668c44190be661e6cceb33fb03d09154db7e0adea4e7473b82e",
+  "prediction": [
+    "155.49",
+    "percent"
+  ],
+  "actions": {
+    "proposal": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "88,694",
+          "row_id": 36,
+          "value_id": 59,
+          "period_id": 18,
+          "column_id": 18,
+          "period": "2018",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 19,
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "226,602",
+          "row_id": 36,
+          "value_id": 55,
+          "period_id": 17,
+          "column_id": 17,
+          "period": "2019",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 19,
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "auto"
+    },
+    "verification": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "88,694",
+          "scale": "thousand",
+          "unit": "amount",
+          "period": "2018",
+          "label": "Total equity investments..",
+          "period_quote": "2018",
+          "column": "2018",
+          "scale_quote": "(In thousands)",
+          "value_text": "$88,694",
+          "region_id": "3687e2b67e03dace9c8e65db16bf18a8a02ec6ac11a9cc848aa4a59983dd365b"
+        },
+        {
+          "value": "226,602",
+          "scale": "thousand",
+          "unit": "amount",
+          "period": "2019",
+          "label": "Total equity investments..",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "(In thousands)",
+          "value_text": "$226,602",
+          "region_id": "3687e2b67e03dace9c8e65db16bf18a8a02ec6ac11a9cc848aa4a59983dd365b"
+        }
+      ],
+      "operation": "percent_change"
+    },
+    "result": {
+      "ok": true,
+      "answer": "155.49",
+      "unit": "rate",
+      "scale": "percent",
+      "prediction": [
+        "155.49",
+        "percent"
+      ]
+    }
+  }
+}

@@ -1,0 +1,630 @@
+{
+  "question_id": "f3137e99edbb27d4cb15d9e6520c730e",
+  "document_id": "db42f6e5a29d64137be36d103f88f114",
+  "page": 1,
+  "image_path": "data/pages/dev/db42f6e5a29d64137be36d103f88f114.png",
+  "question": "What is the average investment income between 2018 and 2019? ",
+  "prediction": [
+    "559",
+    "million"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_calculation",
+  "calls": 4,
+  "tools_used": 3,
+  "crop_attempts": 1,
+  "seconds": 125.073,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            530,
+            137,
+            950,
+            156
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    530,\n    137,\n    950,\n    156\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 43.522,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 1892,
+          "total_tokens": 1946,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        425,
+        0,
+        1000,
+        231
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "db42f6e5a29d64137be36d103f88f114",
+          "page": 1,
+          "box": [
+            0.425,
+            0.0,
+            1.0,
+            0.231
+          ],
+          "crop_path": "runs/dev30-C-985d1706171d/crops/f3137e99edbb27d4cb15d9e6520c730e/1.png",
+          "size_px": [
+            1302,
+            740
+          ],
+          "seconds": 0.038,
+          "sha256": "bbc7e9b7578a217b2c390120bc069fad036e389bdf5e5dadef6b740acbb00c0f"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"average\",\n  \"evidence\": [\n    {\n      \"label\": \"Investment income\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"433\",\n      \"unit\": \"€m\",\n      \"unit_quote\": \"€m\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    },\n    {\n      \"label\": \"Investment income\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"685\",\n      \"unit\": \"€m\",\n      \"unit_quote\": \"€m\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "average",
+            "evidence": [
+              {
+                "label": "Investment income",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "433",
+                "unit": "€m",
+                "unit_quote": "€m",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "db42f6e5a29d64137be36d103f88f114:p1:bbc7e9b7578a"
+              },
+              {
+                "label": "Investment income",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "685",
+                "unit": "€m",
+                "unit_quote": "€m",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "db42f6e5a29d64137be36d103f88f114:p1:bbc7e9b7578a"
+              }
+            ]
+          },
+          "region_id": "db42f6e5a29d64137be36d103f88f114:p1:bbc7e9b7578a",
+          "usage": {
+            "completion_tokens": 186,
+            "prompt_tokens": 1357,
+            "total_tokens": 1543,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 39.711
+        },
+        "ocr": {
+          "region_id": "db42f6e5a29d64137be36d103f88f114:p1:bbc7e9b7578a",
+          "lines": [
+            "uring the year",
+            "to the adoption",
+            "o, reflecting",
+            "of Vodafone",
+            "eclined by 0.1%*.",
+            "Ith Africa, Turkey",
+            "UK",
+            "Net financing costs",
+            "Investment income",
+            "Financing costs",
+            "Net financing costs",
+            "Analysed as:",
+            "Net financing costs before interest on",
+            "settlement of tax issues",
+            "Overview",
+            "Strategic Report",
+            "Governance",
+            "Financials",
+            "Other information",
+            "2019",
+            "€m",
+            "433",
+            "(2,088)",
+            "(1,655)",
+            "2018",
+            "€m",
+            "685",
+            "(1,074)",
+            "(389)",
+            "(1,043)",
+            "(749)"
+          ],
+          "layout": [
+            {
+              "text": "uring the year",
+              "box": [
+                -9.090837660052476e-05,
+                0.5248426085473411,
+                0.14592424128047754,
+                0.584646442379953
+              ]
+            },
+            {
+              "text": "to the adoption",
+              "box": [
+                -0.00040420209379876416,
+                0.5848096022243696,
+                0.1493362953605383,
+                0.6320026861163671
+              ]
+            },
+            {
+              "text": "o, reflecting",
+              "box": [
+                -0.00028997576580513273,
+                0.7247266150163999,
+                0.11242515206487604,
+                0.7752733848544753
+              ]
+            },
+            {
+              "text": "of Vodafone",
+              "box": [
+                0.0014700178089465648,
+                0.7831076724708961,
+                0.1244900434343366,
+                0.8222977315657117
+              ]
+            },
+            {
+              "text": "eclined by 0.1%*.",
+              "box": [
+                -0.0014102667933636663,
+                0.8224127378466071,
+                0.16830770062530112,
+                0.9001925438290421
+              ]
+            },
+            {
+              "text": "Ith Africa, Turkey",
+              "box": [
+                -0.0005347738592893485,
+                0.8802989829668459,
+                0.16715672792807504,
+                0.9470252138974836
+              ]
+            },
+            {
+              "text": "UK",
+              "box": [
+                -2.1505375940521846e-10,
+                0.951351350972973,
+                0.03379416261136713,
+                0.9891891888108109
+              ]
+            },
+            {
+              "text": "Net financing costs",
+              "box": [
+                0.19778647584399206,
+                0.4465280156317678,
+                0.46580037873377705,
+                0.5083112133955716
+              ]
+            },
+            {
+              "text": "Investment income",
+              "box": [
+                0.19336779570581927,
+                0.6165367932236975,
+                0.3903754979487628,
+                0.657599125067718
+              ]
+            },
+            {
+              "text": "Financing costs",
+              "box": [
+                0.1963832921764154,
+                0.6783471932990591,
+                0.35196040536165923,
+                0.725517409627448
+              ]
+            },
+            {
+              "text": "Net financing costs",
+              "box": [
+                0.1948191740066736,
+                0.7280530492591062,
+                0.41340409312899745,
+                0.8019290487097898
+              ]
+            },
+            {
+              "text": "Analysed as:",
+              "box": [
+                0.19641238669610397,
+                0.8116760124605125,
+                0.3227888419767419,
+                0.8612969604272169
+              ]
+            },
+            {
+              "text": "Net financing costs before interest on",
+              "box": [
+                0.1958333331046748,
+                0.8686131387678591,
+                0.5708333331046748,
+                0.9202702690350281
+              ]
+            },
+            {
+              "text": "settlement of tax issues",
+              "box": [
+                0.1966205838599956,
+                0.9324324321621622,
+                0.4285714287140663,
+                0.9702702700000001
+              ]
+            },
+            {
+              "text": "Overview",
+              "box": [
+                0.6881720427094411,
+                0.08918918905405404,
+                0.7726574497754933,
+                0.12432432418918915
+              ]
+            },
+            {
+              "text": "Strategic Report",
+              "box": [
+                0.6864086932655507,
+                0.15380046562148353,
+                0.8327455549184465,
+                0.19646883140929883
+              ]
+            },
+            {
+              "text": "Governance",
+              "box": [
+                0.688079563602277,
+                0.21803375293578608,
+                0.7942553041621728,
+                0.25493921947944775
+              ]
+            },
+            {
+              "text": "Financials",
+              "box": [
+                0.6881114794160977,
+                0.28328522985473215,
+                0.7803985049263554,
+                0.31941747272764043
+              ]
+            },
+            {
+              "text": "Other information",
+              "box": [
+                0.6879176364095024,
+                0.3451523736662384,
+                0.848146793419301,
+                0.38592782738839315
+              ]
+            },
+            {
+              "text": "2019",
+              "box": [
+                0.7327188939564132,
+                0.5297297296199325,
+                0.7711213517137097,
+                0.5648648647550676
+              ]
+            },
+            {
+              "text": "€m",
+              "box": [
+                0.741935483704557,
+                0.5675675672972973,
+                0.7711213516001023,
+                0.5999999997297297
+              ]
+            },
+            {
+              "text": "433",
+              "box": [
+                0.7281105990376796,
+                0.6162162160890301,
+                0.7695852534155598,
+                0.6594594593322733
+              ]
+            },
+            {
+              "text": "(2,088)",
+              "box": [
+                0.7004608294073519,
+                0.6756756756159649,
+                0.7772657449219448,
+                0.7270270269673162
+              ]
+            },
+            {
+              "text": "(1,655)",
+              "box": [
+                0.698782652665145,
+                0.7399035917087162,
+                0.7804800199685274,
+                0.7979342459973432
+              ]
+            },
+            {
+              "text": "2018",
+              "box": [
+                0.8571428570967742,
+                0.5297297296126127,
+                0.8955453148540706,
+                0.5648648647477478
+              ]
+            },
+            {
+              "text": "€m",
+              "box": [
+                0.8663594468605991,
+                0.5675675673817567,
+                0.8955453147561443,
+                0.5972972971114865
+              ]
+            },
+            {
+              "text": "685",
+              "box": [
+                0.8509984638248849,
+                0.6162162161330561,
+                0.894009216513057,
+                0.6594594593762994
+              ]
+            },
+            {
+              "text": "(1,074)",
+              "box": [
+                0.8302758861809562,
+                0.66882510115373,
+                0.9027515890790667,
+                0.7290750122815937
+              ]
+            },
+            {
+              "text": "(389)",
+              "box": [
+                0.8387096771377367,
+                0.7405405401351352,
+                0.9032258061699947,
+                0.7891891887837837
+              ]
+            },
+            {
+              "text": "(1,043)",
+              "box": [
+                0.7018445893627586,
+                0.9273260568621509,
+                0.7776576601492889,
+                0.9811787773805208
+              ]
+            },
+            {
+              "text": "(749)",
+              "box": [
+                0.8446171110847762,
+                0.9261048831435041,
+                0.9019266675682662,
+                0.9738951166524648
+              ]
+            }
+          ],
+          "seconds": 5.111
+        }
+      },
+      "feedback": {
+        "operation_read": "average",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "uring the year | to the adoption | o, reflecting | of Vodafone | eclined by 0.1%*. | Ith Africa, Turkey | UK | Net financing costs | Investment income | Financing costs | Net financing costs | Analysed as: | Net financing costs before interest on | settlement of tax issues | Overview | Strategic Report | Governance | Financials | Other information | 2019 | €m | 433 | (2,088) | (1,655) | 2018 | €m | 685 | (1,074) | (389) | (1,043) | (749)"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 88.398,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "db42f6e5a29d64137be36d103f88f114:p1:bbc7e9b7578a",
+            "box": [
+              425,
+              0,
+              1000,
+              231
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Investment income",
+            "period": "2019",
+            "value": "433",
+            "unit": "€m",
+            "scale": "million"
+          },
+          "r1v2": {
+            "label": "Investment income",
+            "period": "2018",
+            "value": "685",
+            "unit": "€m",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "average",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "uring the year | to the adoption | o, reflecting | of Vodafone | eclined by 0.1%*. | Ith Africa, Turkey | UK | Net financing costs | Investment income | Financing costs | Net financing costs | Analysed as: | Net financing costs before interest on | settlement of tax issues | Overview | Strategic Report | Governance | Financials | Other information | 2019 | €m | 433 | (2,088) | (1,655) | 2018 | €m | 685 | (1,074) | (389) | (1,043) | (749)"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The average investment income between 2018 and 2019 is calculated by adding the 2019 value (€433 million) and the 2018 value (€685 million), then dividing by 2.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "average",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The average investment income between 2018 and 2019 is calculated by adding the 2019 value (€433 million) and the 2018 value (€685 million), then dividing by 2.\",\n  \"action\": \"calculate\",\n  \"box\": [],\n  \"ids\": [\"r1v1\", \"r1v2\"],\n  \"operation\": \"average\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 24.234,
+        "usage": {
+          "completion_tokens": 110,
+          "prompt_tokens": 2429,
+          "total_tokens": 2539,
+          "prompt_tokens_details": {
+            "cached_tokens": 1755
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "answer": "559",
+        "unit": "€m",
+        "scale": "million"
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 112.664,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "db42f6e5a29d64137be36d103f88f114:p1:bbc7e9b7578a",
+            "box": [
+              425,
+              0,
+              1000,
+              231
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Investment income",
+            "period": "2019",
+            "value": "433",
+            "unit": "€m",
+            "scale": "million"
+          },
+          "r1v2": {
+            "label": "Investment income",
+            "period": "2018",
+            "value": "685",
+            "unit": "€m",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "ok": true,
+          "answer": "559",
+          "unit": "€m",
+          "scale": "million"
+        },
+        "calculator_result": {
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "average",
+          "ok": true,
+          "answer": "559",
+          "unit": "€m",
+          "scale": "million"
+        },
+        "tools_left": 2,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The average investment income between 2018 and 2019 is calculated as (433 + 685) / 2 = 559 million euros.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "average",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The average investment income between 2018 and 2019 is calculated as (433 + 685) / 2 = 559 million euros.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\", \"r1v2\"],\n  \"operation\": \"average\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 12.39,
+        "usage": {
+          "completion_tokens": 95,
+          "prompt_tokens": 2296,
+          "total_tokens": 2391,
+          "prompt_tokens_details": {
+            "cached_tokens": 2215
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "calculator_result": {
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "average",
+          "ok": true,
+          "answer": "559",
+          "unit": "€m",
+          "scale": "million"
+        }
+      },
+      "tool_cost": 0,
+      "tools_used": 3,
+      "elapsed_seconds": 125.073,
+      "stop_reason": "verified_calculation"
+    }
+  ]
+}

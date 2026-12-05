@@ -1,0 +1,12 @@
+{
+  "direct": {
+    "questions": 20,
+    "answered": 1,
+    "correct": 1
+  },
+  "arithmetic": {
+    "questions": 20,
+    "answered": 1,
+    "correct": 1
+  }
+}

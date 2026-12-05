@@ -1,0 +1,42 @@
+{
+  "reading": {
+    "request_sha256": "23196e9e0cf327307d99bd559b60d803091eb7976853719e3ff8547af73cf787",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"268000\", \"row\": \"There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.\", \"column\": \"shares for the years ended September 30, 2019\", \"scale_quote\": \"that were excluded from the above calculation as they were considered antidilutive in nature.\",\"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The text explicitly states that 268,000 shares were excluded for the year ended September 30, 2019, as they were considered antidilutive in nature. This matches the full-page draft's assertion.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "268000",
+          "row": "There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.",
+          "column": "shares for the years ended September 30, 2019",
+          "scale_quote": "that were excluded from the above calculation as they were considered antidilutive in nature.",
+          "period": "2019",
+          "unit": "shares",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The text explicitly states that 268,000 shares were excluded for the year ended September 30, 2019, as they were considered antidilutive in nature. This matches the full-page draft's assertion."
+    },
+    "usage": {
+      "completion_tokens": 233,
+      "prompt_tokens": 648,
+      "total_tokens": 881,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 27.261,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 27.261,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,42 @@
+{
+  "reading": {
+    "request_sha256": "9abc9ecc98032bfc0064d0f3177b69115933ce4d5b863b0d42158667e6b89fc2",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"88,848\", \"row\": \"The Company's income before income tax expense of $88,848, $133,514 and $138,668 during the years ended December 31, 2019, 2018 and 2017, respectively, consisted entirely of income earned in the United States.\", \"column\": \"2019\", \"scale_quote\": \"The Company's income before income tax expense of $88,848, $133,514 and $138,668 during the years ended December 31, 2019, 2018 and 2017, respectively, consisted entirely of income earned in the United States.\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The text explicitly states the company's income before income tax expense for 2019 as $88,848, which is presented in the context of the full sentence listing the figures for 2019, 2018, and 2017. The value is directly read from the prose, and the unit is inferred as thousands from the context of financial reporting standards and the magnitude of the number.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "88,848",
+          "row": "The Company's income before income tax expense of $88,848, $133,514 and $138,668 during the years ended December 31, 2019, 2018 and 2017, respectively, consisted entirely of income earned in the United States.",
+          "column": "2019",
+          "scale_quote": "The Company's income before income tax expense of $88,848, $133,514 and $138,668 during the years ended December 31, 2019, 2018 and 2017, respectively, consisted entirely of income earned in the United States.",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The text explicitly states the company's income before income tax expense for 2019 as $88,848, which is presented in the context of the full sentence listing the figures for 2019, 2018, and 2017. The value is directly read from the prose, and the unit is inferred as thousands from the context of financial reporting standards and the magnitude of the number."
+    },
+    "usage": {
+      "completion_tokens": 328,
+      "prompt_tokens": 1919,
+      "total_tokens": 2247,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 57.207,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 57.207,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,554 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "13c5057e813cedb2666f3422749a2070",
+    "page": 1,
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "crop_path": "runs/review-diagnostics/full-view/56cd1a7ae45aeebbbf8da9d0e9f72134.png",
+    "size_px": [
+      2473,
+      3200
+    ],
+    "sha256": "7788d1c7de96526c3349a174970dadfc11145e44bb65b95751a383c0fe140951",
+    "seconds": 0.165
+  },
+  "layout": [
+    {
+      "text": "Advertising Costs: Advertising costs amounted to $278,057, $365,859, and $378,217, for the years ended September 30, 2019, 2018, and 2017, respectively, and are charged",
+      "box": [
+        0.041353361108959395,
+        0.03779069788106115,
+        0.9304511499883047,
+        0.049418604441959
+      ]
+    },
+    {
+      "text": "to expense when incurred.",
+      "box": [
+        0.03744311480439969,
+        0.04842453240997491,
+        0.17491650258813177,
+        0.06010326385147269
+      ]
+    },
+    {
+      "text": "Net Income Per Share: Basic and diluted net income per share is computed by dividing net income by the weighted average number of common shares outstanding and the",
+      "box": [
+        0.039473686189281834,
+        0.07122093029513255,
+        0.9191729491490636,
+        0.08284883685603028
+      ]
+    },
+    {
+      "text": "weighted average number of dilutive shares outstanding, respectively.",
+      "box": [
+        0.03947368467302192,
+        0.0843023255369687,
+        0.3984962399510383,
+        0.09447674422478913
+      ]
+    },
+    {
+      "text": "Weighted average common shares outstanding for the years ended September 30, 2019, 2018, and 2017 were as follows:",
+      "box": [
+        0.03947369450028688,
+        0.10610465136886227,
+        0.6578947263565924,
+        0.11781250027537937
+      ]
+    },
+    {
+      "text": "Year ended September 30,",
+      "box": [
+        0.039232888384083425,
+        0.12819930812108038,
+        0.17885096866509975,
+        0.14095115085827814
+      ]
+    },
+    {
+      "text": "Net income",
+      "box": [
+        0.039296761933819556,
+        0.14175027966293685,
+        0.10174257904703134,
+        0.1507056874016225
+      ]
+    },
+    {
+      "text": "Weighted average common shares",
+      "box": [
+        0.041353384881059434,
+        0.15406250014709366,
+        0.21616541189560443,
+        0.1628125001470937
+      ]
+    },
+    {
+      "text": "Dilutive potential common shares",
+      "box": [
+        0.039473685558876925,
+        0.16424418599410318,
+        0.21428571257342194,
+        0.1744186046819236
+      ]
+    },
+    {
+      "text": "Weighted average dilutive common shares outstanding",
+      "box": [
+        0.04135338521496374,
+        0.1771875000380021,
+        0.3214285694750183,
+        0.18750000003800205
+      ]
+    },
+    {
+      "text": "Earnings per share:",
+      "box": [
+        0.03921426964735507,
+        0.18880214933097816,
+        0.1392935524403554,
+        0.2001866519802854
+      ]
+    },
+    {
+      "text": "Basic",
+      "box": [
+        0.05639097774965936,
+        0.20058139532222596,
+        0.08834586410979697,
+        0.20930232554092254
+      ]
+    },
+    {
+      "text": "Diluted",
+      "box": [
+        0.055826829037408134,
+        0.21033480335341437,
+        0.09829554531264718,
+        0.22152165223227482
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.5902255641259114,
+        0.13953488378350454,
+        0.6015037589943892,
+        0.1511627903444024
+      ]
+    },
+    {
+      "text": "2019",
+      "box": [
+        0.6315789475874564,
+        0.12936046504289933,
+        0.6616541349313406,
+        0.13953488373071976
+      ]
+    },
+    {
+      "text": "4,566,156",
+      "box": [
+        0.6390977451090674,
+        0.14098837188186497,
+        0.6936090227480755,
+        0.1511627905696854
+      ]
+    },
+    {
+      "text": "13,442,871",
+      "box": [
+        0.6331232537428042,
+        0.15137387013669978,
+        0.6921820452526314,
+        0.16294622993703856
+      ]
+    },
+    {
+      "text": "8,343",
+      "box": [
+        0.6616541356733145,
+        0.16569767439988559,
+        0.6936090220334522,
+        0.17441860461858216
+      ]
+    },
+    {
+      "text": "13,451,214",
+      "box": [
+        0.631556676595738,
+        0.17724381568641945,
+        0.693631293135091,
+        0.18758176567764573
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.7067669171426884,
+        0.1409883719496945,
+        0.7180451127821236,
+        0.15116279063751492
+      ]
+    },
+    {
+      "text": "2018",
+      "box": [
+        0.7462406019295617,
+        0.12936046497295028,
+        0.7763157892734459,
+        0.13953488366077071
+      ]
+    },
+    {
+      "text": "4,274,547",
+      "box": [
+        0.751879699548309,
+        0.14244186040657425,
+        0.8082706762035706,
+        0.15261627909439468
+      ]
+    },
+    {
+      "text": "13,429,232",
+      "box": [
+        0.7460699583354531,
+        0.1520641250750281,
+        0.8065616204495649,
+        0.16479634000270138
+      ]
+    },
+    {
+      "text": "23,628",
+      "box": [
+        0.76879699174269,
+        0.16569767440373306,
+        0.8082706772516709,
+        0.17441860462242975
+      ]
+    },
+    {
+      "text": "13,452,860",
+      "box": [
+        0.7442665470619908,
+        0.17695873441647048,
+        0.808365031653303,
+        0.1878668469424103
+      ]
+    },
+    {
+      "text": "2017",
+      "box": [
+        0.8609022558581331,
+        0.12936046528786505,
+        0.8909774432020172,
+        0.1409883718487629
+      ]
+    },
+    {
+      "text": "3,847,839",
+      "box": [
+        0.8682119458594041,
+        0.1414372980772478,
+        0.923144437621385,
+        0.15077191175808735
+      ]
+    },
+    {
+      "text": "13,532,375",
+      "box": [
+        0.8607868154170767,
+        0.15138135454458823,
+        0.9213787883417432,
+        0.16237031242651567
+      ]
+    },
+    {
+      "text": "128,431",
+      "box": [
+        0.8777302947337184,
+        0.16541306043839765,
+        0.9230215847702151,
+        0.17470321859097782
+      ]
+    },
+    {
+      "text": "13,660,806",
+      "box": [
+        0.8609022562596746,
+        0.17732558138411103,
+        0.9229323299636965,
+        0.1860465116028076
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.5921052632580984,
+        0.1991279067655859,
+        0.6015037591103228,
+        0.20930232545340632
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.5902255637592297,
+        0.21075581381015962,
+        0.601503759398665,
+        0.22093023249798005
+      ]
+    },
+    {
+      "text": "0.34",
+      "box": [
+        0.6691729324194697,
+        0.20058139532222596,
+        0.6973684207471005,
+        0.20930232554092254
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.7011278197978196,
+        0.19912790680797932,
+        0.7180451124860151,
+        0.20930232549579975
+      ]
+    },
+    {
+      "text": "0.34",
+      "box": [
+        0.6654135339376884,
+        0.21075581387277142,
+        0.6936090222653192,
+        0.22093023256059174
+      ]
+    },
+    {
+      "text": "0.32 $",
+      "box": [
+        0.7817917680242522,
+        0.19868716597545977,
+        0.83286988596845,
+        0.21119655489910483
+      ]
+    },
+    {
+      "text": "0.32",
+      "box": [
+        0.7800751880730268,
+        0.21075581411668887,
+        0.8082706764006575,
+        0.22238372067758672
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.817669172994856,
+        0.21075581406451227,
+        0.8327067666667981,
+        0.22238372062541012
+      ]
+    },
+    {
+      "text": "0.28",
+      "box": [
+        0.8966165416225069,
+        0.1991279067655859,
+        0.9229323309338843,
+        0.20930232545340632
+      ]
+    },
+    {
+      "text": "0.28",
+      "box": [
+        0.896616541407684,
+        0.2107558138981268,
+        0.9229323307190613,
+        0.21947674411682339
+      ]
+    },
+    {
+      "text": "There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were",
+      "box": [
+        0.03947370823318908,
+        0.2340116278641663,
+        0.9304511036138985,
+        0.24418604655198672
+      ]
+    },
+    {
+      "text": "considered antidilutive in nature. No shares were considered antidilutive for the year ended September 30, 2017.",
+      "box": [
+        0.03947368875745647,
+        0.24562500024774758,
+        0.6146616494075929,
+        0.25593750024774753
+      ]
+    },
+    {
+      "text": "Use of Estimates: The preparation of financial statements in conformity with accounting principles generally accepted in the United States of America requires management",
+      "box": [
+        0.03947370834213728,
+        0.26744186066888664,
+        0.9304511037228467,
+        0.2790697672297844
+      ]
+    },
+    {
+      "text": "to make estimates and assumptions that affect the reported amounts of assets and liabilities, related revenues and expenses and disclosure about contingent assets and",
+      "box": [
+        0.037594000822474556,
+        0.2790625002324112,
+        0.9323308065710093,
+        0.28937500023241114
+      ]
+    },
+    {
+      "text": "liabilities at the date of the financial statements. Significant estimates include the rebates related to revenue recognition, stock based compensation and the valuation of",
+      "box": [
+        0.03759400007888902,
+        0.2906250002207138,
+        0.9342105110113366,
+        0.30093750022071375
+      ]
+    },
+    {
+      "text": "inventory, long-lived assets, finite lived intangible assets and goodwill. Actual results may differ materially from these estimates.",
+      "box": [
+        0.03947367854665568,
+        0.3021875000400569,
+        0.699248125766492,
+        0.31250000004005685
+      ]
+    },
+    {
+      "text": "Recently Issued Accounting Pronouncements: In February 2016, the FASB issued ASU 2016-02, Leases. There have been further amendments, including practical",
+      "box": [
+        0.03947370526240432,
+        0.32406250002649406,
+        0.9323308058270264,
+        0.33575581374433616
+      ]
+    },
+    {
+      "text": "expedients, with the issuance of ASU 2018-01 in January 2018, ASU 2018-11 in July 2018 and ASU 2018-20 in December 2018. The amended guidance requires the",
+      "box": [
+        0.03947366186579983,
+        0.33562499984315153,
+        0.928571450745145,
+        0.3474999998431516
+      ]
+    },
+    {
+      "text": "recognition of lease assets and lease liabilities by lessees for those leases classified as operating leases under previous guidance. The update is effective for annual reporting",
+      "box": [
+        0.03759400606709616,
+        0.34738372113442884,
+        0.9304511066317183,
+        0.3590625002596425
+      ]
+    },
+    {
+      "text": "periods beginning after December 15, 2018, including interim periods within those reporting periods, with early adoption permitted. The guidance will be applied on a",
+      "box": [
+        0.039473708243165304,
+        0.35901162786409435,
+        0.9304511036238746,
+        0.3691860465519148
+      ]
+    },
+    {
+      "text": "modified retrospective basis with the earliest period presented. Based on the effective date, this guidance will apply beginning October 1, 2019. The adoption of ASU 2016-02",
+      "box": [
+        0.03947370823231846,
+        0.3706250002484115,
+        0.930451103613028,
+        0.38093750024841144
+      ]
+    },
+    {
+      "text": "will have no impact to retained earnings or net income. Upon adoption of ASU 2016-02 on October 1, 2019, we anticipate recording a right-of-use asset and an offsetting",
+      "box": [
+        0.03947370822800075,
+        0.3821874997214856,
+        0.9304511036087102,
+        0.3938953486280027
+      ]
+    },
+    {
+      "text": "lease liability of approximately $2.3 to $2.9 million.",
+      "box": [
+        0.03759398922199006,
+        0.3937499998853671,
+        0.3082706722331183,
+        0.40406976747970447
+      ]
+    },
+    {
+      "text": "In January 2017, the FASB issued ASU 2017-04 Intangibles-Goodwill, which offers amended guidance to simplify the accounting for goodwill impairment by removing Step",
+      "box": [
+        0.03947370823523508,
+        0.41562499987390955,
+        0.9304511036159444,
+        0.4273255811860892
+      ]
+    },
+    {
+      "text": "2 of the goodwill impairment test. A goodwill impairment will now be measured as the amount by which a reporting unit's carrying value exceeds its fair value, limited to the",
+      "box": [
+        0.039473661853816025,
+        0.427187500040469,
+        0.9285714507331612,
+        0.43750000004046896
+      ]
+    },
+    {
+      "text": "amount of goodwill allocated to that reporting unit. This guidance is to be applied on a prospective basis effective for the Company's interim and annual periods beginning",
+      "box": [
+        0.03759400601512584,
+        0.4389534883293058,
+        0.9304511065797478,
+        0.44912790701712624
+      ]
+    },
+    {
+      "text": "after January 1, 2020, with early adoption permitted for any impairment tests performed after January 1, 2017. The Company does not believe the adoption of this ASU will",
+      "box": [
+        0.037594006015479575,
+        0.45058139530617247,
+        0.9304511065801017,
+        0.4607558139939929
+      ]
+    },
+    {
+      "text": "have a material impact on our financial statements.",
+      "box": [
+        0.03759397937869008,
+        0.4621875001418194,
+        0.2988721858115291,
+        0.47093750014181934
+      ]
+    },
+    {
+      "text": "36",
+      "box": [
+        0.47744360908508154,
+        0.48982558134777376,
+        0.4924812027570236,
+        0.49854651156647045
+      ]
+    }
+  ],
+  "ocr_seconds": 1.112
+}

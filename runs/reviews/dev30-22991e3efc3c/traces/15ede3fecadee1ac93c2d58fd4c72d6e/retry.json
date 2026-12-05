@@ -1,0 +1,27 @@
+{
+  "decision": {
+    "request_sha256": "36174f483e6b221ff287409f379281fd532819212ba8ba04a4680a50e101c81c",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 123, 1000, 375], \"reason\": \"The previous region is inadequate because the value '148,599' is not uniquely bound to its row, period, column, and unit. The row 'Income from vessel operations' and the column for 2018 are present, but the value is not clearly isolated from the surrounding text or table structure. A new region must be selected to ensure the value is uniquely identifiable with its context.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        123,
+        1000,
+        375
+      ],
+      "reason": "The previous region is inadequate because the value '148,599' is not uniquely bound to its row, period, column, and unit. The row 'Income from vessel operations' and the column for 2018 are present, but the value is not clearly isolated from the surrounding text or table structure. A new region must be selected to ensure the value is uniquely identifiable with its context."
+    },
+    "usage": {
+      "completion_tokens": 120,
+      "prompt_tokens": 2176,
+      "total_tokens": 2296,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 43.947,
+    "finish_reason": "stop"
+  },
+  "box": null
+}

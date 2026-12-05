@@ -1,0 +1,37 @@
+{
+  "question_id": "34405940a65fcf3720951a73359ee79a",
+  "document_id": "ad4a7e874ca9fb1684c3dd056b8cf966",
+  "page": 1,
+  "image_path": "data/pages/dev/ad4a7e874ca9fb1684c3dd056b8cf966.png",
+  "question": "What is the Total assets for 2019?",
+  "prediction": [
+    "19694",
+    "million"
+  ],
+  "draft": [
+    "19694",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 153.245,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/34405940a65fcf3720951a73359ee79a/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 45.001999999999995
+    },
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/34405940a65fcf3720951a73359ee79a/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 64.577
+    }
+  ]
+}

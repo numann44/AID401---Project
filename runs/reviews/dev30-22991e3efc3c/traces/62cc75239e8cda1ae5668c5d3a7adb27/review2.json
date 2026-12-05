@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "000135aec3b54a78f79a2dee54637a55f71c2f1f753805cd2016022b7c99c193",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"4.24\", \"row\": \"stockholders per common share\", \"column\": \"2018\", \"scale_quote\": \"stockholders per common share\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"2.77\", \"row\": \"stockholders per common share\", \"column\": \"2017\", \"scale_quote\": \"stockholders per common share\", \"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"2.67\", \"row\": \"stockholders per common share\", \"column\": \"2016\", \"scale_quote\": \"stockholders per common share\", \"period\": \"2016\", \"unit\": \"dollar\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The provided text does not contain the 'Basic weighted average common shares outstanding' figure for 2018. It only shows earnings per share amounts for 2016, 2017, and 2018. The full-page draft incorrectly claims the value is 439,606, which is not supported by the visible text. The text does not contain the requested data.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "4.24",
+          "row": "stockholders per common share",
+          "column": "2018",
+          "scale_quote": "stockholders per common share",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "2.77",
+          "row": "stockholders per common share",
+          "column": "2017",
+          "scale_quote": "stockholders per common share",
+          "period": "2017",
+          "unit": "dollar",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "2.67",
+          "row": "stockholders per common share",
+          "column": "2016",
+          "scale_quote": "stockholders per common share",
+          "period": "2016",
+          "unit": "dollar",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The provided text does not contain the 'Basic weighted average common shares outstanding' figure for 2018. It only shows earnings per share amounts for 2016, 2017, and 2018. The full-page draft incorrectly claims the value is 439,606, which is not supported by the visible text. The text does not contain the requested data."
+    },
+    "usage": {
+      "completion_tokens": 328,
+      "prompt_tokens": 874,
+      "total_tokens": 1202,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 38.226,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 38.226,
+  "reason": "The visual reader requests additional source context."
+}

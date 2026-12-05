@@ -1,0 +1,923 @@
+{
+  "question_id": "d534bc8beaefb6a159e37407fcd17ee9",
+  "document_id": "1dcc49e0d122ddd39f5df46093f57e4d",
+  "page": 1,
+  "image_path": "data/pages/dev/1dcc49e0d122ddd39f5df46093f57e4d.png",
+  "question": "What was the fair value of derivatives non-current liability in 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "insufficient_evidence",
+  "calls": 4,
+  "tools_used": 4,
+  "crop_attempts": 2,
+  "seconds": 181.649,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            167,
+            417,
+            817,
+            447
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    167,\n    417,\n    817,\n    447\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 49.164,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 2039,
+          "total_tokens": 2093,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        5,
+        267,
+        979,
+        522
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "1dcc49e0d122ddd39f5df46093f57e4d",
+          "page": 1,
+          "box": [
+            0.005,
+            0.267,
+            0.979,
+            0.522
+          ],
+          "crop_path": "runs/dev30-C-985d1706171d/crops/d534bc8beaefb6a159e37407fcd17ee9/1.png",
+          "size_px": [
+            2393,
+            817
+          ],
+          "seconds": 0.047,
+          "sha256": "eba9514c028a161948b63f5b30682200c28d65db1cccf6b1510e070fafeba584"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Derivative financial instruments, non-current liability\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"41,837\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Derivative financial instruments, non-current liability",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "41,837",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "1dcc49e0d122ddd39f5df46093f57e4d:p1:eba9514c028a"
+              }
+            ]
+          },
+          "region_id": "1dcc49e0d122ddd39f5df46093f57e4d:p1:eba9514c028a",
+          "usage": {
+            "completion_tokens": 108,
+            "prompt_tokens": 2361,
+            "total_tokens": 2469,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 63.225
+        },
+        "ocr": {
+          "region_id": "1dcc49e0d122ddd39f5df46093f57e4d:p1:eba9514c028a",
+          "lines": [
+            "Derivative liabilities carried at fair value through profit or loss",
+            "(FVTPL)",
+            "Interest rate swaps .",
+            "Forward foreign exchange contracts",
+            "Derivative liabilities designated and effective as hedging",
+            "instruments carried at fair value",
+            "Cross currency swaps",
+            "Total .",
+            "Derivative financial instruments, current liability",
+            "Derivative financial instruments, non-current liability",
+            "Total .",
+            "9,196",
+            "1,467",
+            "1,429",
+            "12,092",
+            "2,091",
+            "10,001",
+            "12,092",
+            "49,891",
+            "41",
+            "49,932",
+            "8,095",
+            "41,837",
+            "49,932",
+            "Interest rate swap agreements",
+            "The Group enters into interest rate swap agreements which convert the floating interest rate"
+          ],
+          "layout": [
+            {
+              "box": [
+                0.18349929901664538,
+                0.01222493777786171,
+                0.664295864404725,
+                0.06723716271673696
+              ],
+              "text": "Derivative liabilities carried at fair value through profit or loss"
+            },
+            {
+              "box": [
+                0.19903440812072737,
+                0.06943283245003351,
+                0.2703823769400739,
+                0.1222338340757475
+              ],
+              "text": "(FVTPL)"
+            },
+            {
+              "box": [
+                0.18181757205271623,
+                0.132898623174745,
+                0.3402345750501186,
+                0.18740862782923529
+              ],
+              "text": "Interest rate swaps ."
+            },
+            {
+              "box": [
+                0.1819136836238858,
+                0.18929765418881217,
+                0.45252393524577905,
+                0.25364272252580267
+              ],
+              "text": "Forward foreign exchange contracts"
+            },
+            {
+              "box": [
+                0.18349928418499117,
+                0.2541666660305443,
+                0.6102418251484023,
+                0.3083333339407961
+              ],
+              "text": "Derivative liabilities designated and effective as hedging"
+            },
+            {
+              "box": [
+                0.1977240380166083,
+                0.3166259162321363,
+                0.45092461045192844,
+                0.3630806839582976
+              ],
+              "text": "instruments carried at fair value"
+            },
+            {
+              "box": [
+                0.18335791984952046,
+                0.37884656811810946,
+                0.344348520945359,
+                0.4308480502352563
+              ],
+              "text": "Cross currency swaps"
+            },
+            {
+              "box": [
+                0.18028903185552217,
+                0.4571175788839268,
+                0.23380906240063493,
+                0.5053995446293258
+              ],
+              "text": "Total ."
+            },
+            {
+              "box": [
+                0.18349928248777475,
+                0.5452322730502447,
+                0.5476529222022954,
+                0.60024449798912
+              ],
+              "text": "Derivative financial instruments, current liability"
+            },
+            {
+              "box": [
+                0.18349929385685937,
+                0.6083333327014726,
+                0.5817923133930044,
+                0.6625916862542559
+              ],
+              "text": "Derivative financial instruments, non-current liability"
+            },
+            {
+              "box": [
+                0.18207681373846163,
+                0.6916666673667469,
+                0.23044096702124542,
+                0.733496331508488
+              ],
+              "text": "Total ."
+            },
+            {
+              "box": [
+                0.72403982863148,
+                0.12916666655505948,
+                0.7652916079312104,
+                0.19166666655505948
+              ],
+              "text": "9,196"
+            },
+            {
+              "box": [
+                0.7238722384963779,
+                0.1906393514861573,
+                0.765459198067547,
+                0.25102731496534625
+              ],
+              "text": "1,467"
+            },
+            {
+              "box": [
+                0.7239702255443217,
+                0.374543681275757,
+                0.7653612110188723,
+                0.429622985194423
+              ],
+              "text": "1,429"
+            },
+            {
+              "box": [
+                0.7154738891206042,
+                0.4580950819089913,
+                0.7639002216501295,
+                0.5127382512094717
+              ],
+              "text": "12,092"
+            },
+            {
+              "box": [
+                0.7225591291823005,
+                0.5413129556398131,
+                0.7639273571354026,
+                0.6003537107461725
+              ],
+              "text": "2,091"
+            },
+            {
+              "box": [
+                0.7155049787508424,
+                0.6041666662477457,
+                0.7638691320336262,
+                0.6625000002028716
+              ],
+              "text": "10,001"
+            },
+            {
+              "box": [
+                0.7155049787618583,
+                0.6916666656582202,
+                0.763869132044642,
+                0.7416666675235978
+              ],
+              "text": "12,092"
+            },
+            {
+              "box": [
+                0.7823161144778055,
+                0.12885758980387096,
+                0.8321931314424175,
+                0.19197574330833356
+              ],
+              "text": "49,891"
+            },
+            {
+              "box": [
+                0.8122332861047685,
+                0.1958333339369629,
+                0.8321479370815758,
+                0.2374999990491482
+              ],
+              "text": "41"
+            },
+            {
+              "box": [
+                0.782361308117008,
+                0.45416666625160373,
+                0.8335704129051421,
+                0.5125000002067297
+              ],
+              "text": "49,932"
+            },
+            {
+              "box": [
+                0.7907590228248188,
+                0.5407987176895394,
+                0.8337075488742359,
+                0.6008679487555086
+              ],
+              "text": "8,095"
+            },
+            {
+              "box": [
+                0.7823613081322488,
+                0.604166666269986,
+                0.8335704129203828,
+                0.662500000225112
+              ],
+              "text": "41,837"
+            },
+            {
+              "box": [
+                0.7823613081322488,
+                0.6874999992985505,
+                0.8335704129203828,
+                0.7416666672088023
+              ],
+              "text": "49,932"
+            },
+            {
+              "box": [
+                0.11237553680049497,
+                0.8410757956931383,
+                0.3428164971930127,
+                0.8916666675833299
+              ],
+              "text": "Interest rate swap agreements"
+            },
+            {
+              "box": [
+                0.14790733829430713,
+                0.9243658238288399,
+                0.8492472256918374,
+                0.9833137297633673
+              ],
+              "text": "The Group enters into interest rate swap agreements which convert the floating interest rate"
+            }
+          ],
+          "seconds": 2.396
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Derivative liabilities carried at fair value through profit or loss | (FVTPL) | Interest rate swaps . | Forward foreign exchange contracts | Derivative liabilities designated and effective as hedging | instruments carried at fair value | Cross currency swaps | Total . | Derivative financial instruments, current liability | Derivative financial instruments, non-current liability | Total . | 9,196 | 1,467 | 1,429 | 12,092 | 2,091 | 10,001 | 12,092 | 49,891 | 41 | 49,932 | 8,095"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 0.0,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "1dcc49e0d122ddd39f5df46093f57e4d:p1:eba9514c028a",
+            "box": [
+              5,
+              267,
+              979,
+              522
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Derivative financial instruments, non-current liability",
+            "period": "2019",
+            "value": "41,837",
+            "unit": "amount",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_year",
+                "message": "The crop OCR could not confirm the claimed year.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Derivative liabilities carried at fair value through profit or loss | (FVTPL) | Interest rate swaps . | Forward foreign exchange contracts | Derivative liabilities designated and effective as hedging | instruments carried at fair value | Cross currency swaps | Total . | Derivative financial instruments, current liability | Derivative financial instruments, non-current liability | Total . | 9,196 | 1,467 | 1,429 | 12,092 | 2,091 | 10,001 | 12,092 | 49,891 | 41 | 49,932 | 8,095"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "raw": "{\n  \"observation\": \"The fair value of derivatives non-current liability in 2019 was $41,837 thousand.\",\n  \"action\": \"inspect_excerpt\",\n  \"box\": [\n    160,\n    267,\n    800,\n    450\n  ]\n}",
+        "parsed": {
+          "action": "inspect",
+          "observation": "The fair value of derivatives non-current liability in 2019 was $41,837 thousand.",
+          "box": [
+            160,
+            267,
+            800,
+            450
+          ]
+        },
+        "available_actions": [
+          "inspect_headers",
+          "inspect_excerpt",
+          "abstain"
+        ],
+        "usage": {
+          "completion_tokens": 75,
+          "prompt_tokens": 2521,
+          "total_tokens": 2596,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        },
+        "seconds": 41.336,
+        "finish_reason": "stop",
+        "model_action": "inspect_excerpt"
+      },
+      "render_box": [
+        160,
+        267,
+        800,
+        450
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "1dcc49e0d122ddd39f5df46093f57e4d",
+          "page": 1,
+          "box": [
+            0.16,
+            0.267,
+            0.8,
+            0.45
+          ],
+          "crop_path": "runs/dev-recovery/00acadfa7d19/crops/d534bc8beaefb6a159e37407fcd17ee9/2.png",
+          "size_px": [
+            1573,
+            586
+          ],
+          "seconds": 0.035,
+          "sha256": "61f966668d94534c30b55e7d9e96fd5ac9b2d266cf705fb021bd953d9dec7699"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Derivative financial instruments, non-current liability\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"10,001\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"amount\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Derivative financial instruments, non-current liability",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "10,001",
+                "unit": "amount",
+                "unit_quote": "amount",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "table_header",
+                "region_id": "1dcc49e0d122ddd39f5df46093f57e4d:p1:61f966668d94"
+              }
+            ]
+          },
+          "region_id": "1dcc49e0d122ddd39f5df46093f57e4d:p1:61f966668d94",
+          "usage": {
+            "completion_tokens": 108,
+            "prompt_tokens": 1374,
+            "total_tokens": 1482,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 24.759
+        },
+        "ocr": {
+          "region_id": "1dcc49e0d122ddd39f5df46093f57e4d:p1:61f966668d94",
+          "layout": [
+            {
+              "box": [
+                0.03918696241107636,
+                0.010737161424828945,
+                0.7704019389338687,
+                0.08724628560783276
+              ],
+              "text": "Derivative liabilities carried at fair value through profit or loss"
+            },
+            {
+              "box": [
+                0.06243660366228767,
+                0.10083497989059664,
+                0.16721455900471738,
+                0.16869626999881837
+              ],
+              "text": "(FVTPL)"
+            },
+            {
+              "box": [
+                0.035934723816049285,
+                0.18027250252289095,
+                0.2897213076837828,
+                0.26262821010158255
+              ],
+              "text": "Interest rate swaps . ."
+            },
+            {
+              "box": [
+                0.0377906957477764,
+                0.2695312499784317,
+                0.4476744202851811,
+                0.3398437499784317
+              ],
+              "text": "Forward foreign exchange contracts"
+            },
+            {
+              "box": [
+                0.03779071732988062,
+                0.35153583567524227,
+                0.6889534719558337,
+                0.42187499949776786
+              ],
+              "text": "Derivative liabilities designated and effective as hedging"
+            },
+            {
+              "box": [
+                0.062499997737304594,
+                0.4368600677711043,
+                0.444767446812114,
+                0.4965870302284423
+              ],
+              "text": "instruments carried at fair value"
+            },
+            {
+              "box": [
+                0.037427148577105974,
+                0.5225349681610293,
+                0.30846717678201785,
+                0.5996405912174866
+              ],
+              "text": "Cross currency swaps ."
+            },
+            {
+              "box": [
+                0.0365849998749422,
+                0.6297955609942273,
+                0.11614862061070202,
+                0.7055280362489501
+              ],
+              "text": "Total ."
+            },
+            {
+              "box": [
+                0.039244189596542814,
+                0.7576791808724627,
+                0.5944767405217335,
+                0.836177474387821
+              ],
+              "text": "Derivative financial instruments, current liability"
+            },
+            {
+              "box": [
+                0.03924418282044192,
+                0.8430034129573741,
+                0.6627907007609001,
+                0.9218749999880909
+              ],
+              "text": "Derivative financial instruments, non-current liability ."
+            },
+            {
+              "box": [
+                0.03633720849880777,
+                0.960937499954928,
+                0.09738372159212842,
+                0.996093749954928
+              ],
+              "text": "Total"
+            },
+            {
+              "box": [
+                0.8604651162063953,
+                0.18359374989483168,
+                0.9229651162063953,
+                0.2656249998948317
+              ],
+              "text": "9,196"
+            },
+            {
+              "box": [
+                0.8618817995681697,
+                0.269323560408511,
+                0.9230019212925905,
+                0.3478639392785149
+              ],
+              "text": "1,467"
+            },
+            {
+              "box": [
+                0.860395276262697,
+                0.5230332070419392,
+                0.9230349562259796,
+                0.6019667926678058
+              ],
+              "text": "1,429"
+            },
+            {
+              "box": [
+                0.8473001773582254,
+                0.6361325396433453,
+                0.9230486597388415,
+                0.7154299601580737
+              ],
+              "text": "12,092"
+            },
+            {
+              "box": [
+                0.8603926846497792,
+                0.7574226548305685,
+                0.9215840592964424,
+                0.8402335937991617
+              ],
+              "text": "2,091"
+            },
+            {
+              "box": [
+                0.8487577188811548,
+                0.8432398719815285,
+                0.9215911181872619,
+                0.9262913777375812
+              ],
+              "text": "10,001"
+            },
+            {
+              "box": [
+                0.8487966689403175,
+                0.9564690377024248,
+                0.9230056568052565,
+                0.9966559620346627
+              ],
+              "text": "12 002"
+            },
+            {
+              "box": [
+                0.9503464641034984,
+                0.18259652866023413,
+                0.9987814426225359,
+                0.26662222086764875
+              ],
+              "text": "49,8"
+            },
+            {
+              "box": [
+                0.9505437887052807,
+                0.6365600981668027,
+                0.9985841181307095,
+                0.7189086515606907
+              ],
+              "text": "49,9"
+            },
+            {
+              "box": [
+                0.9651162788876723,
+                0.7617187498135655,
+                0.9985465116712601,
+                0.8437499998135655
+              ],
+              "text": "8,0"
+            },
+            {
+              "box": [
+                0.9516725954368965,
+                0.844966912188705,
+                0.9987716786066422,
+                0.9213214109380051
+              ],
+              "text": "41,8"
+            },
+            {
+              "box": [
+                0.952034882864032,
+                0.9570312499348959,
+                0.9985465123491466,
+                0.9965870306516194
+              ],
+              "text": "40 0"
+            }
+          ],
+          "lines": [
+            "Derivative liabilities carried at fair value through profit or loss",
+            "(FVTPL)",
+            "Interest rate swaps . .",
+            "Forward foreign exchange contracts",
+            "Derivative liabilities designated and effective as hedging",
+            "instruments carried at fair value",
+            "Cross currency swaps .",
+            "Total .",
+            "Derivative financial instruments, current liability",
+            "Derivative financial instruments, non-current liability .",
+            "Total",
+            "9,196",
+            "1,467",
+            "1,429",
+            "12,092",
+            "2,091",
+            "10,001",
+            "12 002",
+            "49,8",
+            "49,9",
+            "8,0",
+            "41,8",
+            "40 0"
+          ],
+          "seconds": 0.675
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r2v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Derivative liabilities carried at fair value through profit or loss | (FVTPL) | Interest rate swaps . . | Forward foreign exchange contracts | Derivative liabilities designated and effective as hedging | instruments carried at fair value | Cross currency swaps . | Total . | Derivative financial instruments, current liability | Derivative financial instruments, non-current liability . | Total | 9,196 | 1,467 | 1,429 | 12,092 | 2,091 | 10,001 | 12 002 | 49,8 | 49,9 | 8,0 | 41,8"
+      },
+      "tool_cost": 2,
+      "tools_used": 4,
+      "elapsed_seconds": 66.808,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "1dcc49e0d122ddd39f5df46093f57e4d:p1:eba9514c028a",
+            "box": [
+              5,
+              267,
+              979,
+              522
+            ]
+          },
+          {
+            "region": "1dcc49e0d122ddd39f5df46093f57e4d:p1:61f966668d94",
+            "box": [
+              160,
+              267,
+              800,
+              450
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Derivative financial instruments, non-current liability",
+            "period": "2019",
+            "value": "41,837",
+            "unit": "amount",
+            "scale": "thousand"
+          },
+          "r2v1": {
+            "label": "Derivative financial instruments, non-current liability",
+            "period": "2019",
+            "value": "10,001",
+            "unit": "amount",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r2v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_year",
+                "message": "The crop OCR could not confirm the claimed year.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Derivative liabilities carried at fair value through profit or loss | (FVTPL) | Interest rate swaps . . | Forward foreign exchange contracts | Derivative liabilities designated and effective as hedging | instruments carried at fair value | Cross currency swaps . | Total . | Derivative financial instruments, current liability | Derivative financial instruments, non-current liability . | Total | 9,196 | 1,467 | 1,429 | 12,092 | 2,091 | 10,001 | 12 002 | 49,8 | 49,9 | 8,0 | 41,8"
+        },
+        "calculator_result": null,
+        "tools_left": 1,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "action": "abstain"
+        },
+        "local_stop": true,
+        "available_actions": [
+          "abstain"
+        ],
+        "reason": "No supported submission or funded crop plus OCR remains."
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r2v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Derivative liabilities carried at fair value through profit or loss | (FVTPL) | Interest rate swaps . . | Forward foreign exchange contracts | Derivative liabilities designated and effective as hedging | instruments carried at fair value | Cross currency swaps . | Total . | Derivative financial instruments, current liability | Derivative financial instruments, non-current liability . | Total | 9,196 | 1,467 | 1,429 | 12,092 | 2,091 | 10,001 | 12 002 | 49,8 | 49,9 | 8,0 | 41,8"
+      },
+      "tool_cost": 0,
+      "tools_used": 4,
+      "elapsed_seconds": 66.808,
+      "stop_reason": "insufficient_evidence"
+    }
+  ],
+  "cached_first_step": true,
+  "suggested_header_box": [
+    5,
+    12,
+    979,
+    522
+  ]
+}

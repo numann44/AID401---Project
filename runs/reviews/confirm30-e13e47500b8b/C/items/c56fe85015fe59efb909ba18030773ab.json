@@ -1,0 +1,58 @@
+{
+  "question_id": "c56fe85015fe59efb909ba18030773ab",
+  "document_id": "bdb498d116ca9befd99403eff747c617",
+  "page": 1,
+  "image_path": "data/pages/confirm30/bdb498d116ca9befd99403eff747c617.png",
+  "question": "What percentage of the total unrealized gain is generated from U.S. government obligations in 2018?",
+  "prediction": [
+    "2.84",
+    "percent"
+  ],
+  "draft": [
+    "2.84",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Another view is needed to see the source or disambiguate the question.",
+  "calls": 6,
+  "seconds": 259.472,
+  "tools_used": 5,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/c56fe85015fe59efb909ba18030773ab/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.508
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/c56fe85015fe59efb909ba18030773ab/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 68.429
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/c56fe85015fe59efb909ba18030773ab/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 11.881
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/c56fe85015fe59efb909ba18030773ab/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.693
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/c56fe85015fe59efb909ba18030773ab/review2.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 82.128
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "draft_row_unit": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "161,544",
+        "row_id": 5,
+        "value_id": 22,
+        "period_id": 21,
+        "column_id": 21,
+        "period": "2017",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 4,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "161,544",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2017",
+        "label": "Swiss",
+        "period_quote": "2017",
+        "column": "2017",
+        "scale_quote": "Income from continuing operations before income taxes for fiscal years 2019, 2018 and 2017 is summarized as follows (in thousands):",
+        "value_text": "161,544",
+        "region_id": "f92e94f6c2b525c43f2894b71f11176fff9b52a883e774d4e2c32af062ea8287"
+      }
+    ],
+    "prediction": [
+      "161544",
+      "thousand"
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 37.263,
+  "judge": {
+    "request_sha256": "7e73814c2729cc9ba67b27212bfff7032f06038da3605305f802699417b7ffd2",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2316,
+      "total_tokens": 2324,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 37.263,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "161544",
+    "thousand"
+  ],
+  "accepted": true
+}

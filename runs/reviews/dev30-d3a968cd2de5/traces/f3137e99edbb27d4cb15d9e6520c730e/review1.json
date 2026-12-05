@@ -1,0 +1,101 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "average",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "685",
+        "row_id": 8,
+        "value_id": 26,
+        "period_id": 24,
+        "column_id": 24,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 25,
+        "scale": "million"
+      },
+      {
+        "kind": "table",
+        "printed": "433",
+        "row_id": 8,
+        "value_id": 21,
+        "period_id": 19,
+        "column_id": 19,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 20,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "685",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Investment income",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "€m",
+        "value_text": "685",
+        "region_id": "bbc7e9b7578a217b2c390120bc069fad036e389bdf5e5dadef6b740acbb00c0f"
+      },
+      {
+        "value": "433",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Investment income",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "€m",
+        "value_text": "433",
+        "region_id": "bbc7e9b7578a217b2c390120bc069fad036e389bdf5e5dadef6b740acbb00c0f"
+      }
+    ],
+    "operation": "average"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 29.542,
+  "calculator": {
+    "ok": true,
+    "answer": "559",
+    "unit": "amount",
+    "scale": "million",
+    "prediction": [
+      "559",
+      "million"
+    ]
+  },
+  "judge": {
+    "request_sha256": "76d6e41b7814029c00f01ffaf537e628896d1f48e3db485d60d3b0311bce5bc9",
+    "raw": "{\"decision\": \"use_candidate\", \"reason\": \"The candidate answer '559 million' is correct. The average investment income between 2018 and 2019 is calculated as (433 + 685) / 2 = 559. The evidence confirms the values for 2018 (685) and 2019 (433) in €m, and the candidate answer matches the calculated average with the correct scale and unit.\"}",
+    "parsed": {
+      "decision": "use_candidate",
+      "reason": "The candidate answer '559 million' is correct. The average investment income between 2018 and 2019 is calculated as (433 + 685) / 2 = 559. The evidence confirms the values for 2018 (685) and 2019 (433) in €m, and the candidate answer matches the calculated average with the correct scale and unit."
+    },
+    "usage": {
+      "completion_tokens": 115,
+      "prompt_tokens": 1408,
+      "total_tokens": 1523,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 29.542,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "559",
+    "million"
+  ],
+  "accepted": true
+}

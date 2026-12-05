@@ -1,0 +1,58 @@
+{
+  "question_id": "2b5b48daa4919257fe36f8aca528dc92",
+  "document_id": "58a8d5da810e598c75396aac32e5d364",
+  "page": 1,
+  "image_path": "data/pages/dev/58a8d5da810e598c75396aac32e5d364.png",
+  "question": "What is the loss allowance provision for current receivables?",
+  "prediction": [
+    "238",
+    "thousand"
+  ],
+  "draft": [
+    "238",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 214.841,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/2b5b48daa4919257fe36f8aca528dc92/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 42.623
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/2b5b48daa4919257fe36f8aca528dc92/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 56.59
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/2b5b48daa4919257fe36f8aca528dc92/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 41.846
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/2b5b48daa4919257fe36f8aca528dc92/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.752
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/2b5b48daa4919257fe36f8aca528dc92/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 34.268
+    }
+  ]
+}

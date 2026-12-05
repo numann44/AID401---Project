@@ -1,0 +1,58 @@
+{
+  "question_id": "fa658f009ed7e851241310062aa1513a",
+  "document_id": "5e2992e1d78cef4ae7369ce2eaf8e6e7",
+  "page": 1,
+  "image_path": "data/pages/confirm30/5e2992e1d78cef4ae7369ce2eaf8e6e7.png",
+  "question": "How much was the company's income before income tax expense in 2019?",
+  "prediction": [
+    "88848",
+    "thousand"
+  ],
+  "draft": [
+    "88848",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 262.166,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/fa658f009ed7e851241310062aa1513a/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.189
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/fa658f009ed7e851241310062aa1513a/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 59.53
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/fa658f009ed7e851241310062aa1513a/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 11.561
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/fa658f009ed7e851241310062aa1513a/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.7190000000000001
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/fa658f009ed7e851241310062aa1513a/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 57.207
+    }
+  ]
+}

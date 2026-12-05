@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "3db134da9d5a07c3ee86a95d72aae1dd71dd0d500cccd8e6f5c6ad1ba010030e",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 577, 1000, 777], \"reason\": \"The table in section (5) shows 'Goodwill acquired' for the 'Network Software & Systems' segment. The value for 2018 is $143.4 and for 2019 is $1,303.6. The total is $1,447.0, which matches the value in the 'Total' column for that row. The region contains the complete relevant data including the column headings and the row labels.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        577,
+        1000,
+        777
+      ],
+      "reason": "The table in section (5) shows 'Goodwill acquired' for the 'Network Software & Systems' segment. The value for 2018 is $143.4 and for 2019 is $1,303.6. The total is $1,447.0, which matches the value in the 'Total' column for that row. The region contains the complete relevant data including the column headings and the row labels."
+    },
+    "usage": {
+      "completion_tokens": 133,
+      "prompt_tokens": 2154,
+      "total_tokens": 2287,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 47.155,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    577,
+    1000,
+    777
+  ]
+}

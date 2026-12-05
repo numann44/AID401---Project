@@ -1,0 +1,37 @@
+{
+  "question_id": "13810cb0adb9693515fef4a5d9b05649",
+  "document_id": "fa6d3bb564fd09c1211f53e9836af30d",
+  "page": 1,
+  "image_path": "data/pages/dev/fa6d3bb564fd09c1211f53e9836af30d.png",
+  "question": "What was the increase in valuation allowance in current fiscal year?",
+  "prediction": [
+    "2900",
+    "thousand"
+  ],
+  "draft": [
+    "2900",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 119.511,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/review-pilots/quick-e5b77ee1712a/traces/13810cb0adb9693515fef4a5d9b05649/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 28.061
+    },
+    {
+      "record": "runs/review-pilots/quick-e5b77ee1712a/traces/13810cb0adb9693515fef4a5d9b05649/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 67.995
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "decision": {
+    "request_sha256": "20bbde713ddabf90d0a068c88a7936e6cc2695837319a406a7760109f793f724",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 487, 1000, 812], \"reason\": \"The previous region is adequate, but the unit for the goodwill amounts is missing. The table shows the values, but without a unit (e.g., '$' or 'in thousands'), the values cannot be verified. A view containing the printed unit and the table it qualifies is needed to confirm the scale and ensure the values are correctly interpreted.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        487,
+        1000,
+        812
+      ],
+      "reason": "The previous region is adequate, but the unit for the goodwill amounts is missing. The table shows the values, but without a unit (e.g., '$' or 'in thousands'), the values cannot be verified. A view containing the printed unit and the table it qualifies is needed to confirm the scale and ensure the values are correctly interpreted."
+    },
+    "usage": {
+      "completion_tokens": 104,
+      "prompt_tokens": 2450,
+      "total_tokens": 2554,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 48.057,
+    "finish_reason": "stop"
+  },
+  "box": null
+}

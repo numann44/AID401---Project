@@ -1,0 +1,233 @@
+{
+  "question_id": "9fcb2a41fd52b7de61a9ff78ab6f3bc6",
+  "document_id": "2eb8a980ff3bad122310a5878d3dab80",
+  "page": 1,
+  "image_path": "data/pages/dev/2eb8a980ff3bad122310a5878d3dab80.png",
+  "question": "How much is the 2019 salaries and fees ?",
+  "prediction": [
+    "4",
+    "million"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_read",
+  "calls": 3,
+  "tools_used": 2,
+  "crop_attempts": 1,
+  "seconds": 101.936,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            47,
+            214,
+            887,
+            276
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    47,\n    214,\n    887,\n    276\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 37.545,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 1885,
+          "total_tokens": 1938,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        64,
+        1000,
+        351
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "2eb8a980ff3bad122310a5878d3dab80",
+          "page": 1,
+          "box": [
+            0.0,
+            0.064,
+            1.0,
+            0.351
+          ],
+          "crop_path": "runs/dev30-C-7a97196e6355/crops/9fcb2a41fd52b7de61a9ff78ab6f3bc6/1.png",
+          "size_px": [
+            2263,
+            920
+          ],
+          "seconds": 0.074,
+          "sha256": "5baca75f4c605c71ade0773caf8241df867f42b12df6b9f8a5dd1c75d1f70e4b"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Salaries and fees\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"4\",\n      \"unit\": \"€m\",\n      \"unit_quote\": \"€m\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Salaries and fees",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "4",
+                "unit": "€m",
+                "unit_quote": "€m",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "paragraph",
+                "region_id": "2eb8a980ff3bad122310a5878d3dab80:p1:5baca75f4c60"
+              }
+            ]
+          },
+          "region_id": "2eb8a980ff3bad122310a5878d3dab80:p1:5baca75f4c60",
+          "usage": {
+            "completion_tokens": 100,
+            "prompt_tokens": 2367,
+            "total_tokens": 2467,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 49.715
+        },
+        "ocr": {
+          "region_id": "2eb8a980ff3bad122310a5878d3dab80:p1:5baca75f4c60",
+          "lines": [
+            "Notes to the consolidated Tinancial statements (continued)",
+            "22. Directors and key management compensation",
+            "This note details the total amounts earned by the Company's Directors and members of the Executive Committee.",
+            "Directors",
+            "Aggregate emoluments of the Directors of the Company were as follows:",
+            "2019",
+            "€m",
+            "4",
+            "2018",
+            "€m",
+            "4",
+            "Salaries and fees",
+            "Incentive schemes'",
+            "Other benefits?",
+            "2017",
+            "€m",
+            "4",
+            "2",
+            "6",
+            "1",
+            "8",
+            "Notes:",
+            "1 Excludes gains from long-term incentive plans.",
+            "2 Includes the value of the cash allowance taken by some individuals in lieu of pension contributions.",
+            "No Directors serving during the year exercised share options in the year ended 31 March 2019 (2018: one Director, gain €0.1 million; gain 2017:",
+            "one Director, €0.7 million)."
+          ],
+          "seconds": 0.682
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "Notes to the consolidated Tinancial statements (continued) | 22. Directors and key management compensation | This note details the total amounts earned by the Company's Directors and members of the Executive Committee. | Directors | Aggregate emoluments of the Directors of the Company were as follows: | 2019 | €m | 4 | 2018 | €m | 4 | Salaries and fees | Incentive schemes' | Other benefits? | 2017 | €m | 4 | 2 | 6 | 1 | 8 | Notes: | 1 Excludes gains from long-term incentive p"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 88.021,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "2eb8a980ff3bad122310a5878d3dab80:p1:5baca75f4c60",
+            "box": [
+              0,
+              64,
+              1000,
+              351
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Salaries and fees",
+            "period": "2019",
+            "value": "4",
+            "unit": "€m",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "Notes to the consolidated Tinancial statements (continued) | 22. Directors and key management compensation | This note details the total amounts earned by the Company's Directors and members of the Executive Committee. | Directors | Aggregate emoluments of the Directors of the Company were as follows: | 2019 | €m | 4 | 2018 | €m | 4 | Salaries and fees | Incentive schemes' | Other benefits? | 2017 | €m | 4 | 2 | 6 | 1 | 8 | Notes: | 1 Excludes gains from long-term incentive p"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The 2019 salaries and fees for Directors are listed as 4 million euros.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The 2019 salaries and fees for Directors are listed as 4 million euros.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 13.913,
+        "usage": {
+          "completion_tokens": 68,
+          "prompt_tokens": 2363,
+          "total_tokens": 2431,
+          "prompt_tokens_details": {
+            "cached_tokens": 1755
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "source_ids": [
+          "r1v1"
+        ],
+        "prediction": [
+          "4",
+          "million"
+        ]
+      },
+      "tool_cost": 0,
+      "tools_used": 2,
+      "elapsed_seconds": 101.936,
+      "stop_reason": "verified_read"
+    }
+  ]
+}

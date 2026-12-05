@@ -1,0 +1,74 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "e0e37989c1b2a2a688220c3057f07276",
+    "page": 1,
+    "box": [
+      0.0,
+      0.327,
+      1.0,
+      0.4
+    ],
+    "crop_path": "runs/reviews/dev30-22991e3efc3c/crops/62cc75239e8cda1ae5668c5d3a7adb27/2.png",
+    "size_px": [
+      2456,
+      234
+    ],
+    "sha256": "471f7908dae820a5162bf8762ea2bcda04aec9c36de7aada2c460cead8c044f9",
+    "seconds": 0.025
+  },
+  "layout": [
+    {
+      "text": "stockholders per common share",
+      "box": [
+        0.07122092437698883,
+        0.015151517295744377,
+        0.2906976801218484,
+        0.21367520989139743
+      ]
+    },
+    {
+      "text": "S 424 S 2:77 S 267",
+      "box": [
+        0.6208333347817632,
+        2.514410901710562e-09,
+        0.9249999981349034,
+        0.3931623956768041
+      ]
+    },
+    {
+      "text": "2.67",
+      "box": [
+        0.892441860982279,
+        0.030303026732946936,
+        0.9273255806843876,
+        0.2121212144791742
+      ]
+    },
+    {
+      "text": "Shares Excluded From Dilutive Effect",
+      "box": [
+        0.06686047112039009,
+        0.4393939385652803,
+        0.32703487758828753,
+        0.6515151521685039
+      ]
+    },
+    {
+      "text": "The following shares were not included in the computation of diluted earnings per share because the effect would be anti-",
+      "box": [
+        0.06686045853574604,
+        0.8030303000166032,
+        0.8895348898550914,
+        0.9848484877628306
+      ]
+    }
+  ],
+  "ocr_seconds": 0.438,
+  "box": [
+    0,
+    327,
+    1000,
+    400
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "1dcec0486e992984508c4b2fa098d0f5",
+  "document_id": "d9fe5c766ae2316afe0399e754160e75",
+  "page": 1,
+  "image_path": "data/pages/confirm30/d9fe5c766ae2316afe0399e754160e75.png",
+  "question": "What is the value of Kyocera resale products as a percentage of AVX's total sales in 2018? ",
+  "raw": "{\n  \"working\": \"Kyocera resale products sales in 2018: $296,316; AVX's total sales in 2018: $1,562,474. Percentage = (296316 / 1562474) * 100\",\n  \"answer\": 19.0,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "19.0",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 40.613,
+  "usage": {
+    "completion_tokens": 100,
+    "prompt_tokens": 2067,
+    "total_tokens": 2167,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

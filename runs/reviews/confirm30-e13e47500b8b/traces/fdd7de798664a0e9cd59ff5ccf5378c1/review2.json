@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "82787d7896731abe948a806c0faac26106a1f84bf2ff63098a37dd42b07c66ab",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"72.3\", \"row\": \"We borrowed $72.3 million under our credit facilities during 2019,\", \"column\": \"million\", \"scale_quote\": \"We borrowed $72.3 million under our credit facilities during 2019,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"prose\", \"printed\": \"72300\", \"row\": \"We borrowed $72.3 million under our credit facilities during 2019,\", \"column\": \"thousand\", \"scale_quote\": \"We borrowed $72.3 million under our credit facilities during 2019,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The full-page draft correctly states that $72.3 million was borrowed under credit facilities during 2019. The indexed OCR confirms this exact figure. The draft's answer format, using '72300' for 'thousand', is consistent with the requirement to express the value in thousands. The unit 'million' is correctly identified in the draft, but the requested output scale is 'thousand', so the answer is presented as 72300 thousand dollars, which equals $72.3 million.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "72.3",
+          "row": "We borrowed $72.3 million under our credit facilities during 2019,",
+          "column": "million",
+          "scale_quote": "We borrowed $72.3 million under our credit facilities during 2019,",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "prose",
+          "printed": "72300",
+          "row": "We borrowed $72.3 million under our credit facilities during 2019,",
+          "column": "thousand",
+          "scale_quote": "We borrowed $72.3 million under our credit facilities during 2019,",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The full-page draft correctly states that $72.3 million was borrowed under credit facilities during 2019. The indexed OCR confirms this exact figure. The draft's answer format, using '72300' for 'thousand', is consistent with the requirement to express the value in thousands. The unit 'million' is correctly identified in the draft, but the requested output scale is 'thousand', so the answer is presented as 72300 thousand dollars, which equals $72.3 million."
+    },
+    "usage": {
+      "completion_tokens": 331,
+      "prompt_tokens": 2236,
+      "total_tokens": 2567,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 63.052,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 63.052,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

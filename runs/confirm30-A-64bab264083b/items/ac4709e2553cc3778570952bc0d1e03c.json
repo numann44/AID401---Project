@@ -1,0 +1,24 @@
+{
+  "question_id": "ac4709e2553cc3778570952bc0d1e03c",
+  "document_id": "764888c1d1148c529e7203e6997c3e01",
+  "page": 1,
+  "image_path": "data/pages/confirm30/764888c1d1148c529e7203e6997c3e01.png",
+  "question": "What was the change in the (Loss)/profit before taxation from 2018 to 2019?",
+  "raw": "{\n  \"working\": \"(-42.7) - 20.9\",\n  \"answer\": -63.6,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "-63.6",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 75.557,
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 2140,
+    "total_tokens": 2184,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

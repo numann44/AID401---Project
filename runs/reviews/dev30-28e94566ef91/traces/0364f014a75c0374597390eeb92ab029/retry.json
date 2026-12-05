@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "e7d3439424a3ff27cb7c7a7f433f83156e699afed54386203a92027961200f00",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 170, 1000, 200], \"reason\": \"The table heading 'RSUs & PRSUs Outstanding' and its subheadings 'Number of Shares (in thousands)' and 'Weighted Average Grant Date Fair Value' are necessary to correctly interpret the data in the table. The draft answer references 'thousand' as a unit, which is confirmed by the column heading 'Number of Shares (in thousands)'. The previous region does not include this critical heading, which is needed to verify the unit and context of the data.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        170,
+        1000,
+        200
+      ],
+      "reason": "The table heading 'RSUs & PRSUs Outstanding' and its subheadings 'Number of Shares (in thousands)' and 'Weighted Average Grant Date Fair Value' are necessary to correctly interpret the data in the table. The draft answer references 'thousand' as a unit, which is confirmed by the column heading 'Number of Shares (in thousands)'. The previous region does not include this critical heading, which is needed to verify the unit and context of the data."
+    },
+    "usage": {
+      "completion_tokens": 133,
+      "prompt_tokens": 2643,
+      "total_tokens": 2776,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 54.14,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    492
+  ]
+}

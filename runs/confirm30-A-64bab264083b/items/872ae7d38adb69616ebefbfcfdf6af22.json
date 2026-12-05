@@ -1,0 +1,24 @@
+{
+  "question_id": "872ae7d38adb69616ebefbfcfdf6af22",
+  "document_id": "1ab00922b8ffb4c7d4ae5dea80f45637",
+  "page": 1,
+  "image_path": "data/pages/confirm30/1ab00922b8ffb4c7d4ae5dea80f45637.png",
+  "question": "How much was pre-tax legal expense relating to the Hetronic litigation during fiscal 2016?",
+  "raw": "{\n  \"working\": \"The table does not list a specific pre-tax legal expense for Hetronic litigation for fiscal 2016. The footnote (1) mentions fiscal 2019 and fiscal 2018 expenses, but not fiscal 2016. Footnote (2) discusses fiscal 2018, and footnote (1) discusses fiscal 2019. There is no mention of fiscal 2016 in the footnotes or in the main table.\",\n  \"answer\": null,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "calls": 1,
+  "seconds": 51.216,
+  "usage": {
+    "completion_tokens": 124,
+    "prompt_tokens": 2061,
+    "total_tokens": 2185,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,58 @@
+{
+  "question_id": "fdd7de798664a0e9cd59ff5ccf5378c1",
+  "document_id": "f4e44b1deb8c0a91aa4f355365e51eb9",
+  "page": 1,
+  "image_path": "data/pages/confirm30/f4e44b1deb8c0a91aa4f355365e51eb9.png",
+  "question": "How much was borrowed under credit facilities during 2019?",
+  "prediction": [
+    "72300",
+    "thousand"
+  ],
+  "draft": [
+    "72300",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 183.963,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/fdd7de798664a0e9cd59ff5ccf5378c1/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.775
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/fdd7de798664a0e9cd59ff5ccf5378c1/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 28.519
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/fdd7de798664a0e9cd59ff5ccf5378c1/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 14.873
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/fdd7de798664a0e9cd59ff5ccf5378c1/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.6980000000000001
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/fdd7de798664a0e9cd59ff5ccf5378c1/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 63.052
+    }
+  ]
+}

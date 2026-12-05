@@ -1,0 +1,376 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        37,
+        287,
+        957,
+        373
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    37,\n    287,\n    957,\n    373\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 39.58,
+    "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 2099,
+      "total_tokens": 2152,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    137,
+    1000,
+    448
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "5e3ec8d852eee5c35e5e763adf436adb",
+    "page": 1,
+    "box": [
+      0.0,
+      0.137,
+      1.0,
+      0.448
+    ],
+    "crop_path": "runs/reviews/confirm30-e13e47500b8b/crops/e7f52b8c7a27747b3d7e33bad425ffe8/1.png",
+    "size_px": [
+      2473,
+      996
+    ],
+    "sha256": "c79e7a28bf122d9e2b0512643c50dad993b25210f7a73ad1aa1ab8bc99fe7508",
+    "seconds": 0.058
+  },
+  "layout": [
+    {
+      "text": "orenea doon otan",
+      "box": [
+        0.8139534910238184,
+        5.382494450145714e-11,
+        0.9404069739454218,
+        0.014440433142380305
+      ]
+    },
+    {
+      "text": "$19.9 million, $2.0 million related to the share repurchase program, offset by $0.3 million of proceeds received from the exercise of stock options.",
+      "box": [
+        0.03776070578674178,
+        0.021502721640501266,
+        0.7878178923236001,
+        0.06489918691137486
+      ]
+    },
+    {
+      "text": "During the year ended December 31, 2017, net cash provided by financing activities of $12.8 million was primarily from the issuance of Series A-1 Preferred Stock totaling",
+      "box": [
+        0.0377906780889047,
+        0.10441767127382318,
+        0.941860484544796,
+        0.14457831384410436
+      ]
+    },
+    {
+      "text": "$14.4 million and a Common Share offering for $12.0 million, offset by redeeming and retiring Series A Preferred Stock Financing of $13.8 million.",
+      "box": [
+        0.03779069128820931,
+        0.14056224989771382,
+        0.800872099259233,
+        0.1807228924679949
+      ]
+    },
+    {
+      "text": "Contractual Obligations",
+      "box": [
+        0.037495867505282866,
+        0.2128627761592261,
+        0.17612554338047864,
+        0.2655086930788577
+      ]
+    },
+    {
+      "text": "The following table summarizes, as of December 31, 2019, our contractual obligations over the next five years for the property lease entered into during the year ended 2018,",
+      "box": [
+        0.03779067447701716,
+        0.3032128508278149,
+        0.9433139761898305,
+        0.3433734933980961
+      ]
+    },
+    {
+      "text": "the VPN arrangement with Avira and the asset purchase from IBM:",
+      "box": [
+        0.03771746101957165,
+        0.3387962558759232,
+        0.3866924305858737,
+        0.3839937887135725
+      ]
+    },
+    {
+      "text": "Contractual Obligations",
+      "box": [
+        0.03908844923064052,
+        0.42917732399518993,
+        0.1775142839665818,
+        0.474348360772916
+      ]
+    },
+    {
+      "text": "Operating Lease Obligations:",
+      "box": [
+        0.04069767334120054,
+        0.48694779167288516,
+        0.19476744279113611,
+        0.5234657047558812
+      ]
+    },
+    {
+      "text": "Other Long-Term Liabilities:",
+      "box": [
+        0.04069767678305416,
+        0.5522088359293367,
+        0.19331395097606774,
+        0.5923694784996177
+      ]
+    },
+    {
+      "text": "Finjan Mobile future commitment",
+      "box": [
+        0.03924418812594196,
+        0.6024096381453582,
+        0.2180232535903657,
+        0.6389891704622479
+      ]
+    },
+    {
+      "text": "Finjan Blue future commitment",
+      "box": [
+        0.03912444448560941,
+        0.6460094616187146,
+        0.20648941764790352,
+        0.6893957486185205
+      ]
+    },
+    {
+      "text": "Total",
+      "box": [
+        0.03924418680345618,
+        0.7003610115823696,
+        0.07267441735352059,
+        0.7364620923887495
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.5857558140959649,
+        0.487364620329114,
+        0.5973837206424072,
+        0.5198555957358679
+      ]
+    },
+    {
+      "text": "Less Than 1 Year",
+      "box": [
+        0.597383722990587,
+        0.43674698776989707,
+        0.690406975362126,
+        0.4658634536333509
+      ]
+    },
+    {
+      "text": "773",
+      "box": [
+        0.6627906973197213,
+        0.48736462096679956,
+        0.6889534885911315,
+        0.5162454871439104
+      ]
+    },
+    {
+      "text": "Payments due by Period (In thousands)",
+      "box": [
+        0.6569767403809751,
+        0.38955823356177877,
+        0.8720930269093072,
+        0.42599278057245327
+      ]
+    },
+    {
+      "text": "2-5 Years",
+      "box": [
+        0.7354276031606798,
+        0.4364250965335257,
+        0.790735187289526,
+        0.4697120874231093
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.7005813952446562,
+        0.4837545133874238,
+        0.7165697675169719,
+        0.5198555941938036
+      ]
+    },
+    {
+      "text": "2,055",
+      "box": [
+        0.7747093017150297,
+        0.48736462005072,
+        0.8081395353489238,
+        0.5234657046871172
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.8270348838241539,
+        0.48736462077426057,
+        0.8357558137339857,
+        0.5162454869513713
+      ]
+    },
+    {
+      "text": "Total",
+      "box": [
+        0.8677325580099612,
+        0.4368231039482475,
+        0.8982558134653298,
+        0.46931407935500147
+      ]
+    },
+    {
+      "text": "2,828",
+      "box": [
+        0.8953488366023844,
+        0.48736462004642234,
+        0.9287790702362785,
+        0.5234657046828195
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.5886627907863632,
+        0.6967509022905061,
+        0.5973837206961949,
+        0.7256317684676169
+      ]
+    },
+    {
+      "text": "650",
+      "box": [
+        0.665697674776232,
+        0.6028880866638943,
+        0.6889534878691167,
+        0.6317689528410051
+      ]
+    },
+    {
+      "text": "2,000",
+      "box": [
+        0.6569767439340797,
+        0.6498194941648541,
+        0.688953488478711,
+        0.682310469571608
+      ]
+    },
+    {
+      "text": "3,423",
+      "box": [
+        0.6553538407630829,
+        0.6958053048211595,
+        0.6876694149218339,
+        0.7337975830772503
+      ]
+    },
+    {
+      "text": "2,000",
+      "box": [
+        0.7760901200005627,
+        0.6493731535250361,
+        0.8082122054361631,
+        0.682756810222137
+      ]
+    },
+    {
+      "text": "4,055",
+      "box": [
+        0.7761627904457076,
+        0.69675090163487,
+        0.8081395349903389,
+        0.7328519862712671
+      ]
+    },
+    {
+      "text": "650",
+      "box": [
+        0.9069767441364924,
+        0.6028880861878042,
+        0.9287790696820294,
+        0.6353790615945581
+      ]
+    },
+    {
+      "text": "4,000",
+      "box": [
+        0.896656213485244,
+        0.6489110370330416,
+        0.9289251817266343,
+        0.6832189267032949
+      ]
+    },
+    {
+      "text": "7,478",
+      "box": [
+        0.8968023253294286,
+        0.6967509030776564,
+        0.9287790698740599,
+        0.7364620931136794
+      ]
+    },
+    {
+      "text": "Critical Accounting Policies and Estimates",
+      "box": [
+        0.03779069156938745,
+        0.8050541513316036,
+        0.274709308269001,
+        0.852409638496327
+      ]
+    },
+    {
+      "text": "The discussion and analysis of our financial condition and results of operations are based on our consolidated financial statements, which have been prepared in accordance with",
+      "box": [
+        0.03779067809472883,
+        0.8953068584009116,
+        0.94186048455062,
+        0.9317269068809647
+      ]
+    },
+    {
+      "text": "accounting principles generally accepted in the United States, or U.S. GAAP.I The preparation of these financial statements in accordance with U.S. GAAP requires us to",
+      "box": [
+        0.03779067808849967,
+        0.9314079428843436,
+        0.9418604845443911,
+        0.9711191329203667
+      ]
+    },
+    {
+      "text": "make estimates. assumptions and iudements that affect the reported amounts of assets. liabilities, revenues and expenses. and related disclosure of contingent assets and",
+      "box": [
+        0.03779067801383664,
+        0.9675090253900965,
+        0.9418604844697279,
+        0.9963898915672073
+      ]
+    }
+  ],
+  "ocr_seconds": 0.474
+}

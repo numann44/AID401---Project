@@ -1,0 +1,24 @@
+{
+  "question_id": "401e530166050ab76833ef32249a987e",
+  "document_id": "2f953cd75c08f708a2e239ce7a81bdd7",
+  "page": 1,
+  "image_path": "data/pages/confirm30/2f953cd75c08f708a2e239ce7a81bdd7.png",
+  "question": "What is the  total compensation cost not yet recognized related to unvested RSUs as of December 31, 2019?",
+  "raw": "{\n  \"working\": \"As of December 31, 2019, total compensation cost not yet recognized related to unvested RSUs was approximately $0.8 million.\",\n  \"answer\": 0.8,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "0.8",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 40.75,
+  "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 2070,
+    "total_tokens": 2131,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

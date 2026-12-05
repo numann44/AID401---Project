@@ -1,0 +1,24 @@
+{
+  "question_id": "65d7d440dfa49d5b225c85ded9aff4ed",
+  "document_id": "354eb1815ff939a06de1e27501c65ece",
+  "page": 1,
+  "image_path": "data/pages/confirm30/354eb1815ff939a06de1e27501c65ece.png",
+  "question": "What is the income from Swiss in 2017?",
+  "raw": "{\n  \"working\": \"Read the row 'Swiss' under 'Income from continuing operations before income taxes' for the period '2017'. The value is $161,544.\",\n  \"answer\": 161544,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "161544",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 26.367,
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 2053,
+    "total_tokens": 2121,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

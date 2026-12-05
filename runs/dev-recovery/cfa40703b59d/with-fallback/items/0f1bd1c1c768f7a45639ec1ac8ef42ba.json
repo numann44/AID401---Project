@@ -1,0 +1,19 @@
+{
+  "question_id": "0f1bd1c1c768f7a45639ec1ac8ef42ba",
+  "document_id": "655b1f6aa9c1e5daf366f0ab9014687b",
+  "page": 1,
+  "image_path": "data/pages/dev/655b1f6aa9c1e5daf366f0ab9014687b.png",
+  "question": "What is the year on year percentage change in domestic discount rate between 2018 and 2019?",
+  "prediction": [
+    "0.25",
+    "percent"
+  ],
+  "answer_source": "unverified_full_page",
+  "fallback_attempted": true,
+  "strict_stop": "insufficient_evidence",
+  "trace_path": "runs/dev-recovery/00acadfa7d19/rereads/0f1bd1c1c768f7a45639ec1ac8ef42ba.json",
+  "baseline_item": "runs/dev30-A-500dd8f158ff/items/0f1bd1c1c768f7a45639ec1ac8ef42ba.json",
+  "calls": 5,
+  "seconds": 252.765,
+  "selected_policy": "runs/dev-recovery/00acadfa7d19"
+}

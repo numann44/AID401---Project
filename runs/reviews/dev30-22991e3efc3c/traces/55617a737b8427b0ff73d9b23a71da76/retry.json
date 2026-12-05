@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "78c41c6fed977cf5b5c62927ca8596c230da2c44d1e465fbf75d1f1041528c6e",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 747, 1000, 899], \"reason\": \"The previous region includes the table but not its clear headings and unit captions. The new region captures the entire table including the 'Emissions from' heading, the column headers (FY19**, FY18**, FY18***), and the unit caption 'Emissions reported in tonnes CO₂e*'. This ensures the context and units are fully captured for accurate interpretation.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        747,
+        1000,
+        899
+      ],
+      "reason": "The previous region includes the table but not its clear headings and unit captions. The new region captures the entire table including the 'Emissions from' heading, the column headers (FY19**, FY18**, FY18***), and the unit caption 'Emissions reported in tonnes CO₂e*'. This ensures the context and units are fully captured for accurate interpretation."
+    },
+    "usage": {
+      "completion_tokens": 112,
+      "prompt_tokens": 1936,
+      "total_tokens": 2048,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 43.449,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    747,
+    1000,
+    899
+  ]
+}

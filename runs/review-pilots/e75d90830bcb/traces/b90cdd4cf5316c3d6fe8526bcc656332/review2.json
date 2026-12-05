@@ -1,0 +1,55 @@
+{
+  "reading": {
+    "raw": "{\n  \"status\": \"need_context\",\n  \"operation\": \"percent_change\",\n  \"operands\": [\n    {\n      \"kind\": \"table\",\n      \"printed\": \"1,609,000\",\n      \"value_id\": 11,\n      \"row_id\": 4,\n      \"period_id\": 2019,\n      \"column_id\": -1,\n      \"scale_id\": -1,\n      \"period\": \"2019\",\n      \"unit\": \"dollar\",\n      \"scale\": \"unknown\"\n    },\n    {\n      \"kind\": \"table\",\n      \"printed\": \"1,164,000\",\n      \"value_id\": 20,\n      \"row_id\": 4,\n      \"period_id\": 2018,\n      \"column_id\": -1,\n      \"scale_id\": -1,\n      \"period\": \"2018\",\n      \"unit\": \"dollar\",\n      \"scale\": \"unknown\"\n    }\n  ],\n  \"output_scale\": \"percent\",\n  \"observation\": \"The table shows the total income tax expense for 2019 as $1,609,000 and for 2018 as $1,164,000. The percentage change is calculated as ((1,609,000 - 1,164,000) / 1,164,000) * 100, which equals 38.2%.\"\n}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "1,609,000",
+          "value_id": 11,
+          "row_id": 4,
+          "period_id": 2019,
+          "column_id": -1,
+          "scale_id": -1,
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "1,164,000",
+          "value_id": 20,
+          "row_id": 4,
+          "period_id": 2018,
+          "column_id": -1,
+          "scale_id": -1,
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table shows the total income tax expense for 2019 as $1,609,000 and for 2018 as $1,164,000. The percentage change is calculated as ((1,609,000 - 1,164,000) / 1,164,000) * 100, which equals 38.2%."
+    },
+    "usage": {
+      "completion_tokens": 346,
+      "prompt_tokens": 1733,
+      "total_tokens": 2079,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 83.445,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reading requests additional evidence."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 83.445,
+  "reason": "The visual reading requests additional evidence."
+}

@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "0cb3756fa83437cd7c27d6126867857ad74b28f1d16f501a5eb92ba0f55a58db",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 143, 1000, 385], \"reason\": \"The previous region contains the table with the required data, but the unit 'in thousands' is not explicitly stated in the heading or within the table row context. The table heading 'Changes in goodwill for the two years ended September 30, 2019 are as follows (in thousands):' provides the unit, but it is not directly bound to the row data. To ensure the unit is correctly associated with the values, inspecting the table heading is necessary to confirm the unit applies to all values in the table.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        143,
+        1000,
+        385
+      ],
+      "reason": "The previous region contains the table with the required data, but the unit 'in thousands' is not explicitly stated in the heading or within the table row context. The table heading 'Changes in goodwill for the two years ended September 30, 2019 are as follows (in thousands):' provides the unit, but it is not directly bound to the row data. To ensure the unit is correctly associated with the values, inspecting the table heading is necessary to confirm the unit applies to all values in the table."
+    },
+    "usage": {
+      "completion_tokens": 143,
+      "prompt_tokens": 2497,
+      "total_tokens": 2640,
+      "prompt_tokens_details": {
+        "cached_tokens": 1908
+      }
+    },
+    "seconds": 19.755,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    425
+  ]
+}

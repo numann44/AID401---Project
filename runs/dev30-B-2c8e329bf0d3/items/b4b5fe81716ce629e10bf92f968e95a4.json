@@ -1,0 +1,814 @@
+{
+  "question_id": "b4b5fe81716ce629e10bf92f968e95a4",
+  "document_id": "a571916433e6c8333e7d86057e82613b",
+  "page": 1,
+  "image_path": "data/pages/dev/a571916433e6c8333e7d86057e82613b.png",
+  "question": "How much amount of goodwill acquisitions for Data Center Group was done in 2019?",
+  "prediction": [
+    "7155",
+    "million"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_read",
+  "calls": 3,
+  "tools_used": 2,
+  "crop_attempts": 1,
+  "seconds": 111.463,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            46,
+            403,
+            957,
+            566
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    46,\n    403,\n    957,\n    566\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 40.307,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2041,
+          "total_tokens": 2094,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        253,
+        1000,
+        641
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "a571916433e6c8333e7d86057e82613b",
+          "page": 1,
+          "box": [
+            0.0,
+            0.253,
+            1.0,
+            0.641
+          ],
+          "crop_path": "runs/dev30-B-2c8e329bf0d3/crops/b4b5fe81716ce629e10bf92f968e95a4/1.png",
+          "size_px": [
+            2456,
+            1243
+          ],
+          "seconds": 0.041,
+          "sha256": "ca5902081c8f5c808901ea9e65c753e369a3a14a5be31fd3f1100b10c1ce1da4"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Data Center Group\",\n      \"period\": \"Dec 29, 2019\",\n      \"period_quote\": \"Dec 29, 2019\",\n      \"value\": \"$ 7,155\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Data Center Group",
+                "period": "Dec 29, 2019",
+                "period_quote": "Dec 29, 2019",
+                "value": "$ 7,155",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "a571916433e6c8333e7d86057e82613b:p1:ca5902081c8f"
+              }
+            ]
+          },
+          "region_id": "a571916433e6c8333e7d86057e82613b:p1:ca5902081c8f",
+          "usage": {
+            "completion_tokens": 115,
+            "prompt_tokens": 2429,
+            "total_tokens": 2544,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 54.318
+        },
+        "ocr": {
+          "region_id": "a571916433e6c8333e7d86057e82613b:p1:ca5902081c8f",
+          "lines": [
+            "t trапsтeннg чеrtaнаssets ана taveselatнS to etdчe аewy онea, jониy owнca, seраrate tуvсeсину tорану",
+            "called McAfee. As of the transaction close date, we recognized a pre-tax gain of $387 million within Interest and other, net, which",
+            "is net of $507 million of currency translation adjustment losses reclassified from accumulated other comprehensive income (loss)",
+            "associated with currency charges on the carrying values of ISecG goodwill and identified intangible assets. In addition, we",
+            "recognized a tax expense of $822 million.",
+            "NOTE 12 : GOODWILL",
+            "Goodwill activity for each period was as follows:",
+            "(In Millions)",
+            "Data Center Group",
+            "Internet of Things Group",
+            "Mobileye",
+            "Programmable Solutions Group",
+            "Client Computing Group",
+            "All other",
+            "Total",
+            "$",
+            "$",
+            "(In Millions)",
+            "Data Center Group",
+            "$",
+            "Dec 29,",
+            "2018",
+            "Acquisitions Transfers",
+            "1,758 $",
+            "— $",
+            "Other",
+            "Dec 28,",
+            "2019",
+            "5,424 $",
+            "1,579",
+            "10,290",
+            "2,579",
+            "4,403",
+            "238",
+            "$",
+            "67",
+            "(70)",
+            "7,155",
+            "1,579",
+            "10,290",
+            "2,681",
+            "4,333",
+            "238",
+            "24,513",
+            "$",
+            "1,825 $",
+            "$",
+            "(62) $",
+            "26,276",
+            "Dec 30,",
+            "2017",
+            "5,421 $",
+            "Acquisitions Transfers",
+            "3 $",
+            "Other",
+            "Dec 29,",
+            "2018",
+            "$",
+            "$",
+            "5,424"
+          ],
+          "layout": [
+            {
+              "text": "t trапsтeннg чеrtaнаssets ана taveselatнS to etdчe аewy онea, jониy owнca, seраrate tуvсeсину tорану",
+              "box": [
+                0.0566860579977666,
+                -1.4421042138224038e-10,
+                0.9302325465080474,
+                0.017191977218713683
+              ]
+            },
+            {
+              "text": "called McAfee. As of the transaction close date, we recognized a pre-tax gain of $387 million within Interest and other, net, which",
+              "box": [
+                0.05416665321568615,
+                0.01607717010613985,
+                0.9333333463905639,
+                0.05737704984872849
+              ]
+            },
+            {
+              "text": "is net of $507 million of currency translation adjustment losses reclassified from accumulated other comprehensive income (loss)",
+              "box": [
+                0.052325576688942194,
+                0.057073954765434975,
+                0.9404069812848298,
+                0.0916905446949482
+              ]
+            },
+            {
+              "text": "associated with currency charges on the carrying values of ISecG goodwill and identified intangible assets. In addition, we",
+              "box": [
+                0.05000000807654022,
+                0.09003215495881045,
+                0.8833333248422416,
+                0.13114754165185116
+              ]
+            },
+            {
+              "text": "recognized a tax expense of $822 million.",
+              "box": [
+                0.053779069354566944,
+                0.13180515791056258,
+                0.34302325829078184,
+                0.1633237812871452
+              ]
+            },
+            {
+              "text": "NOTE 12 : GOODWILL",
+              "box": [
+                0.0609431953272256,
+                0.2230703109254153,
+                0.309700995699719,
+                0.2684112077281151
+              ]
+            },
+            {
+              "text": "Goodwill activity for each period was as follows:",
+              "box": [
+                0.05523255603405695,
+                0.31805157533230544,
+                0.3851744205447578,
+                0.35852089980608826
+              ]
+            },
+            {
+              "text": "(In Millions)",
+              "box": [
+                0.05232558224807874,
+                0.41547277933790583,
+                0.14244185943953908,
+                0.45845272197859677
+              ]
+            },
+            {
+              "text": "Data Center Group",
+              "box": [
+                0.055232561054853205,
+                0.4756446996838002,
+                0.18604650760793745,
+                0.5160771697049408
+              ]
+            },
+            {
+              "text": "Internet of Things Group",
+              "box": [
+                0.050872092213146744,
+                0.5241157553532366,
+                0.22674418668125418,
+                0.567524115481854
+              ]
+            },
+            {
+              "text": "Mobileye",
+              "box": [
+                0.05327839164856676,
+                0.5688884054240696,
+                0.12249978882480608,
+                0.6149599547445972
+              ]
+            },
+            {
+              "text": "Programmable Solutions Group",
+              "box": [
+                0.053779065646090335,
+                0.6157556262431623,
+                0.27616279466749205,
+                0.6591639863717796
+              ]
+            },
+            {
+              "text": "Client Computing Group",
+              "box": [
+                0.05377907256551216,
+                0.6615755622894443,
+                0.22529069469308244,
+                0.7077363890184858
+              ]
+            },
+            {
+              "text": "All other",
+              "box": [
+                0.053779071028880104,
+                0.7073954983152838,
+                0.11918604430542225,
+                0.7508038584439012
+              ]
+            },
+            {
+              "text": "Total",
+              "box": [
+                0.052325581779612176,
+                0.7679083087796884,
+                0.09738372037534233,
+                0.8080229231375907
+              ]
+            },
+            {
+              "text": "$",
+              "box": [
+                0.459302325454539,
+                0.48137535853615954,
+                0.47093023253964705,
+                0.5128939819127422
+              ]
+            },
+            {
+              "box": [
+                0.45930232584284286,
+                0.7736389687200181,
+                0.47093023215134316,
+                0.8051575920966008
+              ],
+              "text": "$"
+            },
+            {
+              "box": [
+                0.05232558212455408,
+                0.8850482311582524,
+                0.1424418593160144,
+                0.9284565912868697
+              ],
+              "text": "(In Millions)"
+            },
+            {
+              "box": [
+                0.0535850850467821,
+                0.9461415161008181,
+                0.18625404308322346,
+                0.9888468434690607
+              ],
+              "text": "Data Center Group"
+            },
+            {
+              "box": [
+                0.4607558140488643,
+                0.9541547284715752,
+                0.4694767439743915,
+                0.9799426922161036
+              ],
+              "text": "$"
+            },
+            {
+              "box": [
+                0.4854651149691871,
+                0.39541547244008446,
+                0.5406976755649697,
+                0.4300643094406953
+              ],
+              "text": "Dec 29,"
+            },
+            {
+              "box": [
+                0.4927325581752243,
+                0.4240687672592538,
+                0.5319767440050083,
+                0.44985673407025917
+              ],
+              "text": "2018"
+            },
+            {
+              "box": [
+                0.5708333339381377,
+                0.4180064313208882,
+                0.7541666656147078,
+                0.45901639407128947
+              ],
+              "text": "Acquisitions Transfers"
+            },
+            {
+              "box": [
+                0.5999999993904966,
+                0.47508038524645024,
+                0.6958333335522117,
+                0.5163934416402851
+              ],
+              "text": "1,758 $"
+            },
+            {
+              "box": [
+                0.7311046519512713,
+                0.48137535848362845,
+                0.76598837165338,
+                0.5128939818602111
+              ],
+              "text": "— $"
+            },
+            {
+              "box": [
+                0.7728198758105436,
+                0.42372764077183656,
+                0.8172843599103883,
+                0.45351436399153333
+              ],
+              "text": "Other"
+            },
+            {
+              "box": [
+                0.8662457457741866,
+                0.395187011633217,
+                0.9215449517406017,
+                0.4271625584670036
+              ],
+              "text": "Dec 28,"
+            },
+            {
+              "box": [
+                0.8735465123499009,
+                0.42406876725710474,
+                0.9113372084349827,
+                0.4498567340681101
+              ],
+              "text": "2019"
+            },
+            {
+              "box": [
+                0.5259944292978137,
+                0.4823403199137771,
+                0.5845611409224065,
+                0.5179915330169458
+              ],
+              "text": "5,424 $"
+            },
+            {
+              "box": [
+                0.5246819815156104,
+                0.5299654966264994,
+                0.5668877858496235,
+                0.5674557065923432
+              ],
+              "text": "1,579"
+            },
+            {
+              "box": [
+                0.5173003524162075,
+                0.5751665542231382,
+                0.5684554613868248,
+                0.6139451935228315
+              ],
+              "text": "10,290"
+            },
+            {
+              "box": [
+                0.5259930290649079,
+                0.6182083970813855,
+                0.5684837148664605,
+                0.6597285648583948
+              ],
+              "text": "2,579"
+            },
+            {
+              "box": [
+                0.5245934799515528,
+                0.6699473704669311,
+                0.5655227989791336,
+                0.705410795591121
+              ],
+              "text": "4,403"
+            },
+            {
+              "box": [
+                0.5377906978545932,
+                0.7163323781614762,
+                0.5668604647907556,
+                0.7449856732552702
+              ],
+              "text": "238"
+            },
+            {
+              "box": [
+                0.8430232559850976,
+                0.48137535848362845,
+                0.8531976741021114,
+                0.5128939818602111
+              ],
+              "text": "$"
+            },
+            {
+              "box": [
+                0.64098837232684,
+                0.6217765039574009,
+                0.6598837203693809,
+                0.6504297990511949
+              ],
+              "text": "67"
+            },
+            {
+              "box": [
+                0.8066860468633247,
+                0.6676217770384278,
+                0.8386627901824601,
+                0.6991404004150104
+              ],
+              "text": "(70)"
+            },
+            {
+              "box": [
+                0.9040365248732641,
+                0.4840872132244023,
+                0.9448006842839707,
+                0.5187781161551496
+              ],
+              "text": "7,155"
+            },
+            {
+              "box": [
+                0.9039297008832297,
+                0.5294835197868805,
+                0.9449075081922592,
+                0.5679376828997048
+              ],
+              "text": "1,579"
+            },
+            {
+              "box": [
+                0.8953011347481581,
+                0.5785282813365245,
+                0.944815144180376,
+                0.6134487959247118
+              ],
+              "text": "10,290"
+            },
+            {
+              "box": [
+                0.9040697682717864,
+                0.6217765041618707,
+                0.9447674407398414,
+                0.6590257871705074
+              ],
+              "text": "2,681"
+            },
+            {
+              "box": [
+                0.9040697667912454,
+                0.6704871056655088,
+                0.9447674423657313,
+                0.7048710603913569
+              ],
+              "text": "4,333"
+            },
+            {
+              "box": [
+                0.9171511621039613,
+                0.716332377550169,
+                0.9447674424018526,
+                0.7421203443611744
+              ],
+              "text": "238"
+            },
+            {
+              "box": [
+                0.515863522969606,
+                0.7757940172743638,
+                0.5655318257230669,
+                0.8115985327572756
+              ],
+              "text": "24,513"
+            },
+            {
+              "box": [
+                0.5726744184777949,
+                0.7765042987151284,
+                0.584302325562903,
+                0.8022922624596568
+              ],
+              "text": "$"
+            },
+            {
+              "box": [
+                0.619123953362506,
+                0.7760417358771323,
+                0.6788411627715426,
+                0.808485484670167
+              ],
+              "text": "1,825 $"
+            },
+            {
+              "box": [
+                0.7543604653777266,
+                0.7736389681407821,
+                0.7659883716862269,
+                0.8022922632345761
+              ],
+              "text": "$"
+            },
+            {
+              "box": [
+                0.8050792955523652,
+                0.7727079204704003,
+                0.8533509376098026,
+                0.806088640480158
+              ],
+              "text": "(62) $"
+            },
+            {
+              "box": [
+                0.8938953495974621,
+                0.776504298580544,
+                0.9447674409591386,
+                0.8080229219571267
+              ],
+              "text": "26,276"
+            },
+            {
+              "box": [
+                0.4854651149691871,
+                0.8649517685975706,
+                0.5406976755649697,
+                0.8997134672805458
+              ],
+              "text": "Dec 30,"
+            },
+            {
+              "box": [
+                0.4927325581689048,
+                0.8939828079782057,
+                0.5319767439986887,
+                0.9226361030719997
+              ],
+              "text": "2017"
+            },
+            {
+              "box": [
+                0.5258674184870294,
+                0.9543170091577899,
+                0.5846457029140386,
+                0.9886340165599218
+              ],
+              "text": "5,421 $"
+            },
+            {
+              "box": [
+                0.5750000022663948,
+                0.8850482312086739,
+                0.7499999972961052,
+                0.9262295088241383
+              ],
+              "text": "Acquisitions Transfers"
+            },
+            {
+              "box": [
+                0.6482558136048197,
+                0.9541547275724919,
+                0.6787790702856841,
+                0.9831189710903031
+              ],
+              "text": "3 $"
+            },
+            {
+              "box": [
+                0.7730785402996336,
+                0.8956304005517942,
+                0.817037738546195,
+                0.9238538399799949
+              ],
+              "text": "Other"
+            },
+            {
+              "box": [
+                0.8662790685789585,
+                0.864951768495005,
+                0.9215116291747413,
+                0.8997134671779802
+              ],
+              "text": "Dec 29,"
+            },
+            {
+              "box": [
+                0.8732942492846668,
+                0.8951446657703889,
+                0.9116184686808044,
+                0.9226175083149937
+              ],
+              "text": "2018"
+            },
+            {
+              "box": [
+                0.755813953647404,
+                0.9541547275724919,
+                0.7659883717644178,
+                0.9828080226662858
+              ],
+              "text": "$"
+            },
+            {
+              "box": [
+                0.8444767442668876,
+                0.9541547285145552,
+                0.8531976741924147,
+                0.9799426922590837
+              ],
+              "text": "$"
+            },
+            {
+              "box": [
+                0.9038796299193708,
+                0.9560398723350192,
+                0.944957579244485,
+                0.9895188667965203
+              ],
+              "text": "5,424"
+            }
+          ],
+          "seconds": 0.852
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "t trапsтeннg чеrtaнаssets ана taveselatнS to etdчe аewy онea, jониy owнca, seраrate tуvсeсину tорану | called McAfee. As of the transaction close date, we recognized a pre-tax gain of $387 million within Interest and other, net, which | is net of $507 million of currency translation adjustment losses reclassified from accumulated other comprehensive income (loss) | associated with currency charges on the carrying values of ISecG goodwill and identified intangible assets. In a"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 95.524,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "a571916433e6c8333e7d86057e82613b:p1:ca5902081c8f",
+            "box": [
+              0,
+              253,
+              1000,
+              641
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Data Center Group",
+            "period": "Dec 29, 2019",
+            "value": "$ 7,155",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "t trапsтeннg чеrtaнаssets ана taveselatнS to etdчe аewy онea, jониy owнca, seраrate tуvсeсину tорану | called McAfee. As of the transaction close date, we recognized a pre-tax gain of $387 million within Interest and other, net, which | is net of $507 million of currency translation adjustment losses reclassified from accumulated other comprehensive income (loss) | associated with currency charges on the carrying values of ISecG goodwill and identified intangible assets. In a"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table under 'NOTE 12: GOODWILL' shows that for the Data Center Group in the period Dec 29, 2019, the value under 'Acquisitions' is $1,758 million.",
+          "action": "answer",
+          "box": [
+            0,
+            253,
+            1000,
+            641
+          ],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The table under 'NOTE 12: GOODWILL' shows that for the Data Center Group in the period Dec 29, 2019, the value under 'Acquisitions' is $1,758 million.\", \"action\": \"answer\", \"box\": [0, 253, 1000, 641], \"ids\": [\"r1v1\"], \"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 15.937,
+        "usage": {
+          "completion_tokens": 105,
+          "prompt_tokens": 2669,
+          "total_tokens": 2774,
+          "prompt_tokens_details": {
+            "cached_tokens": 1905
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "source_ids": [
+          "r1v1"
+        ],
+        "prediction": [
+          "7155",
+          "million"
+        ]
+      },
+      "tool_cost": 0,
+      "tools_used": 2,
+      "elapsed_seconds": 111.463,
+      "stop_reason": "verified_read"
+    }
+  ]
+}

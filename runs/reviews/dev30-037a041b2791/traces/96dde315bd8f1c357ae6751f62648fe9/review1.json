@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "a633b3213bd19cdc5ab8deb18e2d4dc2bc3530a5d71d2fa28d24798089386e7a",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"13,477,758\", \"row\": \"Outstanding at end of period\", \"column\": \"2019 NO. OF RIGHTS\", \"scale_quote\": \"The following table summarises movements in outstanding rights:\",\"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"10,692,594\", \"row\": \"Outstanding at start of period\", \"column\": \"2019 NO. OF RIGHTS\", \"scale_quote\": \"The following table summarises movements in outstanding rights:\", \"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"4,465,617\", \"row\": \"Granted during the period\", \"column\": \"2019 NO. OF RIGHTS\", \"scale_quote\": \"The following table summarises movements in outstanding rights:\", \"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"(182,601)\", \"row\": \"Vested during the period\", \"column\": \"2019 NO. OF RIGHTS\", \"scale_quote\": \"The following table summarises movements in outstanding rights:\", \"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"(1,497,852)\", \"row\": \"Lapsed during the period\", \"column\": \"2019 NO. OF RIGHTS\", \"scale_quote\": \"The following table summarises movements in outstanding rights:\", \"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"13,477,758\", \"row\": \"Outstanding at end of period\", \"column\": \"2019 NO. OF RIGHTS\", \"scale_quote\": \"The following table summarises movements in outstanding rights:\", \"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"6,737,076\", \"row\": \"Outstanding at start of period\", \"column\": \"2018 NO. OF RIGHTS\", \"scale_quote\": \"The following table summarises movements in outstanding rights:\", \"period\": \"2018\", \"unit\": \"amount\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\":",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2664,
+      "total_tokens": 3284,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 101.737,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 101.737,
+  "reason": "The visual reader requests additional source context."
+}

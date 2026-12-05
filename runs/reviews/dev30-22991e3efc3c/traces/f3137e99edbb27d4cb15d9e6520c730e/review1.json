@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "cc02075871813a5144eb673acd18d1264abed12127b75b3d6a6869ac598b6ecc",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"433\", \"row\": \"Investment income\", \"column\": \"2019\", \"scale_quote\": \"€m\", \"period\": \"2019\", \"unit\": \"EUR\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"685\", \"row\": \"Investment income\", \"column\": \"2018\", \"scale_quote\": \"€m\", \"period\": \"2018\", \"unit\": \"EUR\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The full-page draft is correct. The average investment income between 2018 and 2019 is (433 + 685) / 2 = 559 million EUR.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "433",
+          "row": "Investment income",
+          "column": "2019",
+          "scale_quote": "€m",
+          "period": "2019",
+          "unit": "EUR",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "685",
+          "row": "Investment income",
+          "column": "2018",
+          "scale_quote": "€m",
+          "period": "2018",
+          "unit": "EUR",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The full-page draft is correct. The average investment income between 2018 and 2019 is (433 + 685) / 2 = 559 million EUR."
+    },
+    "usage": {
+      "completion_tokens": 203,
+      "prompt_tokens": 1421,
+      "total_tokens": 1624,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 38.558,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 38.558,
+  "reason": "The visual reader requests additional source context."
+}

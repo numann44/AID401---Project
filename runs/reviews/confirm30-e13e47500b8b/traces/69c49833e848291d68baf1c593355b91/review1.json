@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "33d6bf4bbb6f5fd4c75f66e549e240d2c3d0b0a7b2fa4f59f3273c7afd883d51",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2,806,364\", \"row\": \"Outstanding at September 30, 2018\", \"column\": \"Number of Shares\", \"scale_quote\": \"Number of Shares\", \"period\": \"2018\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2,806,364\", \"row\": \"Outstanding at September 30, 2018\", \"column\": \"Number of Shares\", \"scale_quote\": \"Number of Shares\", \"period\": \"2018\", \"unit\": \"shares\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The table row 'Outstanding at September 30, 2018' explicitly states the number of shares as 2,806,364. This matches the full-page draft's answer.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "2,806,364",
+          "row": "Outstanding at September 30, 2018",
+          "column": "Number of Shares",
+          "scale_quote": "Number of Shares",
+          "period": "2018",
+          "unit": "shares",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "2,806,364",
+          "row": "Outstanding at September 30, 2018",
+          "column": "Number of Shares",
+          "scale_quote": "Number of Shares",
+          "period": "2018",
+          "unit": "shares",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table row 'Outstanding at September 30, 2018' explicitly states the number of shares as 2,806,364. This matches the full-page draft's answer."
+    },
+    "usage": {
+      "completion_tokens": 237,
+      "prompt_tokens": 2734,
+      "total_tokens": 2971,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 62.775,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 62.775,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

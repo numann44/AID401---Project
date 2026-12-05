@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "743f9639df0911b9059ee31e1006fd33e8d956e89c81f6b9906b96f733ed9fb7",
+    "raw": "{\"status\": \"supported\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"143.4\", \"row\": \"Goodwill acquired\", \"column\": \"Network Software & Systems\", \"scale_quote\": \"Balances at December 31, 2018\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"1,303.6\", \"row\": \"Goodwill acquired\", \"column\": \"Network Software & Systems\", \"scale_quote\": \"Balances at December 31, 2019\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The total goodwill acquired in the Network Software & Systems segment from 2018 to 2019 is $1,447.0, which is the sum of $143.4 (2018) and $1,303.6 (2019).\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "143.4",
+          "row": "Goodwill acquired",
+          "column": "Network Software & Systems",
+          "scale_quote": "Balances at December 31, 2018",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "1,303.6",
+          "row": "Goodwill acquired",
+          "column": "Network Software & Systems",
+          "scale_quote": "Balances at December 31, 2019",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The total goodwill acquired in the Network Software & Systems segment from 2018 to 2019 is $1,447.0, which is the sum of $143.4 (2018) and $1,303.6 (2019)."
+    },
+    "usage": {
+      "completion_tokens": 253,
+      "prompt_tokens": 2338,
+      "total_tokens": 2591,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 56.525,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 56.525,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

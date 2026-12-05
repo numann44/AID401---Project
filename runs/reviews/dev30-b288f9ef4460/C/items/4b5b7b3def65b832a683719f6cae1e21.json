@@ -1,0 +1,44 @@
+{
+  "question_id": "4b5b7b3def65b832a683719f6cae1e21",
+  "document_id": "8f9110a2af02383fbae1dd8502df63a0",
+  "page": 1,
+  "image_path": "data/pages/dev/8f9110a2af02383fbae1dd8502df63a0.png",
+  "question": "What is the average Net deferred tax liabilities for fiscal years 2019 and 2018?",
+  "prediction": [
+    "68462.5",
+    "thousand"
+  ],
+  "draft": [
+    "68462.5",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "no_new_region",
+  "calls": 4,
+  "seconds": 200.522,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-b288f9ef4460/traces/4b5b7b3def65b832a683719f6cae1e21/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 42.809999999999995
+    },
+    {
+      "record": "runs/reviews/dev30-b288f9ef4460/traces/4b5b7b3def65b832a683719f6cae1e21/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 71.965
+    },
+    {
+      "record": "runs/reviews/dev30-b288f9ef4460/traces/4b5b7b3def65b832a683719f6cae1e21/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 50.29
+    }
+  ]
+}

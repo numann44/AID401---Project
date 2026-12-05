@@ -1,0 +1,418 @@
+{
+  "question_id": "a54fea68abb8811e205a225872303372",
+  "document_id": "97a9a4b91711c72e996c74f2c2d406dd",
+  "page": 1,
+  "image_path": "data/pages/dev/97a9a4b91711c72e996c74f2c2d406dd.png",
+  "question": "What was the change in Value added tax receivables, net, noncurrent in 2019 from 2018?",
+  "prediction": [
+    "73",
+    "thousand"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_calculation",
+  "calls": 5,
+  "tools_used": 4,
+  "crop_attempts": 1,
+  "seconds": 235.399,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            130,
+            537,
+            837,
+            577
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    130,\n    537,\n    837,\n    577\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 62.017,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 2051,
+          "total_tokens": 2105,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        387,
+        1000,
+        652
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "97a9a4b91711c72e996c74f2c2d406dd",
+          "page": 1,
+          "box": [
+            0.0,
+            0.387,
+            1.0,
+            0.652
+          ],
+          "crop_path": "runs/dev30-B-a60b89d7dafb/crops/a54fea68abb8811e205a225872303372/1.png",
+          "size_px": [
+            2456,
+            849
+          ],
+          "seconds": 0.057,
+          "sha256": "569d3a9c968dee6ed16bb1ce13777588d4f0afb4f608ef36ae5006e9090e1cbc"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Value added tax receivables, net, noncurrent\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"592\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"paragraph\"\n    },\n    {\n      \"label\": \"Value added tax receivables, net, noncurrent\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"519\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Value added tax receivables, net, noncurrent",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "592",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "97a9a4b91711c72e996c74f2c2d406dd:p1:569d3a9c968d"
+              },
+              {
+                "label": "Value added tax receivables, net, noncurrent",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "519",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "97a9a4b91711c72e996c74f2c2d406dd:p1:569d3a9c968d"
+              }
+            ]
+          },
+          "region_id": "97a9a4b91711c72e996c74f2c2d406dd:p1:569d3a9c968d",
+          "usage": {
+            "completion_tokens": 200,
+            "prompt_tokens": 2399,
+            "total_tokens": 2599,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 104.719
+        },
+        "ocr": {
+          "region_id": "97a9a4b91711c72e996c74f2c2d406dd:p1:569d3a9c968d",
+          "lines": [
+            "2018.",
+            "Note 15. Deferred Charges and Other Assets",
+            "Deferred charges and other assets consisted of the following (in thousands):",
+            "Trade accounts receivable, net, noncurrent (Note 2)",
+            "Equity method investments (Note 1)",
+            "Net deferred tax assets, noncurrent (Note 20)",
+            "Rent and other deposits",
+            "Value added tax receivables, net, noncurrent",
+            "Other",
+            "Note 16. Accrued Employee Compensation and Benefits",
+            "December 31,",
+            "2019",
+            "26,496",
+            "9,254",
+            "6,774",
+            "6,106",
+            "592",
+            "6,723",
+            "55,945",
+            "$",
+            "$",
+            "2018",
+            "15,948",
+            "9,702",
+            "5,797",
+            "5,687",
+            "519",
+            "5,711",
+            "43,364"
+          ],
+          "seconds": 1.354
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "2018. | Note 15. Deferred Charges and Other Assets | Deferred charges and other assets consisted of the following (in thousands): | Trade accounts receivable, net, noncurrent (Note 2) | Equity method investments (Note 1) | Net deferred tax assets, noncurrent (Note 20) | Rent and other deposits | Value added tax receivables, net, noncurrent | Other | Note 16. Accrued Employee Compensation and Benefits | December 31, | 2019 | 26,496 | 9,254 | 6,774 | 6,106 | 592 | 6,723 | 55,94"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 168.153,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "97a9a4b91711c72e996c74f2c2d406dd:p1:569d3a9c968d",
+            "box": [
+              0,
+              387,
+              1000,
+              652
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Value added tax receivables, net, noncurrent",
+            "period": "2019",
+            "value": "592",
+            "unit": "dollar",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Value added tax receivables, net, noncurrent",
+            "period": "2018",
+            "value": "519",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "difference",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "2018. | Note 15. Deferred Charges and Other Assets | Deferred charges and other assets consisted of the following (in thousands): | Trade accounts receivable, net, noncurrent (Note 2) | Equity method investments (Note 1) | Net deferred tax assets, noncurrent (Note 20) | Rent and other deposits | Value added tax receivables, net, noncurrent | Other | Note 16. Accrued Employee Compensation and Benefits | December 31, | 2019 | 26,496 | 9,254 | 6,774 | 6,106 | 592 | 6,723 | 55,94"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The change in Value added tax receivables, net, noncurrent from 2018 to 2019 was an increase of $73,000.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The change in Value added tax receivables, net, noncurrent from 2018 to 2019 was an increase of $73,000.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\n    \"r1v1\",\n    \"r1v2\"\n  ],\n  \"operation\": \"difference\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 31.433,
+        "usage": {
+          "completion_tokens": 98,
+          "prompt_tokens": 2603,
+          "total_tokens": 2701,
+          "prompt_tokens_details": {
+            "cached_tokens": 1905
+          }
+        }
+      },
+      "feedback": {
+        "error": "calculation_required",
+        "message": "Use calculate with IDs for arithmetic evidence."
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 199.59,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "97a9a4b91711c72e996c74f2c2d406dd:p1:569d3a9c968d",
+            "box": [
+              0,
+              387,
+              1000,
+              652
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Value added tax receivables, net, noncurrent",
+            "period": "2019",
+            "value": "592",
+            "unit": "dollar",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Value added tax receivables, net, noncurrent",
+            "period": "2018",
+            "value": "519",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "error": "calculation_required",
+          "message": "Use calculate with IDs for arithmetic evidence."
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The Value added tax receivables, net, noncurrent increased from $519,000 in 2018 to $592,000 in 2019.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The Value added tax receivables, net, noncurrent increased from $519,000 in 2018 to $592,000 in 2019.\",\n  \"action\": \"calculate\",\n  \"box\": [],\n  \"ids\": [\n    \"r1v1\",\n    \"r1v2\"\n  ],\n  \"operation\": \"difference\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 22.827,
+        "usage": {
+          "completion_tokens": 104,
+          "prompt_tokens": 2425,
+          "total_tokens": 2529,
+          "prompt_tokens_details": {
+            "cached_tokens": 2387
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "answer": "73",
+        "unit": "dollar",
+        "scale": "thousand"
+      },
+      "tool_cost": 1,
+      "tools_used": 4,
+      "elapsed_seconds": 222.43,
+      "stop_reason": null
+    },
+    {
+      "step": 4,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "97a9a4b91711c72e996c74f2c2d406dd:p1:569d3a9c968d",
+            "box": [
+              0,
+              387,
+              1000,
+              652
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Value added tax receivables, net, noncurrent",
+            "period": "2019",
+            "value": "592",
+            "unit": "dollar",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Value added tax receivables, net, noncurrent",
+            "period": "2018",
+            "value": "519",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "ok": true,
+          "answer": "73",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        "calculator_result": {
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "ok": true,
+          "answer": "73",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        "tools_left": 1,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The change in Value added tax receivables, net, noncurrent from 2018 to 2019 was calculated as $73 thousand.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The change in Value added tax receivables, net, noncurrent from 2018 to 2019 was calculated as $73 thousand.\", \"action\": \"answer\", \"box\": [], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"difference\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 12.965,
+        "usage": {
+          "completion_tokens": 77,
+          "prompt_tokens": 2460,
+          "total_tokens": 2537,
+          "prompt_tokens_details": {
+            "cached_tokens": 2387
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "calculator_result": {
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "ok": true,
+          "answer": "73",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      },
+      "tool_cost": 0,
+      "tools_used": 4,
+      "elapsed_seconds": 235.399,
+      "stop_reason": "verified_calculation"
+    }
+  ]
+}

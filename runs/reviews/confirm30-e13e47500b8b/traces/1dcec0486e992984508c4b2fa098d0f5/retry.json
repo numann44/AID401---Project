@@ -1,0 +1,18 @@
+{
+  "decision": {
+    "request_sha256": "29a01490588d8971fda9b53a7b54f6884ce17df0ce0ad53398bf48d28d211e52",
+    "raw": "{\"action\": \"inspect_full_page\", \"box\": [0, 0, 1000, 1000], \"reason\": \"The draft calculation incorrectly uses AVX's total sales from the segment table (which is for reported segments, not total company sales) as the denominator. The document does not provide AVX's total sales for 2018. The table only shows 'Product and equipment sales to affiliates' for Kyocera, which is not the same as total sales. To calculate the percentage, we need the total sales figure for AVX in 2018, which is not available in the provided text. Therefore, inspecting the full page is necessary to verify if this information is present elsewhere or if",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 155,
+      "prompt_tokens": 2527,
+      "total_tokens": 2682,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 20.271,
+    "finish_reason": "length"
+  },
+  "box": null
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "ae0d4d4941416b140157a13d393cfe23",
+  "document_id": "4cd52447741f46568e053e5e755d0a74",
+  "page": 1,
+  "image_path": "data/pages/dev/4cd52447741f46568e053e5e755d0a74.png",
+  "question": "What was the change in Other assets in 2019 from 2018?",
+  "prediction": [
+    "8590",
+    "thousand"
+  ],
+  "draft": [
+    "29215",
+    "thousand"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 95.74,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-a2a93e3c55a8/traces/ae0d4d4941416b140157a13d393cfe23/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 32.23
+    },
+    {
+      "record": "runs/reviews/dev30-a2a93e3c55a8/traces/ae0d4d4941416b140157a13d393cfe23/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.06
+    }
+  ]
+}

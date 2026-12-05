@@ -1,0 +1,58 @@
+{
+  "question_id": "56b9f1f59419b173425183d53260deb3",
+  "document_id": "28e25b9bfae0cd7a2ba2fd0a90c194e3",
+  "page": 1,
+  "image_path": "data/pages/confirm30/28e25b9bfae0cd7a2ba2fd0a90c194e3.png",
+  "question": "What was the percentage increase in modules sales from 2018 to 2019?",
+  "prediction": [
+    "191",
+    "percent"
+  ],
+  "draft": [
+    "191",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "No calculator call remains.",
+  "calls": 5,
+  "seconds": 243.091,
+  "tools_used": 5,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/56b9f1f59419b173425183d53260deb3/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.247
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/56b9f1f59419b173425183d53260deb3/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 77.881
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/56b9f1f59419b173425183d53260deb3/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 14.06
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/56b9f1f59419b173425183d53260deb3/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.603
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/56b9f1f59419b173425183d53260deb3/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 86.035
+    }
+  ]
+}

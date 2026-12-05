@@ -1,0 +1,100 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "percent_change",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "885.3",
+        "row_id": 21,
+        "value_id": 39,
+        "period_id": 33,
+        "column_id": 33,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": -1,
+        "scale": "unknown"
+      },
+      {
+        "kind": "table",
+        "printed": "828.8",
+        "row_id": 21,
+        "value_id": 31,
+        "period_id": 23,
+        "column_id": 23,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": -1,
+        "scale": "unknown"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "885.3",
+        "scale": "",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Total (loan)",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "",
+        "value_text": "885.3",
+        "region_id": "bf247daf2ee3c71e0322a0ca32907a22c877c58e221c7df1c1bc8943d530c71c"
+      },
+      {
+        "value": "828.8",
+        "scale": "",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Total (loan)",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "",
+        "value_text": "828.8",
+        "region_id": "bf247daf2ee3c71e0322a0ca32907a22c877c58e221c7df1c1bc8943d530c71c"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 38.865,
+  "calculator": {
+    "ok": true,
+    "answer": "-6.38",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "-6.38",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "8fa288a3e5ee390282b2847716ec7af7534f6c420c150d9b553b3867b4ceb0eb",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2423,
+      "total_tokens": 2431,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 38.865,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "-6.38",
+    "percent"
+  ],
+  "accepted": true
+}

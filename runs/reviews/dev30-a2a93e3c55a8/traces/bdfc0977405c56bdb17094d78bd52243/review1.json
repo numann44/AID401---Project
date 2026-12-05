@@ -1,0 +1,99 @@
+{
+  "draft_formula": {
+    "status": "supported",
+    "operation": "percent_change",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "758",
+        "value_id": 35,
+        "row_id": 13,
+        "period_id": 16,
+        "column_id": 16,
+        "period": "2018",
+        "scale": "unknown",
+        "scale_id": -1,
+        "unit": "amount"
+      },
+      {
+        "kind": "table",
+        "printed": "948",
+        "value_id": 30,
+        "row_id": 13,
+        "period_id": 15,
+        "column_id": 15,
+        "period": "2019",
+        "scale": "unknown",
+        "scale_id": -1,
+        "unit": "amount"
+      }
+    ],
+    "output_scale": "percent",
+    "observation": "The draft specifies the operation and operands; OCR locates both under annual headings on the requested row."
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "758",
+        "scale": "",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Real estate",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "",
+        "value_text": "758",
+        "region_id": "ab710575ef601ffb68eb786817023fe6ba23d26259589decf03dbd4d1a8a742c"
+      },
+      {
+        "value": "948",
+        "scale": "",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Real estate",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "",
+        "value_text": "948",
+        "region_id": "ab710575ef601ffb68eb786817023fe6ba23d26259589decf03dbd4d1a8a742c"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 30.209,
+  "calculator": {
+    "ok": true,
+    "answer": "25.07",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "25.07",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "3a8e2bd18a9affc1e8d7ad8c8940586550cb63cb8ec7641fb742e367f719a7ee",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2398,
+      "total_tokens": 2406,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 30.209,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "25.07",
+    "percent"
+  ],
+  "accepted": true
+}

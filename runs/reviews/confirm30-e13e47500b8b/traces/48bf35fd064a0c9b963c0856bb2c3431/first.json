@@ -1,0 +1,232 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        37,
+        437,
+        967,
+        457
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    37,\n    437,\n    967,\n    457\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 39.19,
+    "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 2089,
+      "total_tokens": 2142,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    287,
+    1000,
+    532
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "2385630b7fc9cda435bcc112729ce455",
+    "page": 1,
+    "box": [
+      0.0,
+      0.287,
+      1.0,
+      0.532
+    ],
+    "crop_path": "runs/reviews/confirm30-e13e47500b8b/crops/48bf35fd064a0c9b963c0856bb2c3431/1.png",
+    "size_px": [
+      2473,
+      785
+    ],
+    "sha256": "9dfebb5b41488ceeb59caf46017482dfb617fb12012eca8623d758284a5ea652",
+    "seconds": 0.063
+  },
+  "layout": [
+    {
+      "text": "Valuation allowance",
+      "box": [
+        0.06746031565757522,
+        0.012499999481336177,
+        0.1732804248715253,
+        0.04583333378533039
+      ]
+    },
+    {
+      "text": "Net deferred income tax assets",
+      "box": [
+        0.04100528831265813,
+        0.07083333281655635,
+        0.19973545213358326,
+        0.10432570019943099
+      ]
+    },
+    {
+      "text": "Deferred income tax liabilities:",
+      "box": [
+        0.04100529360900145,
+        0.1333333330734663,
+        0.20105819831008018,
+        0.1708333335587967
+      ]
+    },
+    {
+      "text": "Intangibles and goodwill",
+      "box": [
+        0.06481481356082082,
+        0.19166666664094656,
+        0.19576719686278626,
+        0.2333333333076132
+      ]
+    },
+    {
+      "text": "Net deferred income tax liabilities",
+      "box": [
+        0.03968254232068398,
+        0.24999999974221376,
+        0.21693121415226368,
+        0.2875318063579899
+      ]
+    },
+    {
+      "text": "(38,771)",
+      "box": [
+        0.7486425205014118,
+        0.012092812542644826,
+        0.7976537756407989,
+        0.0545738539825652
+      ]
+    },
+    {
+      "text": "(37,103)",
+      "box": [
+        0.8783068780850734,
+        0.012499999930555505,
+        0.9259259259978191,
+        0.054166666597222246
+      ]
+    },
+    {
+      "text": "1,618",
+      "box": [
+        0.8888888892388235,
+        0.0749999989251724,
+        0.9206349201527108,
+        0.12083333419982756
+      ]
+    },
+    {
+      "text": "(1,618)",
+      "box": [
+        0.883570955166361,
+        0.19138589073393542,
+        0.9272756056011957,
+        0.23361410898726764
+      ]
+    },
+    {
+      "text": "In fiscal years 2019 and 2018, the Company continued to maintain a full valuation allowance on deferred tax assets. The valuation allowance increased by $1.7 million in fiscal",
+      "box": [
+        0.038359775763624336,
+        0.3333333323592367,
+        0.9351851976512557,
+        0.37916666763389184
+      ]
+    },
+    {
+      "text": "year 2019. The Company recorded an income tax expense from continuing operations of $39,000 in fiscal year 2019. In fiscal year 2018, the Company recorded an income tax",
+      "box": [
+        0.03835976531831213,
+        0.37913485956180937,
+        0.9325397054456364,
+        0.42500000096691015
+      ]
+    },
+    {
+      "text": "benefit from continuing operations of $597,000. The fiscal year 2018 income tax benefit was due primarily from the release of the tax valuation allowance associated with",
+      "box": [
+        0.038359780461488524,
+        0.42493638676473966,
+        0.911375669141258,
+        0.47083333430028596
+      ]
+    },
+    {
+      "text": "previously generated alternative minimum tax (AMT) credits due to the December 22, 2017 Tax Cuts and Jobs Act Tax Reform (the&Tax Act\").",
+      "box": [
+        0.03835979586601203,
+        0.470737913967068,
+        0.7777777701422347,
+        0.51666666763306
+      ]
+    },
+    {
+      "text": "The Company has, on a tax-effected basis, approximately $0.8 million in tax credit carryforwards and $26.9 million of federal net operating loss carryforwards that are available",
+      "box": [
+        0.03835979142603829,
+        0.5368956752675202,
+        0.9391534359541304,
+        0.5833333343005992
+      ]
+    },
+    {
+      "text": "to offset taxable income in the future. The tax credit carryforwards will begin to expire in fiscal year 2021. The federal net operating loss carryforwards begin to expire in fiscal",
+      "box": [
+        0.03835978102911772,
+        0.5788804071167201,
+        0.9365079437969027,
+        0.6297709923584504
+      ]
+    },
+    {
+      "text": "year 2022. State tax credit carryforwards and net operating loss carryforwards, on a tax effected basis and net of federal tax benefits, are $O.1 million and $8.1 million,",
+      "box": [
+        0.03835980604671531,
+        0.6291666656922612,
+        0.8928571250392375,
+        0.6755725185948944
+      ]
+    },
+    {
+      "text": "respectively. The remaining state tax credit carryforwards and state net operating loss carry forwards begin to expire in fiscal year 2020. In fiscal year 2019, $1.2 million of state",
+      "box": [
+        0.038359796655536786,
+        0.6749999990253607,
+        0.9404761820637826,
+        0.7213740457975483
+      ]
+    },
+    {
+      "text": "net operating loss carryforwards expired.",
+      "box": [
+        0.03835979211116076,
+        0.7208333323194334,
+        0.2486772449882702,
+        0.7671755729611753
+      ]
+    },
+    {
+      "text": "tetin a taxretm ASc 70 altantyvides gudaaxes uderecognition, dlassifcation, inserest and tenalties, aecounting fasunterim periods, disisureand transiioned to be",
+      "box": [
+        0.05000000636846086,
+        0.789473684318895,
+        0.9166666598774544,
+        0.8689567432386317
+      ]
+    },
+    {
+      "text": "A reconciliation of the beginning and ending balances of the total amounts of unrecognized tax benefits for fiscal years2018 and 2019 is as follows:",
+      "box": [
+        0.03835979881455534,
+        0.8956742992654587,
+        0.7910052805748625,
+        0.9416666676189942
+      ]
+    }
+  ],
+  "ocr_seconds": 0.765
+}

@@ -1,0 +1,79 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect",
+      "action": "inspect",
+      "box": [
+        20,
+        550,
+        980,
+        600
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect\",\n  \"action\": \"inspect\",\n  \"box\": [\n    20,\n    550,\n    980,\n    600\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 39.109,
+    "usage": {
+      "completion_tokens": 51,
+      "prompt_tokens": 2086,
+      "total_tokens": 2137,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    20,
+    550,
+    980,
+    600
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "f4e44b1deb8c0a91aa4f355365e51eb9",
+    "page": 1,
+    "box": [
+      0.02,
+      0.55,
+      0.98,
+      0.6
+    ],
+    "crop_path": "runs/reviews/confirm30-e13e47500b8b/crops/fdd7de798664a0e9cd59ff5ccf5378c1/1.png",
+    "size_px": [
+      2375,
+      160
+    ],
+    "sha256": "2940f191c943e0a2c4ec77acb74bf089f6d0bee0901f085af048246eab4b9a28",
+    "seconds": 0.025
+  },
+  "layout": [
+    {
+      "text": "We borrowed $72.3 million under our credit facilities during 2019, of which $18.5 million was repaid prior to the end of the year. As of December 31,",
+      "box": [
+        0.008720938523155879,
+        0.06249999896631353,
+        0.9883720845866555,
+        0.3191489328537952
+      ]
+    },
+    {
+      "text": "2019, we had $54.5 million of debt outstanding (including $0.7 million of debt issuance costs) under our credit facilities. There was no debt",
+      "box": [
+        0.007250072663066591,
+        0.29771358033342277,
+        0.9898491962228835,
+        0.5715781237713806
+      ]
+    },
+    {
+      "text": "outstanding under the credit facilities as of December 31, 2018.",
+      "box": [
+        0.007267448515719461,
+        0.5531914924953142,
+        0.4287790632798977,
+        0.808510634836928
+      ]
+    }
+  ],
+  "ocr_seconds": 0.641
+}

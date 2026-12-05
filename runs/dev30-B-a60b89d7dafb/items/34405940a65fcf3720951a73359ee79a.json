@@ -1,0 +1,424 @@
+{
+  "question_id": "34405940a65fcf3720951a73359ee79a",
+  "document_id": "ad4a7e874ca9fb1684c3dd056b8cf966",
+  "page": 1,
+  "image_path": "data/pages/dev/ad4a7e874ca9fb1684c3dd056b8cf966.png",
+  "question": "What is the Total assets for 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "no_progress",
+  "calls": 5,
+  "tools_used": 5,
+  "crop_attempts": 1,
+  "seconds": 225.954,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            147,
+            407,
+            847,
+            527
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    147,\n    407,\n    847,\n    527\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 58.595,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 2034,
+          "total_tokens": 2088,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        257,
+        1000,
+        602
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "ad4a7e874ca9fb1684c3dd056b8cf966",
+          "page": 1,
+          "box": [
+            0.0,
+            0.257,
+            1.0,
+            0.602
+          ],
+          "crop_path": "runs/dev30-B-a60b89d7dafb/crops/34405940a65fcf3720951a73359ee79a/1.png",
+          "size_px": [
+            2456,
+            1105
+          ],
+          "seconds": 0.084,
+          "sha256": "ea108f7d3fad0aa1133177d38912c4ffcb680e66307b5ad8becfc7261f051c0b"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Total assets\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"$ 19,694\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Total assets",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "$ 19,694",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "ad4a7e874ca9fb1684c3dd056b8cf966:p1:ea108f7d3fad"
+              }
+            ]
+          },
+          "region_id": "ad4a7e874ca9fb1684c3dd056b8cf966:p1:ea108f7d3fad",
+          "usage": {
+            "completion_tokens": 103,
+            "prompt_tokens": 2416,
+            "total_tokens": 2519,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 101.841
+        },
+        "ocr": {
+          "region_id": "ad4a7e874ca9fb1684c3dd056b8cf966:p1:ea108f7d3fad",
+          "lines": [
+            "Transportation Solutions",
+            "Industrial Solutions",
+            "Communications Solutions",
+            "Total",
+            "$ 442",
+            "181",
+            "67",
+            "$",
+            "690",
+            "$ 416",
+            "178",
+            "73",
+            "$",
+            "667",
+            "$",
+            "362",
+            "165",
+            "84",
+            "$ 611",
+            "530",
+            "145",
+            "74",
+            "749",
+            "Segment assets and a reconciliation of segment assets to total assets were as follows:",
+            "Transportation Solutions",
+            "Industrial Solutions",
+            "Communications Solutions",
+            "Total segment assets(!)",
+            "Other current assets",
+            "Other non-current assets",
+            "Total assets",
+            "Segment Assets",
+            "Fiscal Year End",
+            "2018",
+            "2012 (in millions)",
+            "$ 4,781",
+            "$ 4,707",
+            "2,100",
+            "2,049",
+            "849",
+            "959",
+            "7,730",
+            "7,715",
+            "1,398",
+            "1,981",
+            "10,566",
+            "10,690",
+            "$ 19,69ął",
+            "$ 20,386",
+            "2017",
+            "$ 4,084",
+            "1,909",
+            "951",
+            "6,944",
+            "2,141",
+            "10,318",
+            "$ 19,403",
+            "(1)",
+            "Segment assets are composed of accounts receivable, inventories, and net property, plant,",
+            "and equipment.",
+            "Net sales and net property, plant, and equipment by geographic region were as follows:",
+            "711",
+            "145",
+            "79",
+            "$ 935",
+            "473",
+            "123",
+            "83",
+            "679"
+          ],
+          "seconds": 1.127
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Transportation Solutions | Industrial Solutions | Communications Solutions | Total | $ 442 | 181 | 67 | $ | 690 | $ 416 | 178 | 73 | $ | 667 | $ | 362 | 165 | 84 | $ 611 | 530 | 145 | 74 | 749 | Segment assets and a reconciliation of segment assets to total assets were as follows: | Transportation Solutions | Industrial Solutions | Communications Solutions | Total segment assets(!) | Other current assets | Other non-current assets | Total assets | Segment Assets | Fiscal Year"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 161.653,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "ad4a7e874ca9fb1684c3dd056b8cf966:p1:ea108f7d3fad",
+            "box": [
+              0,
+              257,
+              1000,
+              602
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Total assets",
+            "period": "2019",
+            "value": "$ 19,694",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "unconfirmed_year",
+                "message": "The crop OCR could not confirm the claimed year.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Transportation Solutions | Industrial Solutions | Communications Solutions | Total | $ 442 | 181 | 67 | $ | 690 | $ 416 | 178 | 73 | $ | 667 | $ | 362 | 165 | 84 | $ 611 | 530 | 145 | 74 | 749 | Segment assets and a reconciliation of segment assets to total assets were as follows: | Transportation Solutions | Industrial Solutions | Communications Solutions | Total segment assets(!) | Other current assets | Other non-current assets | Total assets | Segment Assets | Fiscal Year"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The OCR result for 'Total assets' in 2019 is '$ 19,694' (in millions), but the validation flagged an issue with the year confirmation.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The OCR result for 'Total assets' in 2019 is '$ 19,694' (in millions), but the validation flagged an issue with the year confirmation.\", \"action\": \"calculate\", \"box\": [], \"ids\": [\"r1v1\"], \"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 28.27,
+        "usage": {
+          "completion_tokens": 76,
+          "prompt_tokens": 2534,
+          "total_tokens": 2610,
+          "prompt_tokens_details": {
+            "cached_tokens": 1905
+          }
+        }
+      },
+      "feedback": {
+        "error": "arithmetic_operation_required"
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 189.926,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "ad4a7e874ca9fb1684c3dd056b8cf966:p1:ea108f7d3fad",
+            "box": [
+              0,
+              257,
+              1000,
+              602
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Total assets",
+            "period": "2019",
+            "value": "$ 19,694",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "error": "arithmetic_operation_required"
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The Total assets for 2019 is $19,694 million, as shown in the 'Segment Assets Fiscal Year End' table.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The Total assets for 2019 is $19,694 million, as shown in the 'Segment Assets Fiscal Year End' table.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 17.749,
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 2344,
+          "total_tokens": 2425,
+          "prompt_tokens_details": {
+            "cached_tokens": 2316
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "unconfirmed_year",
+            "message": "The crop OCR could not confirm the claimed year.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 4,
+      "elapsed_seconds": 207.678,
+      "stop_reason": null
+    },
+    {
+      "step": 4,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "ad4a7e874ca9fb1684c3dd056b8cf966:p1:ea108f7d3fad",
+            "box": [
+              0,
+              257,
+              1000,
+              602
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Total assets",
+            "period": "2019",
+            "value": "$ 19,694",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 1,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The Total assets for 2019 is $19,694 million, as shown in the 'Segment Assets Fiscal Year End' table.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The Total assets for 2019 is $19,694 million, as shown in the 'Segment Assets Fiscal Year End' table.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 18.273,
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 2367,
+          "total_tokens": 2448,
+          "prompt_tokens_details": {
+            "cached_tokens": 2316
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "unconfirmed_year",
+            "message": "The crop OCR could not confirm the claimed year.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 5,
+      "elapsed_seconds": 225.954,
+      "stop_reason": "no_progress"
+    }
+  ]
+}

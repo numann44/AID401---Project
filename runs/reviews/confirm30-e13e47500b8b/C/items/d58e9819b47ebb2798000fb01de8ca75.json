@@ -1,0 +1,58 @@
+{
+  "question_id": "d58e9819b47ebb2798000fb01de8ca75",
+  "document_id": "168d8b4e350cd1466e20530e331c8765",
+  "page": 1,
+  "image_path": "data/pages/confirm30/168d8b4e350cd1466e20530e331c8765.png",
+  "question": "What is proportion of the 10 largest customers in total trade receivables and contract assets in 2019?",
+  "prediction": [
+    "49",
+    "percent"
+  ],
+  "draft": [
+    "49",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 165.427,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/d58e9819b47ebb2798000fb01de8ca75/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.888000000000005
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/d58e9819b47ebb2798000fb01de8ca75/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 19.079
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/d58e9819b47ebb2798000fb01de8ca75/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 12.68
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/d58e9819b47ebb2798000fb01de8ca75/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.7030000000000001
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/d58e9819b47ebb2798000fb01de8ca75/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 55.712
+    }
+  ]
+}

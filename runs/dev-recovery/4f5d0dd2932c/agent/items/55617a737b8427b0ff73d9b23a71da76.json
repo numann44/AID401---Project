@@ -1,0 +1,18 @@
+{
+  "question_id": "55617a737b8427b0ff73d9b23a71da76",
+  "document_id": "24cdb867060b85c3bae91de86f56562a",
+  "page": 1,
+  "image_path": "data/pages/dev/24cdb867060b85c3bae91de86f56562a.png",
+  "question": "What is the total gross emissions (Scope 1 and 2) for FY19?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "answer_source": "unanswered",
+  "fallback_attempted": false,
+  "strict_stop": "tool_budget",
+  "trace_path": "runs/dev30-C-985d1706171d/items/55617a737b8427b0ff73d9b23a71da76.json",
+  "baseline_item": null,
+  "calls": 6,
+  "seconds": 98.111
+}

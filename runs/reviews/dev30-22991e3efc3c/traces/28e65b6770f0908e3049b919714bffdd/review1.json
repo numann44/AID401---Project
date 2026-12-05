@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "517f12b96ae362c2d7a134a9f50fdb8f9393e5dc283d64109d239983c1089e04",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"497\", \"row\": \"Free Cash Flow (non-U.S. GAAP measure)\", \"column\": \"2019\", \"scale_quote\": \"(In millions) \",\n\n\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"497\", \"row\": \"Free Cash Flow (non-U.S. GAAP measure)\", \"column\": \"2019\", \"scale_quote\": \"(In millions) \",\n\n\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The row 'Free Cash Flow (non-U.S. GAAP measure)' and the column '2019' intersect at the value 497, which is explicitly stated in the table. The caption '(In millions)' confirms the unit is in millions of dollars. The full-page draft correctly identifies this value as 497 million.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "497",
+          "row": "Free Cash Flow (non-U.S. GAAP measure)",
+          "column": "2019",
+          "scale_quote": "(In millions) ",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "497",
+          "row": "Free Cash Flow (non-U.S. GAAP measure)",
+          "column": "2019",
+          "scale_quote": "(In millions) ",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The row 'Free Cash Flow (non-U.S. GAAP measure)' and the column '2019' intersect at the value 497, which is explicitly stated in the table. The caption '(In millions)' confirms the unit is in millions of dollars. The full-page draft correctly identifies this value as 497 million."
+    },
+    "usage": {
+      "completion_tokens": 252,
+      "prompt_tokens": 2273,
+      "total_tokens": 2525,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 56.533,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The operation and number of selected source values disagree."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 56.533,
+  "reason": "The operation and number of selected source values disagree."
+}

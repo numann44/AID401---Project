@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "3c5ce7b42e54c291148a8184835a18bead9f7281990af9e33cd1ea1f2c33e97f",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"13,477,758\", \"row\": \"Outstanding at end of period\", \"column\": \"2019 NO. OF RIGHTS\", \"scale_quote\": \"NO. OF RIGHTS\", \"period\": \"2019\", \"unit\": \"count\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"10,692,594\", \"row\": \"Outstanding at start of period\", \"column\": \"2019 NO. OF RIGHTS\", \"scale_quote\": \"NO. OF RIGHTS\", \"period\": \"2019\", \"unit\": \"count\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"6,737,076\", \"row\": \"Outstanding at start of period\", \"column\": \"2018 NO. OF RIGHTS\", \"scale_quote\": \"NO. OF RIGHTS\", \"period\": \"2018\", \"unit\": \"count\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"4,465,617\", \"row\": \"Granted during the period\", \"column\": \"2019 NO. OF RIGHTS\", \"scale_quote\": \"NO. OF RIGHTS\", \"period\": \"2019\", \"unit\": \"count\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"5,691,731\", \"row\": \"Granted during the period\", \"column\": \"2018 NO. OF RIGHTS\", \"scale_quote\": \"NO. OF RIGHTS\", \"period\": \"2018\", \"unit\": \"count\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"(182,601)\", \"row\": \"Vested during the period\", \"column\": \"2019 NO. OF RIGHTS\", \"scale_quote\": \"NO. OF RIGHTS\", \"period\": \"2019\", \"unit\": \"count\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"(586,663)\", \"row\": \"Vested during the period\", \"column\": \"2018 NO. OF RIGHTS\", \"scale_quote\": \"NO. OF RIGHTS\", \"period\": \"2018\", \"unit\": \"count\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"(1,497,852)\", \"row\": \"Lapsed during the period\", \"column\": \"2019 NO. OF RIGHTS\", \"scale_quote\": \"NO. OF RIGHTS\", \"period\": \"2019",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 1209,
+      "total_tokens": 1829,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 71.415,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 71.415,
+  "reason": "The visual reader requests additional source context."
+}

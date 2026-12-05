@@ -1,0 +1,100 @@
+{
+  "draft_formula": {
+    "status": "supported",
+    "operation": "percent_change",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "1812",
+        "value_id": 16,
+        "row_id": 6,
+        "period_id": 11,
+        "column_id": 11,
+        "period": "2018",
+        "scale": "unknown",
+        "scale_id": -1,
+        "unit": "amount"
+      },
+      {
+        "kind": "table",
+        "printed": "1911",
+        "value_id": 13,
+        "row_id": 6,
+        "period_id": 9,
+        "column_id": 9,
+        "period": "2019",
+        "scale": "unknown",
+        "scale_id": -1,
+        "unit": "amount"
+      }
+    ],
+    "output_scale": "percent",
+    "observation": "The draft specifies the operation and operands; OCR locates both under annual headings on the requested row."
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "1812",
+        "scale": "",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Other assets",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "",
+        "value_text": "1,812",
+        "region_id": "76945cd40e95dbfb460933bca4a4168ffb313b993d01f6d393b889fe0604a5c5"
+      },
+      {
+        "value": "1911",
+        "scale": "",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Other assets",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "",
+        "value_text": "1,911",
+        "region_id": "76945cd40e95dbfb460933bca4a4168ffb313b993d01f6d393b889fe0604a5c5"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 49.577,
+  "calculator": {
+    "ok": true,
+    "answer": "5.46",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "5.46",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "79cebdff7f38cd1038f3a7d1eac440a57cdf309346658cce1096e5f6ee35408b",
+    "raw": "{\"decision\": \"use_candidate\", \"reason\": \"The candidate answer '5.46 percent' is explicitly supported by the evidence. The calculation ((1911 - 1812) / 1812) * 100 = 5.46% is correct and matches the values extracted from the table for 'Other assets' in 2019 and 2018. The evidence correctly identifies the values and the operation, and the candidate answer is presented in the required format.\"}",
+    "parsed": {
+      "decision": "use_candidate",
+      "reason": "The candidate answer '5.46 percent' is explicitly supported by the evidence. The calculation ((1911 - 1812) / 1812) * 100 = 5.46% is correct and matches the values extracted from the table for 'Other assets' in 2019 and 2018. The evidence correctly identifies the values and the operation, and the candidate answer is presented in the required format."
+    },
+    "usage": {
+      "completion_tokens": 115,
+      "prompt_tokens": 2459,
+      "total_tokens": 2574,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 49.577,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "5.46",
+    "percent"
+  ],
+  "accepted": true
+}

@@ -1,0 +1,18 @@
+{
+  "question_id": "57a4cd6f338a31c541e3a8489caf7bea",
+  "document_id": "c0f59dc0805b69629226d293243600c6",
+  "page": 1,
+  "image_path": "data/pages/dev/c0f59dc0805b69629226d293243600c6.png",
+  "question": "What were the total Assets as reported?",
+  "prediction": [
+    "64509",
+    ""
+  ],
+  "answer_source": "unverified_full_page",
+  "fallback_attempted": true,
+  "strict_stop": "tool_budget",
+  "trace_path": "runs/dev30-C-985d1706171d/items/57a4cd6f338a31c541e3a8489caf7bea.json",
+  "baseline_item": "runs/dev30-A-500dd8f158ff/items/57a4cd6f338a31c541e3a8489caf7bea.json",
+  "calls": 7,
+  "seconds": 144.692
+}

@@ -1,0 +1,18 @@
+{
+  "question_id": "29aa12b11b3ff8328db92dfd1d0751f3",
+  "document_id": "784ffc40b8607b94b6f8b8f5a750ad65",
+  "page": 1,
+  "image_path": "data/pages/dev/784ffc40b8607b94b6f8b8f5a750ad65.png",
+  "question": "What is the percentage change in Other for deferred tax assets?",
+  "prediction": [
+    "4.34",
+    "percent"
+  ],
+  "answer_source": "agent",
+  "fallback_attempted": false,
+  "strict_stop": "verified_calculation",
+  "trace_path": "runs/dev30-C-985d1706171d/items/29aa12b11b3ff8328db92dfd1d0751f3.json",
+  "baseline_item": null,
+  "calls": 4,
+  "seconds": 141.635
+}

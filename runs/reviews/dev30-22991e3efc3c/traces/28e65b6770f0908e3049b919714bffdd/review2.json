@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "71fc6e52afea945cb7588ac1d39699ebb8a7d5fca80cf053e178b6f3032d8806",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"497\", \"row\": \"Free Cash Flow (non-U.S. GAAP measure)\", \"column\": \"2019\", \"scale_quote\": \"(In millions) \",\n\n\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"497\", \"row\": \"Free Cash Flow (non-U.S. GAAP measure)\", \"column\": \"2019\", \"scale_quote\": \"(In millions) \",\n\n\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The table row 'Free Cash Flow (non-U.S. GAAP measure)' under column '2019' shows the value 497, with the scale '(In millions)' indicated in the header. The full-page draft correctly identifies this value as 497 million. The indexed OCR also confirms the value 497 in the row 'Free Cash Flow (non-U.S. GAAP measure)' under the column '2019'. Therefore, the full-page draft is correct.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "497",
+          "row": "Free Cash Flow (non-U.S. GAAP measure)",
+          "column": "2019",
+          "scale_quote": "(In millions) ",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "497",
+          "row": "Free Cash Flow (non-U.S. GAAP measure)",
+          "column": "2019",
+          "scale_quote": "(In millions) ",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The table row 'Free Cash Flow (non-U.S. GAAP measure)' under column '2019' shows the value 497, with the scale '(In millions)' indicated in the header. The full-page draft correctly identifies this value as 497 million. The indexed OCR also confirms the value 497 in the row 'Free Cash Flow (non-U.S. GAAP measure)' under the column '2019'. Therefore, the full-page draft is correct."
+    },
+    "usage": {
+      "completion_tokens": 288,
+      "prompt_tokens": 1237,
+      "total_tokens": 1525,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 41.592,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 41.592,
+  "reason": "The visual reader requests additional source context."
+}

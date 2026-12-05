@@ -1,0 +1,37 @@
+{
+  "question_id": "872ae7d38adb69616ebefbfcfdf6af22",
+  "document_id": "1ab00922b8ffb4c7d4ae5dea80f45637",
+  "page": 1,
+  "image_path": "data/pages/confirm30/1ab00922b8ffb4c7d4ae5dea80f45637.png",
+  "question": "How much was pre-tax legal expense relating to the Hetronic litigation during fiscal 2016?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "draft": [
+    null,
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "unanswered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 190.974,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/872ae7d38adb69616ebefbfcfdf6af22/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.400999999999996
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/872ae7d38adb69616ebefbfcfdf6af22/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 99.357
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "8059019885658bda0149de21119784fb",
+  "document_id": "c1a59538811a79a31264d57ad8df520e",
+  "page": 1,
+  "image_path": "data/pages/confirm30/c1a59538811a79a31264d57ad8df520e.png",
+  "question": "What was the percentage change in Total (loan) in 2019 from 2018?",
+  "prediction": [
+    "-6.38",
+    "percent"
+  ],
+  "draft": [
+    "-6.37",
+    "percent"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 143.317,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/8059019885658bda0149de21119784fb/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 35.559999999999995
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/8059019885658bda0149de21119784fb/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 38.865
+    }
+  ]
+}

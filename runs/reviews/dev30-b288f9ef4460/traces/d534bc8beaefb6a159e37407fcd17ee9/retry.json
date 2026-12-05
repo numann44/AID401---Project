@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "c990e7b48c85c1940e8bf2e852a5090c3c627adc105241a62d91f5d673208604",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [173, 267, 807, 290], \"reason\": \"The table heading 'Derivative liabilities carried at fair value through profit or loss (FVTPL)' is not fully visible in the previous region. Including it ensures the context for the data rows below.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        173,
+        267,
+        807,
+        290
+      ],
+      "reason": "The table heading 'Derivative liabilities carried at fair value through profit or loss (FVTPL)' is not fully visible in the previous region. Including it ensures the context for the data rows below."
+    },
+    "usage": {
+      "completion_tokens": 77,
+      "prompt_tokens": 2383,
+      "total_tokens": 2460,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 44.069,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    12,
+    1000,
+    562
+  ]
+}

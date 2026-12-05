@@ -1,0 +1,344 @@
+{
+  "question_id": "29aa12b11b3ff8328db92dfd1d0751f3",
+  "document_id": "784ffc40b8607b94b6f8b8f5a750ad65",
+  "page": 1,
+  "image_path": "data/pages/dev/784ffc40b8607b94b6f8b8f5a750ad65.png",
+  "question": "What is the percentage change in Other for deferred tax assets?",
+  "prediction": [
+    "-4.16",
+    "percent"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_calculation",
+  "calls": 4,
+  "tools_used": 3,
+  "crop_attempts": 1,
+  "seconds": 197.359,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            73,
+            650,
+            927,
+            700
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    73,\n    650,\n    927,\n    700\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 62.663,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2034,
+          "total_tokens": 2087,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        500,
+        1000,
+        775
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "784ffc40b8607b94b6f8b8f5a750ad65",
+          "page": 1,
+          "box": [
+            0.0,
+            0.5,
+            1.0,
+            0.775
+          ],
+          "crop_path": "runs/dev30-C-7a97196e6355/crops/29aa12b11b3ff8328db92dfd1d0751f3/1.png",
+          "size_px": [
+            2456,
+            880
+          ],
+          "seconds": 0.078,
+          "sha256": "fbb4667fee4c476fac3a34315e9cdf42b5b0eb9201cbbae33534bcaf46b449f5"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"percent_change\",\n  \"evidence\": [\n    {\n      \"label\": \"Other\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"577\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    },\n    {\n      \"label\": \"Other\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"553\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "percent_change",
+            "evidence": [
+              {
+                "label": "Other",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "577",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "784ffc40b8607b94b6f8b8f5a750ad65:p1:fbb4667fee4c"
+              },
+              {
+                "label": "Other",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "553",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "784ffc40b8607b94b6f8b8f5a750ad65:p1:fbb4667fee4c"
+              }
+            ]
+          },
+          "region_id": "784ffc40b8607b94b6f8b8f5a750ad65:p1:fbb4667fee4c",
+          "usage": {
+            "completion_tokens": 179,
+            "prompt_tokens": 2431,
+            "total_tokens": 2610,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 94.021
+        },
+        "ocr": {
+          "region_id": "784ffc40b8607b94b6f8b8f5a750ad65:p1:fbb4667fee4c",
+          "lines": [
+            "tax expense related to the sale of our colocation business and $32 million tax impact of non-deductible",
+            "transaction costs related to the Level 3 acquisition.",
+            "The tax effects of temporary differences that gave rise to significant portions of the deferred tax assets",
+            "and deferred tax liabilities were as follows:",
+            "Deferred tax assets",
+            "Post-retirement and pension benefit costs",
+            "Net operating loss carryforwards .",
+            "Other employee benefits",
+            "Other ..",
+            "Gross deferred tax assets",
+            ".....",
+            "$",
+            "As of December 31,",
+            "2019",
+            "2018",
+            "(Dollars in millions)",
+            "1,169",
+            "3,167",
+            "134",
+            "577",
+            "5,047",
+            "1,111",
+            "3,445",
+            "162",
+            "553",
+            "5,271"
+          ],
+          "seconds": 0.974
+        }
+      },
+      "feedback": {
+        "operation_read": "percent_change",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "tax expense related to the sale of our colocation business and $32 million tax impact of non-deductible | transaction costs related to the Level 3 acquisition. | The tax effects of temporary differences that gave rise to significant portions of the deferred tax assets | and deferred tax liabilities were as follows: | Deferred tax assets | Post-retirement and pension benefit costs | Net operating loss carryforwards . | Other employee benefits | Other .. | Gross deferred tax as"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 157.746,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "784ffc40b8607b94b6f8b8f5a750ad65:p1:fbb4667fee4c",
+            "box": [
+              0,
+              500,
+              1000,
+              775
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Other",
+            "period": "2019",
+            "value": "577",
+            "unit": "dollar",
+            "scale": "million"
+          },
+          "r1v2": {
+            "label": "Other",
+            "period": "2018",
+            "value": "553",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "percent_change",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "tax expense related to the sale of our colocation business and $32 million tax impact of non-deductible | transaction costs related to the Level 3 acquisition. | The tax effects of temporary differences that gave rise to significant portions of the deferred tax assets | and deferred tax liabilities were as follows: | Deferred tax assets | Post-retirement and pension benefit costs | Net operating loss carryforwards . | Other employee benefits | Other .. | Gross deferred tax as"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The percentage change in 'Other' for deferred tax assets is calculated using the values from 2019 ($577 million) and 2018 ($553 million).",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "percent_change",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The percentage change in 'Other' for deferred tax assets is calculated using the values from 2019 ($577 million) and 2018 ($553 million).\", \"action\": \"calculate\", \"box\": [], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"percent_change\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 23.193,
+        "usage": {
+          "completion_tokens": 85,
+          "prompt_tokens": 2492,
+          "total_tokens": 2577,
+          "prompt_tokens_details": {
+            "cached_tokens": 1905
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "answer": "-4.16",
+        "unit": "rate",
+        "scale": "percent"
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 180.943,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "784ffc40b8607b94b6f8b8f5a750ad65:p1:fbb4667fee4c",
+            "box": [
+              0,
+              500,
+              1000,
+              775
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Other",
+            "period": "2019",
+            "value": "577",
+            "unit": "dollar",
+            "scale": "million"
+          },
+          "r1v2": {
+            "label": "Other",
+            "period": "2018",
+            "value": "553",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "ok": true,
+          "answer": "-4.16",
+          "unit": "rate",
+          "scale": "percent"
+        },
+        "calculator_result": {
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "percent_change",
+          "ok": true,
+          "answer": "-4.16",
+          "unit": "rate",
+          "scale": "percent"
+        },
+        "tools_left": 2,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The percentage change in 'Other' for deferred tax assets from 2018 to 2019 is -4.16%, calculated using the values $577 million (2019) and $553 million (2018).",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "percent_change",
+          "output_scale": "percent"
+        },
+        "raw": "{\"observation\": \"The percentage change in 'Other' for deferred tax assets from 2018 to 2019 is -4.16%, calculated using the values $577 million (2019) and $553 million (2018).\", \"action\": \"answer\", \"box\": [], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"percent_change\", \"output_scale\": \"percent\"}",
+        "finish_reason": "stop",
+        "seconds": 16.412,
+        "usage": {
+          "completion_tokens": 102,
+          "prompt_tokens": 2418,
+          "total_tokens": 2520,
+          "prompt_tokens_details": {
+            "cached_tokens": 2342
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "calculator_result": {
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "percent_change",
+          "ok": true,
+          "answer": "-4.16",
+          "unit": "rate",
+          "scale": "percent"
+        }
+      },
+      "tool_cost": 0,
+      "tools_used": 3,
+      "elapsed_seconds": 197.359,
+      "stop_reason": "verified_calculation"
+    }
+  ]
+}

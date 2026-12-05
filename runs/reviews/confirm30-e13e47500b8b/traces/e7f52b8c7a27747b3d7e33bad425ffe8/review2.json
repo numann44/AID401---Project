@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "82260bcb3b59126329c4e1f6c9832f60bfbe3b5b98c08e11cf4932d8010291af",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"650\", \"row\": \"Finjan Mobile future commitment\", \"column\": \"Less Than 1 Year\", \"scale_quote\": \"Payments due by Period (In thousands) \",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"7478\", \"row\": \"Total\", \"column\": \"Total\", \"scale_quote\": \"Payments due by Period (In thousands) \", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The value of Finjan Mobile future commitment due in less than one year is $650,000 (as stated in the table under 'Finjan Mobile future commitment' for 'Less Than 1 Year'), and the total contractual obligations are $7,478,000 (as stated in the table under 'Total' for 'Total'). The percentage is calculated as (650 / 7478) * 100, which equals approximately 8.66 percent. The full-page draft correctly states 8.66 percent, and the calculation matches the table data. No correction is needed.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "650",
+          "row": "Finjan Mobile future commitment",
+          "column": "Less Than 1 Year",
+          "scale_quote": "Payments due by Period (In thousands) ",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "7478",
+          "row": "Total",
+          "column": "Total",
+          "scale_quote": "Payments due by Period (In thousands) ",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The value of Finjan Mobile future commitment due in less than one year is $650,000 (as stated in the table under 'Finjan Mobile future commitment' for 'Less Than 1 Year'), and the total contractual obligations are $7,478,000 (as stated in the table under 'Total' for 'Total'). The percentage is calculated as (650 / 7478) * 100, which equals approximately 8.66 percent. The full-page draft correctly states 8.66 percent, and the calculation matches the table data. No correction is needed."
+    },
+    "usage": {
+      "completion_tokens": 308,
+      "prompt_tokens": 2951,
+      "total_tokens": 3259,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 71.992,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 71.992,
+  "reason": "The visual reader requests additional source context."
+}

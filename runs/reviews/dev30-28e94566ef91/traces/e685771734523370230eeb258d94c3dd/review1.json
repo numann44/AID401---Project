@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "7467d3e58641c607152a986076d7dc3aa5a9b3ce8a7d91e93fc4fe3a3511d20f",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"8,620\", \"row\": \"Total other non-current assets\", \"column\": \"December 31, 2018\", \"scale_quote\": \"Other non-current assets consisted of the following (in thousands):\", \"period\": \"December 31, 2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"8,620\", \"row\": \"Total other non-current assets\", \"column\": \"December 31, 2018\", \"scale_quote\": \"Other non-current assets consisted of the following (in thousands):\", \"period\": \"December 31, 2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table row 'Total other non-current assets' under the section 'Other non-current assets' for the period 'December 31, 2018' explicitly states the value as $8,620 (in thousands).\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "8,620",
+          "row": "Total other non-current assets",
+          "column": "December 31, 2018",
+          "scale_quote": "Other non-current assets consisted of the following (in thousands):",
+          "period": "December 31, 2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "8,620",
+          "row": "Total other non-current assets",
+          "column": "December 31, 2018",
+          "scale_quote": "Other non-current assets consisted of the following (in thousands):",
+          "period": "December 31, 2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table row 'Total other non-current assets' under the section 'Other non-current assets' for the period 'December 31, 2018' explicitly states the value as $8,620 (in thousands)."
+    },
+    "usage": {
+      "completion_tokens": 264,
+      "prompt_tokens": 2485,
+      "total_tokens": 2749,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 64.669,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 64.669,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

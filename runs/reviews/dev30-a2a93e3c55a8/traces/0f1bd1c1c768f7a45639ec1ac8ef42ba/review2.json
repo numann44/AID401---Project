@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "773bf10bd4d9ebc8635d16256a8cf3eb959220380c49c729591ff45133f396f5",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"4.00\", \"row\": \"Discount rate\", \"column\": \"Domestic September 30, 2019\", \"scale_quote\": \"weighted average actuarial assumptions used to determine the actuarial present value of projected benefit obligations at:\",\"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"3.75\", \"row\": \"Discount rate\", \"column\": \"Domestic September 30, 2018\", \"scale_quote\": \"weighted average actuarial assumptions used to determine the actuarial present value of projected benefit obligations at:\", \"period\": \"2018\", \"unit\": \"amount\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The full-page draft incorrectly uses the discount rate for net periodic benefit cost (4.00% for 2019, 3.75% for 2018) instead of the discount rate for actuarial present value of projected benefit obligations (3.00% for 2019, 4.00% for 2018). The correct data for the year-on-year percentage change in domestic discount rate between 2018 and 2019 is calculated using the values from the first table: 3.00% (2019) and 4.00% (2018). The percentage change is (3.00% - 4.00%) / 4.00% = -0.25%, indicating a 0.25 percentage point decrease. The full-page draft's calculation is therefore incorrect.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "4.00",
+          "row": "Discount rate",
+          "column": "Domestic September 30, 2019",
+          "scale_quote": "weighted average actuarial assumptions used to determine the actuarial present value of projected benefit obligations at:",
+          "period": "2019",
+          "unit": "amount",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "3.75",
+          "row": "Discount rate",
+          "column": "Domestic September 30, 2018",
+          "scale_quote": "weighted average actuarial assumptions used to determine the actuarial present value of projected benefit obligations at:",
+          "period": "2018",
+          "unit": "amount",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The full-page draft incorrectly uses the discount rate for net periodic benefit cost (4.00% for 2019, 3.75% for 2018) instead of the discount rate for actuarial present value of projected benefit obligations (3.00% for 2019, 4.00% for 2018). The correct data for the year-on-year percentage change in domestic discount rate between 2018 and 2019 is calculated using the values from the first table: 3.00% (2019) and 4.00% (2018). The percentage change is (3.00% - 4.00%) / 4.00% = -0.25%, indicating a 0.25 percentage point decrease. The full-page draft's calculation is therefore incorrect."
+    },
+    "usage": {
+      "completion_tokens": 407,
+      "prompt_tokens": 2623,
+      "total_tokens": 3030,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 79.257,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 79.257,
+  "reason": "The visual reader requests additional source context."
+}

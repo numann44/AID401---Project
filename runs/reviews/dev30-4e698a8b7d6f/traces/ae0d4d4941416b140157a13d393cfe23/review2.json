@@ -1,0 +1,69 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "difference",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "18,111",
+        "row_id": 27,
+        "value_id": 31,
+        "period_id": 22,
+        "column_id": 22,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 8,
+        "scale": "thousand"
+      },
+      {
+        "kind": "table",
+        "printed": "9,521",
+        "row_id": 27,
+        "value_id": 35,
+        "period_id": 23,
+        "column_id": 23,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 8,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "18,111",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Other assets(1) ...",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "Other assets consist of the following (in thousands):",
+        "value_text": "18,111",
+        "region_id": "67e8f4cd747b18293223b23f4c4b49cdedcaced60c998b888987f83d7ed623e7"
+      },
+      {
+        "value": "9,521",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Other assets(1) ...",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "Other assets consist of the following (in thousands):",
+        "value_text": "9,521",
+        "region_id": "67e8f4cd747b18293223b23f4c4b49cdedcaced60c998b888987f83d7ed623e7"
+      }
+    ],
+    "operation": "difference"
+  },
+  "calls": 0,
+  "tools": 0,
+  "seconds": 0.0,
+  "reason": "No calculator call remains."
+}

@@ -1,0 +1,99 @@
+{
+  "variant": "A",
+  "split": "confirm30",
+  "dataset_revision": "bc46208b22f0bfe47152c98fd0938d238ce868c2",
+  "manifest_sha256": "0f858add89766116f646dab1c985714114c1f4f960d88d20e3d69479eac7db0a",
+  "model_revision": "f982a07559d4a2f6c8744d840bf6fccab30eea96",
+  "weights": "Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+  "projector": "mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf",
+  "llama_cpp": "version: 0.7.0 (build 11669, commit 620d2225c)\nbuilt with AppleClang 21.0.0.21000334 for Darwin arm64",
+  "python": "3.12.13",
+  "machine": "arm64",
+  "packages": [
+    "numpy==1.26.4",
+    "pandas==2.2.3",
+    "pillow==11.3.0",
+    "pypdfium2==4.30.0",
+    "python-dateutil==4.0.0",
+    "pytz==2026.6",
+    "scipy==1.15.3",
+    "tzdata==2026.6"
+  ],
+  "runner_sha256": "e0b139b783d8332aa7fb51924ec5fce5ce1757281b62b832f9b73f8e83480917",
+  "long_edge": 1600,
+  "images_sha256": {
+    "9628b6f3810590dd49e225f5d057920c": "c08eb8a3b3d189cf470cde1fddb4f5fcf4f8526a4e66f09e137a6387ad060f97",
+    "354eb1815ff939a06de1e27501c65ece": "71e504a78b65912840b75d9f46b82058f00dbd77ced97d37574f214c8479e211",
+    "28e25b9bfae0cd7a2ba2fd0a90c194e3": "f75803564e121d49739bce269923d64453aa2166051be2201c8445a0b964445a",
+    "4e8e1ca7d19c7b2eb51fbdc68cdc1df1": "35d8521573fc601cd34156f32c31cc76b074595b7a75b3b0ebf431193a8b6bf5",
+    "d9fe5c766ae2316afe0399e754160e75": "095c8e9f284d3d1cf0b64315f166ed6cc9eee111646ecc86733d719dd6bd791d",
+    "5e3ec8d852eee5c35e5e763adf436adb": "0ff06a7024ffd1d160966d91e3c25018121619c37badb6bd82012abd60d6f20e",
+    "60e406f5b6f6ae7121f8684fb3e4b05e": "ef8dc0fc55beb67372955956d86a8483de9c0690598d8ec75d7cd39d2f2fa32b",
+    "d7046a455688707967b8cdc411c16b2d": "d10094469ccee874099f6edda19652051d23772a169ca862eb035bda6e0766c2",
+    "2f953cd75c08f708a2e239ce7a81bdd7": "27fcf7aa0a57d702104549787ab4e14151448b8e9334f2e8f94222643d9631d0",
+    "67aba113a9b4e546ddf93d06e54ad287": "4f52be84453c66c83de0087718e54bf75ea8d7d9ebaf7b30318cfa03bd0c3e64",
+    "6e24627ee35a3397ec552af56e6bd595": "2718bf535e7d6bd2a32e24be8c16b5728a05221eb21fd19be662f71d43a3ce1a",
+    "c1a59538811a79a31264d57ad8df520e": "6865607c2327013416f9ee0b7bc299d50169e00525a43e82d3fec967be22c6fb",
+    "01cbb28d73f2117a2bf155814a46806c": "0e2b553d6656ac144a375153d35dfe6f1fb6b1065ebff859fb8c145bd962acd9",
+    "764888c1d1148c529e7203e6997c3e01": "e6f670c90131f98a14e7d8d965a13b36ccb520169f380569d765792a65daa9c9",
+    "da3406d416687337a768901dd9e57002": "0633a2669453cdee7f960f4908788212254401c010efa2455fe05e177a699287",
+    "028ee763c1f90a74df4736ce7b5ffba4": "aac83a6a75e92ee96b494207f7dd3dede6795ae1fe6598e21846db05e889e260",
+    "5e2992e1d78cef4ae7369ce2eaf8e6e7": "c0469f813eeb671900020d00d4c9d79a15b33b18c76c650603d85983350cc823",
+    "1ab00922b8ffb4c7d4ae5dea80f45637": "731eda6adc55e8761626f69b8bc51ebc964cc0eb9b646046a14fe092850386a9",
+    "30e46d073b61081f322200a8a8502b41": "b9f2250cbc9f255a604fe2ddf7b6af0b208489751344ba456278f22be4ad7757",
+    "bdb498d116ca9befd99403eff747c617": "b130a2c09edc60b01407307231598521fa1fe2a200994ef6e5686a1cf5a422d3",
+    "b687a39070d35e4ed8fe2ea8635b09fa": "f6ad53ff5cd9123a94721a1a8be77776f4cacc1350429f8048381a5833c20131",
+    "b7ca9197512c59935aef8cfee1a33000": "e1df03d2251bcde80b36391b99f752e26eb9cfc453901579c0935430e1daac19",
+    "d627a8321046e289ef994162d76432eb": "2d2bf45206f101920282acf7e59b8c943cb9c161f62f319ef732344f97b5036c",
+    "fb957b66856dace1199b5da998aa14e0": "9d6f5e92441f42427d71b7338c6dc71f21f3bcd5ebec80abe6de040e13227151",
+    "29a89d83a0f88569882adf0c969d385c": "788fff3d7a0b70ef18f197c26cb7a3ee9be15aafe9ff86f1ad9b64cae0f51125",
+    "168d8b4e350cd1466e20530e331c8765": "7cd88f1710eb163103fbca5e1a1d47eebe9a7b00086f858ac971219e037c94a6",
+    "3b849500b1ec818ec9b2dbdf9f114a72": "597355a2b280dcc00ad141dea1c734fc5ae11c76744cc4e0e1d151adc67aaec2",
+    "f4e44b1deb8c0a91aa4f355365e51eb9": "0b9077a51b267a83f045411dd944ea7c8e4982e5838cc6a34d3b485a6d662f06",
+    "2385630b7fc9cda435bcc112729ce455": "e5c94282c5d975d1375d8b060a47db99f7d33298e701ab63e705f02e49468592",
+    "f61a41683f7f540de066fccee869deee": "00331ec914a86adedb2784590834fad97080610894623f329436f9f4d8e33458"
+  },
+  "prompt": "Use the financial report page to answer the question. Read the relevant row, period and unit. Write a short calculation or the cell you read in working. Give the signed numeric result in answer and its scale in scale. For 12.5% use 12.5 and percent. For an unscaled value use an empty scale. If you cannot answer, use null. Question: ",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "working": {
+        "type": "string"
+      },
+      "answer": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "scale": {
+        "enum": [
+          "",
+          "thousand",
+          "million",
+          "billion",
+          "percent"
+        ]
+      }
+    },
+    "required": [
+      "working",
+      "answer",
+      "scale"
+    ],
+    "additionalProperties": false
+  },
+  "generation": {
+    "temperature": 0,
+    "seed": 401,
+    "max_tokens": 320
+  },
+  "server_args": [
+    "--ctx-size",
+    "4096",
+    "--image-max-tokens",
+    "2048",
+    "--parallel",
+    "1"
+  ]
+}

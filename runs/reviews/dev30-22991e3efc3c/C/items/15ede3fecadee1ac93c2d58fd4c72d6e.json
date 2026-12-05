@@ -1,0 +1,44 @@
+{
+  "question_id": "15ede3fecadee1ac93c2d58fd4c72d6e",
+  "document_id": "65284013fe496c70e2976333eeb4abae",
+  "page": 1,
+  "image_path": "data/pages/dev/65284013fe496c70e2976333eeb4abae.png",
+  "question": "What was the income from vessel operations for Teekay LNG in 2018?",
+  "prediction": [
+    "148599",
+    "thousand"
+  ],
+  "draft": [
+    "148599",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "no_new_region",
+  "calls": 4,
+  "seconds": 176.547,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/15ede3fecadee1ac93c2d58fd4c72d6e/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.826
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/15ede3fecadee1ac93c2d58fd4c72d6e/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 60.1
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/15ede3fecadee1ac93c2d58fd4c72d6e/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 43.947
+    }
+  ]
+}

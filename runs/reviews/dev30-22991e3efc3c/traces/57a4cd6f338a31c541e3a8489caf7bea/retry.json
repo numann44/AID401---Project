@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "892af6bbb1a6f866dbd4de81586c881fd6b67fd4fdbc26086a1fa91a6b24bde9",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 483, 1000, 700], \"reason\": \"The table 'As of February 28, 2019' under 'As reported' column shows the total assets as $19,373 (Prepaid expenses and other current assets) + $22,626 (Deferred income tax assets) + $22,510 (Other assets) = $64,509. This is a complete relevant sentence with its corresponding table row and column headings.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        483,
+        1000,
+        700
+      ],
+      "reason": "The table 'As of February 28, 2019' under 'As reported' column shows the total assets as $19,373 (Prepaid expenses and other current assets) + $22,626 (Deferred income tax assets) + $22,510 (Other assets) = $64,509. This is a complete relevant sentence with its corresponding table row and column headings."
+    },
+    "usage": {
+      "completion_tokens": 129,
+      "prompt_tokens": 2155,
+      "total_tokens": 2284,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 40.333,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    483,
+    1000,
+    700
+  ]
+}

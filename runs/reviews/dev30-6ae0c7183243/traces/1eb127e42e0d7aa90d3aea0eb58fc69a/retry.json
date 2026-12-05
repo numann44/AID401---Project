@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "febab83e4a938d9b7bd6f331e549cf98e30949456facacb752f87b1f9c3f38c3",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 567, 1000, 675], \"reason\": \"The table 'Revenue from external customers by country' contains the required data. The row for 'UK' shows 83.2 $M for 2019 and 73.5 $M for 2018. The change is 83.2 - 73.5 = 9.7 $M. The region includes the table headers and the relevant row data.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        567,
+        1000,
+        675
+      ],
+      "reason": "The table 'Revenue from external customers by country' contains the required data. The row for 'UK' shows 83.2 $M for 2019 and 73.5 $M for 2018. The change is 83.2 - 73.5 = 9.7 $M. The region includes the table headers and the relevant row data."
+    },
+    "usage": {
+      "completion_tokens": 120,
+      "prompt_tokens": 1948,
+      "total_tokens": 2068,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 41.029,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    567,
+    1000,
+    675
+  ]
+}

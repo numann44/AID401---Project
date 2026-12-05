@@ -1,0 +1,96 @@
+{
+  "rule": "Maximize C correct on dev30, minimize correct A answers lost, maximize B correct, maximize correct minus incorrect table-tool proposals on 40 training pages, minimize C model calls, then sort by snapshot name.",
+  "candidates": [
+    {
+      "snapshot": "experiments/review-policies/25cf00fa1094/config.json",
+      "run": "runs/reviews/dev30-a2a93e3c55a8",
+      "C_correct": 25,
+      "B_correct": 23,
+      "lost_to_A": 0,
+      "C_model_calls": 116,
+      "training_tool_net": 9
+    },
+    {
+      "snapshot": "experiments/review-policies/972deae0e67f/config.json",
+      "run": "runs/reviews/dev30-c24ebbe7b1e9",
+      "C_correct": 24,
+      "B_correct": 22,
+      "lost_to_A": 0,
+      "C_model_calls": 118,
+      "training_tool_net": 9
+    },
+    {
+      "snapshot": "experiments/review-policies/c8cad8e94de8/config.json",
+      "run": "runs/reviews/dev30-28e94566ef91",
+      "C_correct": 23,
+      "B_correct": 22,
+      "lost_to_A": 0,
+      "C_model_calls": 117,
+      "training_tool_net": 9
+    },
+    {
+      "snapshot": "experiments/review-policies/690535e268f2/config.json",
+      "run": "runs/reviews/dev30-4e698a8b7d6f",
+      "C_correct": 22,
+      "B_correct": 21,
+      "lost_to_A": 0,
+      "C_model_calls": 118,
+      "training_tool_net": 9
+    },
+    {
+      "snapshot": "experiments/review-policies/d17e23ff3246/config.json",
+      "run": "runs/reviews/dev30-b288f9ef4460",
+      "C_correct": 22,
+      "B_correct": 21,
+      "lost_to_A": 0,
+      "C_model_calls": 119,
+      "training_tool_net": 9
+    },
+    {
+      "snapshot": "experiments/review-policies/9027f240ea3a/config.json",
+      "run": "runs/reviews/dev30-6ae0c7183243",
+      "C_correct": 21,
+      "B_correct": 21,
+      "lost_to_A": 0,
+      "C_model_calls": 123,
+      "training_tool_net": 9
+    },
+    {
+      "snapshot": "experiments/review-policies/1c84668d4847/config.json",
+      "run": "runs/reviews/dev30-d3a968cd2de5",
+      "C_correct": 21,
+      "B_correct": 21,
+      "lost_to_A": 0,
+      "C_model_calls": 124,
+      "training_tool_net": -1
+    },
+    {
+      "snapshot": "experiments/review-policies/af1477c94661/config.json",
+      "run": "runs/reviews/dev30-037a041b2791",
+      "C_correct": 21,
+      "B_correct": 21,
+      "lost_to_A": 0,
+      "C_model_calls": 124,
+      "training_tool_net": -1
+    },
+    {
+      "snapshot": "experiments/review-policies/a9c8cc9e7f28/config.json",
+      "run": "runs/reviews/dev30-1db6092db4a5",
+      "C_correct": 21,
+      "B_correct": 21,
+      "lost_to_A": 0,
+      "C_model_calls": 125,
+      "training_tool_net": -1
+    },
+    {
+      "snapshot": "experiments/review-policies/e5b77ee1712a/config.json",
+      "run": "runs/reviews/dev30-22991e3efc3c",
+      "C_correct": 19,
+      "B_correct": 19,
+      "lost_to_A": 0,
+      "C_model_calls": 141,
+      "training_tool_net": 0
+    }
+  ],
+  "selected": "experiments/review-policies/25cf00fa1094/config.json"
+}

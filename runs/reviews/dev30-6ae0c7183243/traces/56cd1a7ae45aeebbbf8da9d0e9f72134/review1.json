@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "c6d727bab8630670a21a4744e29238047dede9fbe7fd174302cdc9e2985c2875",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"268000\", \"row\": \"There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.\", \"column\": \"2019\", \"scale_quote\": \"There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.\",\"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"108000\", \"row\": \"There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.\", \"column\": \"2018\", \"scale_quote\": \"There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.\", \"period\": \"2018\", \"unit\": \"shares\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The text explicitly states: 'There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.' This directly confirms the number of antidilutive shares excluded for 2019 as 268,000.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "268000",
+          "row": "There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.",
+          "column": "2019",
+          "scale_quote": "There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.",
+          "period": "2019",
+          "unit": "shares",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "108000",
+          "row": "There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.",
+          "column": "2018",
+          "scale_quote": "There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.",
+          "period": "2018",
+          "unit": "shares",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The text explicitly states: 'There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.' This directly confirms the number of antidilutive shares excluded for 2019 as 268,000."
+    },
+    "usage": {
+      "completion_tokens": 483,
+      "prompt_tokens": 2910,
+      "total_tokens": 3393,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 92.772,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 92.772,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,74 @@
+{
+  "question_id": "b47ee972087134321bf0fb98c8b61003",
+  "document_id": "3cbd4b3cc7a420a0af716a4508d4bd25",
+  "question": "What is the Balance, beginning of year for 2019?",
+  "pdf_sha256": "1fa13adac666249b13d1f7491422119bfbffff5aaf02341e36727f772e2d861e",
+  "prediction": [
+    "103884",
+    "thousand"
+  ],
+  "actions": {
+    "proposal": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "103,884",
+          "row_id": 41,
+          "value_id": 50,
+          "period_id": 49,
+          "column_id": 49,
+          "period": "2019",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 40,
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "auto"
+    },
+    "verification": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "103,884",
+          "scale": "thousand",
+          "unit": "amount",
+          "period": "2019",
+          "label": "Balance, beginning of year..",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "(In thousands)",
+          "value_text": "$103,884",
+          "region_id": "4da292e9e50708c002807c30177ff506d6d8f28cda3b4ab83e503ca2ae210532"
+        }
+      ],
+      "prediction": [
+        "103884",
+        "thousand"
+      ]
+    },
+    "result": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "103,884",
+          "scale": "thousand",
+          "unit": "amount",
+          "period": "2019",
+          "label": "Balance, beginning of year..",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "(In thousands)",
+          "value_text": "$103,884",
+          "region_id": "4da292e9e50708c002807c30177ff506d6d8f28cda3b4ab83e503ca2ae210532"
+        }
+      ],
+      "prediction": [
+        "103884",
+        "thousand"
+      ]
+    }
+  }
+}

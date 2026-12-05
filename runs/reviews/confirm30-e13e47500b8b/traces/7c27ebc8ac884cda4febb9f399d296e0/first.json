@@ -1,0 +1,259 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        70,
+        550,
+        920,
+        610
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    70,\n    550,\n    920,\n    610\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 39.67,
+    "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 2098,
+      "total_tokens": 2151,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    400,
+    1000,
+    685
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "6e24627ee35a3397ec552af56e6bd595",
+    "page": 1,
+    "box": [
+      0.0,
+      0.4,
+      1.0,
+      0.685
+    ],
+    "crop_path": "runs/reviews/confirm30-e13e47500b8b/crops/7c27ebc8ac884cda4febb9f399d296e0/1.png",
+    "size_px": [
+      2465,
+      912
+    ],
+    "sha256": "5eca448e2f85a37b027c36c53c4b764a3370fa7e713834784f85ad0a555dead1",
+    "seconds": 0.058
+  },
+  "layout": [
+    {
+      "box": [
+        0.0741278988774041,
+        0.01960784244242897,
+        0.9098837289476089,
+        0.06688596434047778
+      ],
+      "text": "analysis of performance based on the timing of actual transactions with our customers and provides more timely indication of"
+    },
+    {
+      "box": [
+        0.07410382439505322,
+        0.07051580269562518,
+        0.9026404280643304,
+        0.12560612134197247
+      ],
+      "text": "trends in our operating results. Net bookings is the net amount of products and services sold digitally or sold-in physically in"
+    },
+    {
+      "box": [
+        0.07267441838005591,
+        0.12156862794591627,
+        0.8706395369615137,
+        0.180921053052701
+      ],
+      "text": "the period, and includes license fees, merchandise, and publisher incentives, among others. Net bookings is equal to net"
+    },
+    {
+      "box": [
+        0.07267440698767354,
+        0.18039215616462512,
+        0.9273255928022517,
+        0.22745098107189454
+      ],
+      "text": "revenues excluding the impact from deferrals. In-game net bookings primarily includes the net amount of downloadable content"
+    },
+    {
+      "box": [
+        0.07408345167590097,
+        0.2276716540488979,
+        0.8692161528968814,
+        0.2886992645600084
+      ],
+      "text": "and microtransactions sold during the period, and is equal to in-game net revenues excluding the impact from deferrals."
+    },
+    {
+      "box": [
+        0.11191860159123751,
+        0.3410087723302775,
+        0.6380813980448821,
+        0.39254386004957564
+      ],
+      "text": "Net bookings and in-game net bookings were as follows (amounts in millions):"
+    },
+    {
+      "box": [
+        0.07675890154662493,
+        0.6201937341877797,
+        0.1674731821693439,
+        0.6673938827535071
+      ],
+      "text": "Net bookings"
+    },
+    {
+      "box": [
+        0.07558139354043927,
+        0.6896929830576289,
+        0.22383721123530823,
+        0.7372549025376683
+      ],
+      "text": "In-game net bookings"
+    },
+    {
+      "box": [
+        0.49854651178007514,
+        0.6235294115609316,
+        0.5101744183071342,
+        0.6627450975893954
+      ],
+      "text": "$"
+    },
+    {
+      "box": [
+        0.49854651178007514,
+        0.6901960782275982,
+        0.5101744183071342,
+        0.7294117642560619
+      ],
+      "text": "$"
+    },
+    {
+      "box": [
+        0.520833333121142,
+        0.4831460677866899,
+        0.7499999997878086,
+        0.5394736847459773
+      ],
+      "text": "For the Years Ended December 31,"
+    },
+    {
+      "box": [
+        0.5450581392138463,
+        0.56078431312476,
+        0.5770348839035402,
+        0.5960784318052119
+      ],
+      "text": "2019"
+    },
+    {
+      "box": [
+        0.5750000074772849,
+        0.5504385982328536,
+        0.8083333259602152,
+        0.6633771947240816
+      ],
+      "text": "6388 5 2018 7262 5"
+    },
+    {
+      "box": [
+        0.5843023258324942,
+        0.6235294116046698,
+        0.6235465112314592,
+        0.674509803859951
+      ],
+      "text": "6,388"
+    },
+    {
+      "box": [
+        0.732520061381481,
+        0.6233059730318307,
+        0.7703869152176767,
+        0.670811673829196
+      ],
+      "text": "7,262"
+    },
+    {
+      "box": [
+        0.5843023258324942,
+        0.6901960782802026,
+        0.6235465112314592,
+        0.7411764705354837
+      ],
+      "text": "3,366"
+    },
+    {
+      "box": [
+        0.7309969596951348,
+        0.6895347923458737,
+        0.7704565285324947,
+        0.7379161878531508
+      ],
+      "text": "4,203"
+    },
+    {
+      "box": [
+        0.8298999159091087,
+        0.521021953946705,
+        0.885216361413674,
+        0.5534878489636932
+      ],
+      "text": "Increase"
+    },
+    {
+      "box": [
+        0.8211816261651946,
+        0.5641191169455992,
+        0.8924811643869638,
+        0.600586765334646
+      ],
+      "text": "(Decrease)"
+    },
+    {
+      "box": [
+        0.8851744183563776,
+        0.6196078423099178,
+        0.9258720931347303,
+        0.6666666672171871
+      ],
+      "text": "(874)"
+    },
+    {
+      "box": [
+        0.8851744188953907,
+        0.6901960789980368,
+        0.9244186042943556,
+        0.7333333323745124
+      ],
+      "text": "(837)"
+    },
+    {
+      "box": [
+        0.1130828867590874,
+        0.8118737422014145,
+        0.2037952120787473,
+        0.8614942534404496
+      ],
+      "text": "Net bookings"
+    },
+    {
+      "box": [
+        0.1133721021588162,
+        0.9210526310299452,
+        0.6671511535071536,
+        0.9725877187492434
+      ],
+      "text": "The decrease in net bookings for 2019, as compared to 2018, was primarily due to:"
+    }
+  ],
+  "ocr_seconds": 0.742
+}

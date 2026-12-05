@@ -1,0 +1,24 @@
+{
+  "question_id": "7a4e428d41f636ad7347dc97f23db73d",
+  "document_id": "67aba113a9b4e546ddf93d06e54ad287",
+  "page": 1,
+  "image_path": "data/pages/confirm30/67aba113a9b4e546ddf93d06e54ad287.png",
+  "question": "What is the average quarterly low price for 2019?",
+  "raw": "{\n  \"working\": \"Add the low prices for all four quarters of 2019 and divide by 4: (9.47 + 10.26 + 12.61 + 8.87) / 4\",\n  \"answer\": 10.3025,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "10.3025",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 112.006,
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 1854,
+    "total_tokens": 1937,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

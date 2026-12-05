@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "993c9b6554fcd6c0700c88205dea29edf9c16860a15f809cb62bd7812ac3a7b2",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [12, 537, 582, 557], \"reason\": \"The heading 'Revenue from significant customers, those representing 10% or more of revenue for the respective periods, are summarized as follows:' is necessary to confirm the context of the table data. The previous region included the table but lacked this critical heading that defines the data's purpose.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        12,
+        537,
+        582,
+        557
+      ],
+      "reason": "The heading 'Revenue from significant customers, those representing 10% or more of revenue for the respective periods, are summarized as follows:' is necessary to confirm the context of the table data. The previous region included the table but lacked this critical heading that defines the data's purpose."
+    },
+    "usage": {
+      "completion_tokens": 93,
+      "prompt_tokens": 2405,
+      "total_tokens": 2498,
+      "prompt_tokens_details": {
+        "cached_tokens": 1908
+      }
+    },
+    "seconds": 13.778,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    119,
+    662,
+    727
+  ]
+}

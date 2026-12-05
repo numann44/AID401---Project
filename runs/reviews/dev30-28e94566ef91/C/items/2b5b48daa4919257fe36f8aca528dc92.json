@@ -1,0 +1,37 @@
+{
+  "question_id": "2b5b48daa4919257fe36f8aca528dc92",
+  "document_id": "58a8d5da810e598c75396aac32e5d364",
+  "page": 1,
+  "image_path": "data/pages/dev/58a8d5da810e598c75396aac32e5d364.png",
+  "question": "What is the loss allowance provision for current receivables?",
+  "prediction": [
+    "238",
+    "thousand"
+  ],
+  "draft": [
+    "238",
+    "thousand"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 137.975,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/2b5b48daa4919257fe36f8aca528dc92/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 42.623
+    },
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/2b5b48daa4919257fe36f8aca528dc92/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 56.59
+    }
+  ]
+}

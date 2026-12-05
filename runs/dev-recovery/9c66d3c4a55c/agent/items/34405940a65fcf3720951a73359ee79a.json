@@ -1,0 +1,18 @@
+{
+  "question_id": "34405940a65fcf3720951a73359ee79a",
+  "document_id": "ad4a7e874ca9fb1684c3dd056b8cf966",
+  "page": 1,
+  "image_path": "data/pages/dev/ad4a7e874ca9fb1684c3dd056b8cf966.png",
+  "question": "What is the Total assets for 2019?",
+  "prediction": [
+    "19694",
+    "million"
+  ],
+  "answer_source": "agent",
+  "fallback_attempted": false,
+  "strict_stop": "verified_read",
+  "trace_path": "runs/dev-recovery/9c66d3c4a55c/rereads/34405940a65fcf3720951a73359ee79a.json",
+  "baseline_item": null,
+  "calls": 5,
+  "seconds": 229.712
+}

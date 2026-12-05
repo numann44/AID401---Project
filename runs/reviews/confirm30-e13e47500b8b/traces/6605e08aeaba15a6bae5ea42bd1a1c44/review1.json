@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "079dd8f5281ff1287d1cf18a6c5d5d13324893901023ab8ddb3bd0d723e66474",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"-2200000\", \"row\": \"North America expenses decreased $2.2 million from 2018 to 2019\", \"column\": \"unknown\", \"scale_quote\": \"North America expenses decreased $2.2 million from 2018 to 2019\", \"period\": \"2018 to 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"prose\", \"printed\": \"2.2\", \"row\": \"North America expenses decreased $2.2 million from 2018 to 2019\", \"column\": \"unknown\", \"scale_quote\": \"North America expenses decreased $2.2 million from 2018 to 2019\", \"period\": \"2018 to 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The text explicitly states: 'North America expenses decreased $2.2 million from 2018 to 2019'. This is a direct read of the value and period from the provided text.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "-2200000",
+          "row": "North America expenses decreased $2.2 million from 2018 to 2019",
+          "column": "unknown",
+          "scale_quote": "North America expenses decreased $2.2 million from 2018 to 2019",
+          "period": "2018 to 2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "prose",
+          "printed": "2.2",
+          "row": "North America expenses decreased $2.2 million from 2018 to 2019",
+          "column": "unknown",
+          "scale_quote": "North America expenses decreased $2.2 million from 2018 to 2019",
+          "period": "2018 to 2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The text explicitly states: 'North America expenses decreased $2.2 million from 2018 to 2019'. This is a direct read of the value and period from the provided text."
+    },
+    "usage": {
+      "completion_tokens": 283,
+      "prompt_tokens": 777,
+      "total_tokens": 1060,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 32.567,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 32.567,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

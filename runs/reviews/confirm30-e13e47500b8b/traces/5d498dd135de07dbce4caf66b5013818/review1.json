@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "801236dfd228d2bf3f54dff9449607a745349fd11bf0c7fac0b0e14dc4f09d58",
+    "raw": "{\"status\": \"supported\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"74,875\", \"row\": \"Total\", \"column\": \"Up to 1 year\", \"scale_quote\": \"in thousands\", \"period\": \"December 31, 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"41,944\", \"row\": \"Total\", \"column\": \"1 to 3 years\", \"scale_quote\": \"in thousands\", \"period\": \"December 31, 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"474,146\", \"row\": \"Total\", \"column\": \"3 to 5 years\", \"scale_quote\": \"in thousands\", \"period\": \"December 31, 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table row 'Total' and column 'Up to 1 year' shows 74,875. The table row 'Total' and column '1 to 3 years' shows 41,944. The table row 'Total' and column '3 to 5 years' shows 474,146. Summing these values gives 74,875 + 41,944 + 474,146 = 590,965. However, the question asks for the total purchase obligations due within 5 years, which corresponds to the 'Purchase obligations' row, not the 'Total' row. The correct values are 55,755 (Up to 1 year), 16,220 (1 to 3 years), and 7,595 (3 to 5 years). Summing these gives 55,755 + 16,220 + 7,595 = 79,570. The full-page draft incorrectly used the 'Total' row instead of the 'Purchase obligations' row. The correct answer is 79,570.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "74,875",
+          "row": "Total",
+          "column": "Up to 1 year",
+          "scale_quote": "in thousands",
+          "period": "December 31, 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "41,944",
+          "row": "Total",
+          "column": "1 to 3 years",
+          "scale_quote": "in thousands",
+          "period": "December 31, 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "474,146",
+          "row": "Total",
+          "column": "3 to 5 years",
+          "scale_quote": "in thousands",
+          "period": "December 31, 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table row 'Total' and column 'Up to 1 year' shows 74,875. The table row 'Total' and column '1 to 3 years' shows 41,944. The table row 'Total' and column '3 to 5 years' shows 474,146. Summing these values gives 74,875 + 41,944 + 474,146 = 590,965. However, the question asks for the total purchase obligations due within 5 years, which corresponds to the 'Purchase obligations' row, not the 'Total' row. The correct values are 55,755 (Up to 1 year), 16,220 (1 to 3 years), and 7,595 (3 to 5 years). Summing these gives 55,755 + 16,220 + 7,595 = 79,570. The full-page draft incorrectly used the 'Total' row instead of the 'Purchase obligations' row. The correct answer is 79,570."
+    },
+    "usage": {
+      "completion_tokens": 511,
+      "prompt_tokens": 3031,
+      "total_tokens": 3542,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 69.725,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 69.725,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

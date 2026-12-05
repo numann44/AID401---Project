@@ -1,0 +1,37 @@
+{
+  "question_id": "f5a0be7f4e2eb64f6d02125e5fd8fc6f",
+  "document_id": "60e406f5b6f6ae7121f8684fb3e4b05e",
+  "page": 1,
+  "image_path": "data/pages/confirm30/60e406f5b6f6ae7121f8684fb3e4b05e.png",
+  "question": "What was the amount of unrecognized stock-based compensation expense related to RSUs as of December 31, 2019?",
+  "prediction": [
+    "46.4",
+    "million"
+  ],
+  "draft": [
+    "46.4",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 134.18,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/f5a0be7f4e2eb64f6d02125e5fd8fc6f/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.894000000000005
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/f5a0be7f4e2eb64f6d02125e5fd8fc6f/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 52.014
+    }
+  ]
+}

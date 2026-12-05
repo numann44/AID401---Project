@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "d3e27a11babf574175cdfd87e0f05bcd0ff0bba78c924ef3c3a9aa9fe1cd4e71",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"68462.5\", \"row\": \"Net deferred tax liabilities\", \"column\": \"Average of fiscal years 2019 and 2018\", \"scale_quote\": \"thousand\", \"period\": \"2019 and 2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"74132\", \"row\": \"Net deferred tax liabilities\", \"column\": \"Fiscal year 2019\", \"scale_quote\": \"thousand\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"62793\", \"row\": \"Net deferred tax liabilities\", \"column\": \"Fiscal year 2018\", \"scale_quote\": \"thousand\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The full-page draft is not supported by the provided OCR text. The OCR text does not contain the necessary table data for fiscal years 2019 and 2018 to compute the average. The OCR text mentions a federal NOL carryforward of $255.4 million and deferred tax liabilities related to property, plant, and equipment, but does not provide the specific values for net deferred tax liabilities for fiscal years 2019 and 2018. Therefore, the average cannot be computed from the given information. The full-page draft is incorrect and requires additional data to be verified or corrected.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "68462.5",
+          "row": "Net deferred tax liabilities",
+          "column": "Average of fiscal years 2019 and 2018",
+          "scale_quote": "thousand",
+          "period": "2019 and 2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "74132",
+          "row": "Net deferred tax liabilities",
+          "column": "Fiscal year 2019",
+          "scale_quote": "thousand",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "62793",
+          "row": "Net deferred tax liabilities",
+          "column": "Fiscal year 2018",
+          "scale_quote": "thousand",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The full-page draft is not supported by the provided OCR text. The OCR text does not contain the necessary table data for fiscal years 2019 and 2018 to compute the average. The OCR text mentions a federal NOL carryforward of $255.4 million and deferred tax liabilities related to property, plant, and equipment, but does not provide the specific values for net deferred tax liabilities for fiscal years 2019 and 2018. Therefore, the average cannot be computed from the given information. The full-page draft is incorrect and requires additional data to be verified or corrected."
+    },
+    "usage": {
+      "completion_tokens": 387,
+      "prompt_tokens": 950,
+      "total_tokens": 1337,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 45.167,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 45.167,
+  "reason": "The visual reader requests additional source context."
+}

@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "7dc195999d4f94bbc44ddc315ea505745426a08ae0aa435f0c40488ae56d640c",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"88,848\", \"row\": \"The Company's income before income tax expense of $88,848, $133,514 and $138,668 during the years\", \"column\": \"during the years ended December 31, 2019, 2018 and 2017, respectively\", \"scale_quote\": \"The Company's income before income tax expense of $88,848, $133,514 and $138,668 during the years ended December 31, 2019, 2018 and 2017, respectively, consisted entirely of income earned in the United States.\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"133,514\", \"row\": \"The Company's income before income tax expense of $88,848, $133,514 and $138,668 during the years\", \"column\": \"during the years ended December 31, 2019, 2018 and 2017, respectively\", \"scale_quote\": \"The Company's income before income tax expense of $88,848, $133,514 and $138,668 during the years ended December 31, 2019, 2018 and 2017, respectively, consisted entirely of income earned in the United States.\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"138,668\", \"row\": \"The Company's income before income tax expense of $88,848, $133,514 and $138,668 during the years\", \"column\": \"during the years ended December 31, 2019, 2018 and 2017, respectively\", \"scale_quote\": \"The Company's income before income tax expense of $88,848, $133,514 and $138,668 during the years ended December 31, 2019, 2018 and 2017, respectively, consisted entirely of income earned in the United States.\",\"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The text explicitly states the",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 571,
+      "total_tokens": 1191,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 59.53,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 59.53,
+  "reason": "The visual reader requests additional source context."
+}

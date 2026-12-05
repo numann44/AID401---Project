@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "de442db1dab70d48fcf3745037eeeb77f8cf3217d766cd9eb4ed241b67bcc6d4",
+    "raw": "{\"status\": \"supported\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"254,592\", \"row\": \"Net balances at September 30, 2019\", \"column\": \"Cubic Transportation Systems\", \"scale_quote\": \"in thousands\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"181,424\", \"row\": \"Net balances at September 30, 2019\", \"column\": \"Cubic Mission Solutions\", \"scale_quote\": \"in thousands\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"142,081\", \"row\": \"Net balances at September 30, 2019\", \"column\": \"Cubic Global Defense\", \"scale_quote\": \"in thousands\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The average is calculated as ($254,592 + $181,424 + $142,081) / 3 = $192,665.66666666666, which is explicitly stated in the working formula provided in the full-page draft. The table rows and columns match the OCR evidence exactly, and the scale is confirmed by the caption 'in thousands'.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "254,592",
+          "row": "Net balances at September 30, 2019",
+          "column": "Cubic Transportation Systems",
+          "scale_quote": "in thousands",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "181,424",
+          "row": "Net balances at September 30, 2019",
+          "column": "Cubic Mission Solutions",
+          "scale_quote": "in thousands",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "142,081",
+          "row": "Net balances at September 30, 2019",
+          "column": "Cubic Global Defense",
+          "scale_quote": "in thousands",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The average is calculated as ($254,592 + $181,424 + $142,081) / 3 = $192,665.66666666666, which is explicitly stated in the working formula provided in the full-page draft. The table rows and columns match the OCR evidence exactly, and the scale is confirmed by the caption 'in thousands'."
+    },
+    "usage": {
+      "completion_tokens": 366,
+      "prompt_tokens": 2943,
+      "total_tokens": 3309,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 78.213,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 78.213,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "09cd3c4b49a5ce383645509f15c12ded",
+  "document_id": "b7ca9197512c59935aef8cfee1a33000",
+  "page": 1,
+  "image_path": "data/pages/confirm30/b7ca9197512c59935aef8cfee1a33000.png",
+  "question": "What is the company's average revenue from maintenance between 2018 and 2019?",
+  "prediction": [
+    "247117",
+    "thousand"
+  ],
+  "draft": [
+    "247117",
+    "thousand"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 4,
+  "seconds": 152.319,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/09cd3c4b49a5ce383645509f15c12ded/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 41.003
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/09cd3c4b49a5ce383645509f15c12ded/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 74.826
+    }
+  ]
+}

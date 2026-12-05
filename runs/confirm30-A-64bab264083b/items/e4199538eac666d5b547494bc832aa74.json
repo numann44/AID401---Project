@@ -1,0 +1,24 @@
+{
+  "question_id": "e4199538eac666d5b547494bc832aa74",
+  "document_id": "01cbb28d73f2117a2bf155814a46806c",
+  "page": 1,
+  "image_path": "data/pages/confirm30/01cbb28d73f2117a2bf155814a46806c.png",
+  "question": "What was the servicing fee in 2018?",
+  "raw": "{\n  \"working\": \"The servicing fee for 2018 is listed in the 'Servicing fees' row under the 'Year Ended December 31, 2018' column in the table. The value is $2,321.\",\n  \"answer\": 2321,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "2321",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 122.126,
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 2052,
+    "total_tokens": 2130,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "8f132e4313e653622aa3925d5952122c338b21e361f1a3b0bf78277c444e2f68",
+    "raw": "{\"action\": \"inspect_surrounding_lines\", \"box\": [10, 437, 999, 470], \"reason\": \"The previous selection is too short to uniquely bind the quoted values to their respective fiscal years and units. The sentence spans multiple lines and requires context to correctly associate the $2.0 billion (2019) and $6.0 billion (2018) with their respective years.\"}",
+    "parsed": {
+      "action": "inspect_surrounding_lines",
+      "box": [
+        10,
+        437,
+        999,
+        470
+      ],
+      "reason": "The previous selection is too short to uniquely bind the quoted values to their respective fiscal years and units. The sentence spans multiple lines and requires context to correctly associate the $2.0 billion (2019) and $6.0 billion (2018) with their respective years."
+    },
+    "usage": {
+      "completion_tokens": 98,
+      "prompt_tokens": 2266,
+      "total_tokens": 2364,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "seconds": 33.294,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    372,
+    1000,
+    570
+  ]
+}

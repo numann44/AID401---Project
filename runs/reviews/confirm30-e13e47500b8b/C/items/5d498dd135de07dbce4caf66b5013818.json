@@ -1,0 +1,58 @@
+{
+  "question_id": "5d498dd135de07dbce4caf66b5013818",
+  "document_id": "9628b6f3810590dd49e225f5d057920c",
+  "page": 1,
+  "image_path": "data/pages/confirm30/9628b6f3810590dd49e225f5d057920c.png",
+  "question": "What is the company's total purchase obligations that are due within 5 years? ",
+  "prediction": [
+    "79570",
+    ""
+  ],
+  "draft": [
+    "79570",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 236.939,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/5d498dd135de07dbce4caf66b5013818/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 24.658
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/5d498dd135de07dbce4caf66b5013818/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 69.725
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/5d498dd135de07dbce4caf66b5013818/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 16.15
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/5d498dd135de07dbce4caf66b5013818/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.601
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/5d498dd135de07dbce4caf66b5013818/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 99.974
+    }
+  ]
+}

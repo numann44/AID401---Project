@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "f0968afabd9ab5040b3abd89a85f00af14bff094fba9a35b091f10ba4424608c",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"8,620\", \"row\": \"Total other non-current assets\", \"column\": \"December 31, 2018\", \"scale_quote\": \"Other non-current assets consisted of the following (in thousands):\", \"period\": \"December 31, 2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"8,620\", \"row\": \"Total other non-current assets\", \"column\": \"December 31, 2018\", \"scale_quote\": \"Other non-current assets consisted of the following (in thousands):\", \"period\": \"December 31, 2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The value is explicitly stated in the table row 'Total other non-current assets' under the column 'December 31, 2018' as $8,620 (in thousands).\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "8,620",
+          "row": "Total other non-current assets",
+          "column": "December 31, 2018",
+          "scale_quote": "Other non-current assets consisted of the following (in thousands):",
+          "period": "December 31, 2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "8,620",
+          "row": "Total other non-current assets",
+          "column": "December 31, 2018",
+          "scale_quote": "Other non-current assets consisted of the following (in thousands):",
+          "period": "December 31, 2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The value is explicitly stated in the table row 'Total other non-current assets' under the column 'December 31, 2018' as $8,620 (in thousands)."
+    },
+    "usage": {
+      "completion_tokens": 260,
+      "prompt_tokens": 2534,
+      "total_tokens": 2794,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 63.509,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 63.509,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

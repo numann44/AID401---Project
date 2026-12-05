@@ -1,0 +1,19 @@
+{
+  "question_id": "a54fea68abb8811e205a225872303372",
+  "document_id": "97a9a4b91711c72e996c74f2c2d406dd",
+  "page": 1,
+  "image_path": "data/pages/dev/97a9a4b91711c72e996c74f2c2d406dd.png",
+  "question": "What was the change in Value added tax receivables, net, noncurrent in 2019 from 2018?",
+  "prediction": [
+    "73",
+    "thousand"
+  ],
+  "answer_source": "agent",
+  "fallback_attempted": false,
+  "strict_stop": "verified_calculation",
+  "trace_path": "runs/dev30-C-985d1706171d/items/a54fea68abb8811e205a225872303372.json",
+  "baseline_item": null,
+  "calls": 4,
+  "seconds": 157.642,
+  "selected_policy": "runs/dev-recovery/00acadfa7d19"
+}

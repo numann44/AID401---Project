@@ -1,0 +1,37 @@
+{
+  "question_id": "574ef06eba1d1aadbcf91abebc29badd",
+  "document_id": "a956b9e636892385294674ee71b0996f",
+  "page": 1,
+  "image_path": "data/pages/dev/a956b9e636892385294674ee71b0996f.png",
+  "question": "What was the total maturities and repayments of senior notes in fiscal 2019 and fiscal 2018?",
+  "prediction": [
+    "2000",
+    "million"
+  ],
+  "draft": [
+    "2000",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 118.801,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-1db6092db4a5/traces/574ef06eba1d1aadbcf91abebc29badd/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 46.33
+    },
+    {
+      "record": "runs/reviews/dev30-1db6092db4a5/traces/574ef06eba1d1aadbcf91abebc29badd/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 31.202
+    }
+  ]
+}

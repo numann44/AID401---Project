@@ -1,0 +1,72 @@
+{
+  "reading": {
+    "request_sha256": "cc0ad5a2526a7b8f234073f444e50c3418f8220f34642b9d7812f568e6eeaa95",
+    "raw": "{\"status\": \"supported\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"9.47\", \"row\": \"Fourth Quarter\", \"column\": \"Low\", \"scale_quote\": \"Low sales prices per share of our common stock as reported by NASDAQ.\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"10.26\", \"row\": \"Third Quarter\", \"column\": \"Low\", \"scale_quote\": \"Low sales prices per share of our common stock as reported by NASDAQ.\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"12.61\", \"row\": \"Second Quarter\", \"column\": \"Low\", \"scale_quote\": \"Low sales prices per share of our common stock as reported by NASDAQ.\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"8.87\", \"row\": \"First Quarter\", \"column\": \"Low\", \"scale_quote\": \"Low sales prices per share of our common stock as reported by NASDAQ.\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The average quarterly low price for 2019 is calculated by summing the low prices for all four quarters and dividing by four: (9.47 + 10.26 + 12.61 + 8.87) / 4 = 10.3025. The full-page draft correctly identifies this value as 10.3025 percent, though the unit should be dollars, not percent. The draft's operation is correct, but the scale is misstated. The correct answer is 10.3025 dollars.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "9.47",
+          "row": "Fourth Quarter",
+          "column": "Low",
+          "scale_quote": "Low sales prices per share of our common stock as reported by NASDAQ.",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "10.26",
+          "row": "Third Quarter",
+          "column": "Low",
+          "scale_quote": "Low sales prices per share of our common stock as reported by NASDAQ.",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "12.61",
+          "row": "Second Quarter",
+          "column": "Low",
+          "scale_quote": "Low sales prices per share of our common stock as reported by NASDAQ.",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "8.87",
+          "row": "First Quarter",
+          "column": "Low",
+          "scale_quote": "Low sales prices per share of our common stock as reported by NASDAQ.",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The average quarterly low price for 2019 is calculated by summing the low prices for all four quarters and dividing by four: (9.47 + 10.26 + 12.61 + 8.87) / 4 = 10.3025. The full-page draft correctly identifies this value as 10.3025 percent, though the unit should be dollars, not percent. The draft's operation is correct, but the scale is misstated. The correct answer is 10.3025 dollars."
+    },
+    "usage": {
+      "completion_tokens": 451,
+      "prompt_tokens": 2657,
+      "total_tokens": 3108,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 80.64,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 80.64,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

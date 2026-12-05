@@ -1,0 +1,15 @@
+{
+  "run": "runs/training-table-audit/a2872bef8425",
+  "groups": {
+    "direct": {
+      "questions": 20,
+      "answered": 4,
+      "correct": 4
+    },
+    "arithmetic": {
+      "questions": 20,
+      "answered": 5,
+      "correct": 5
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "a677e54082b3780f976644155024cce70c6ee46989af0e8f11c9cda8eba378ae",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 640, 1000, 775], \"reason\": \"The previous region is inadequate because it does not include the column headings and the unit caption for the 'Other' row in the deferred tax assets table. The new region will capture the complete row and its context to verify the percentage change.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        640,
+        1000,
+        775
+      ],
+      "reason": "The previous region is inadequate because it does not include the column headings and the unit caption for the 'Other' row in the deferred tax assets table. The new region will capture the complete row and its context to verify the percentage change."
+    },
+    "usage": {
+      "completion_tokens": 83,
+      "prompt_tokens": 2281,
+      "total_tokens": 2364,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 44.014,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    640,
+    1000,
+    775
+  ]
+}

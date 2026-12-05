@@ -1,0 +1,18 @@
+{
+  "question_id": "62cc75239e8cda1ae5668c5d3a7adb27",
+  "document_id": "e0e37989c1b2a2a688220c3057f07276",
+  "page": 1,
+  "image_path": "data/pages/dev/e0e37989c1b2a2a688220c3057f07276.png",
+  "question": "What was the Basic weighted average common shares outstanding in 2018?",
+  "prediction": [
+    "439606",
+    "thousand"
+  ],
+  "answer_source": "agent",
+  "fallback_attempted": false,
+  "strict_stop": "verified_read",
+  "trace_path": "runs/dev30-C-985d1706171d/items/62cc75239e8cda1ae5668c5d3a7adb27.json",
+  "baseline_item": null,
+  "calls": 3,
+  "seconds": 97.841
+}

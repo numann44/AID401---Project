@@ -1,0 +1,11 @@
+{
+  "question_id": "c364b08614c9f10579bf56524ef6bc2a",
+  "document_id": "10cfe109fc9b3e6943bb33aa2cfd78c1",
+  "question": "What is the percentage change in the cash balance from January 1, 2019 to December 31, 2019?",
+  "pdf_sha256": "011be351560bdaaa91727f3cff29cab7ebb368eea53fb4491b00cbdf59d8701a",
+  "prediction": [
+    null,
+    ""
+  ],
+  "actions": null
+}

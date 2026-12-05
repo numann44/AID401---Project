@@ -1,0 +1,58 @@
+{
+  "question_id": "4db1602aaf9f7887ddd4f1cfea6609c5",
+  "document_id": "3fa3766530d2f9f7c533e997f5d7a5dd",
+  "page": 1,
+  "image_path": "data/pages/dev/3fa3766530d2f9f7c533e997f5d7a5dd.png",
+  "question": "What is the total goodwill acquired in the Network Software & Systems segment from 2018 to 2019?",
+  "prediction": [
+    "1447",
+    ""
+  ],
+  "draft": [
+    "1447",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 260.637,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-6ae0c7183243/traces/4db1602aaf9f7887ddd4f1cfea6609c5/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 47.229
+    },
+    {
+      "record": "runs/reviews/dev30-6ae0c7183243/traces/4db1602aaf9f7887ddd4f1cfea6609c5/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 70.987
+    },
+    {
+      "record": "runs/reviews/dev30-6ae0c7183243/traces/4db1602aaf9f7887ddd4f1cfea6609c5/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 47.155
+    },
+    {
+      "record": "runs/reviews/dev30-6ae0c7183243/traces/4db1602aaf9f7887ddd4f1cfea6609c5/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.441
+    },
+    {
+      "record": "runs/reviews/dev30-6ae0c7183243/traces/4db1602aaf9f7887ddd4f1cfea6609c5/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 56.525
+    }
+  ]
+}

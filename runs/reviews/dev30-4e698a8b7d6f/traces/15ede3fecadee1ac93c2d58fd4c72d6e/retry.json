@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "ac4c8d0500659ff652fe558b94925377900dce2f25dfa42546a86d6b1e87bb6f",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 123, 1000, 145], \"reason\": \"The table heading 'Year Ended December 31, 2019 and 2018' is necessary to correctly associate the column headers with their respective years. The previous region included the heading but did not explicitly bind it to the table's structure, which is required for accurate data extraction. This heading ensures that the column for '2018' is correctly identified.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        123,
+        1000,
+        145
+      ],
+      "reason": "The table heading 'Year Ended December 31, 2019 and 2018' is necessary to correctly associate the column headers with their respective years. The previous region included the heading but did not explicitly bind it to the table's structure, which is required for accurate data extraction. This heading ensures that the column for '2018' is correctly identified."
+    },
+    "usage": {
+      "completion_tokens": 115,
+      "prompt_tokens": 2477,
+      "total_tokens": 2592,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 52.269,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    415
+  ]
+}

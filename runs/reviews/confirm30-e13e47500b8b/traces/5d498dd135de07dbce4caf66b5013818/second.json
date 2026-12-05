@@ -1,0 +1,534 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "9628b6f3810590dd49e225f5d057920c",
+    "page": 1,
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      0.482
+    ],
+    "crop_path": "runs/reviews/confirm30-e13e47500b8b/crops/5d498dd135de07dbce4caf66b5013818/2.png",
+    "size_px": [
+      2473,
+      1543
+    ],
+    "sha256": "893990ab5858820789be837ecc0413084a4816dbd052d07c224f23e82c20eae7",
+    "seconds": 0.068
+  },
+  "layout": [
+    {
+      "text": "Table of Contents",
+      "box": [
+        0.0276162797142627,
+        0.05569948198827468,
+        0.08720930153573729,
+        0.06744186013419418
+      ]
+    },
+    {
+      "text": "Net cash used in investing activities was $296.8 million for the year ended December 31, 2019. This was driven by our $135.6 million purchase of long-term investments, $89.1 million cash paid to acquire intellectual property, $44.3 million in capital expenditures including personnel-",
+      "box": [
+        0.056686062503554374,
+        0.09974093283653707,
+        0.9665697513045851,
+        0.11658031107487898
+      ]
+    },
+    {
+      "text": "related costs associated with development of internal-use software, and $27.9 million net cash paid for our acquisition of Connect First, Inc.",
+      "box": [
+        0.02761627978885202,
+        0.11395348815759088,
+        0.4752906972460316,
+        0.13023255802845568
+      ]
+    },
+    {
+      "text": "Net cash used in investing activities for the year ended December 31, 2019 increased by $213.3 million as compared to the year ended December 31, 2018, primarily due to our $135.6 million purchase of long-term investments, an increase of $70.6 million in cash paid for the",
+      "box": [
+        0.056686062496416736,
+        0.14418604645628275,
+        0.9665697512974474,
+        0.16062176165727027
+      ]
+    },
+    {
+      "text": "acquisition of intangible assets, and higher capital expenditures during 2019.",
+      "box": [
+        0.027616273551695273,
+        0.16046511640677752,
+        0.27470930770848845,
+        0.17441860451456748
+      ]
+    },
+    {
+      "text": "Net Cash Provided by Financing Activities",
+      "box": [
+        0.02761627741366726,
+        0.19753886028706458,
+        0.17151162940642317,
+        0.21395348841476058
+      ]
+    },
+    {
+      "text": "Our primary financing activities have consisted of raising proceeds through the issuance of stock under our stock plans and issuance of our Notes.",
+      "box": [
+        0.05813954341497958,
+        0.22085492206495783,
+        0.5232558052726746,
+        0.2351036267281703
+      ]
+    },
+    {
+      "text": "Net cash provided by financing activities was approximately $9.0 million for the year ended December 31, 2019, primarily resulting from $15.2 million in proceeds from the issuance of shares in connection with our stock plans, net of taxes paid. This was partially offset by payments",
+      "box": [
+        0.056686059058237814,
+        0.2511627908286651,
+        0.9680232431161906,
+        0.2651162789364552
+      ]
+    },
+    {
+      "text": "of $5.2 million of contingent consideration associated with acquisitions, and repayment of our financing obligation of $0.9 million.",
+      "box": [
+        0.029069762774382234,
+        0.26489637308266345,
+        0.4476744231169449,
+        0.2813953488858607
+      ]
+    },
+    {
+      "text": "Net cash provided by financing activities for the year ended December 31, 2019, decreased by $388.2 million as compared to the year ended December 31, 2018, primarily due to proceeds from our Notes issued in 2018.",
+      "box": [
+        0.05813953199767515,
+        0.29533678775138306,
+        0.7572674447117768,
+        0.31162790702546317
+      ]
+    },
+    {
+      "text": "Backlog",
+      "box": [
+        0.028587416519996193,
+        0.3330313162130335,
+        0.05866690580622927,
+        0.3496091455641128
+      ]
+    },
+    {
+      "text": "We have generally signed new customers to contracts that vary in length, from month-to-month to multi-year terms for our subscriptions. The timing of invoicing to our customers is a negotiated term and thus varies among our subscription contracts. Payment terms are generally billed",
+      "box": [
+        0.055232563804333716,
+        0.3581395350147615,
+        0.9694767383761304,
+        0.3724093261336008
+      ]
+    },
+    {
+      "text": "either monthly or on an annual basis. At any point in the contract term, there can be amounts that we have not yet been contractually able to invoice, which constitute backlog. Until such time as these amounts are invoiced, we do not recognize them as revenues, unearned revenues or elsewhere",
+      "box": [
+        0.02761626519768639,
+        0.36976744180651755,
+        0.9709302462253744,
+        0.38604651167738235
+      ]
+    },
+    {
+      "text": "in our consolidated financial statements. Given the variability in our contract length, we believe that backlog is not a reliable indicator of future revenues and we do not utilize backlog as a key management metric internally.",
+      "box": [
+        0.027616269821396297,
+        0.3860103627469831,
+        0.7398255905065215,
+        0.4023255814451585
+      ]
+    },
+    {
+      "text": "Deferred Revenue",
+      "box": [
+        0.027616278243586128,
+        0.4255181344255974,
+        0.09302325642211154,
+        0.43720930199018704
+      ]
+    },
+    {
+      "text": "Deferred revenue primarily consists of the unearned portion of invoiced fees for our subscriptions, which we recognize as revenue in accordance with our revenue recognition policy. Customers with annual or multi-year contracts may opt for annual invoicing. For these customers, we",
+      "box": [
+        0.056686052171226214,
+        0.446243523073353,
+        0.9709302267430229,
+        0.46308290131169505
+      ]
+    },
+    {
+      "text": "generally invoice only one annual subscription period in advance. Therefore, our deferred revenue balance does not capture the full contract value of such multi-year contracts. Accordingly, we believe that deferred revenue is not a reliable indicator of future revenues and we do not utilize",
+      "box": [
+        0.027616265228579524,
+        0.46279069780547144,
+        0.9709302462562673,
+        0.4767441859132613
+      ]
+    },
+    {
+      "text": "deferred revenue as a key management metric internally.",
+      "box": [
+        0.027616279712475603,
+        0.4766839379215384,
+        0.21220930153395018,
+        0.4909326425847509
+      ]
+    },
+    {
+      "text": "Contractual Obligations",
+      "box": [
+        0.02747526665656322,
+        0.5137820647956707,
+        0.11347922318532168,
+        0.5310059059637728
+      ]
+    },
+    {
+      "box": [
+        0.05668604443087841,
+        0.5369170982497921,
+        0.36482558333074955,
+        0.5511658029130045
+      ],
+      "text": "The following summarizes our contractual obligations as of December 31, 2019 (in thousands):"
+    },
+    {
+      "box": [
+        0.41133720918773653,
+        0.5835492226047635,
+        0.4302325580966628,
+        0.597797927267976
+      ],
+      "text": "Up to"
+    },
+    {
+      "box": [
+        0.41133720938814194,
+        0.5952072541504568,
+        0.4316860458444161,
+        0.6094559588136693
+      ],
+      "text": "1 year"
+    },
+    {
+      "box": [
+        0.5256014423696441,
+        0.5928465657382407,
+        0.5629811551274425,
+        0.6110187112457369
+      ],
+      "text": "1 to 3 years"
+    },
+    {
+      "box": [
+        0.6293604659759252,
+        0.5673575130937643,
+        0.7005813943438423,
+        0.5790697671139807
+      ],
+      "text": "Payments due by period"
+    },
+    {
+      "box": [
+        0.6468023257925607,
+        0.5952072537362805,
+        0.6831395345211505,
+        0.609455958399493
+      ],
+      "text": "3 to 5 years"
+    },
+    {
+      "box": [
+        0.7688953485817819,
+        0.5835492228190806,
+        0.8008720931264133,
+        0.5953488368656024
+      ],
+      "text": "More than"
+    },
+    {
+      "box": [
+        0.7747093024167359,
+        0.5952072537554148,
+        0.7979651155096207,
+        0.6069767436762336
+      ],
+      "text": "5 years"
+    },
+    {
+      "box": [
+        0.8982558138388994,
+        0.5953488374768672,
+        0.9171511627478257,
+        0.6069767438215823
+      ],
+      "text": "Total"
+    },
+    {
+      "box": [
+        0.02906976669845528,
+        0.6113989634913202,
+        0.11918604705912815,
+        0.6256476681545325
+      ],
+      "text": "Operating lease obligations"
+    },
+    {
+      "box": [
+        0.027616279202103314,
+        0.6325581396508103,
+        0.10174418574854568,
+        0.6465116277586004
+      ],
+      "text": "Financing obligations"
+    },
+    {
+      "box": [
+        0.027616280373408304,
+        0.6509067358376246,
+        0.08139534583783206,
+        0.665155440500837
+      ],
+      "text": "Long-term debt"
+    },
+    {
+      "box": [
+        0.029069768645556607,
+        0.6720930233705237,
+        0.09883720792421086,
+        0.6860465114783136
+      ],
+      "text": "Purchase obligations"
+    },
+    {
+      "box": [
+        0.0392441863503513,
+        0.6906976746861695,
+        0.059593022806625456,
+        0.7023255810308847
+      ],
+      "text": "Total"
+    },
+    {
+      "box": [
+        0.44476744192309775,
+        0.6116279070216863,
+        0.46947674410524526,
+        0.6255813951294763
+      ],
+      "text": "16,164"
+    },
+    {
+      "box": [
+        0.4476744185499059,
+        0.6325581394289087,
+        0.4694767440954428,
+        0.6488372092997735
+      ],
+      "text": "2,956"
+    },
+    {
+      "box": [
+        0.4447674418595077,
+        0.6720930233469258,
+        0.4694767440416551,
+        0.6860465114547158
+      ],
+      "text": "55,755"
+    },
+    {
+      "box": [
+        0.4447674418595077,
+        0.6930232560957682,
+        0.4694767440416551,
+        0.7046511624404834
+      ],
+      "text": "74.875"
+    },
+    {
+      "box": [
+        0.5668604647671188,
+        0.6116279070590618,
+        0.593023256038529,
+        0.6255813951668517
+      ],
+      "text": "19,812"
+    },
+    {
+      "box": [
+        0.5712209305419881,
+        0.632558139613368,
+        0.5915697669982622,
+        0.646511627721158
+      ],
+      "text": "5,912"
+    },
+    {
+      "box": [
+        0.5683139534874146,
+        0.6720930233469258,
+        0.593023255669562,
+        0.6860465114547158
+      ],
+      "text": "16,220"
+    },
+    {
+      "box": [
+        0.5668604647567368,
+        0.6930232560936307,
+        0.5930232560281469,
+        0.7046511624383459
+      ],
+      "text": "41.944"
+    },
+    {
+      "box": [
+        0.6918604650554777,
+        0.6116279070507562,
+        0.7136627906010146,
+        0.6255813951585462
+      ],
+      "text": "6,551"
+    },
+    {
+      "box": [
+        0.6860465109097799,
+        0.6534883723784379,
+        0.7136627912704527,
+        0.6651162787231532
+      ],
+      "text": "460,000"
+    },
+    {
+      "box": [
+        0.6933139537866214,
+        0.6720930233342983,
+        0.7136627902428956,
+        0.6860465114420883
+      ],
+      "text": "7,595"
+    },
+    {
+      "box": [
+        0.6845930237248417,
+        0.6930232560993682,
+        0.7136627900909476,
+        0.7046511624440834
+      ],
+      "text": "474.146"
+    },
+    {
+      "box": [
+        0.8110465119564647,
+        0.6116279068436374,
+        0.8343023250493494,
+        0.6279069767145022
+      ],
+      "text": "5,883"
+    },
+    {
+      "box": [
+        0.8095930232593987,
+        0.6720930235354914,
+        0.8343023254415463,
+        0.6837209298802065
+      ],
+      "text": "17.649"
+    },
+    {
+      "box": [
+        0.8095930232548566,
+        0.6930232559050653,
+        0.8343023254370041,
+        0.7069767440128554
+      ],
+      "text": "23,532"
+    },
+    {
+      "box": [
+        0.9302325582021674,
+        0.6116279070216863,
+        0.9549418603843149,
+        0.6255813951294763
+      ],
+      "text": "48,410"
+    },
+    {
+      "box": [
+        0.9331395348341668,
+        0.63255813980937,
+        0.9549418603797036,
+        0.6441860461540851
+      ],
+      "text": "8.868"
+    },
+    {
+      "box": [
+        0.9258720931250864,
+        0.6511627905972678,
+        0.9549418594911924,
+        0.6651162787050579
+      ],
+      "text": "460,000"
+    },
+    {
+      "box": [
+        0.9302325581385775,
+        0.6720930235376287,
+        0.9549418603207249,
+        0.6837209298823439
+      ],
+      "text": "97.219"
+    },
+    {
+      "box": [
+        0.9258720934884587,
+        0.6930232561008983,
+        0.9549418598545646,
+        0.7046511624456134
+      ],
+      "text": "614.497"
+    },
+    {
+      "box": [
+        0.05668605561519526,
+        0.7279069768751689,
+        0.9694767349300699,
+        0.7418604649829589
+      ],
+      "text": "Purchase obligations represent an estimate of open purchase orders and contractual obligations in the normal course of business for which we have not received the goods or services as of December 31, 2019. Although open purchase orders are considered enforceable and legall"
+    },
+    {
+      "box": [
+        0.02761626825705884,
+        0.74158031086455,
+        0.9694767540278248,
+        0.7584196891028919
+      ],
+      "text": "binding, except for our purchase orders with our inventory suppliers, the terms generally allow us the option to cancel, reschedule, and adjust our requirements based on our business needs prior to the delivery of goods or performance of services. Our purchase orders with our inventory"
+    },
+    {
+      "text": "suppliers are non-cancellable. In addition, we have other",
+      "box": [
+        0.027616276994705473,
+        0.7581395350098057,
+        0.21075581589457665,
+        0.7720930231175956
+      ]
+    }
+  ],
+  "ocr_seconds": 0.533,
+  "box": [
+    0,
+    0,
+    1000,
+    482
+  ],
+  "reinspection": true
+}

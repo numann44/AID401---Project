@@ -1,0 +1,168 @@
+{
+  "split": "confirm30",
+  "policy": "8d10986153085f8b879c141c21a7340af9eebaaada39614a1f33f251b989bb7a",
+  "totals": {
+    "A": {
+      "correct": 14,
+      "questions": 30,
+      "exact_match": 0.4666666666666667,
+      "by_group": {
+        "arithmetic": {
+          "correct": 6,
+          "questions": 15
+        },
+        "direct": {
+          "correct": 8,
+          "questions": 15
+        }
+      },
+      "unanswered": 2,
+      "scale_only_recoverable": 7,
+      "performed_actions": {},
+      "answer_sources": {
+        "single_pass": 30
+      },
+      "model_calls": 30,
+      "median_model_calls": 1.0,
+      "charged_tools": 0,
+      "total_seconds": 1524.821,
+      "median_seconds": 39.489
+    },
+    "B": {
+      "correct": 18,
+      "questions": 30,
+      "exact_match": 0.6,
+      "by_group": {
+        "arithmetic": {
+          "correct": 9,
+          "questions": 15
+        },
+        "direct": {
+          "correct": 9,
+          "questions": 15
+        }
+      },
+      "unanswered": 1,
+      "scale_only_recoverable": 5,
+      "performed_actions": {
+        "render": 30,
+        "ocr": 30,
+        "reading": 22,
+        "draft_row_unit": 1,
+        "judge": 9,
+        "calculator": 9,
+        "matched_annual_row": 6,
+        "draft_formula": 1
+      },
+      "answer_sources": {
+        "draft": 19,
+        "source_review": 11
+      },
+      "model_calls": 91,
+      "median_model_calls": 3.0,
+      "charged_tools": 69,
+      "total_seconds": 4269.435,
+      "median_seconds": 142.855,
+      "evidence_only": {
+        "correct": 9,
+        "questions": 30,
+        "unanswered": 19,
+        "exact_match": 0.3,
+        "precision_among_verified": 0.8181818181818182
+      }
+    },
+    "C": {
+      "correct": 18,
+      "questions": 30,
+      "exact_match": 0.6,
+      "by_group": {
+        "arithmetic": {
+          "correct": 9,
+          "questions": 15
+        },
+        "direct": {
+          "correct": 9,
+          "questions": 15
+        }
+      },
+      "unanswered": 1,
+      "scale_only_recoverable": 5,
+      "performed_actions": {
+        "render": 46,
+        "ocr": 46,
+        "reading": 38,
+        "second_region": 16,
+        "draft_row_unit": 1,
+        "judge": 10,
+        "calculator": 10,
+        "matched_annual_row": 6,
+        "draft_formula": 1
+      },
+      "answer_sources": {
+        "draft": 19,
+        "source_review": 11
+      },
+      "model_calls": 127,
+      "median_model_calls": 5.0,
+      "charged_tools": 102,
+      "total_seconds": 5812.11,
+      "median_seconds": 191.501,
+      "evidence_only": {
+        "correct": 9,
+        "questions": 30,
+        "unanswered": 19,
+        "exact_match": 0.3,
+        "precision_among_verified": 0.8181818181818182
+      }
+    }
+  },
+  "paired": {
+    "C-A": {
+      "gained": 5,
+      "lost": 1,
+      "net": 4,
+      "gained_ids": [
+        "65d7d440dfa49d5b225c85ded9aff4ed",
+        "8059019885658bda0149de21119784fb",
+        "47bfa4d7e43177a0a2ee09d5b8917250",
+        "4939cee1312575d9d0a6ea18acfb6ff4",
+        "c03b6873f228b52787f6cc26bc37ddfa"
+      ],
+      "lost_ids": [
+        "74de221be23e0da948bd6fbe15cb934f"
+      ]
+    },
+    "B-A": {
+      "gained": 5,
+      "lost": 1,
+      "net": 4,
+      "gained_ids": [
+        "65d7d440dfa49d5b225c85ded9aff4ed",
+        "8059019885658bda0149de21119784fb",
+        "47bfa4d7e43177a0a2ee09d5b8917250",
+        "4939cee1312575d9d0a6ea18acfb6ff4",
+        "c03b6873f228b52787f6cc26bc37ddfa"
+      ],
+      "lost_ids": [
+        "74de221be23e0da948bd6fbe15cb934f"
+      ]
+    },
+    "C-B": {
+      "gained": 0,
+      "lost": 0,
+      "net": 0,
+      "gained_ids": [],
+      "lost_ids": []
+    }
+  },
+  "additional_sample_sizes": {},
+  "rereads": {
+    "questions_with_second_region": 16,
+    "newly_source_supported": 0,
+    "newly_supported_ids": [],
+    "newly_supported_correct": 0,
+    "answers_changed": 0,
+    "corrected": 0,
+    "lost": 0
+  }
+}

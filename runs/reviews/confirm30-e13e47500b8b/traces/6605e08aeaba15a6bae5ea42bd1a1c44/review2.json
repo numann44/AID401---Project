@@ -1,0 +1,102 @@
+{
+  "reading": {
+    "request_sha256": "a7ef3d9f5eee992d02feb4d498ab0a8d8b78970dab7296a29b50cd8dc8a24dcb",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"68,024\", \"row\": \"Revenues\", \"column\": \"2019\", \"scale_quote\": \"(In thousands)\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"67,314\", \"row\": \"Revenues\", \"column\": \"2018\", \"scale_quote\": \"(In thousands)\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"12,491\", \"row\": \"Income from operations\", \"column\": \"2019\", \"scale_quote\": \"(In thousands)\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"9,587\", \"row\": \"Income from operations\", \"column\": \"2018\", \"scale_quote\": \"(In thousands)\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"18\", \"row\": \"Income from operations as a % of revenues\", \"column\": \"2019\", \"scale_quote\": \"(In thousands)\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"14\", \"row\": \"Income from operations as a % of revenues\", \"column\": \"2018\", \"scale_quote\": \"(In thousands)\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"prose\", \"printed\": \"2.2\", \"row\": \"North America expenses decreased $2.2 million from 2018 to 2019\", \"column\": \"unknown\", \"scale_quote\": \"North America expenses decreased $2.2 million from 2018 to 2019\", \"period\": \"2018 to 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"thousand\", \"observation\": \"The text explicitly states: 'North America expenses decreased $2.2 million from 2018 to 2019'.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "68,024",
+          "row": "Revenues",
+          "column": "2019",
+          "scale_quote": "(In thousands)",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "67,314",
+          "row": "Revenues",
+          "column": "2018",
+          "scale_quote": "(In thousands)",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "12,491",
+          "row": "Income from operations",
+          "column": "2019",
+          "scale_quote": "(In thousands)",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "9,587",
+          "row": "Income from operations",
+          "column": "2018",
+          "scale_quote": "(In thousands)",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "18",
+          "row": "Income from operations as a % of revenues",
+          "column": "2019",
+          "scale_quote": "(In thousands)",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "14",
+          "row": "Income from operations as a % of revenues",
+          "column": "2018",
+          "scale_quote": "(In thousands)",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "prose",
+          "printed": "2.2",
+          "row": "North America expenses decreased $2.2 million from 2018 to 2019",
+          "column": "unknown",
+          "scale_quote": "North America expenses decreased $2.2 million from 2018 to 2019",
+          "period": "2018 to 2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The text explicitly states: 'North America expenses decreased $2.2 million from 2018 to 2019'."
+    },
+    "usage": {
+      "completion_tokens": 570,
+      "prompt_tokens": 2091,
+      "total_tokens": 2661,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 82.019,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 82.019,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "b2d940d7f86a6176c78dc6f2cd2b093c6eeb6671da915d347ed8b18d51251d74",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 387, 1000, 652], \"reason\": \"The previous region is adequate except for a heading above it. The table heading 'Year Ended December 31,' is necessary to properly contextualize the data in the table.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        387,
+        1000,
+        652
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The table heading 'Year Ended December 31,' is necessary to properly contextualize the data in the table."
+    },
+    "usage": {
+      "completion_tokens": 71,
+      "prompt_tokens": 2406,
+      "total_tokens": 2477,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 11.201,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    122,
+    1000,
+    692
+  ]
+}

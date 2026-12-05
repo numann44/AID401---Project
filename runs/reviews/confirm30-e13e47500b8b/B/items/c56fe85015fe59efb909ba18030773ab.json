@@ -1,0 +1,37 @@
+{
+  "question_id": "c56fe85015fe59efb909ba18030773ab",
+  "document_id": "bdb498d116ca9befd99403eff747c617",
+  "page": 1,
+  "image_path": "data/pages/confirm30/bdb498d116ca9befd99403eff747c617.png",
+  "question": "What percentage of the total unrealized gain is generated from U.S. government obligations in 2018?",
+  "prediction": [
+    "2.84",
+    "percent"
+  ],
+  "draft": [
+    "2.84",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 164.77,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/c56fe85015fe59efb909ba18030773ab/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.508
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/c56fe85015fe59efb909ba18030773ab/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 68.429
+    }
+  ]
+}

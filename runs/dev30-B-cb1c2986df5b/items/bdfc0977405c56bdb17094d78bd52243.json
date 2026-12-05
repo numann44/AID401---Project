@@ -1,0 +1,443 @@
+{
+  "question_id": "bdfc0977405c56bdb17094d78bd52243",
+  "document_id": "a439e497dcd9dba6faef30e08235b44a",
+  "page": 1,
+  "image_path": "data/pages/dev/a439e497dcd9dba6faef30e08235b44a.png",
+  "question": "What is the percentage change in the fair value for real estate in 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "no_progress",
+  "calls": 4,
+  "tools_used": 4,
+  "crop_attempts": 1,
+  "seconds": 172.314,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            85,
+            213,
+            927,
+            320
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    85,\n    213,\n    927,\n    320\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 59.745,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2141,
+          "total_tokens": 2194,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        63,
+        1000,
+        395
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "a439e497dcd9dba6faef30e08235b44a",
+          "page": 1,
+          "box": [
+            0.0,
+            0.063,
+            1.0,
+            0.395
+          ],
+          "crop_path": "runs/dev30-B-cb1c2986df5b/crops/bdfc0977405c56bdb17094d78bd52243/1.png",
+          "size_px": [
+            2537,
+            1063
+          ],
+          "seconds": 0.058,
+          "sha256": "ab710575ef601ffb68eb786817023fe6ba23d26259589decf03dbd4d1a8a742c"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"percent_change\",\n  \"evidence\": [\n    {\n      \"label\": \"Real estate\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"948\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"table_header\"\n    },\n    {\n      \"label\": \"Real estate\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"758\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "percent_change",
+            "evidence": [
+              {
+                "label": "Real estate",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "948",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "table_header",
+                "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60"
+              },
+              {
+                "label": "Real estate",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "758",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "table_header",
+                "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60"
+              }
+            ]
+          },
+          "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60",
+          "usage": {
+            "completion_tokens": 177,
+            "prompt_tokens": 2414,
+            "total_tokens": 2591,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 75.391
+        },
+        "ocr": {
+          "region_id": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60",
+          "lines": [
+            "FOR THE YEAR ENDED DECEMBER 31",
+            "Observable markets data",
+            "Equity securities",
+            "Canadian",
+            "Foreign",
+            "Debt securities",
+            "Canadian",
+            "Foreign",
+            "Money m1rket",
+            "Non-observable markets inputs",
+            "Alternative investments",
+            "Private equities",
+            "Hedge funds",
+            "Real estate",
+            "Other",
+            "2019",
+            "2018",
+            "1,017",
+            "4,534",
+            "13,216",
+            "2,385",
+            "219",
+            "844",
+            "3,770",
+            "12,457",
+            "2,004",
+            "327",
+            "Total",
+            "2,119",
+            "1,001",
+            "948",
+            "91",
+            "25,530",
+            "1,804",
+            "1,014",
+            "758",
+            "93",
+            "23,071",
+            "Equity securities included approximately $15 million of BCE common",
+            "The fair value of the arrangement is included within other alternative",
+            "shares, or 0.06% of total plan assets, at December 31, 2019 and",
+            "investments. As a hedging arrangement of the pension plan, the",
+            "approximately $8 million of BCE common shares, or 0.03% of total plan transaction requires no cash contributions from BСE.",
+            "assets. at December 31. 2018."
+          ],
+          "seconds": 0.837
+        }
+      },
+      "feedback": {
+        "operation_read": "percent_change",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 1
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "FOR THE YEAR ENDED DECEMBER 31 | Observable markets data | Equity securities | Canadian | Foreign | Debt securities | Canadian | Foreign | Money m1rket | Non-observable markets inputs | Alternative investments | Private equities | Hedge funds | Real estate | Other | 2019 | 2018 | 1,017 | 4,534 | 13,216 | 2,385 | 219 | 844 | 3,770 | 12,457 | 2,004 | 327 | Total | 2,119 | 1,001 | 948 | 91 | 25,530 | 1,804 | 1,014 | 758 | 93 | 23,071 | Equity securities included approximately $1"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 136.035,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60",
+            "box": [
+              0,
+              63,
+              1000,
+              395
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Real estate",
+            "period": "2019",
+            "value": "948",
+            "unit": "amount",
+            "scale": "unknown"
+          },
+          "r1v2": {
+            "label": "Real estate",
+            "period": "2018",
+            "value": "758",
+            "unit": "amount",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "operation_read": "percent_change",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 0
+              },
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 0
+              },
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 1
+              },
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 1
+              }
+            ]
+          },
+          "visible_text_excerpt": "FOR THE YEAR ENDED DECEMBER 31 | Observable markets data | Equity securities | Canadian | Foreign | Debt securities | Canadian | Foreign | Money m1rket | Non-observable markets inputs | Alternative investments | Private equities | Hedge funds | Real estate | Other | 2019 | 2018 | 1,017 | 4,534 | 13,216 | 2,385 | 219 | 844 | 3,770 | 12,457 | 2,004 | 327 | Total | 2,119 | 1,001 | 948 | 91 | 25,530 | 1,804 | 1,014 | 758 | 93 | 23,071 | Equity securities included approximately $1"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table shows the fair value of DB pension plan assets, including real estate, with values of $948 million in 2019 and $758 million in 2018. The unit is in millions of dollars, as inferred from context.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "percent_change",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The table shows the fair value of DB pension plan assets, including real estate, with values of $948 million in 2019 and $758 million in 2018. The unit is in millions of dollars, as inferred from context.\", \"action\": \"calculate\", \"box\": [], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"percent_change\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 21.9,
+        "usage": {
+          "completion_tokens": 100,
+          "prompt_tokens": 2800,
+          "total_tokens": 2900,
+          "prompt_tokens_details": {
+            "cached_tokens": 2005
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 0
+          },
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 1
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 1
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 157.937,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "a439e497dcd9dba6faef30e08235b44a:p1:ab710575ef60",
+            "box": [
+              0,
+              63,
+              1000,
+              395
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Real estate",
+            "period": "2019",
+            "value": "948",
+            "unit": "amount",
+            "scale": "unknown"
+          },
+          "r1v2": {
+            "label": "Real estate",
+            "period": "2018",
+            "value": "758",
+            "unit": "amount",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 1
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 1
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table shows the fair value of DB pension plan assets, including real estate, with values of $948 million in 2019 and $758 million in 2018. The unit is implied to be millions of dollars, and the scale is consistent with the rest of the table.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "percent_change",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The table shows the fair value of DB pension plan assets, including real estate, with values of $948 million in 2019 and $758 million in 2018. The unit is implied to be millions of dollars, and the scale is consistent with the rest of the table.\", \"action\": \"calculate\", \"box\": [], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"percent_change\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 14.375,
+        "usage": {
+          "completion_tokens": 109,
+          "prompt_tokens": 2567,
+          "total_tokens": 2676,
+          "prompt_tokens_details": {
+            "cached_tokens": 2448
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 0
+          },
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 1
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 1
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 4,
+      "elapsed_seconds": 172.314,
+      "stop_reason": "no_progress"
+    }
+  ]
+}

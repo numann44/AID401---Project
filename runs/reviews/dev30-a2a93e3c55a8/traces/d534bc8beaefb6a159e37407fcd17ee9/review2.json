@@ -1,0 +1,68 @@
+{
+  "draft_row_unit": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "41,837",
+        "row_id": 19,
+        "value_id": 32,
+        "period_id": 9,
+        "column_id": 9,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 3,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "41,837",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Derivative financial instruments, non-current liability",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(All amounts expressed in thousands of U.S. Dollars, except share and per share data)",
+        "value_text": "41,837",
+        "region_id": "72e4b88c724bf56d3c1e55db4a0ac53e41cfa19ca58542723ce0647f98822ace"
+      }
+    ],
+    "prediction": [
+      "41837",
+      "thousand"
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 37.709,
+  "judge": {
+    "request_sha256": "fc6a523fb98fb577a236902a7e00dad50529dd47ff73f61eca0ebadf10bbc6be",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2317,
+      "total_tokens": 2325,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 37.709,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "41837",
+    "thousand"
+  ],
+  "accepted": true
+}

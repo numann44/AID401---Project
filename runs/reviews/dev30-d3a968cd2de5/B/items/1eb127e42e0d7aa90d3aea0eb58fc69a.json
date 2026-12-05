@@ -1,0 +1,37 @@
+{
+  "question_id": "1eb127e42e0d7aa90d3aea0eb58fc69a",
+  "document_id": "4bac0b8169e05a0e8d1220fab5e165d5",
+  "page": 1,
+  "image_path": "data/pages/dev/4bac0b8169e05a0e8d1220fab5e165d5.png",
+  "question": "What was the change in revenue from external customers from UK in 2019 from 2018?",
+  "prediction": [
+    "9.7",
+    "million"
+  ],
+  "draft": [
+    "9.7",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 137.779,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-d3a968cd2de5/traces/1eb127e42e0d7aa90d3aea0eb58fc69a/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 45.093999999999994
+    },
+    {
+      "record": "runs/reviews/dev30-d3a968cd2de5/traces/1eb127e42e0d7aa90d3aea0eb58fc69a/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 62.574
+    }
+  ]
+}

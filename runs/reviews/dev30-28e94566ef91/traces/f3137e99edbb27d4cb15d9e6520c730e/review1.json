@@ -1,0 +1,100 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "average",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "685",
+        "row_id": 8,
+        "value_id": 26,
+        "period_id": 24,
+        "column_id": 24,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 25,
+        "scale": "million"
+      },
+      {
+        "kind": "table",
+        "printed": "433",
+        "row_id": 8,
+        "value_id": 21,
+        "period_id": 19,
+        "column_id": 19,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 20,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "685",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Investment income",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "€m",
+        "value_text": "685",
+        "region_id": "bbc7e9b7578a217b2c390120bc069fad036e389bdf5e5dadef6b740acbb00c0f"
+      },
+      {
+        "value": "433",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Investment income",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "€m",
+        "value_text": "433",
+        "region_id": "bbc7e9b7578a217b2c390120bc069fad036e389bdf5e5dadef6b740acbb00c0f"
+      }
+    ],
+    "operation": "average"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 18.83,
+  "calculator": {
+    "ok": true,
+    "answer": "559",
+    "unit": "amount",
+    "scale": "million",
+    "prediction": [
+      "559",
+      "million"
+    ]
+  },
+  "judge": {
+    "request_sha256": "e115ed0a439a81f2377c03e0fff539edd36cd33e68a2029bbfc2a8baeb5abb72",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 1348,
+      "total_tokens": 1356,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 18.83,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "559",
+    "million"
+  ],
+  "accepted": true
+}

@@ -1,0 +1,831 @@
+{
+  "question_id": "13810cb0adb9693515fef4a5d9b05649",
+  "document_id": "fa6d3bb564fd09c1211f53e9836af30d",
+  "page": 1,
+  "image_path": "data/pages/dev/fa6d3bb564fd09c1211f53e9836af30d.png",
+  "question": "What was the increase in valuation allowance in current fiscal year?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "no_progress",
+  "calls": 4,
+  "tools_used": 4,
+  "crop_attempts": 1,
+  "seconds": 90.226,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            48,
+            637,
+            947,
+            666
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    48,\n    637,\n    947,\n    666\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 27.557,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2084,
+          "total_tokens": 2137,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      "render_box": [
+        0,
+        487,
+        1000,
+        741
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "fa6d3bb564fd09c1211f53e9836af30d",
+          "page": 1,
+          "box": [
+            0.0,
+            0.487,
+            1.0,
+            0.741
+          ],
+          "crop_path": "runs/dev30-C-985d1706171d/crops/13810cb0adb9693515fef4a5d9b05649/1.png",
+          "size_px": [
+            2473,
+            814
+          ],
+          "seconds": 0.041,
+          "sha256": "7207de8a0b20e1190dbf5aa0ffbfac12a83e26a02a028ce9c37c044e6c786627"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Less valuation allowance\",\n      \"period\": \"not_applicable\",\n      \"period_quote\": \"not_applicable\",\n      \"value\": \"31,421\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"unknown\"\n    },\n    {\n      \"label\": \"Less valuation allowance\",\n      \"period\": \"not_applicable\",\n      \"period_quote\": \"not_applicable\",\n      \"value\": \"28,541\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"unknown\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Less valuation allowance",
+                "period": "not_applicable",
+                "period_quote": "not_applicable",
+                "value": "31,421",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "unknown",
+                "region_id": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20"
+              },
+              {
+                "label": "Less valuation allowance",
+                "period": "not_applicable",
+                "period_quote": "not_applicable",
+                "value": "28,541",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "unknown",
+                "region_id": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20"
+              }
+            ]
+          },
+          "region_id": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20",
+          "usage": {
+            "completion_tokens": 178,
+            "prompt_tokens": 2331,
+            "total_tokens": 2509,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 40.289
+        },
+        "ocr": {
+          "region_id": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20",
+          "lines": [
+            "Net operating loss carryforwards",
+            "Tax credits",
+            "Total deferred tax assets",
+            "Less valuation allowance",
+            "Net deferred tax assets",
+            "Less deferred tax liabilities:",
+            "Intangible assets",
+            "Convertible debt",
+            "Property and equipment",
+            "Unremitted foreign earnings",
+            "Capitalized commissions",
+            "Total deferred tax liabilities",
+            "Deferred tax assets, net",
+            "Less foreign deferred revenue",
+            "Less foreign capitalized commissions",
+            "Total net deferred tax assets",
+            "55,881",
+            "74,819",
+            "147,239",
+            "31,421",
+            "115,818",
+            "7,413",
+            "10,274",
+            "1,435",
+            "302",
+            "6,086",
+            "25,510",
+            "90,308",
+            "906",
+            "89,402",
+            "56,668",
+            "60,450",
+            "142,196",
+            "28,541",
+            "113,655",
+            "11,461",
+            "11,567",
+            "258",
+            "23,286",
+            "90,369",
+            "69",
+            "90,300"
+          ],
+          "layout": [
+            {
+              "box": [
+                0.058904109028322986,
+                0.03749999935681858,
+                0.23835616480290994,
+                0.08353808336353818
+              ],
+              "text": "Net operating loss carryforwards"
+            },
+            {
+              "box": [
+                0.05878944370205941,
+                0.09396678551552096,
+                0.12203247395102364,
+                0.13519988106418357
+              ],
+              "text": "Tax credits"
+            },
+            {
+              "box": [
+                0.07945205746773248,
+                0.15356265339682829,
+                0.21095890100378872,
+                0.18796068779486264
+              ],
+              "text": "Total deferred tax assets"
+            },
+            {
+              "box": [
+                0.05890410917439116,
+                0.21621621720545758,
+                0.1972602740310883,
+                0.2583333313545466
+              ],
+              "text": "Less valuation allowance"
+            },
+            {
+              "box": [
+                0.07808219150408512,
+                0.2788697789103849,
+                0.202739726054819,
+                0.31695331699392293
+              ],
+              "text": "Net deferred tax assets"
+            },
+            {
+              "box": [
+                0.06027397220550233,
+                0.3415233415823149,
+                0.21232876736816275,
+                0.37960687966585294
+              ],
+              "text": "Less deferred tax liabilities:"
+            },
+            {
+              "box": [
+                0.06821089992002406,
+                0.39455661224510097,
+                0.16200254395549293,
+                0.4496882386085693
+              ],
+              "text": "Intangible assets"
+            },
+            {
+              "box": [
+                0.06986301422098158,
+                0.4582309585433062,
+                0.16301369660093623,
+                0.49631449662684435
+              ],
+              "text": "Convertible debt"
+            },
+            {
+              "box": [
+                0.06986301090120876,
+                0.5208333325114236,
+                0.20273972856964806,
+                0.562653563393773
+              ],
+              "text": "Property and equipment"
+            },
+            {
+              "box": [
+                0.06964674211721406,
+                0.5748795527462979,
+                0.22484212172134704,
+                0.6258198578141054
+              ],
+              "text": "Unremitted foreign earnings"
+            },
+            {
+              "box": [
+                0.06986301270458245,
+                0.6374999993242261,
+                0.20684931576421514,
+                0.6833333339072555
+              ],
+              "text": "Capitalized commissions"
+            },
+            {
+              "box": [
+                0.07798993379346383,
+                0.694952772658556,
+                0.23024443776366013,
+                0.7377399777477783
+              ],
+              "text": "Total deferred tax liabilities"
+            },
+            {
+              "box": [
+                0.06967762993913439,
+                0.7598705125311723,
+                0.19877421390456235,
+                0.8056243617575405
+              ],
+              "text": "Deferred tax assets, net"
+            },
+            {
+              "box": [
+                0.06144992012314259,
+                0.8191401013532067,
+                0.22206727666634818,
+                0.8680045034681123
+              ],
+              "text": "Less foreign deferred revenue"
+            },
+            {
+              "box": [
+                0.058904107632652816,
+                0.8832923832737518,
+                0.26301370042503736,
+                0.9291666672728832
+              ],
+              "text": "Less foreign capitalized commissions"
+            },
+            {
+              "box": [
+                0.07945205432389765,
+                0.9416666667107589,
+                0.23150684948655806,
+                0.9754299757864918
+              ],
+              "text": "Total net deferred tax assets"
+            },
+            {
+              "box": [
+                0.7463942800407096,
+                0.03606418988043658,
+                0.7851125691438668,
+                0.08476914327327145
+              ],
+              "text": "55,881"
+            },
+            {
+              "box": [
+                0.7464494704034307,
+                0.09480737119639004,
+                0.7864272417893206,
+                0.1426926286267829
+              ],
+              "text": "74,819"
+            },
+            {
+              "box": [
+                0.7410068540423619,
+                0.1575810548028468,
+                0.786390406094051,
+                0.2090856117071076
+              ],
+              "text": "147,239"
+            },
+            {
+              "box": [
+                0.7465298187693014,
+                0.2163428662006801,
+                0.7849770299955465,
+                0.2669904658919351
+              ],
+              "text": "31,421"
+            },
+            {
+              "text": "115,818",
+              "box": [
+                0.7410005235461967,
+                0.2782566497866046,
+                0.7877665995994553,
+                0.3259100167377621
+              ]
+            },
+            {
+              "text": "7,413",
+              "box": [
+                0.7534246581881299,
+                0.3999999992709853,
+                0.7863013690721439,
+                0.4458333338540147
+              ]
+            },
+            {
+              "text": "10,274",
+              "box": [
+                0.7464560981765803,
+                0.45332152099236145,
+                0.7877904770597386,
+                0.5091784787677305
+              ]
+            },
+            {
+              "text": "1,435",
+              "box": [
+                0.7546342451211837,
+                0.5115919583378459,
+                0.7878315077610367,
+                0.567574707395775
+              ]
+            },
+            {
+              "text": "302",
+              "box": [
+                0.7630136988805879,
+                0.5791666667759847,
+                0.7863013694755765,
+                0.6166666663073487
+              ]
+            },
+            {
+              "text": "6,086",
+              "box": [
+                0.7534246572545322,
+                0.6374999992755143,
+                0.7876712330194404,
+                0.6833333338585437
+              ]
+            },
+            {
+              "text": "25,510",
+              "box": [
+                0.7465753430524859,
+                0.6999999991668185,
+                0.7863013690894816,
+                0.745833333749848
+              ]
+            },
+            {
+              "text": "90,308",
+              "box": [
+                0.7465753430773926,
+                0.7624999994387713,
+                0.7863013691143883,
+                0.8125000003760434
+              ]
+            },
+            {
+              "text": "906",
+              "box": [
+                0.7630136988805879,
+                0.8833333334426514,
+                0.7863013694755765,
+                0.9208333329740154
+              ]
+            },
+            {
+              "text": "89,402",
+              "box": [
+                0.7465211817772117,
+                0.9453968122243798,
+                0.786355530414169,
+                0.9921031876088863
+              ]
+            },
+            {
+              "text": "56,668",
+              "box": [
+                0.8862556557817773,
+                0.03713202628302836,
+                0.9260731111999625,
+                0.08370130688398614
+              ]
+            },
+            {
+              "text": "60,450",
+              "box": [
+                0.8863013704746528,
+                0.09583333247511283,
+                0.9260273965116484,
+                0.13750000070389956
+              ]
+            },
+            {
+              "text": "142,196",
+              "box": [
+                0.8794520553639155,
+                0.15833333263687077,
+                0.9260273965538928,
+                0.20416666721990007
+              ]
+            },
+            {
+              "text": "28,541",
+              "box": [
+                0.8860622881036135,
+                0.21781730615414596,
+                0.9249793269432883,
+                0.26296885029861006
+              ]
+            },
+            {
+              "text": "113,655",
+              "box": [
+                0.8807483390462054,
+                0.2784884159240222,
+                0.9261009757057459,
+                0.3256782502938035
+              ]
+            },
+            {
+              "text": "11,461",
+              "box": [
+                0.8863013698663358,
+                0.3999999992870109,
+                0.9246575341062669,
+                0.4458333338700403
+              ]
+            },
+            {
+              "text": "11,567",
+              "box": [
+                0.8861362915339255,
+                0.4530309081027104,
+                0.926192475456091,
+                0.5094690917114568
+              ]
+            },
+            {
+              "text": "258",
+              "box": [
+                0.902739725669531,
+                0.5791666667837972,
+                0.9246575344674551,
+                0.6166666663151612
+              ]
+            },
+            {
+              "text": "23,286",
+              "box": [
+                0.8862704412051564,
+                0.6997264469206248,
+                0.9260583257809162,
+                0.7419402195936107
+              ]
+            },
+            {
+              "text": "90,369",
+              "box": [
+                0.8863013704746528,
+                0.7624999994387713,
+                0.9260273965116484,
+                0.8125000003760434
+              ]
+            },
+            {
+              "text": "69",
+              "box": [
+                0.9082191781779999,
+                0.8208333332551514,
+                0.9260273969589863,
+                0.8583333327865154
+              ]
+            },
+            {
+              "text": "90,300",
+              "box": [
+                0.8863013704722067,
+                0.9458333324778685,
+                0.9260273965092023,
+                0.9875000007066552
+              ]
+            }
+          ],
+          "seconds": 0.463
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 1
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "Net operating loss carryforwards | Tax credits | Total deferred tax assets | Less valuation allowance | Net deferred tax assets | Less deferred tax liabilities: | Intangible assets | Convertible debt | Property and equipment | Unremitted foreign earnings | Capitalized commissions | Total deferred tax liabilities | Deferred tax assets, net | Less foreign deferred revenue | Less foreign capitalized commissions | Total net deferred tax assets | 55,881 | 74,819 | 147,239 | 31,421"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 68.354,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20",
+            "box": [
+              0,
+              487,
+              1000,
+              741
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Less valuation allowance",
+            "period": "not_applicable",
+            "value": "31,421",
+            "unit": "amount",
+            "scale": "unknown"
+          },
+          "r1v2": {
+            "label": "Less valuation allowance",
+            "period": "not_applicable",
+            "value": "28,541",
+            "unit": "amount",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "operation_read": "difference",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 0
+              },
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 0
+              },
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 1
+              },
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 1
+              }
+            ]
+          },
+          "visible_text_excerpt": "Net operating loss carryforwards | Tax credits | Total deferred tax assets | Less valuation allowance | Net deferred tax assets | Less deferred tax liabilities: | Intangible assets | Convertible debt | Property and equipment | Unremitted foreign earnings | Capitalized commissions | Total deferred tax liabilities | Deferred tax assets, net | Less foreign deferred revenue | Less foreign capitalized commissions | Total net deferred tax assets | 55,881 | 74,819 | 147,239 | 31,421"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The valuation allowance increased from $28.5 million in 2018 to $31.4 million in 2019.",
+          "action": "calculate",
+          "box": [
+            0,
+            487,
+            1000,
+            741
+          ],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The valuation allowance increased from $28.5 million in 2018 to $31.4 million in 2019.\", \"action\": \"calculate\", \"box\": [0, 487, 1000, 741], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"difference\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 13.077,
+        "usage": {
+          "completion_tokens": 92,
+          "prompt_tokens": 2657,
+          "total_tokens": 2749,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 0
+          },
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 1
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 1
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 81.432,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "fa6d3bb564fd09c1211f53e9836af30d:p1:7207de8a0b20",
+            "box": [
+              0,
+              487,
+              1000,
+              741
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Less valuation allowance",
+            "period": "not_applicable",
+            "value": "31,421",
+            "unit": "amount",
+            "scale": "unknown"
+          },
+          "r1v2": {
+            "label": "Less valuation allowance",
+            "period": "not_applicable",
+            "value": "28,541",
+            "unit": "amount",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 1
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 1
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The valuation allowance increased from $28.5 million in 2018 to $31.4 million in 2019.",
+          "action": "calculate",
+          "box": [
+            0,
+            487,
+            1000,
+            741
+          ],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The valuation allowance increased from $28.5 million in 2018 to $31.4 million in 2019.\", \"action\": \"calculate\", \"box\": [0, 487, 1000, 741], \"ids\": [\"r1v1\", \"r1v2\"], \"operation\": \"difference\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 8.793,
+        "usage": {
+          "completion_tokens": 92,
+          "prompt_tokens": 2519,
+          "total_tokens": 2611,
+          "prompt_tokens_details": {
+            "cached_tokens": 2400
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 0
+          },
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 1
+          },
+          {
+            "code": "missing_scale",
+            "message": "Find a visible cell, heading or phrase establishing the scale.",
+            "operand": 1
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 4,
+      "elapsed_seconds": 90.226,
+      "stop_reason": "no_progress"
+    }
+  ]
+}

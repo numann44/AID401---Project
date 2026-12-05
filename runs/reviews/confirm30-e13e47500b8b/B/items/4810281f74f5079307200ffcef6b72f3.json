@@ -1,0 +1,37 @@
+{
+  "question_id": "4810281f74f5079307200ffcef6b72f3",
+  "document_id": "d7046a455688707967b8cdc411c16b2d",
+  "page": 1,
+  "image_path": "data/pages/confirm30/d7046a455688707967b8cdc411c16b2d.png",
+  "question": "What is the total net sales in 2019?",
+  "prediction": [
+    "1791790",
+    "thousand"
+  ],
+  "draft": [
+    "1791790",
+    "thousand"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 2,
+  "seconds": 81.785,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/4810281f74f5079307200ffcef6b72f3/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.701
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/4810281f74f5079307200ffcef6b72f3/review1.json",
+      "kind": "review",
+      "calls": 0,
+      "tools": 0,
+      "seconds": 0.0
+    }
+  ]
+}

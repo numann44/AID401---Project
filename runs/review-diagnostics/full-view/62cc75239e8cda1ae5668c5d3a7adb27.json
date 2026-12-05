@@ -1,0 +1,779 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "e0e37989c1b2a2a688220c3057f07276",
+    "page": 1,
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "crop_path": "runs/review-diagnostics/full-view/62cc75239e8cda1ae5668c5d3a7adb27.png",
+    "size_px": [
+      2456,
+      3200
+    ],
+    "sha256": "1d3114ebd0479ab97424945cd1de4f502aa19e29f1191be96c035d7480ad4715",
+    "seconds": 0.223
+  },
+  "layout": [
+    {
+      "text": "AMERICAN TOWER CORPORATION AND SUBSIDIARIES",
+      "box": [
+        0.2935606119965669,
+        0.018750000135751455,
+        0.7064393878261679,
+        0.030625000135751423
+      ]
+    },
+    {
+      "text": "NOTES TO CONSOLIDATED FINANCIAL STATEMENTS",
+      "box": [
+        0.301136364671278,
+        0.03343023251413246,
+        0.6988636351393283,
+        0.043750000108469855
+      ]
+    },
+    {
+      "text": "(Labular amounts in millions, unless otherwise disclosed)",
+      "box": [
+        0.3143308953489516,
+        0.04607572982128427,
+        0.6856866541650525,
+        0.06059084842022222
+      ]
+    },
+    {
+      "text": "18. EARNINGS PER COMMON SHARE",
+      "box": [
+        0.06628787681106685,
+        0.06968749996833679,
+        0.38257575936431654,
+        0.08284883734397763
+      ]
+    },
+    {
+      "text": "The following table sets forth basic and diluted net income per common share computational data for the years ended",
+      "box": [
+        0.06818180980932928,
+        0.09738372078995283,
+        0.859848493043628,
+        0.11046511641602086
+      ]
+    },
+    {
+      "text": "December 31, (shares in thousands, except per share data):",
+      "box": [
+        0.06818181915944668,
+        0.11337209312517604,
+        0.4659090896274969,
+        0.1279069766243215
+      ]
+    },
+    {
+      "text": "Net income attributable to American Tower Corporation stockholders",
+      "box": [
+        0.07386362678082158,
+        0.1540625002845143,
+        0.54356061605772,
+        0.16718750028451435
+      ]
+    },
+    {
+      "text": "Dividends on preferred stock",
+      "box": [
+        0.07386363777600714,
+        0.17437499988346306,
+        0.2708333317334074,
+        0.18604651141433926
+      ]
+    },
+    {
+      "text": "Net income attributable to American Tower Corporation common stockholders",
+      "box": [
+        0.07386362647545465,
+        0.19186046532204093,
+        0.606060615752353,
+        0.20348837188293878
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.6250000001406387,
+        0.1555232555663264,
+        0.6401515148214825,
+        0.16860465119239454
+      ]
+    },
+    {
+      "text": "2019",
+      "box": [
+        0.6553030315181503,
+        0.13808139544048137,
+        0.6874999990500317,
+        0.1497093020013791
+      ]
+    },
+    {
+      "text": "1,887.ął",
+      "box": [
+        0.653369128762378,
+        0.15542795427798584,
+        0.717842992295721,
+        0.1716069293832715
+      ]
+    },
+    {
+      "text": "1,887.8",
+      "box": [
+        0.6628787884430308,
+        0.19331395357234804,
+        0.7178030295493935,
+        0.2078488370714935
+      ]
+    },
+    {
+      "text": "2018",
+      "box": [
+        0.7632575761335502,
+        0.13953488370060807,
+        0.7935606054952378,
+        0.14825581391930465
+      ]
+    },
+    {
+      "text": "1,236.4",
+      "box": [
+        0.7670454551096975,
+        0.15552325565111325,
+        0.8219696962160601,
+        0.16860465127718138
+      ]
+    },
+    {
+      "text": "(9.4)",
+      "box": [
+        0.7897727270116148,
+        0.17441860446223434,
+        0.8276515152669398,
+        0.18750000008830248
+      ]
+    },
+    {
+      "text": "1,227.0",
+      "box": [
+        0.768905852199431,
+        0.1932334256625996,
+        0.8220032385130029,
+        0.20647587661512956
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.833333333473972,
+        0.1555232555663264,
+        0.8484848481548158,
+        0.16860465119239454
+      ]
+    },
+    {
+      "text": "Basic weighted average common shares outstanding",
+      "box": [
+        0.07386364040600493,
+        0.22965116264836594,
+        0.42803029878885557,
+        0.24281250002400678
+      ]
+    },
+    {
+      "text": "Dilutıve securıties",
+      "box": [
+        0.07386363625587776,
+        0.24843750004667509,
+        0.19886363625587775,
+        0.25875000004667514
+      ]
+    },
+    {
+      "text": "Diluted weighted average common shares outstanding",
+      "box": [
+        0.07386364002965308,
+        0.26593749998256433,
+        0.4412878749231537,
+        0.27906976757690183
+      ]
+    },
+    {
+      "text": "Basic net income attributable to American Tower Corporation common",
+      "box": [
+        0.07386363323734423,
+        0.2848837211354003,
+        0.5549242453225438,
+        0.2965625002606139
+      ]
+    },
+    {
+      "text": "stockholders per common share",
+      "box": [
+        0.07386364078634387,
+        0.29781249997974957,
+        0.2897727226585446,
+        0.3096874999797494
+      ]
+    },
+    {
+      "text": "Diluted net income attributable to American Tower Corporation common",
+      "box": [
+        0.07380487042928165,
+        0.3139837292526355,
+        0.568246844087542,
+        0.32898532844525474
+      ]
+    },
+    {
+      "text": "stockholders per common share",
+      "box": [
+        0.07182228527534239,
+        0.327741357626987,
+        0.2899348704859872,
+        0.34300094181544827
+      ]
+    },
+    {
+      "text": "442,319",
+      "box": [
+        0.6589042827167508,
+        0.2291942110214008,
+        0.7179896564865047,
+        0.24464299823377256
+      ]
+    },
+    {
+      "text": "3,201",
+      "box": [
+        0.6742424242418615,
+        0.24854651145814532,
+        0.7178030301141991,
+        0.26162790708421346
+      ]
+    },
+    {
+      "text": "445,520",
+      "box": [
+        0.6590482440461268,
+        0.2658862211430877,
+        0.717845695152394,
+        0.2806254067147582
+      ]
+    },
+    {
+      "text": "439,60вš",
+      "box": [
+        0.7632051627355176,
+        0.22952549482726592,
+        0.8220221098027287,
+        0.2443117144241287
+      ]
+    },
+    {
+      "text": "3,354",
+      "box": [
+        0.7802318286607764,
+        0.24697200620321558,
+        0.8220408982663024,
+        0.2617489238992148
+      ]
+    },
+    {
+      "text": "442,960",
+      "box": [
+        0.7632575744422897,
+        0.2659883719326055,
+        0.821969698101902,
+        0.27906976755867363
+      ]
+    },
+    {
+      "text": "4.27",
+      "box": [
+        0.6837121212586257,
+        0.2979651164506557,
+        0.7178030300671319,
+        0.30959302301155356
+      ]
+    },
+    {
+      "text": "2.79",
+      "box": [
+        0.7878787879252923,
+        0.2979651164506557,
+        0.8219696967337985,
+        0.30959302301155356
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.6268939396993131,
+        0.32994186019568694,
+        0.6401515146567476,
+        0.34302325582175497
+      ]
+    },
+    {
+      "text": "4.24 $",
+      "box": [
+        0.6818181817266413,
+        0.3299418606536596,
+        0.7443181817266413,
+        0.34156976721455745
+      ]
+    },
+    {
+      "text": "2.77 $",
+      "box": [
+        0.7859144681478816,
+        0.32973475383424744,
+        0.8504491680258908,
+        0.34323036240243887
+      ]
+    },
+    {
+      "text": "Shares Excluded From Dilutive Effect",
+      "box": [
+        0.06628788019415144,
+        0.3618750001335056,
+        0.32575757415155165,
+        0.37500000013350565
+      ]
+    },
+    {
+      "text": "The following shares were not included in the computation of diluted earnings per share because the effect would be anti-",
+      "box": [
+        0.0662364006265157,
+        0.38497827137527507,
+        0.8901968943790605,
+        0.4028971251350407
+      ]
+    },
+    {
+      "text": "dilutive for the years ended December 31, (in thousands, on a weighted average basis):",
+      "box": [
+        0.06628787791960239,
+        0.4024999997057602,
+        0.6553030309409023,
+        0.4187499997057602
+      ]
+    },
+    {
+      "text": "2019",
+      "box": [
+        0.6496212115558437,
+        0.4287790696959325,
+        0.6818181821941562,
+        0.4389534883837529
+      ]
+    },
+    {
+      "text": "2018",
+      "box": [
+        0.7594696973456714,
+        0.42877906974711977,
+        0.789772726707359,
+        0.43749999996581634
+      ]
+    },
+    {
+      "text": "2017",
+      "box": [
+        0.8655303024649346,
+        0.4287790696959325,
+        0.8977272731032471,
+        0.4389534883837529
+      ]
+    },
+    {
+      "text": "Restricted stock awards",
+      "box": [
+        0.07196969668322414,
+        0.44468750006302726,
+        0.23484848493854912,
+        0.4550000000630272
+      ]
+    },
+    {
+      "text": "Stock options",
+      "box": [
+        0.07382477741619738,
+        0.463495026711193,
+        0.16859946474521942,
+        0.4769119499957237
+      ]
+    },
+    {
+      "text": "Preferred stock",
+      "box": [
+        0.07196970007556527,
+        0.4824999998215491,
+        0.17803029973504078,
+        0.49563953501022395
+      ]
+    },
+    {
+      "text": "2",
+      "box": [
+        0.6988636364770068,
+        0.4447674416493068,
+        0.7102272724876396,
+        0.45494186033712736
+      ]
+    },
+    {
+      "text": "1,45б",
+      "box": [
+        0.7765151509072253,
+        0.485465116005356,
+        0.818181818609369,
+        0.5014534885696718
+      ]
+    },
+    {
+      "text": "2017",
+      "box": [
+        0.8655303024649346,
+        0.1380813955180007,
+        0.8977272731032471,
+        0.14970930207889854
+      ]
+    },
+    {
+      "text": "1,238.9",
+      "box": [
+        0.8691154588633323,
+        0.1550422637014952,
+        0.9263390864073253,
+        0.1705391315966216
+      ]
+    },
+    {
+      "text": "(87.4)",
+      "box": [
+        0.8862643554452306,
+        0.17418586835748884,
+        0.9319174625571585,
+        0.18627924785501704
+      ]
+    },
+    {
+      "text": "1,151.5",
+      "box": [
+        0.8709954451120272,
+        0.19281660287890712,
+        0.926353039555482,
+        0.20834618776355063
+      ]
+    },
+    {
+      "text": "428,181",
+      "box": [
+        0.8674242420398582,
+        0.2296511628736384,
+        0.9242424244228457,
+        0.24418604637278385
+      ]
+    },
+    {
+      "text": "3,507",
+      "box": [
+        0.8844696975316892,
+        0.24709302318502024,
+        0.9261363621274019,
+        0.2616279066841658
+      ]
+    },
+    {
+      "text": "431,68zęŚš",
+      "box": [
+        0.8673211883642142,
+        0.2657393654314696,
+        0.9262394175076862,
+        0.2807722624270139
+      ]
+    },
+    {
+      "text": "2.69",
+      "box": [
+        0.8920454545919589,
+        0.2979651164506557,
+        0.9261363634004652,
+        0.30959302301155356
+      ]
+    },
+    {
+      "text": "2.67",
+      "box": [
+        0.8882575754864475,
+        0.32994186028562145,
+        0.9261363637417724,
+        0.3430232559116895
+      ]
+    },
+    {
+      "text": "4",
+      "box": [
+        0.9147727273734715,
+        0.46511627898948893,
+        0.9261363633841043,
+        0.4738372092081855
+      ]
+    },
+    {
+      "text": "14,040",
+      "box": [
+        0.8768939396757796,
+        0.4854651163620104,
+        0.9261363631651296,
+        0.49999999986115595
+      ]
+    },
+    {
+      "text": "19. COMMITMENTS AND CONTINGENCIES",
+      "box": [
+        0.06628788434327469,
+        0.5290624999545082,
+        0.4299242366835256,
+        0.5437499999545082
+      ]
+    },
+    {
+      "text": "Litigation—The Company periodically becomes involved in various claims, lawsuits and proceedings that are incidental to its",
+      "box": [
+        0.06818180453071711,
+        0.5581250001510005,
+        0.9204545589141149,
+        0.5712500001510006
+      ]
+    },
+    {
+      "text": "business. In the opinion of Company management, atter consultation with counsel, there are no matters currently pending that",
+      "box": [
+        0.06818180452985334,
+        0.5740625002757479,
+        0.9204545589132511,
+        0.5872093024627137
+      ]
+    },
+    {
+      "text": "would, in the event of an adverse outcome, materially impact the Company's consolidated financial position, results of",
+      "box": [
+        0.06622821297085181,
+        0.5862923033298627,
+        0.873165613962683,
+        0.6055450911583081
+      ]
+    },
+    {
+      "text": "operations or liquidity.",
+      "box": [
+        0.06818181547030097,
+        0.6046511626390009,
+        0.22348485104485055,
+        0.6178125000146417
+      ]
+    },
+    {
+      "text": "Verizon Transaction—In March 2015, the Company entered into an agreement with various operating entities of Verizon",
+      "box": [
+        0.06818182333019784,
+        0.6293604652246034,
+        0.8825757521810987,
+        0.643895348723749
+      ]
+    },
+    {
+      "text": "Communications Inc. (tVerizon) that currently provides for the lease, sublease or management of approximately 11,250",
+      "box": [
+        0.06628786965540241,
+        0.6453124999428479,
+        0.8844697059110009,
+        0.659999999942848
+      ]
+    },
+    {
+      "text": "wireless communications sites commencing March 27, 2015. The average term of the lease or sublease for all sites at the",
+      "box": [
+        0.06818182863201194,
+        0.6612500000675309,
+        0.8844696863338136,
+        0.6759375000675308
+      ]
+    },
+    {
+      "text": "inception of the agreement was approximately 28 years, assuming renewals or extensions of the underlying ground leases for",
+      "box": [
+        0.06818183320770145,
+        0.6758720931314159,
+        0.9128787727817039,
+        0.6904069766305615
+      ]
+    },
+    {
+      "text": "the sites. The Company has the option to purchase the leased sites in tranches, subject to the applicable lease, sublease or",
+      "box": [
+        0.0662878749214506,
+        0.6918604652253637,
+        0.88636364002795,
+        0.7063953487245093
+      ]
+    },
+    {
+      "text": "management rights upon its scheduled expiration. Each tower is assigned to an annual tranche, ranging from 2034 to 2047,",
+      "box": [
+        0.06818182112991843,
+        0.7078124999423245,
+        0.8996212090447189,
+        0.7224999999423245
+      ]
+    },
+    {
+      "text": "which represents the outside expiration date for the sublease rights to the towers in that tranche. The purchase price for each",
+      "box": [
+        0.06818181223892403,
+        0.7223837210363748,
+        0.9053030364093232,
+        0.7369186045355204
+      ]
+    },
+    {
+      "text": "tranche is a fixed amount stated in the lease for such tranche plus the fair market value of certain alterations made to the related",
+      "box": [
+        0.06628786665392658,
+        0.7383720931323756,
+        0.9280303149947247,
+        0.7529069766315212
+      ]
+    },
+    {
+      "text": "towers. The aggregate purchase option price for the towers leased and subleased is approximately $5.0 billion. Verizon willi",
+      "box": [
+        0.06818182637740439,
+        0.7543604649760683,
+        0.9015151431431057,
+        0.7675000001647433
+      ]
+    },
+    {
+      "text": "occupy the sites as a tenant for an initial term of ten years with eight optional successive five-year terms; each such term shall",
+      "box": [
+        0.06814618078723302,
+        0.7674189217136067,
+        0.9167062282475343,
+        0.7839591426894826
+      ]
+    },
+    {
+      "text": "be governed by standard master lease agreement terms established as a part of the transaction.",
+      "box": [
+        0.06818182487419137,
+        0.7848837207892976,
+        0.7045454476824925,
+        0.7979651164153657
+      ]
+    },
+    {
+      "text": "AT&T Transaction—The Company has an agreement with SBC Communications Inc., a predecessor entity to AT&T, that",
+      "box": [
+        0.06818181959002012,
+        0.810937500206142,
+        0.8901515135474205,
+        0.8256250002061419
+      ]
+    },
+    {
+      "text": "currently provides for the lease or sublease of approximately 2,200 towers commencing between December 2000 and August",
+      "box": [
+        0.06818184228686229,
+        0.8255813952780435,
+        0.9128787818608647,
+        0.8401162787771891
+      ]
+    },
+    {
+      "text": "2004. Substantially all of the towers are part of the Trust Securitizations. The average term of the lease or sublease for all sites",
+      "box": [
+        0.06818180450180343,
+        0.841562499706857,
+        0.9204545588852012,
+        0.8546874997068571
+      ]
+    },
+    {
+      "text": "at the inception of the agreement was approximately 27 years, assuming renewals or extensions of the underlying ground leases",
+      "box": [
+        0.06818180603747116,
+        0.8574999998320623,
+        0.9299242543782692,
+        0.8706395350207372
+      ]
+    },
+    {
+      "text": "for the sites. The Company has the option to purchase the sites subject to the applicable lease or sublease upon its expiration.",
+      "box": [
+        0.06818180302301319,
+        0.8734374999569048,
+        0.9109848634490108,
+        0.886627907113849
+      ]
+    },
+    {
+      "text": "Each tower is assigned to an annual tranche, ranging from 2013 to 2032, which represents the outside expiration date for the",
+      "box": [
+        0.06818184218123138,
+        0.8880813954580075,
+        0.9071969454996353,
+        0.9026162789571529
+      ]
+    },
+    {
+      "text": "sublease rights to that tower. The purchase price for each site is a fixed amount stated in the lease for that site plus the fair",
+      "box": [
+        0.06818182488087436,
+        0.9040624997071157,
+        0.8920454476891755,
+        0.9171874997071157
+      ]
+    },
+    {
+      "text": "market value of certain alterations made to the related tower by AT&T. As of December 31, 2019, the Company has purchased",
+      "box": [
+        0.06818180453505128,
+        0.9199999998321579,
+        0.9204545589184491,
+        0.9331395350208328
+      ]
+    },
+    {
+      "text": "an aggregate of 228 of the subleased towers upon expiration of the applicable agreement, including 79 towers purchased during",
+      "box": [
+        0.06818180604473444,
+        0.9345930233647735,
+        0.9299242543855326,
+        0.949127906863919
+      ]
+    },
+    {
+      "text": "F-51",
+      "box": [
+        0.4829545454954795,
+        0.9593023257551188,
+        0.5170454543039857,
+        0.9709302323160166
+      ]
+    }
+  ],
+  "ocr_seconds": 1.255
+}

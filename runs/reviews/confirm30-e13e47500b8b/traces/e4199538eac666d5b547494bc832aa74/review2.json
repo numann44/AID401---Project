@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "dc59baceb78fa21c1d0251af2f293600619cb7534bf0ac835c132f7e3ccf97fb",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2018\", \"row\": \"Servicing fees\", \"column\": \"Year Ended December 31, 2018\", \"scale_quote\": \"Servicing fees\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2321\", \"row\": \"Servicing fees\", \"column\": \"Year Ended December 31, 2018\", \"scale_quote\": \"Servicing fees\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The servicing fee in 2018 is explicitly stated in the table as $2,321.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "2018",
+          "row": "Servicing fees",
+          "column": "Year Ended December 31, 2018",
+          "scale_quote": "Servicing fees",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "2321",
+          "row": "Servicing fees",
+          "column": "Year Ended December 31, 2018",
+          "scale_quote": "Servicing fees",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The servicing fee in 2018 is explicitly stated in the table as $2,321."
+    },
+    "usage": {
+      "completion_tokens": 203,
+      "prompt_tokens": 3126,
+      "total_tokens": 3329,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 63.616,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 63.616,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "a540ebb418506209bca82cd44ab9374615ea4dde99b785abdb7e76fd6194bcc3",
+    "raw": "{\"status\": \"supported\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"1,303.6\", \"row\": \"Goodwill acquired\", \"column\": \"Network Software & Systems\", \"scale_quote\": \"Balances at December 31, 2018\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"143.4\", \"row\": \"Goodwill acquired\", \"column\": \"Network Software & Systems\", \"scale_quote\": \"Balances at December 31, 2019\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The table shows the 'Goodwill acquired' for the Network Software & Systems segment as $1,303.6 for 2018 and $143.4 for 2019. The total goodwill acquired from 2018 to 2019 is $1,447.0, which matches the total shown in the 'Total' column for the 'Goodwill acquired' row.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "1,303.6",
+          "row": "Goodwill acquired",
+          "column": "Network Software & Systems",
+          "scale_quote": "Balances at December 31, 2018",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "143.4",
+          "row": "Goodwill acquired",
+          "column": "Network Software & Systems",
+          "scale_quote": "Balances at December 31, 2019",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table shows the 'Goodwill acquired' for the Network Software & Systems segment as $1,303.6 for 2018 and $143.4 for 2019. The total goodwill acquired from 2018 to 2019 is $1,447.0, which matches the total shown in the 'Total' column for the 'Goodwill acquired' row."
+    },
+    "usage": {
+      "completion_tokens": 279,
+      "prompt_tokens": 2945,
+      "total_tokens": 3224,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 70.987,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 70.987,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

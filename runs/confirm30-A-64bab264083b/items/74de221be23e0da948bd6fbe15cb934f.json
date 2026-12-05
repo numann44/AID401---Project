@@ -1,0 +1,24 @@
+{
+  "question_id": "74de221be23e0da948bd6fbe15cb934f",
+  "document_id": "29a89d83a0f88569882adf0c969d385c",
+  "page": 1,
+  "image_path": "data/pages/confirm30/29a89d83a0f88569882adf0c969d385c.png",
+  "question": "What is the average adjusted EBITDA in 2018 and 2019?",
+  "raw": "{\n  \"working\": \"($34.4 + $26.2) / 2\",\n  \"answer\": 30.3,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "30.3",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 35.387,
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 2011,
+    "total_tokens": 2059,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

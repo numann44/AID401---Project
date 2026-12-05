@@ -1,0 +1,232 @@
+{
+  "question_id": "e685771734523370230eeb258d94c3dd",
+  "document_id": "4019726b5c5f1860e8e050030da24a5a",
+  "page": 1,
+  "image_path": "data/pages/dev/4019726b5c5f1860e8e050030da24a5a.png",
+  "question": "What is the company's total other non-current assets as at December 31, 2018?",
+  "prediction": [
+    "8620",
+    "thousand"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_read",
+  "calls": 3,
+  "tools_used": 2,
+  "crop_attempts": 1,
+  "seconds": 160.455,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            104,
+            104,
+            867,
+            220
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    104,\n    104,\n    867,\n    220\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 57.761,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 2095,
+          "total_tokens": 2149,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        0,
+        1000,
+        295
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "4019726b5c5f1860e8e050030da24a5a",
+          "page": 1,
+          "box": [
+            0.0,
+            0.0,
+            1.0,
+            0.295
+          ],
+          "crop_path": "runs/dev30-B-a60b89d7dafb/crops/e685771734523370230eeb258d94c3dd/1.png",
+          "size_px": [
+            2473,
+            944
+          ],
+          "seconds": 0.057,
+          "sha256": "60a8307f006cf0e6f699f45cb8250caf6d81c20b1850dca156b88f8b8a3ab47d"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Total other non-current assets\",\n      \"period\": \"2018\",\n      \"period_quote\": \"December 31, 2018\",\n      \"value\": \"$8,620\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Total other non-current assets",
+                "period": "2018",
+                "period_quote": "December 31, 2018",
+                "value": "$8,620",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "4019726b5c5f1860e8e050030da24a5a:p1:60a8307f006c"
+              }
+            ]
+          },
+          "region_id": "4019726b5c5f1860e8e050030da24a5a:p1:60a8307f006c",
+          "usage": {
+            "completion_tokens": 111,
+            "prompt_tokens": 2388,
+            "total_tokens": 2499,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 77.275
+        },
+        "ocr": {
+          "region_id": "4019726b5c5f1860e8e050030da24a5a:p1:60a8307f006c",
+          "lines": [
+            "Other non-current assets",
+            "Other non-current assets consisted of the following (in thousands):",
+            "Right of use assets ...",
+            "Deferred contract acquisition costs .",
+            "Deposits....",
+            "Other.......",
+            "Total other non-current assets ..",
+            "Accrued Liabilities",
+            "Accrued liabilities consisted of the following (in thousands):",
+            "December 31,",
+            "2019",
+            "$33,014",
+            "3,297",
+            "2,338",
+            "3,197",
+            "41,846",
+            "December 31.",
+            "December 31,",
+            "2018",
+            "$",
+            "3,184",
+            "1,975",
+            "3,461",
+            "$8,620",
+            "December 31."
+          ],
+          "seconds": 0.986
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "Other non-current assets | Other non-current assets consisted of the following (in thousands): | Right of use assets ... | Deferred contract acquisition costs . | Deposits.... | Other....... | Total other non-current assets .. | Accrued Liabilities | Accrued liabilities consisted of the following (in thousands): | December 31, | 2019 | $33,014 | 3,297 | 2,338 | 3,197 | 41,846 | December 31. | December 31, | 2018 | $ | 3,184 | 1,975 | 3,461 | $8,620 | December 31."
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 136.086,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "4019726b5c5f1860e8e050030da24a5a:p1:60a8307f006c",
+            "box": [
+              0,
+              0,
+              1000,
+              295
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Total other non-current assets",
+            "period": "2018",
+            "value": "$8,620",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "Other non-current assets | Other non-current assets consisted of the following (in thousands): | Right of use assets ... | Deferred contract acquisition costs . | Deposits.... | Other....... | Total other non-current assets .. | Accrued Liabilities | Accrued liabilities consisted of the following (in thousands): | December 31, | 2019 | $33,014 | 3,297 | 2,338 | 3,197 | 41,846 | December 31. | December 31, | 2018 | $ | 3,184 | 1,975 | 3,461 | $8,620 | December 31."
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The company's total other non-current assets as at December 31, 2018, is $8,620 (in thousands).",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The company's total other non-current assets as at December 31, 2018, is $8,620 (in thousands).\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 24.366,
+        "usage": {
+          "completion_tokens": 82,
+          "prompt_tokens": 2600,
+          "total_tokens": 2682,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "source_ids": [
+          "r1v1"
+        ],
+        "prediction": [
+          "8620",
+          "thousand"
+        ]
+      },
+      "tool_cost": 0,
+      "tools_used": 2,
+      "elapsed_seconds": 160.455,
+      "stop_reason": "verified_read"
+    }
+  ]
+}

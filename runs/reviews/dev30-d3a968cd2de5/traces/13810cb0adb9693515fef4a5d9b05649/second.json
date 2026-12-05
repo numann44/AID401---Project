@@ -1,0 +1,74 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "fa6d3bb564fd09c1211f53e9836af30d",
+    "page": 1,
+    "box": [
+      0.0,
+      0.741,
+      1.0,
+      0.84
+    ],
+    "crop_path": "runs/reviews/dev30-d3a968cd2de5/crops/13810cb0adb9693515fef4a5d9b05649/2.png",
+    "size_px": [
+      2473,
+      317
+    ],
+    "sha256": "4c363d237c3907076e647b0e8e192f104b7d704ee98b48f41670b3b25885fed6",
+    "seconds": 0.02
+  },
+  "layout": [
+    {
+      "text": "The Company considered both positive and negative evidence, including future reversals of existing taxable temporary differences, projected future taxable",
+      "box": [
+        0.0915697868697931,
+        0.23584905935528067,
+        0.9374999804139018,
+        0.3595505627970492
+      ]
+    },
+    {
+      "text": "income, tax planning strategies, historic book profit/loss, prior taxable income/loss, and results of future operations, and determined that a valuation allowance was",
+      "box": [
+        0.058139524490333765,
+        0.3584905685870088,
+        0.9375000102610997,
+        0.460674156483008
+      ]
+    },
+    {
+      "text": "not required for a significant portion of its deferred tax assets. A valuation allowance of $31.4 million and $28.5 million remained as of July 31, 2019 and 2018,",
+      "box": [
+        0.05668602923462731,
+        0.4716981137347126,
+        0.9389535055192373,
+        0.5955056189764425
+      ]
+    },
+    {
+      "text": "respectively. The increase of $2.9 million in the valuation allowance in the current fiscal year relates primarily to net operating losses and income tax credits",
+      "box": [
+        0.05810901859954737,
+        0.5751661966099165,
+        0.9375305888678376,
+        0.7166978829728968
+      ]
+    },
+    {
+      "text": "incurred in certain tax jurisdictions for which no tax benefit was recognized.",
+      "box": [
+        0.056686052175537814,
+        0.7191011264734705,
+        0.47093022674733453,
+        0.8314606712394946
+      ]
+    }
+  ],
+  "ocr_seconds": 0.405,
+  "box": [
+    0,
+    741,
+    1000,
+    840
+  ]
+}

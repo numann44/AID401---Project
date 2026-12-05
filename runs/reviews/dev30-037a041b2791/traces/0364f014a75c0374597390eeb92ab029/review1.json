@@ -1,0 +1,72 @@
+{
+  "reading": {
+    "request_sha256": "bcf7f623337a20bc8a6c7c4e075d06ca3b43517f6b2eeba1a34691a2aec8448e",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"19\", \"row\": \"Nonvested at January 1, 2017\", \"column\": \"Number of Shares (in thousands)\", \"scale_quote\": \"Nonvested at January 1, 2017\", \"period\": \"2017\", \"unit\": \"shares\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"19\", \"row\": \"Forfeited\", \"column\": \"Number of Shares (in thousands)\", \"scale_quote\": \"Forfeited\", \"period\": \"2017\", \"unit\": \"shares\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"19\", \"row\": \"Nonvested at December 30, 2018\", \"column\": \"Number of Shares (in thousands)\", \"scale_quote\": \"Nonvested at December 30, 2018\", \"period\": \"2018\", \"unit\": \"shares\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"19\", \"row\": \"Forfeited\", \"column\": \"Number of Shares (in thousands)\", \"scale_quote\": \"Forfeited\", \"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table shows that on January 1, 2017, there were 98 thousand nonvested shares, and 19 thousand were forfeited. Between December 30, 2018, and December 29, 2019, 41 thousand shares were forfeited. The average is (19 + 41) / 2 = 30 thousand.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "19",
+          "row": "Nonvested at January 1, 2017",
+          "column": "Number of Shares (in thousands)",
+          "scale_quote": "Nonvested at January 1, 2017",
+          "period": "2017",
+          "unit": "shares",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "19",
+          "row": "Forfeited",
+          "column": "Number of Shares (in thousands)",
+          "scale_quote": "Forfeited",
+          "period": "2017",
+          "unit": "shares",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "19",
+          "row": "Nonvested at December 30, 2018",
+          "column": "Number of Shares (in thousands)",
+          "scale_quote": "Nonvested at December 30, 2018",
+          "period": "2018",
+          "unit": "shares",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "19",
+          "row": "Forfeited",
+          "column": "Number of Shares (in thousands)",
+          "scale_quote": "Forfeited",
+          "period": "2019",
+          "unit": "shares",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table shows that on January 1, 2017, there were 98 thousand nonvested shares, and 19 thousand were forfeited. Between December 30, 2018, and December 29, 2019, 41 thousand shares were forfeited. The average is (19 + 41) / 2 = 30 thousand."
+    },
+    "usage": {
+      "completion_tokens": 431,
+      "prompt_tokens": 3160,
+      "total_tokens": 3591,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 83.011,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 83.011,
+  "reason": "The visual reader requests additional source context."
+}

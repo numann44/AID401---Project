@@ -1,0 +1,27 @@
+{
+  "decision": {
+    "request_sha256": "31f8ca411ce064da8733baca58ea2b734fb7092e9178505b5a1eec66aaada5a9",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 487, 1000, 748], \"reason\": \"The previous region is adequate except for a heading above it. The table row 'Net deferred tax liabilities' and its corresponding values for 2019 and 2018 are visible, but the unit 'In thousands' is not explicitly tied to this specific row in the table. To verify the unit and ensure the calculation is correctly contextualized, inspecting the table heading or the unit caption above the table is necessary.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        487,
+        1000,
+        748
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The table row 'Net deferred tax liabilities' and its corresponding values for 2019 and 2018 are visible, but the unit 'In thousands' is not explicitly tied to this specific row in the table. To verify the unit and ensure the calculation is correctly contextualized, inspecting the table heading or the unit caption above the table is necessary."
+    },
+    "usage": {
+      "completion_tokens": 123,
+      "prompt_tokens": 2428,
+      "total_tokens": 2551,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 50.29,
+    "finish_reason": "stop"
+  },
+  "box": null
+}

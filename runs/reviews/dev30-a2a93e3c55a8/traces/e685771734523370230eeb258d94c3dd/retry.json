@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "dcea27c902804e46a10ea97dd75f680ba195c647fef2398bf7a1f82241cdf5b4",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 0, 1000, 295], \"reason\": \"The previous region is adequate except for a heading above it. The heading 'Other non-current assets' is necessary to contextualize the table below it.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        0,
+        1000,
+        295
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The heading 'Other non-current assets' is necessary to contextualize the table below it."
+    },
+    "usage": {
+      "completion_tokens": 64,
+      "prompt_tokens": 2513,
+      "total_tokens": 2577,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 45.509,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    335
+  ]
+}

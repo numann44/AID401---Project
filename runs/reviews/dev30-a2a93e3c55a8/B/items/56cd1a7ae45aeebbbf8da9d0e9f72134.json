@@ -1,0 +1,37 @@
+{
+  "question_id": "56cd1a7ae45aeebbbf8da9d0e9f72134",
+  "document_id": "13c5057e813cedb2666f3422749a2070",
+  "page": 1,
+  "image_path": "data/pages/dev/13c5057e813cedb2666f3422749a2070.png",
+  "question": "How many antidilutive shares were excluded for the year ended September 30, 2019?",
+  "prediction": [
+    "268000",
+    ""
+  ],
+  "draft": [
+    "268000",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 181.013,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-a2a93e3c55a8/traces/56cd1a7ae45aeebbbf8da9d0e9f72134/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 49.471000000000004
+    },
+    {
+      "record": "runs/reviews/dev30-a2a93e3c55a8/traces/56cd1a7ae45aeebbbf8da9d0e9f72134/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 92.772
+    }
+  ]
+}

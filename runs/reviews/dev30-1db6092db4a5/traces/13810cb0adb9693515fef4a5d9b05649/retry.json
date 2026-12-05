@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "24b32e41b48c64530d5637dd509217db5718116c48ba37970f844f8ecf645a4a",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 741, 1000, 840], \"reason\": \"The previous region was inadequate because it lacked the specific sentence that directly states the increase in valuation allowance. The new region includes the sentence: 'The increase of $2.9 million in the valuation allowance in the current fiscal year relates primarily to net operating losses and income tax credits incurred in certain tax jurisdictions for which no tax benefit was recognized.' This sentence provides the exact value and context needed to answer the question.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        741,
+        1000,
+        840
+      ],
+      "reason": "The previous region was inadequate because it lacked the specific sentence that directly states the increase in valuation allowance. The new region includes the sentence: 'The increase of $2.9 million in the valuation allowance in the current fiscal year relates primarily to net operating losses and income tax credits incurred in certain tax jurisdictions for which no tax benefit was recognized.' This sentence provides the exact value and context needed to answer the question."
+    },
+    "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 2165,
+      "total_tokens": 2283,
+      "prompt_tokens_details": {
+        "cached_tokens": 2154
+      }
+    },
+    "seconds": 46.556,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    741,
+    1000,
+    840
+  ]
+}

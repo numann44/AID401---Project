@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "1f215f454e58bc9c95f3d0257b5bc530795999e247ab4344561d72a6c74a35f6",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [48, 527, 467, 543], \"reason\": \"The previous region is adequate except for a heading above it. The heading 'Aging analysis of gross values by risk category at December 31, 2019' is needed to properly contextualize the table data below it.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        48,
+        527,
+        467,
+        543
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The heading 'Aging analysis of gross values by risk category at December 31, 2019' is needed to properly contextualize the table data below it."
+    },
+    "usage": {
+      "completion_tokens": 84,
+      "prompt_tokens": 2419,
+      "total_tokens": 2503,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 12.68,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    287,
+    547,
+    583
+  ]
+}

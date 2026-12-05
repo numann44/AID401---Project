@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "ac0e209583631969d3f0fee290a69ed94dcddc9e76df7eeaa9b4aac12824b9a0",
+    "raw": "{\"status\": \"supported\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"74,132\", \"row\": \"Net deferred tax liabilities\", \"column\": \"2019\", \"scale_quote\": \"thousand\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"62,793\", \"row\": \"Net deferred tax liabilities\", \"column\": \"2018\", \"scale_quote\": \"thousand\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The average Net deferred tax liabilities for fiscal years 2019 and 2018 is explicitly stated as $68,462.5 thousand in the full-page draft. The working calculation ($74,132 + $62,793) / 2 yields the same result. The table in the OCR confirms the values: $74,132 for 2019 and $62,793 for 2018, both in thousands of dollars. The full-page draft correctly reports the average as 68462.5 thousand, which is equivalent to $68,462,500. The OCR text does not contain the average value, but the full-page draft does, and the calculation is verifiable from the table data.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "74,132",
+          "row": "Net deferred tax liabilities",
+          "column": "2019",
+          "scale_quote": "thousand",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "62,793",
+          "row": "Net deferred tax liabilities",
+          "column": "2018",
+          "scale_quote": "thousand",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The average Net deferred tax liabilities for fiscal years 2019 and 2018 is explicitly stated as $68,462.5 thousand in the full-page draft. The working calculation ($74,132 + $62,793) / 2 yields the same result. The table in the OCR confirms the values: $74,132 for 2019 and $62,793 for 2018, both in thousands of dollars. The full-page draft correctly reports the average as 68462.5 thousand, which is equivalent to $68,462,500. The OCR text does not contain the average value, but the full-page draft does, and the calculation is verifiable from the table data."
+    },
+    "usage": {
+      "completion_tokens": 344,
+      "prompt_tokens": 2652,
+      "total_tokens": 2996,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 71.965,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 71.965,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

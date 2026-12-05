@@ -1,0 +1,91 @@
+{
+  "reading": {
+    "request_sha256": "ea8fc82f3ed3d780dbb8336cccf497712fc53bfbd120ec12ed8eaa561fdb308d",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"41,837\", \"row\": \"Derivative financial instruments, non-current liability\", \"column\": \"2019\", \"scale_quote\": \"As of December 31,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"41,837\", \"row\": \"Derivative financial instruments, non-current liability\", \"column\": \"2019\", \"scale_quote\": \"As of December 31,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table row 'Derivative financial instruments, non-current liability' under the column '2019' explicitly states the value 41,837. The caption confirms all amounts are in thousands of U.S. Dollars.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "41,837",
+          "row": "Derivative financial instruments, non-current liability",
+          "column": "2019",
+          "scale_quote": "As of December 31,",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "41,837",
+          "row": "Derivative financial instruments, non-current liability",
+          "column": "2019",
+          "scale_quote": "As of December 31,",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table row 'Derivative financial instruments, non-current liability' under the column '2019' explicitly states the value 41,837. The caption confirms all amounts are in thousands of U.S. Dollars."
+    },
+    "usage": {
+      "completion_tokens": 236,
+      "prompt_tokens": 2730,
+      "total_tokens": 2966,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 64.59,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "41,837",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Derivative financial instruments, non-current liability",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(All amounts expressed in thousands of U.S. Dollars, except share and per share data)",
+        "value_text": "41,837",
+        "region_id": "72e4b88c724bf56d3c1e55db4a0ac53e41cfa19ca58542723ce0647f98822ace"
+      }
+    ],
+    "prediction": [
+      "41837",
+      "thousand"
+    ]
+  },
+  "calls": 2,
+  "tools": 0,
+  "seconds": 77.476,
+  "judge": {
+    "request_sha256": "7031a803d51a28dae830664e37e97e22a323300477c4c704245557a1817043ec",
+    "raw": "{\"decision\": \"use_candidate\", \"reason\": \"The candidate answer '41837' matches the value '41,837' found in the table for 'Derivative financial instruments, non-current liability' in the year 2019. The scale is correctly identified as 'thousand' U.S. Dollars, as stated in the document's note. The candidate provides the exact value requested in the question.\"}",
+    "parsed": {
+      "decision": "use_candidate",
+      "reason": "The candidate answer '41837' matches the value '41,837' found in the table for 'Derivative financial instruments, non-current liability' in the year 2019. The scale is correctly identified as 'thousand' U.S. Dollars, as stated in the document's note. The candidate provides the exact value requested in the question."
+    },
+    "usage": {
+      "completion_tokens": 95,
+      "prompt_tokens": 2397,
+      "total_tokens": 2492,
+      "prompt_tokens_details": {
+        "cached_tokens": 2019
+      }
+    },
+    "seconds": 12.886,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "41837",
+    "thousand"
+  ],
+  "accepted": true
+}

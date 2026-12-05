@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "7c2162f77c8b42e0a158e831786ace3c53ac9bc7bb0e6e7da49185987471c711",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"41,846\", \"row\": \"Total other non-current assets\", \"column\": \"December 31, 2019\", \"scale_quote\": \"Total other non-current assets\", \"period\": \"December 31, 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"8,620\", \"row\": \"Total other non-current assets\", \"column\": \"December 31, 2018\", \"scale_quote\": \"Total other non-current assets\", \"period\": \"December 31, 2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The full-page draft correctly identifies the value for December 31, 2018, as $8,620 (in thousands). The OCR image confirms this value in the row labeled 'Total other non-current assets' under the column 'December 31, 2018'. The draft's working note accurately describes the source and value.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "41,846",
+          "row": "Total other non-current assets",
+          "column": "December 31, 2019",
+          "scale_quote": "Total other non-current assets",
+          "period": "December 31, 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "8,620",
+          "row": "Total other non-current assets",
+          "column": "December 31, 2018",
+          "scale_quote": "Total other non-current assets",
+          "period": "December 31, 2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The full-page draft correctly identifies the value for December 31, 2018, as $8,620 (in thousands). The OCR image confirms this value in the row labeled 'Total other non-current assets' under the column 'December 31, 2018'. The draft's working note accurately describes the source and value."
+    },
+    "usage": {
+      "completion_tokens": 273,
+      "prompt_tokens": 1171,
+      "total_tokens": 1444,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 39.201,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 39.201,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

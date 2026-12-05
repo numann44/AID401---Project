@@ -1,0 +1,37 @@
+{
+  "question_id": "fa658f009ed7e851241310062aa1513a",
+  "document_id": "5e2992e1d78cef4ae7369ce2eaf8e6e7",
+  "page": 1,
+  "image_path": "data/pages/confirm30/5e2992e1d78cef4ae7369ce2eaf8e6e7.png",
+  "question": "How much was the company's income before income tax expense in 2019?",
+  "prediction": [
+    "88848",
+    "thousand"
+  ],
+  "draft": [
+    "88848",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 192.679,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/fa658f009ed7e851241310062aa1513a/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.189
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/fa658f009ed7e851241310062aa1513a/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 59.53
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "318fde444779747066c4b5c2b7bf767a79e81d411bcbf917bdc4ad91733e32ef",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"41,837\", \"row\": \"Derivative financial instruments, non-current liability\", \"column\": \"2019\", \"scale_quote\": \"1000s\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"10,001\", \"row\": \"Derivative financial instruments, non-current liability\", \"column\": \"2018\", \"scale_quote\": \"1000s\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The OCR image shows the row label 'Derivative financial instruments, non-current liability' with the value '41,83' (likely truncated) under the 2019 column, which is labeled '2' and has a scale of '1000s'. The full value is inferred to be 41,837 based on the context of the table and the visible digits. The full-page draft correctly identifies the value as 41,837, but the OCR image is incomplete. The answer should be 41,837, which is the fair value of derivatives non-current liability in 2019, expressed in thousands of dollars.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "41,837",
+          "row": "Derivative financial instruments, non-current liability",
+          "column": "2019",
+          "scale_quote": "1000s",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "10,001",
+          "row": "Derivative financial instruments, non-current liability",
+          "column": "2018",
+          "scale_quote": "1000s",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The OCR image shows the row label 'Derivative financial instruments, non-current liability' with the value '41,83' (likely truncated) under the 2019 column, which is labeled '2' and has a scale of '1000s'. The full value is inferred to be 41,837 based on the context of the table and the visible digits. The full-page draft correctly identifies the value as 41,837, but the OCR image is incomplete. The answer should be 41,837, which is the fair value of derivatives non-current liability in 2019, expressed in thousands of dollars."
+    },
+    "usage": {
+      "completion_tokens": 328,
+      "prompt_tokens": 487,
+      "total_tokens": 815,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 34.452,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 34.452,
+  "reason": "The visual reader requests additional source context."
+}

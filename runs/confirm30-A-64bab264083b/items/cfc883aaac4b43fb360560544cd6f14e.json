@@ -1,0 +1,24 @@
+{
+  "question_id": "cfc883aaac4b43fb360560544cd6f14e",
+  "document_id": "028ee763c1f90a74df4736ce7b5ffba4",
+  "page": 1,
+  "image_path": "data/pages/confirm30/028ee763c1f90a74df4736ce7b5ffba4.png",
+  "question": "What is the average of the amount of net balances at September 30, 2019 for Cubic Transportation Systems, Cubic Mission Solutions and Cubic Global Defense?",
+  "raw": "{\n  \"working\": \"($254,592 + $181,424 + $142,081) / 3\",\n  \"answer\": 192665.66666666667,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "192665.66666666666",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 36.489,
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 2027,
+    "total_tokens": 2103,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

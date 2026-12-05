@@ -1,0 +1,24 @@
+{
+  "question_id": "47bfa4d7e43177a0a2ee09d5b8917250",
+  "document_id": "da3406d416687337a768901dd9e57002",
+  "page": 1,
+  "image_path": "data/pages/confirm30/da3406d416687337a768901dd9e57002.png",
+  "question": "What is the percentage change of the Japanese Yen exchange rate from 2018 to 2019?",
+  "raw": "{\n  \"working\": \"((109.01 - 110.43) / 110.43) * 100\",\n  \"answer\": -1.28,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "-1.28",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 83.577,
+  "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 2065,
+    "total_tokens": 2126,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

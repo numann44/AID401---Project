@@ -1,0 +1,590 @@
+{
+  "question_id": "7928b32690d0fee58874309708bd6d09",
+  "document_id": "1a6355211f4927c88d1a7c1325562cdc",
+  "page": 1,
+  "image_path": "data/examples/1a6355211f4927c88d1a7c1325562cdc.png",
+  "question": "What was the change in the investments into Novasentis between 2018 and 2019?",
+  "prediction": [
+    "-1893",
+    "thousand"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_calculation",
+  "calls": 4,
+  "tools_used": 3,
+  "crop_attempts": 1,
+  "seconds": 168.425,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            73,
+            733,
+            923,
+            817
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    73,\n    733,\n    923,\n    817\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 56.413,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2097,
+          "total_tokens": 2150,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        583,
+        1000,
+        892
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "1a6355211f4927c88d1a7c1325562cdc",
+          "page": 1,
+          "box": [
+            0.0,
+            0.583,
+            1.0,
+            0.892
+          ],
+          "crop_path": "runs/train2-C-dcdaab72827d/crops/7928b32690d0fee58874309708bd6d09/1.png",
+          "size_px": [
+            2465,
+            990
+          ],
+          "seconds": 0.042,
+          "sha256": "359bb8c5f51f7e004ba58012aa3afc24dedb7445d62b24ec6a42a61bdd63c052"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Novasentis\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"977\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    },\n    {\n      \"label\": \"Novasentis\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"2,870\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Novasentis",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "977",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:359bb8c5f51f"
+              },
+              {
+                "label": "Novasentis",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "2,870",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:359bb8c5f51f"
+              }
+            ]
+          },
+          "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:359bb8c5f51f",
+          "usage": {
+            "completion_tokens": 190,
+            "prompt_tokens": 2407,
+            "total_tokens": 2597,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 78.158
+        },
+        "ocr": {
+          "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:359bb8c5f51f",
+          "lines": [
+            "changes to the carrying amount of goodwill for the years ended March 31, 2019 and 2018. As of March 31, 2019, and 2018, the",
+            "carrying amount of goodwill was $40.3 million.",
+            "Note 6: Equity Method Investments",
+            "The following table provides a reconciliation of equity method investments to the Company's Consolidated Balance",
+            "Sheets (amounts in thousands):",
+            "March 31,",
+            "Nippon Yttrium Co., Ltd (\"NYC)",
+            "NT Sales Co., Ltd ('NTS\")",
+            "Novasentis",
+            "$",
+            "KEMET Jianghai Electronics Components Co., Ltd (\"KEMET Jianghai)",
+            "$",
+            "2019",
+            "8,215",
+            "1,218",
+            "977",
+            "2,515",
+            "12,925",
+            "2018",
+            "8,148",
+            "998",
+            "2,870",
+            "$",
+            "12,016",
+            "TOKIN'S Joint Ventures - NYC and NTS",
+            "As noted in Note 2, 'Acquisitions,\" on April 19, 2017, the Company completed its acquisition of the remaining 66%",
+            "economic interest in TOKIN and TOKIN became a 100% owned subsidiary of KEMET. TOKIN had two investments at the"
+          ],
+          "layout": [
+            {
+              "box": [
+                0.07264623591644775,
+                0.011425251816809978,
+                0.9229952599875648,
+                0.06598421578510616
+              ],
+              "text": "changes to the carrying amount of goodwill for the years ended March 31, 2019 and 2018. As of March 31, 2019, and 2018, the"
+            },
+            {
+              "box": [
+                0.07267441862726623,
+                0.06159420365003643,
+                0.3938953425282572,
+                0.10909090875343863
+              ],
+              "text": "carrying amount of goodwill was $40.3 million."
+            },
+            {
+              "box": [
+                0.07412790226541997,
+                0.1484848489690207,
+                0.32848837659125124,
+                0.19202898632648202
+              ],
+              "text": "Note 6: Equity Method Investments"
+            },
+            {
+              "box": [
+                0.1337209223013801,
+                0.22101449264862771,
+                0.9069767523715849,
+                0.27575757548504853
+              ],
+              "text": "The following table provides a reconciliation of equity method investments to the Company's Consolidated Balance"
+            },
+            {
+              "box": [
+                0.07399093468812593,
+                0.2761016393714848,
+                0.283577196520927,
+                0.3227799859475975
+              ],
+              "text": "Sheets (amounts in thousands):"
+            },
+            {
+              "box": [
+                0.7834302314744434,
+                0.36231883993296266,
+                0.848837210233219,
+                0.4094202903810471
+              ],
+              "text": "March 31,"
+            },
+            {
+              "box": [
+                0.07848837547251518,
+                0.47777777801378263,
+                0.3095930197281417,
+                0.525362319411648
+              ],
+              "text": "Nippon Yttrium Co., Ltd (\"NYC)"
+            },
+            {
+              "box": [
+                0.07837359776174203,
+                0.5359151994042617,
+                0.26174893545990585,
+                0.589052878456133
+              ],
+              "text": "NT Sales Co., Ltd ('NTS\")"
+            },
+            {
+              "box": [
+                0.07844932279300094,
+                0.6009276468821129,
+                0.1555623049558849,
+                0.6382027878178373
+              ],
+              "text": "Novasentis"
+            },
+            {
+              "box": [
+                0.7063953489748425,
+                0.47463768159852815,
+                0.7180232555019015,
+                0.5144927523869791
+              ],
+              "text": "$"
+            },
+            {
+              "box": [
+                0.07842990122291686,
+                0.6582604850976839,
+                0.5698191425613698,
+                0.7119347822377861
+              ],
+              "text": "KEMET Jianghai Electronics Components Co., Ltd (\"KEMET Jianghai)"
+            },
+            {
+              "box": [
+                0.7063953489893775,
+                0.7246376814438491,
+                0.7180232555164364,
+                0.760869564329098
+              ],
+              "text": "$"
+            },
+            {
+              "box": [
+                0.7412790696125173,
+                0.41304347898750693,
+                0.7732558143022112,
+                0.4565217376791597
+              ],
+              "text": "2019"
+            },
+            {
+              "box": [
+                0.7630813956147845,
+                0.47101449223740033,
+                0.8110465111024083,
+                0.5217391305886867
+              ],
+              "text": "8,215"
+            },
+            {
+              "box": [
+                0.767363716152152,
+                0.5358411854161643,
+                0.8082176790465392,
+                0.5873472201901739
+              ],
+              "text": "1,218"
+            },
+            {
+              "box": [
+                0.7761627903770012,
+                0.5978260876892986,
+                0.8081395350666951,
+                0.6376811584777495
+              ],
+              "text": "977"
+            },
+            {
+              "box": [
+                0.7657473941579797,
+                0.6581552645236862,
+                0.8083805126752837,
+                0.7114099526710288
+              ],
+              "text": "2,515"
+            },
+            {
+              "box": [
+                0.7587209300675325,
+                0.717391303922183,
+                0.8081395349345442,
+                0.7681159422734692
+              ],
+              "text": "12,925"
+            },
+            {
+              "box": [
+                0.8559674903499956,
+                0.41597584692581435,
+                0.8882185560149135,
+                0.45721255867834953
+              ],
+              "text": "2018"
+            },
+            {
+              "box": [
+                0.8804705720023318,
+                0.47142444028220587,
+                0.9233985359893125,
+                0.5210726866620198
+              ],
+              "text": "8,148"
+            },
+            {
+              "box": [
+                0.8909883717766001,
+                0.5326086949349755,
+                0.922965116466294,
+                0.5797101453830599
+              ],
+              "text": "998"
+            },
+            {
+              "box": [
+                0.879360465400661,
+                0.5942028986109026,
+                0.9229651158439555,
+                0.6521739127685928
+              ],
+              "text": "2,870"
+            },
+            {
+              "box": [
+                0.8183139538079681,
+                0.7210144931927309,
+                0.8328488367734272,
+                0.7608695639811819
+              ],
+              "text": "$"
+            },
+            {
+              "box": [
+                0.8720004126212437,
+                0.716793453825341,
+                0.9245112148043718,
+                0.7687137916950044
+              ],
+              "text": "12,016"
+            },
+            {
+              "box": [
+                0.07412791064545035,
+                0.8260869570980913,
+                0.3401162752557124,
+                0.8626262621974246
+              ],
+              "text": "TOKIN'S Joint Ventures - NYC and NTS"
+            },
+            {
+              "box": [
+                0.13372094329115064,
+                0.9020202014644716,
+                0.9069767238600122,
+                0.9565656560099262
+              ],
+              "text": "As noted in Note 2, 'Acquisitions,\" on April 19, 2017, the Company completed its acquisition of the remaining 66%"
+            },
+            {
+              "box": [
+                0.07267443361076187,
+                0.9492753630703262,
+                0.8982558070869125,
+                0.996376809665181
+              ],
+              "text": "economic interest in TOKIN and TOKIN became a 100% owned subsidiary of KEMET. TOKIN had two investments at the"
+            }
+          ],
+          "seconds": 0.762
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "changes to the carrying amount of goodwill for the years ended March 31, 2019 and 2018. As of March 31, 2019, and 2018, the | carrying amount of goodwill was $40.3 million. | Note 6: Equity Method Investments | The following table provides a reconciliation of equity method investments to the Company's Consolidated Balance | Sheets (amounts in thousands): | March 31, | Nippon Yttrium Co., Ltd (\"NYC) | NT Sales Co., Ltd ('NTS\") | Novasentis | $ | KEMET Jianghai Electronics Comp"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 135.384,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "1a6355211f4927c88d1a7c1325562cdc:p1:359bb8c5f51f",
+            "box": [
+              0,
+              583,
+              1000,
+              892
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Novasentis",
+            "period": "2019",
+            "value": "977",
+            "unit": "dollar",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Novasentis",
+            "period": "2018",
+            "value": "2,870",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "difference",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "changes to the carrying amount of goodwill for the years ended March 31, 2019 and 2018. As of March 31, 2019, and 2018, the | carrying amount of goodwill was $40.3 million. | Note 6: Equity Method Investments | The following table provides a reconciliation of equity method investments to the Company's Consolidated Balance | Sheets (amounts in thousands): | March 31, | Nippon Yttrium Co., Ltd (\"NYC) | NT Sales Co., Ltd ('NTS\") | Novasentis | $ | KEMET Jianghai Electronics Comp"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The investment in Novasentis decreased from $2,870 thousand in 2018 to $977 thousand in 2019.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The investment in Novasentis decreased from $2,870 thousand in 2018 to $977 thousand in 2019.\",\n  \"action\": \"calculate\",\n  \"box\": [],\n  \"ids\": [\"r1v1\", \"r1v2\"],\n  \"operation\": \"difference\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 21.64,
+        "usage": {
+          "completion_tokens": 90,
+          "prompt_tokens": 2618,
+          "total_tokens": 2708,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "answer": "-1893",
+        "unit": "dollar",
+        "scale": "thousand"
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 157.028,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "1a6355211f4927c88d1a7c1325562cdc:p1:359bb8c5f51f",
+            "box": [
+              0,
+              583,
+              1000,
+              892
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Novasentis",
+            "period": "2019",
+            "value": "977",
+            "unit": "dollar",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Novasentis",
+            "period": "2018",
+            "value": "2,870",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "ok": true,
+          "answer": "-1893",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        "calculator_result": {
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "ok": true,
+          "answer": "-1893",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        "tools_left": 2,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The investment in Novasentis decreased from $2,870 thousand in 2018 to $977 thousand in 2019.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The investment in Novasentis decreased from $2,870 thousand in 2018 to $977 thousand in 2019.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\", \"r1v2\"],\n  \"operation\": \"difference\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 11.388,
+        "usage": {
+          "completion_tokens": 90,
+          "prompt_tokens": 2498,
+          "total_tokens": 2588,
+          "prompt_tokens_details": {
+            "cached_tokens": 2419
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "calculator_result": {
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "ok": true,
+          "answer": "-1893",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      },
+      "tool_cost": 0,
+      "tools_used": 3,
+      "elapsed_seconds": 168.425,
+      "stop_reason": "verified_calculation"
+    }
+  ]
+}

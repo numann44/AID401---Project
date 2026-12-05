@@ -1,0 +1,85 @@
+{
+  "question_id": "74f1743f4496c7d84efc131bd1314410",
+  "document_id": "17c6866c861a93ecc07321aedc89f176",
+  "question": "What was the percentage change in the total assets between 2018 and 2019?",
+  "pdf_sha256": "dcf5bb951a2f0c24b1e4c574fb85bc752b145b3ffe8877826c2aa18164b78d2d",
+  "prediction": [
+    "26.49",
+    "percent"
+  ],
+  "actions": {
+    "proposal": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "440,985",
+          "row_id": 3,
+          "value_id": 19,
+          "period_id": 14,
+          "column_id": 14,
+          "period": "2018",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": -1,
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "557,799",
+          "row_id": 3,
+          "value_id": 9,
+          "period_id": 6,
+          "column_id": 6,
+          "period": "2019",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": -1,
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "auto"
+    },
+    "verification": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "440,985",
+          "scale": "",
+          "unit": "amount",
+          "period": "2018",
+          "label": "Total assets",
+          "period_quote": "2018",
+          "column": "2018",
+          "scale_quote": "",
+          "value_text": "440,985",
+          "region_id": "f540d2bc37f7e61915eafc2aeab8fab4dba1e7458ddadbf850e5cd9258217f11"
+        },
+        {
+          "value": "557,799",
+          "scale": "",
+          "unit": "amount",
+          "period": "2019",
+          "label": "Total assets",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "",
+          "value_text": "557,799",
+          "region_id": "f540d2bc37f7e61915eafc2aeab8fab4dba1e7458ddadbf850e5cd9258217f11"
+        }
+      ],
+      "operation": "percent_change"
+    },
+    "result": {
+      "ok": true,
+      "answer": "26.49",
+      "unit": "rate",
+      "scale": "percent",
+      "prediction": [
+        "26.49",
+        "percent"
+      ]
+    }
+  }
+}

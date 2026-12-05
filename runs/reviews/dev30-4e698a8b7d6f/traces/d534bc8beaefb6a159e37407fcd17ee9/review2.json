@@ -1,0 +1,69 @@
+{
+  "draft_row_unit": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "41,837",
+        "row_id": 19,
+        "value_id": 32,
+        "period_id": 9,
+        "column_id": 9,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 3,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "41,837",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Derivative financial instruments, non-current liability",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(All amounts expressed in thousands of U.S. Dollars, except share and per share data)",
+        "value_text": "41,837",
+        "region_id": "72e4b88c724bf56d3c1e55db4a0ac53e41cfa19ca58542723ce0647f98822ace"
+      }
+    ],
+    "prediction": [
+      "41837",
+      "thousand"
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 36.225,
+  "judge": {
+    "request_sha256": "0da0fd1bfc63c8cde41189131717894f525812cf13f6d8c19892b53f70d5c2f2",
+    "raw": "{\"decision\": \"use_candidate\", \"reason\": \"The candidate answer '41837' matches the value '41,837' found in the table for 'Derivative financial instruments, non-current liability' in the year 2019. The scale is correctly identified as 'thousand' from the note '(All amounts expressed in thousands of U.S. Dollars, except share and per share data)'. The candidate provides the exact value requested in the question.\"}",
+    "parsed": {
+      "decision": "use_candidate",
+      "reason": "The candidate answer '41837' matches the value '41,837' found in the table for 'Derivative financial instruments, non-current liability' in the year 2019. The scale is correctly identified as 'thousand' from the note '(All amounts expressed in thousands of U.S. Dollars, except share and per share data)'. The candidate provides the exact value requested in the question."
+    },
+    "usage": {
+      "completion_tokens": 105,
+      "prompt_tokens": 2396,
+      "total_tokens": 2501,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "seconds": 36.225,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "41837",
+    "thousand"
+  ],
+  "accepted": true
+}

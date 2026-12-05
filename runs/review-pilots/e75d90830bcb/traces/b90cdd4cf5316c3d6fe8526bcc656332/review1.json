@@ -1,0 +1,24 @@
+{
+  "reading": {
+    "raw": "{\n  \"status\": \"need_context\",\n  \"operation\": \"percent_change\",\n  \"operands\": [\n    {\n      \"kind\": \"prose\",\n      \"printed\": \"1,609,000\",\n      \"value_id\": 14,\n      \"row_id\": 6,\n      \"period_id\": 2019,\n      \"column_id\": -1,\n      \"scale_id\": -1,\n      \"period\": \"2019\",\n      \"unit\": \"dollar\",\n      \"scale\": \"unknown\"\n    },\n    {\n      \"kind\": \"prose\",\n      \"printed\": \"1,164,000\",\n      \"value_id\": 23,\n      \"row_id\": 6,\n      \"period_id\": 2018,\n      \"column_id\": -1,\n      \"scale_id\": -1,\n      \"period\": \"2018\",\n      \"unit\": \"dollar\",\n      \"scale\": \"unknown\"\n    }\n  ],\n  \"output_scale\": \"percent\",\n  \"observation\": \"The question asks for the percentage change in income tax expense between 2018 and 2019. The table provides the absolute values for both years. To calculate the percentage change, the formula (new - old) / old * 100 is required. The value for 2019 is 1,609,000 and for 2018 is 1,164,000. However, the crop does not provide the context for the 'percentage change' metric itself, nor does it explicitly state the result. The OCR lines are fragmented and do not contain a direct answer. Therefore, the context is insufficient to independently verify or extract the percentage change without external calculation. The calculation is not shown in the provided text, and the question is asking for a value that must be derived from the data, which is not directly presented. The crop is insufficient to answer the question without performing the calculation, which is not part of the review task. The question is asking for a value that is not explicitly stated in the provided text. The crop is insufficient to answer the question without performing the calculation, which is not part of the review task. The question is asking for a value that is not explicitly stated in the provided text. The crop is insufficient to answer the question without performing the calculation, which is not part of the review task. The question is asking for a value that is not explicitly stated in the provided text. The crop is insufficient to answer the question without performing the calculation, which is not part of the review task. The question is asking for a value that is not explicitly stated in the provided text. The crop is insufficient to answer the question without performing the calculation, which is not part of the review task. The question is asking for a value that is not explicitly stated in",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2711,
+      "total_tokens": 3331,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 117.558,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reading requests additional evidence."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 117.558,
+  "reason": "The visual reading requests additional evidence."
+}

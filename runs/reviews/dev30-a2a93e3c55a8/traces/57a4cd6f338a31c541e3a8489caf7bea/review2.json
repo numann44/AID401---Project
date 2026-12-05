@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "4cf39daacec34928b789df31fc400d223a6b81432075416a6c4f5bbf1cd907da",
+    "raw": "{\"status\": \"supported\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"19,373\", \"row\": \"Prepaid expenses and other current assets (1)\", \"column\": \"As reported\", \"scale_quote\": \"Assets\", \"period\": \"As of February 28, 2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"22,626\", \"row\": \"Deferred income tax assets\", \"column\": \"As reported\", \"scale_quote\": \"Assets\", \"period\": \"As of February 28, 2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"22,510\", \"row\": \"Other assets (1)\", \"column\": \"As reported\", \"scale_quote\": \"Assets\", \"period\": \"As of February 28, 2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The total Assets as reported is the sum of the three asset line items: $19,373 + $22,626 + $22,510 = $64,509.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "19,373",
+          "row": "Prepaid expenses and other current assets (1)",
+          "column": "As reported",
+          "scale_quote": "Assets",
+          "period": "As of February 28, 2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "22,626",
+          "row": "Deferred income tax assets",
+          "column": "As reported",
+          "scale_quote": "Assets",
+          "period": "As of February 28, 2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "22,510",
+          "row": "Other assets (1)",
+          "column": "As reported",
+          "scale_quote": "Assets",
+          "period": "As of February 28, 2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The total Assets as reported is the sum of the three asset line items: $19,373 + $22,626 + $22,510 = $64,509."
+    },
+    "usage": {
+      "completion_tokens": 306,
+      "prompt_tokens": 2016,
+      "total_tokens": 2322,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 64.727,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The cited caption or sentence does not establish the magnitude."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 64.727,
+  "reason": "The cited caption or sentence does not establish the magnitude."
+}

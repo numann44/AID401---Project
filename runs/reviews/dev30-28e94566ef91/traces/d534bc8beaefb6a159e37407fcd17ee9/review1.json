@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "309595e6c33880cb60a312319d9d3c5703227a999d3bef9d177ee10407a5beaa",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"41,837\", \"row\": \"Derivative financial instruments, non-current liability\", \"column\": \"2019\", \"scale_quote\": \"Derivative financial instruments, non-current liability\", \"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"41,837\", \"row\": \"Derivative financial instruments, non-current liability\", \"column\": \"2019\", \"scale_quote\": \"Derivative financial instruments, non-current liability\", \"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The row 'Derivative financial instruments, non-current liability' for the period '2019' is explicitly stated as 41,837. The full-page draft correctly reads this value.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "41,837",
+          "row": "Derivative financial instruments, non-current liability",
+          "column": "2019",
+          "scale_quote": "Derivative financial instruments, non-current liability",
+          "period": "2019",
+          "unit": "amount",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "41,837",
+          "row": "Derivative financial instruments, non-current liability",
+          "column": "2019",
+          "scale_quote": "Derivative financial instruments, non-current liability",
+          "period": "2019",
+          "unit": "amount",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The row 'Derivative financial instruments, non-current liability' for the period '2019' is explicitly stated as 41,837. The full-page draft correctly reads this value."
+    },
+    "usage": {
+      "completion_tokens": 225,
+      "prompt_tokens": 2471,
+      "total_tokens": 2696,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 61.395,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 61.395,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

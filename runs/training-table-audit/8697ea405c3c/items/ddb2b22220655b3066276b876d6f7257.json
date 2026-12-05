@@ -1,0 +1,85 @@
+{
+  "question_id": "ddb2b22220655b3066276b876d6f7257",
+  "document_id": "0ee9c353400aea5f07cc0627b174f7f8",
+  "question": "What was SaaS and license revenue as a percentage of total revenue in 2019?",
+  "pdf_sha256": "79fc2b16581525f68d85a331c80542f64d44024f6cdea8adedd90a332dfbd1fb",
+  "prediction": [
+    "67.16",
+    "percent"
+  ],
+  "actions": {
+    "proposal": {
+      "status": "supported",
+      "operation": "ratio",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "337,375",
+          "row_id": 26,
+          "value_id": 33,
+          "period_id": 31,
+          "column_id": 31,
+          "period": "2019",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 19,
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "502,363",
+          "row_id": 28,
+          "value_id": 37,
+          "period_id": 31,
+          "column_id": 31,
+          "period": "2019",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 19,
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent"
+    },
+    "verification": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "337,375",
+          "scale": "thousand",
+          "unit": "amount",
+          "period": "2019",
+          "label": "SaaS and license revenue",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "The following tables in this section set forth our selected consolidated statements of operations (in thousands), data for the",
+          "value_text": "337,375",
+          "region_id": "c9d7fa0900c1c7407c4ebfe666bab1274a216f1969975407408ec23fa89370b3"
+        },
+        {
+          "value": "502,363",
+          "scale": "thousand",
+          "unit": "amount",
+          "period": "2019",
+          "label": "Total revenue",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "The following tables in this section set forth our selected consolidated statements of operations (in thousands), data for the",
+          "value_text": "502,363",
+          "region_id": "c9d7fa0900c1c7407c4ebfe666bab1274a216f1969975407408ec23fa89370b3"
+        }
+      ],
+      "operation": "ratio"
+    },
+    "result": {
+      "ok": true,
+      "answer": "67.16",
+      "unit": "rate",
+      "scale": "percent",
+      "prediction": [
+        "67.16",
+        "percent"
+      ]
+    }
+  }
+}

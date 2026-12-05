@@ -1,0 +1,868 @@
+{
+  "question_id": "96dde315bd8f1c357ae6751f62648fe9",
+  "document_id": "ee28934335672ebab5b099ae67bbd83c",
+  "page": 1,
+  "image_path": "data/pages/dev/ee28934335672ebab5b099ae67bbd83c.png",
+  "question": "What is the outstanding number of rights at end of period in 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "insufficient_evidence",
+  "calls": 4,
+  "tools_used": 4,
+  "crop_attempts": 2,
+  "seconds": 186.705,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            87,
+            453,
+            907,
+            533
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    87,\n    453,\n    907,\n    533\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 53.991,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 1890,
+          "total_tokens": 1943,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        303,
+        1000,
+        608
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "ee28934335672ebab5b099ae67bbd83c",
+          "page": 1,
+          "box": [
+            0.0,
+            0.303,
+            1.0,
+            0.608
+          ],
+          "crop_path": "runs/dev30-C-985d1706171d/crops/96dde315bd8f1c357ae6751f62648fe9/1.png",
+          "size_px": [
+            2263,
+            977
+          ],
+          "seconds": 0.127,
+          "sha256": "689a5e0d34656341ecc61cb46f6f42f6c012c830267ff10ff92aec875762bce2"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Outstanding at end of period\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"13,477,758\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Outstanding at end of period",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "13,477,758",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465"
+              }
+            ]
+          },
+          "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+          "usage": {
+            "completion_tokens": 108,
+            "prompt_tokens": 2384,
+            "total_tokens": 2492,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 72.597
+        },
+        "ocr": {
+          "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+          "lines": [
+            "Sign-on and retention rights generally do not have performance measures attached to them due to the objective of retaining key",
+            "talent and vest subject to the executive remaining employed by the Group, generally for two or more years.",
+            "Recognition share plan",
+            "The performance rights sub-plan has also been used to compensate employees of the Group. Participants are required to meet",
+            "a service condition and other performance measures to gain access to the performance rights.",
+            "Movements in outstanding performance rights",
+            "The following table summarises movements in outstanding rights:",
+            "Outstanding at start of period",
+            "Granted during the period",
+            "Vested during the period",
+            "Lapsed during the period",
+            "Outstanding at end of period",
+            "2019",
+            "NO. OF RIGHTS",
+            "10,692,594",
+            "4,465,617",
+            "(182,601)",
+            "(1,497,852)",
+            "13,477,758",
+            "Share-based payments expense for the period was $62,028,117 (2018: $57,710,434).",
+            "The variables in the table below are used as inputs into the model to determine the fair value of performance rights.",
+            "2019",
+            "2018",
+            "NO. OFRIGHTS",
+            "6,737,076",
+            "5,691,731",
+            "(586,663)",
+            "(1,149,550)",
+            "10,692,594",
+            "2018"
+          ],
+          "layout": [
+            {
+              "text": "Sign-on and retention rights generally do not have performance measures attached to them due to the objective of retaining key",
+              "box": [
+                0.09447673388212842,
+                0.03367003340207353,
+                0.9055232668264471,
+                0.07407407427890289
+              ]
+            },
+            {
+              "text": "talent and vest subject to the executive remaining employed by the Group, generally for two or more years.",
+              "box": [
+                0.09302325959705288,
+                0.07744107691608271,
+                0.773255816482681,
+                0.11784511779291207
+              ]
+            },
+            {
+              "text": "Recognition share plan",
+              "box": [
+                0.09447674551636706,
+                0.1582491586630549,
+                0.24999999850903076,
+                0.19529652337969206
+              ]
+            },
+            {
+              "text": "The performance rights sub-plan has also been used to compensate employees of the Group. Participants are required to meet",
+              "box": [
+                0.09447675096610039,
+                0.1952861959655121,
+                0.8997093078517288,
+                0.23926380272523673
+              ]
+            },
+            {
+              "text": "a service condition and other performance measures to gain access to the performance rights.",
+              "box": [
+                0.09447675164080677,
+                0.2423312891656504,
+                0.6947674342683465,
+                0.2832310846666728
+              ]
+            },
+            {
+              "text": "Movements in outstanding performance rights",
+              "box": [
+                0.09593022683971046,
+                0.31986532028972015,
+                0.41133721486905567,
+                0.3569023564599775
+              ]
+            },
+            {
+              "text": "The following table summarises movements in outstanding rights:",
+              "box": [
+                0.0944767481856825,
+                0.363636364063068,
+                0.5159883679422665,
+                0.4008179959821332
+              ]
+            },
+            {
+              "text": "Outstanding at start of period",
+              "box": [
+                0.09447674521054034,
+                0.5252525256715597,
+                0.2848837197603899,
+                0.5623721882626006
+              ]
+            },
+            {
+              "text": "Granted during the period",
+              "box": [
+                0.09447674599487509,
+                0.5756646212074142,
+                0.26017441665176,
+                0.612794612344835
+              ]
+            },
+            {
+              "text": "Vested during the period",
+              "box": [
+                0.09447674662185812,
+                0.6257668707757651,
+                0.25290697416437136,
+                0.6599326607641521
+              ]
+            },
+            {
+              "text": "Lapsed during the period",
+              "box": [
+                0.0944767438229386,
+                0.6734006738114797,
+                0.2543604653801244,
+                0.7106339465121893
+              ]
+            },
+            {
+              "text": "Outstanding at end of period",
+              "box": [
+                0.09447674129265456,
+                0.7239057243245324,
+                0.2834302353073272,
+                0.7609427604947897
+              ]
+            },
+            {
+              "text": "2019",
+              "box": [
+                0.771802326407119,
+                0.43434343403987585,
+                0.8008720921248579,
+                0.4646464646974978
+              ]
+            },
+            {
+              "text": "NO. OF RIGHTS",
+              "box": [
+                0.7223837213220784,
+                0.45454545527687973,
+                0.8037790693755961,
+                0.4983164969597724
+              ]
+            },
+            {
+              "text": "10,692,594",
+              "box": [
+                0.7222524708302,
+                0.5172977474543055,
+                0.8024568313068523,
+                0.5668773366115659
+              ]
+            },
+            {
+              "text": "4,465,617",
+              "box": [
+                0.7325144753497215,
+                0.5686481460208512,
+                0.8023692453765855,
+                0.6131700355806692
+              ]
+            },
+            {
+              "text": "(182,601)",
+              "box": [
+                0.7398255801471371,
+                0.6195286204916375,
+                0.808139535986584,
+                0.6632996621745303
+              ]
+            },
+            {
+              "text": "(1,497,852)",
+              "box": [
+                0.7281708533641418,
+                0.6697477429873127,
+                0.8081663557956271,
+                0.7107236374082251
+              ]
+            },
+            {
+              "text": "13,477,758",
+              "box": [
+                0.7267019663847879,
+                0.7167782347234162,
+                0.8023678008992845,
+                0.7613362429914955
+              ]
+            },
+            {
+              "text": "Share-based payments expense for the period was $62,028,117 (2018: $57,710,434).",
+              "box": [
+                0.09442957702022958,
+                0.8074910845420724,
+                0.6352207414588614,
+                0.8496857727890977
+              ]
+            },
+            {
+              "text": "The variables in the table below are used as inputs into the model to determine the fair value of performance rights.",
+              "box": [
+                0.09443373522182225,
+                0.8639131333503883,
+                0.8270952756542704,
+                0.912734440261615
+              ]
+            },
+            {
+              "text": "2019",
+              "box": [
+                0.7747093020177995,
+                0.9562289552883483,
+                0.800872093185689,
+                0.9898989906525422
+              ]
+            },
+            {
+              "text": "2018",
+              "box": [
+                0.8662790699805345,
+                0.43097643131235497,
+                0.8982558136179969,
+                0.4680134674826123
+              ]
+            },
+            {
+              "text": "NO. OFRIGHTS",
+              "box": [
+                0.8168438721764583,
+                0.4577328254414188,
+                0.8982724067482374,
+                0.4984961304501959
+              ]
+            },
+            {
+              "text": "6,737,076",
+              "box": [
+                0.8299029405316521,
+                0.5181911634516845,
+                0.8982947337186621,
+                0.5626169171796968
+              ]
+            },
+            {
+              "text": "5,691,731",
+              "box": [
+                0.834302326036206,
+                0.5690235693218311,
+                0.8982558133111308,
+                0.6161616157112958
+              ]
+            },
+            {
+              "text": "(586,663)",
+              "box": [
+                0.8326594063366146,
+                0.6178166834627389,
+                0.9042591981700676,
+                0.6650115992654273
+              ]
+            },
+            {
+              "text": "(1,149,550)",
+              "box": [
+                0.828335782326127,
+                0.6685781689997203,
+                0.9042223570611957,
+                0.7152602147471301
+              ]
+            },
+            {
+              "text": "10,692,594",
+              "box": [
+                0.8197213209866268,
+                0.7200537310427642,
+                0.8983019346789475,
+                0.7614277503613273
+              ]
+            },
+            {
+              "text": "2018",
+              "box": [
+                0.8691860467827112,
+                0.9562289559253977,
+                0.8968023252255253,
+                0.9865319865830197
+              ]
+            }
+          ],
+          "seconds": 1.93
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Sign-on and retention rights generally do not have performance measures attached to them due to the objective of retaining key | talent and vest subject to the executive remaining employed by the Group, generally for two or more years. | Recognition share plan | The performance rights sub-plan has also been used to compensate employees of the Group. Participants are required to meet | a service condition and other performance measures to gain access to the performance rights."
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 0.0,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+            "box": [
+              0,
+              303,
+              1000,
+              608
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Outstanding at end of period",
+            "period": "2019",
+            "value": "13,477,758",
+            "unit": "amount",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Sign-on and retention rights generally do not have performance measures attached to them due to the objective of retaining key | talent and vest subject to the executive remaining employed by the Group, generally for two or more years. | Recognition share plan | The performance rights sub-plan has also been used to compensate employees of the Group. Participants are required to meet | a service condition and other performance measures to gain access to the performance rights."
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "raw": "{\"observation\": \"The table titled 'Movements in outstanding performance rights' clearly shows the row 'Outstanding at end of period' with the value '13,477,758' under the '2019 NO. OF RIGHTS' column. The unit is implied to be 'rights' as per the column header.\", \"action\": \"inspect_excerpt\", \"box\": [0, 457, 1000, 537]}",
+        "parsed": {
+          "action": "inspect",
+          "observation": "The table titled 'Movements in outstanding performance rights' clearly shows the row 'Outstanding at end of period' with the value '13,477,758' under the '2019 NO. OF RIGHTS' column. The unit is implied to be 'rights' as per the column header.",
+          "box": [
+            0,
+            457,
+            1000,
+            537
+          ]
+        },
+        "available_actions": [
+          "inspect_headers",
+          "inspect_excerpt",
+          "abstain"
+        ],
+        "usage": {
+          "completion_tokens": 101,
+          "prompt_tokens": 2289,
+          "total_tokens": 2390,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        },
+        "seconds": 37.871,
+        "finish_reason": "stop",
+        "model_action": "inspect_excerpt"
+      },
+      "render_box": [
+        0,
+        457,
+        1000,
+        537
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "ee28934335672ebab5b099ae67bbd83c",
+          "page": 1,
+          "box": [
+            0.0,
+            0.457,
+            1.0,
+            0.537
+          ],
+          "crop_path": "runs/dev-recovery/00acadfa7d19/crops/96dde315bd8f1c357ae6751f62648fe9/2.png",
+          "size_px": [
+            2263,
+            257
+          ],
+          "seconds": 0.032,
+          "sha256": "7a6e7c17747b3129e074163ccc5985ff866f2b2a86de2370ca033b6ab7303660"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Outstanding at end of period\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"13,477,758\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"amount\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Outstanding at end of period",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "13,477,758",
+                "unit": "amount",
+                "unit_quote": "amount",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:7a6e7c17747b"
+              }
+            ]
+          },
+          "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:7a6e7c17747b",
+          "usage": {
+            "completion_tokens": 110,
+            "prompt_tokens": 1061,
+            "total_tokens": 1171,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 19.704
+        },
+        "ocr": {
+          "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:7a6e7c17747b",
+          "layout": [
+            {
+              "box": [
+                0.09447674521054034,
+                0.0759493694677198,
+                0.2848837197603899,
+                0.21705426725512433
+              ],
+              "text": "Outstanding at start of period"
+            },
+            {
+              "box": [
+                0.09447674599487509,
+                0.265822787181597,
+                0.26017441665176,
+                0.4069767437501155
+              ],
+              "text": "Granted during the period"
+            },
+            {
+              "box": [
+                0.09447674662185812,
+                0.45569620490026375,
+                0.25290697416437136,
+                0.5949367063632149
+              ],
+              "text": "Vested during the period"
+            },
+            {
+              "box": [
+                0.09447674381524922,
+                0.631782946667758,
+                0.25436046537243506,
+                0.7721518962030391
+              ],
+              "text": "Lapsed during the period"
+            },
+            {
+              "box": [
+                0.09447674129208233,
+                0.8217054232140567,
+                0.28343023530675493,
+                0.9620253139682241
+              ],
+              "text": "Outstanding at end of period"
+            },
+            {
+              "box": [
+                0.7223467829630128,
+                0.0744883835568817,
+                0.8009090308425264,
+                0.2293090845054343
+              ],
+              "text": "10,692,594"
+            },
+            {
+              "box": [
+                0.7325581382866719,
+                0.26582278708849627,
+                0.8008720941261188,
+                0.40506328855144746
+              ],
+              "text": "4,465,617"
+            },
+            {
+              "box": [
+                0.7397723732096768,
+                0.4413464595568035,
+                0.8081927429274399,
+                0.6092864514708282
+              ],
+              "text": "(182,601)"
+            },
+            {
+              "box": [
+                0.7280488753720106,
+                0.6354561348994643,
+                0.8069104826304062,
+                0.7892268773897744
+              ],
+              "text": "(1,497,852)"
+            },
+            {
+              "box": [
+                0.7266714252302059,
+                0.8075541012608269,
+                0.8023983420791873,
+                0.9772560249564726
+              ],
+              "text": "13,477,758"
+            },
+            {
+              "box": [
+                0.8298828651072162,
+                0.07399931863261866,
+                0.8954078324221352,
+                0.22979814935989284
+              ],
+              "text": "6,737,076"
+            },
+            {
+              "box": [
+                0.8342034269980512,
+                0.25020026363666403,
+                0.8983547123919716,
+                0.42068581190742915
+              ],
+              "text": "5,691,731"
+            },
+            {
+              "box": [
+                0.8328488365096747,
+                0.455696203676659,
+                0.9026162796240463,
+                0.6075949352336327
+              ],
+              "text": "(586,663)"
+            },
+            {
+              "box": [
+                0.8283556814282876,
+                0.6155011236266591,
+                0.9042024579524843,
+                0.7895621669445869
+              ],
+              "text": "(1,149,550)"
+            },
+            {
+              "box": [
+                0.8196147408729532,
+                0.816796956329532,
+                0.8955015380196998,
+                0.9806713976685959
+              ],
+              "text": "10,692,594"
+            }
+          ],
+          "lines": [
+            "Outstanding at start of period",
+            "Granted during the period",
+            "Vested during the period",
+            "Lapsed during the period",
+            "Outstanding at end of period",
+            "10,692,594",
+            "4,465,617",
+            "(182,601)",
+            "(1,497,852)",
+            "13,477,758",
+            "6,737,076",
+            "5,691,731",
+            "(586,663)",
+            "(1,149,550)",
+            "10,692,594"
+          ],
+          "seconds": 0.443
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r2v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Outstanding at start of period | Granted during the period | Vested during the period | Lapsed during the period | Outstanding at end of period | 10,692,594 | 4,465,617 | (182,601) | (1,497,852) | 13,477,758 | 6,737,076 | 5,691,731 | (586,663) | (1,149,550) | 10,692,594"
+      },
+      "tool_cost": 2,
+      "tools_used": 4,
+      "elapsed_seconds": 58.051,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+            "box": [
+              0,
+              303,
+              1000,
+              608
+            ]
+          },
+          {
+            "region": "ee28934335672ebab5b099ae67bbd83c:p1:7a6e7c17747b",
+            "box": [
+              0,
+              457,
+              1000,
+              537
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Outstanding at end of period",
+            "period": "2019",
+            "value": "13,477,758",
+            "unit": "amount",
+            "scale": "million"
+          },
+          "r2v1": {
+            "label": "Outstanding at end of period",
+            "period": "2019",
+            "value": "13,477,758",
+            "unit": "amount",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r2v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "unconfirmed_year",
+                "message": "The crop OCR could not confirm the claimed year.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Outstanding at start of period | Granted during the period | Vested during the period | Lapsed during the period | Outstanding at end of period | 10,692,594 | 4,465,617 | (182,601) | (1,497,852) | 13,477,758 | 6,737,076 | 5,691,731 | (586,663) | (1,149,550) | 10,692,594"
+        },
+        "calculator_result": null,
+        "tools_left": 1,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "action": "abstain"
+        },
+        "local_stop": true,
+        "available_actions": [
+          "abstain"
+        ],
+        "reason": "No supported submission or funded crop plus OCR remains."
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r2v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Outstanding at start of period | Granted during the period | Vested during the period | Lapsed during the period | Outstanding at end of period | 10,692,594 | 4,465,617 | (182,601) | (1,497,852) | 13,477,758 | 6,737,076 | 5,691,731 | (586,663) | (1,149,550) | 10,692,594"
+      },
+      "tool_cost": 0,
+      "tools_used": 4,
+      "elapsed_seconds": 58.051,
+      "stop_reason": "insufficient_evidence"
+    }
+  ],
+  "cached_first_step": true,
+  "suggested_header_box": null
+}

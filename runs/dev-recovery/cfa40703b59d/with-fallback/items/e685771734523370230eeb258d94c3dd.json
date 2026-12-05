@@ -1,0 +1,19 @@
+{
+  "question_id": "e685771734523370230eeb258d94c3dd",
+  "document_id": "4019726b5c5f1860e8e050030da24a5a",
+  "page": 1,
+  "image_path": "data/pages/dev/4019726b5c5f1860e8e050030da24a5a.png",
+  "question": "What is the company's total other non-current assets as at December 31, 2018?",
+  "prediction": [
+    "8620",
+    "thousand"
+  ],
+  "answer_source": "agent",
+  "fallback_attempted": false,
+  "strict_stop": "verified_read",
+  "trace_path": "runs/dev30-C-985d1706171d/items/e685771734523370230eeb258d94c3dd.json",
+  "baseline_item": null,
+  "calls": 3,
+  "seconds": 128.576,
+  "selected_policy": "runs/dev-recovery/00acadfa7d19"
+}

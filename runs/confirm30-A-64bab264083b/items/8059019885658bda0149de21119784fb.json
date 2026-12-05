@@ -1,0 +1,24 @@
+{
+  "question_id": "8059019885658bda0149de21119784fb",
+  "document_id": "c1a59538811a79a31264d57ad8df520e",
+  "page": 1,
+  "image_path": "data/pages/confirm30/c1a59538811a79a31264d57ad8df520e.png",
+  "question": "What was the percentage change in Total (loan) in 2019 from 2018?",
+  "raw": "{\n  \"working\": \"828.8 - 885.3 = -56.5; (-56.5 / 885.3) * 100 = -6.37%\",\n  \"answer\": -6.37,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "-6.37",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 68.892,
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 1863,
+    "total_tokens": 1937,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,52 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "738.7",
+        "row_id": 6,
+        "value_id": 24,
+        "period_id": 23,
+        "column_id": 23,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 5,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "738.7",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Beginning balance",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "The following table sets forth changes in the liability for claims for the portion of our long-term care insurance reserves (in millions):",
+        "value_text": "738.7",
+        "region_id": "7a0f289f2f23b15ae312826b767f2787ded127afd6444ffd7b3e06c015151363"
+      }
+    ],
+    "prediction": [
+      "738.7",
+      "million"
+    ]
+  },
+  "calls": 0,
+  "tools": 0,
+  "seconds": 0.0,
+  "candidate": [
+    "738.7",
+    "million"
+  ],
+  "accepted": true,
+  "corroborated_draft": true
+}

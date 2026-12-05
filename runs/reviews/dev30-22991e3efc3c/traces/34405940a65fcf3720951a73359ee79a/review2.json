@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "cb3c32b23c89b717bb5e9b07448deb798dd98b9d5d3fbaa8fcd9f72d83980992",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"19694\", \"row\": \"Total assets\", \"column\": \"2019\", \"scale_quote\": \"Fiscal Year End (in millions) 2019\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"19694\", \"row\": \"Total assets\", \"column\": \"2019\", \"scale_quote\": \"Fiscal Year End (in millions) 2019\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The table row 'Total assets' under the column '2019' shows the value $19,694 million. This is explicitly stated in the table.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "19694",
+          "row": "Total assets",
+          "column": "2019",
+          "scale_quote": "Fiscal Year End (in millions) 2019",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "19694",
+          "row": "Total assets",
+          "column": "2019",
+          "scale_quote": "Fiscal Year End (in millions) 2019",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The table row 'Total assets' under the column '2019' shows the value $19,694 million. This is explicitly stated in the table."
+    },
+    "usage": {
+      "completion_tokens": 223,
+      "prompt_tokens": 1795,
+      "total_tokens": 2018,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 44.324,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The operation and number of selected source values disagree."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 44.324,
+  "reason": "The operation and number of selected source values disagree."
+}

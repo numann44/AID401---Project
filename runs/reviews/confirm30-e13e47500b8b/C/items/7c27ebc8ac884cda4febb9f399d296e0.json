@@ -1,0 +1,37 @@
+{
+  "question_id": "7c27ebc8ac884cda4febb9f399d296e0",
+  "document_id": "6e24627ee35a3397ec552af56e6bd595",
+  "page": 1,
+  "image_path": "data/pages/confirm30/6e24627ee35a3397ec552af56e6bd595.png",
+  "question": "What was the decrease in Blizzard in-game net bookings for 2019, as compared to 2018?",
+  "prediction": [
+    "-837",
+    "million"
+  ],
+  "draft": [
+    null,
+    ""
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 4,
+  "seconds": 205.495,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/7c27ebc8ac884cda4febb9f399d296e0/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.47
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/7c27ebc8ac884cda4febb9f399d296e0/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 67.284
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "b90cdd4cf5316c3d6fe8526bcc656332",
+  "document_id": "2d0a18481b593ddb25ad895e642c8b6c",
+  "page": 1,
+  "image_path": "data/pages/dev/2d0a18481b593ddb25ad895e642c8b6c.png",
+  "question": "What is the percentage change in the company's 2018 and 2019 income tax expense?",
+  "prediction": [
+    "38.23",
+    "percent"
+  ],
+  "draft": [
+    "38.2",
+    "percent"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 91.835,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-a2a93e3c55a8/traces/b90cdd4cf5316c3d6fe8526bcc656332/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.439
+    },
+    {
+      "record": "runs/reviews/dev30-a2a93e3c55a8/traces/b90cdd4cf5316c3d6fe8526bcc656332/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 28.911
+    }
+  ]
+}

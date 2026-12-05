@@ -1,0 +1,58 @@
+{
+  "question_id": "d534bc8beaefb6a159e37407fcd17ee9",
+  "document_id": "1dcc49e0d122ddd39f5df46093f57e4d",
+  "page": 1,
+  "image_path": "data/pages/dev/1dcc49e0d122ddd39f5df46093f57e4d.png",
+  "question": "What was the fair value of derivatives non-current liability in 2019?",
+  "prediction": [
+    "41837",
+    "thousand"
+  ],
+  "draft": [
+    "41837",
+    ""
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 5,
+  "seconds": 233.611,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/d534bc8beaefb6a159e37407fcd17ee9/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 51.607
+    },
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/d534bc8beaefb6a159e37407fcd17ee9/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 61.395
+    },
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/d534bc8beaefb6a159e37407fcd17ee9/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 44.069
+    },
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/d534bc8beaefb6a159e37407fcd17ee9/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.524
+    },
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/d534bc8beaefb6a159e37407fcd17ee9/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 37.709
+    }
+  ]
+}

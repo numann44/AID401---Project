@@ -1,0 +1,498 @@
+{
+  "question_id": "96dde315bd8f1c357ae6751f62648fe9",
+  "document_id": "ee28934335672ebab5b099ae67bbd83c",
+  "page": 1,
+  "image_path": "data/pages/dev/ee28934335672ebab5b099ae67bbd83c.png",
+  "question": "What is the outstanding number of rights at end of period in 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "tool_budget",
+  "calls": 6,
+  "tools_used": 5,
+  "crop_attempts": 1,
+  "seconds": 285.419,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            87,
+            453,
+            907,
+            533
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    87,\n    453,\n    907,\n    533\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 74.994,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 1890,
+          "total_tokens": 1943,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        303,
+        1000,
+        608
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "ee28934335672ebab5b099ae67bbd83c",
+          "page": 1,
+          "box": [
+            0.0,
+            0.303,
+            1.0,
+            0.608
+          ],
+          "crop_path": "runs/dev30-B-a60b89d7dafb/crops/96dde315bd8f1c357ae6751f62648fe9/1.png",
+          "size_px": [
+            2263,
+            977
+          ],
+          "seconds": 0.328,
+          "sha256": "689a5e0d34656341ecc61cb46f6f42f6c012c830267ff10ff92aec875762bce2"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Outstanding at end of period\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"13,477,758\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Outstanding at end of period",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "13,477,758",
+                "unit": "amount",
+                "unit_quote": "",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "table_header",
+                "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465"
+              }
+            ]
+          },
+          "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+          "usage": {
+            "completion_tokens": 108,
+            "prompt_tokens": 2384,
+            "total_tokens": 2492,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 121.381
+        },
+        "ocr": {
+          "region_id": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+          "lines": [
+            "Sign-on and retention rights generally do not have performance measures attached to them due to the objective of retaining key",
+            "talent and vest subject to the executive remaining employed by the Group, generally for two or more years.",
+            "Recognition share plan",
+            "The performance rights sub-plan has also been used to compensate employees of the Group. Participants are required to meet",
+            "a service condition and other performance measures to gain access to the performance rights.",
+            "Movements in outstanding performance rights",
+            "The following table summarises movements in outstanding rights:",
+            "Outstanding at start of period",
+            "Granted during the period",
+            "Vested during the period",
+            "Lapsed during the period",
+            "Outstanding at end of period",
+            "2019",
+            "NO. OF RIGHTS",
+            "10,692,594",
+            "4,465,617",
+            "(182,601)",
+            "(1,497,852)",
+            "13,477,758",
+            "Share-based payments expense for the period was $62,028,117 (2018: $57,710,434).",
+            "The variables in the table below are used as inputs into the model to determine the fair value of performance rights.",
+            "2019",
+            "2018",
+            "NO. OFRIGHTS",
+            "6,737,076",
+            "5,691,731",
+            "(586,663)",
+            "(1,149,550)",
+            "10,692,594",
+            "2018"
+          ],
+          "seconds": 2.649
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Sign-on and retention rights generally do not have performance measures attached to them due to the objective of retaining key | talent and vest subject to the executive remaining employed by the Group, generally for two or more years. | Recognition share plan | The performance rights sub-plan has also been used to compensate employees of the Group. Participants are required to meet | a service condition and other performance measures to gain access to the performance rights."
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 199.359,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+            "box": [
+              0,
+              303,
+              1000,
+              608
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Outstanding at end of period",
+            "period": "2019",
+            "value": "13,477,758",
+            "unit": "amount",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_unit",
+                "message": "Find the unit symbol or unit description in the crop.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Sign-on and retention rights generally do not have performance measures attached to them due to the objective of retaining key | talent and vest subject to the executive remaining employed by the Group, generally for two or more years. | Recognition share plan | The performance rights sub-plan has also been used to compensate employees of the Group. Participants are required to meet | a service condition and other performance measures to gain access to the performance rights."
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The outstanding number of rights at end of period in 2019 is 13,477,758, as shown in the table under 'Outstanding at end of period' for the 2019 column.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The outstanding number of rights at end of period in 2019 is 13,477,758, as shown in the table under 'Outstanding at end of period' for the 2019 column.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 33.507,
+        "usage": {
+          "completion_tokens": 100,
+          "prompt_tokens": 2359,
+          "total_tokens": 2459,
+          "prompt_tokens_details": {
+            "cached_tokens": 1755
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 232.869,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+            "box": [
+              0,
+              303,
+              1000,
+              608
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Outstanding at end of period",
+            "period": "2019",
+            "value": "13,477,758",
+            "unit": "amount",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table shows 'Outstanding at end of period' for 2019 as 13,477,758, but the unit is missing and the scale is unconfirmed.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The table shows 'Outstanding at end of period' for 2019 as 13,477,758, but the unit is missing and the scale is unconfirmed.\", \"action\": \"calculate\", \"box\": [], \"ids\": [\"r1v1\"], \"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 16.005,
+        "usage": {
+          "completion_tokens": 79,
+          "prompt_tokens": 2253,
+          "total_tokens": 2332,
+          "prompt_tokens_details": {
+            "cached_tokens": 2180
+          }
+        }
+      },
+      "feedback": {
+        "error": "arithmetic_operation_required"
+      },
+      "tool_cost": 1,
+      "tools_used": 4,
+      "elapsed_seconds": 248.877,
+      "stop_reason": null
+    },
+    {
+      "step": 4,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+            "box": [
+              0,
+              303,
+              1000,
+              608
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Outstanding at end of period",
+            "period": "2019",
+            "value": "13,477,758",
+            "unit": "amount",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "error": "arithmetic_operation_required"
+        },
+        "calculator_result": null,
+        "tools_left": 1,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table shows the 'Outstanding at end of period' for 2019 is 13,477,758.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The table shows the 'Outstanding at end of period' for 2019 is 13,477,758.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 16.031,
+        "usage": {
+          "completion_tokens": 80,
+          "prompt_tokens": 2208,
+          "total_tokens": 2288,
+          "prompt_tokens_details": {
+            "cached_tokens": 2180
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 5,
+      "elapsed_seconds": 264.911,
+      "stop_reason": null
+    },
+    {
+      "step": 5,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "ee28934335672ebab5b099ae67bbd83c:p1:689a5e0d3465",
+            "box": [
+              0,
+              303,
+              1000,
+              608
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Outstanding at end of period",
+            "period": "2019",
+            "value": "13,477,758",
+            "unit": "amount",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_unit",
+              "message": "Find the unit symbol or unit description in the crop.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "calculator_result": null,
+        "tools_left": 0,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The table shows 'Outstanding at end of period' for 2019 as 13,477,758, but the unit is missing and the scale is unconfirmed.",
+          "action": "expand",
+          "box": [
+            0,
+            303,
+            1000,
+            608
+          ],
+          "ids": [],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The table shows 'Outstanding at end of period' for 2019 as 13,477,758, but the unit is missing and the scale is unconfirmed.\",\n  \"action\": \"expand\",\n  \"box\": [0, 303, 1000, 608],\n  \"ids\": [],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 20.506,
+        "usage": {
+          "completion_tokens": 104,
+          "prompt_tokens": 2253,
+          "total_tokens": 2357,
+          "prompt_tokens_details": {
+            "cached_tokens": 2180
+          }
+        }
+      },
+      "feedback": {
+        "ok": false,
+        "issues": [
+          {
+            "code": "missing_unit",
+            "message": "Find the unit symbol or unit description in the crop.",
+            "operand": 0
+          },
+          {
+            "code": "unconfirmed_scale",
+            "message": "The crop OCR could not confirm the claimed magnitude.",
+            "operand": 0
+          }
+        ]
+      },
+      "tool_cost": 0,
+      "tools_used": 5,
+      "elapsed_seconds": 285.419,
+      "stop_reason": "tool_budget"
+    }
+  ]
+}

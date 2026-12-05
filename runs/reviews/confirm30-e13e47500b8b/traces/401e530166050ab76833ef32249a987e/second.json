@@ -1,0 +1,156 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "2f953cd75c08f708a2e239ce7a81bdd7",
+    "page": 1,
+    "box": [
+      0.0,
+      0.472,
+      1.0,
+      0.66
+    ],
+    "crop_path": "runs/reviews/confirm30-e13e47500b8b/crops/401e530166050ab76833ef32249a987e/2.png",
+    "size_px": [
+      2473,
+      602
+    ],
+    "sha256": "f46e951c7f145f0a4fa655a2d77b7143ac628869e812918dda511c8f736c372b",
+    "seconds": 0.042
+  },
+  "layout": [
+    {
+      "box": [
+        0.04128563368840164,
+        0.01667975445163461,
+        0.17450232507175728,
+        0.08588831781585993
+      ],
+      "text": "Non-vested at end of year"
+    },
+    {
+      "box": [
+        0.5450861194391683,
+        0.020833332955522366,
+        0.5876393110597568,
+        0.07083333358919308
+      ],
+      "text": "486,135"
+    },
+    {
+      "box": [
+        0.6666666652540343,
+        -1.096102320019554e-09,
+        0.7458333335654102,
+        0.11864406691531149
+      ],
+      "text": "2.53_"
+    },
+    {
+      "box": [
+        0.7668864281936537,
+        0.013329646903295522,
+        0.8137887971817155,
+        0.07230386543024347
+      ],
+      "text": "315,292"
+    },
+    {
+      "box": [
+        0.8297872339430297,
+        0.016666667370062838,
+        0.8389057751147211,
+        0.06249999837993714
+      ],
+      "text": "$"
+    },
+    {
+      "box": [
+        0.8996798090184979,
+        0.01652204992660833,
+        0.9260547400147258,
+        0.06681128318817298
+      ],
+      "text": "2.26"
+    },
+    {
+      "box": [
+        0.03951365353063354,
+        0.20764119706096085,
+        0.9392097507542593,
+        0.27083333332488735
+      ],
+      "text": "The Company estimates the fair value of the granted shares using the market price of the Company's stock price at the grant date. For the years ended December 31, 2019, 2018"
+    },
+    {
+      "box": [
+        0.03850051512091067,
+        0.2707641206521769,
+        0.811550143364014,
+        0.33388704424021665
+      ],
+      "text": "and 2017, the Company recognized $O.3 million, $0.9 million and $O.6 million, respectively of stock-based compensation expense related to the RSUS."
+    },
+    {
+      "box": [
+        0.03951370030610808,
+        0.40833333332955457,
+        0.9412360462981755,
+        0.47083333332955457
+      ],
+      "text": "As of December 31, 2019, total compensation cost not yet recognized related to unvested RSUs was approximately D.8 million, which is expected to be recognized over a"
+    },
+    {
+      "box": [
+        0.03951368044288161,
+        0.46666666756189823,
+        0.23302938093503123,
+        0.5249999979381019
+      ],
+      "text": "weighted-average period of 2.3 years."
+    },
+    {
+      "box": [
+        0.03750000143953237,
+        0.593023255560629,
+        0.31666666481678074,
+        0.6445182721719247
+      ],
+      "text": "NOTE 12 - RELATED PARTY TRANSACTIONS"
+    },
+    {
+      "box": [
+        0.038500530756720164,
+        0.7374999992187501,
+        0.9412360504742829,
+        0.8006644504123219
+      ],
+      "text": "In the course of business, the Company obtains legal services from firms in which a member of the Company's board is a member. The Company incurred approximately $O.2"
+    },
+    {
+      "box": [
+        0.03848882427935019,
+        0.7996236801927983,
+        0.9392252329293098,
+        0.8668494120773206
+      ],
+      "text": "million, $0.3 million and $0.2 million in legal fees to these firms during the years ended December 31, 2019, 2018 and 2017 respectively. As of December 31, 2019 and 2018"
+    },
+    {
+      "box": [
+        0.03850050051384147,
+        0.8621262466822499,
+        0.6433637343962182,
+        0.9208333318449481
+      ],
+      "text": "the Company had balances due to these firms amounting to approximately $O.1 million and $O.2 million, respectively."
+    }
+  ],
+  "ocr_seconds": 0.6,
+  "box": [
+    0,
+    472,
+    1000,
+    660
+  ],
+  "reinspection": true
+}

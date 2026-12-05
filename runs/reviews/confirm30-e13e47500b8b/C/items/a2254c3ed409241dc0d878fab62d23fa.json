@@ -1,0 +1,44 @@
+{
+  "question_id": "a2254c3ed409241dc0d878fab62d23fa",
+  "document_id": "3b849500b1ec818ec9b2dbdf9f114a72",
+  "page": 1,
+  "image_path": "data/pages/confirm30/3b849500b1ec818ec9b2dbdf9f114a72.png",
+  "question": "What is the average accrued payroll and employee benefits for 2018 and 2019?",
+  "prediction": [
+    "111.4",
+    ""
+  ],
+  "draft": [
+    "111.4",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "no_new_region",
+  "calls": 4,
+  "seconds": 152.721,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/a2254c3ed409241dc0d878fab62d23fa/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.586
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/a2254c3ed409241dc0d878fab62d23fa/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 59.331
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/a2254c3ed409241dc0d878fab62d23fa/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 18.655
+    }
+  ]
+}

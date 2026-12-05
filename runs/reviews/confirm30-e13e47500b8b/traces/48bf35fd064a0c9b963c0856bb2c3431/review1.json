@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "2b01dac945c43cbd78d9484bf2dd362328465ea628f486523a1d3b53cdb9443a",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"39,000\", \"row\": \"The Company recorded an income tax expense from continuing operations of $39,000 in fiscal year 2019.\", \"column\": \"fiscal year 2019\", \"scale_quote\": \"The Company recorded an income tax expense from continuing operations of $39,000 in fiscal year 2019.\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"39,000\", \"row\": \"The Company recorded an income tax expense from continuing operations of $39,000 in fiscal year 2019.\", \"column\": \"fiscal year 2019\", \"scale_quote\": \"The Company recorded an income tax expense from continuing operations of $39,000 in fiscal year 2019.\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The text explicitly states: 'The Company recorded an income tax expense from continuing operations of $39,000 in fiscal year 2019.' The amount is presented as a signed number, and the context confirms it is for fiscal year 2019. The unit is implied to be in thousands by the context of the financial statement and the use of 'in thousands' in the caption for the reconciliation table. The value is read directly from the text without requiring any calculation or adjustment.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "39,000",
+          "row": "The Company recorded an income tax expense from continuing operations of $39,000 in fiscal year 2019.",
+          "column": "fiscal year 2019",
+          "scale_quote": "The Company recorded an income tax expense from continuing operations of $39,000 in fiscal year 2019.",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "39,000",
+          "row": "The Company recorded an income tax expense from continuing operations of $39,000 in fiscal year 2019.",
+          "column": "fiscal year 2019",
+          "scale_quote": "The Company recorded an income tax expense from continuing operations of $39,000 in fiscal year 2019.",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The text explicitly states: 'The Company recorded an income tax expense from continuing operations of $39,000 in fiscal year 2019.' The amount is presented as a signed number, and the context confirms it is for fiscal year 2019. The unit is implied to be in thousands by the context of the financial statement and the use of 'in thousands' in the caption for the reconciliation table. The value is read directly from the text without requiring any calculation or adjustment."
+    },
+    "usage": {
+      "completion_tokens": 375,
+      "prompt_tokens": 2747,
+      "total_tokens": 3122,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 74.415,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 74.415,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

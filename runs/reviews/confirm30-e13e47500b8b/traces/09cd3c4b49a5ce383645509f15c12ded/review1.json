@@ -1,0 +1,109 @@
+{
+  "reading": {
+    "request_sha256": "974b9e995eb9a7bc6e351024f3fcfece9571210990b3ea396994d248b2ebae3c",
+    "raw": "{\"status\": \"supported\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"254,924\", \"row\": \"Maintenance\", \"column\": \"2019\", \"scale_quote\": \"Dollars in thousands\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"239,310\", \"row\": \"Maintenance\", \"column\": \"2018\", \"scale_quote\": \"Dollars in thousands\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The average revenue from maintenance between 2018 and 2019 is explicitly stated as $247,117 thousand in the working calculation, which is derived from the sum of the 2019 and 2018 maintenance revenues divided by two. The table shows $254,924 for 2019 and $239,310 for 2018, which confirms the calculation: ($254,924 + $239,310) / 2 = $247,117.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "254,924",
+          "row": "Maintenance",
+          "column": "2019",
+          "scale_quote": "Dollars in thousands",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "239,310",
+          "row": "Maintenance",
+          "column": "2018",
+          "scale_quote": "Dollars in thousands",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The average revenue from maintenance between 2018 and 2019 is explicitly stated as $247,117 thousand in the working calculation, which is derived from the sum of the 2019 and 2018 maintenance revenues divided by two. The table shows $254,924 for 2019 and $239,310 for 2018, which confirms the calculation: ($254,924 + $239,310) / 2 = $247,117."
+    },
+    "usage": {
+      "completion_tokens": 306,
+      "prompt_tokens": 2722,
+      "total_tokens": 3028,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 69.55,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "254,924",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Maintenance",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(Dollars in thousands)",
+        "value_text": "254,924",
+        "region_id": "436bb4077b6ec79a78a372099e3ee3c7f5ce405aba2503fb9af74e797ba5f9d7"
+      },
+      {
+        "value": "239,310",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "Maintenance",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(Dollars in thousands)",
+        "value_text": "239,310",
+        "region_id": "436bb4077b6ec79a78a372099e3ee3c7f5ce405aba2503fb9af74e797ba5f9d7"
+      }
+    ],
+    "operation": "average"
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 74.826,
+  "calculator": {
+    "ok": true,
+    "answer": "247117",
+    "unit": "dollar",
+    "scale": "thousand",
+    "prediction": [
+      "247117",
+      "thousand"
+    ]
+  },
+  "judge": {
+    "request_sha256": "2feaa5d71aad07cff93e6003f6c26778db0a3fc4793026363670fb6fc38dea32",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2408,
+      "total_tokens": 2416,
+      "prompt_tokens_details": {
+        "cached_tokens": 1976
+      }
+    },
+    "seconds": 5.276,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "247117",
+    "thousand"
+  ],
+  "accepted": true
+}

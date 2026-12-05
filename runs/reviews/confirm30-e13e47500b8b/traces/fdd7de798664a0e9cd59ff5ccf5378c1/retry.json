@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "906ade7a6997dc577272769f316308b228ddccc9ee7d9222d730d033c97e6f79",
+    "raw": "{\"action\": \"inspect_surrounding_lines\", \"box\": [20, 550, 980, 600], \"reason\": \"The sentence 'We borrowed $72.3 million under our credit facilities during 2019' is part of a paragraph that may contain additional context or related figures. To ensure the value is correctly bound to its period and unit, I need to inspect the surrounding lines for any missing information or alternative interpretations.\"}",
+    "parsed": {
+      "action": "inspect_surrounding_lines",
+      "box": [
+        20,
+        550,
+        980,
+        600
+      ],
+      "reason": "The sentence 'We borrowed $72.3 million under our credit facilities during 2019' is part of a paragraph that may contain additional context or related figures. To ensure the value is correctly bound to its period and unit, I need to inspect the surrounding lines for any missing information or alternative interpretations."
+    },
+    "usage": {
+      "completion_tokens": 102,
+      "prompt_tokens": 2475,
+      "total_tokens": 2577,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 14.873,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    485,
+    1000,
+    700
+  ]
+}

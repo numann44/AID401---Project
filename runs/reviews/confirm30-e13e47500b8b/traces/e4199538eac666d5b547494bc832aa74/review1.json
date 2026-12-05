@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "d766b8f4376b92c21c7dbbfd5c259f60e0c22f18b3075d20b20000485039066f",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2,321\", \"row\": \"Servicing fees\", \"column\": \"2018\", \"scale_quote\": \"Year Ended December 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2,321\", \"row\": \"Servicing fees\", \"column\": \"2018\", \"scale_quote\": \"Year Ended December 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The servicing fee in 2018 is explicitly stated in the table as $2,321.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "2,321",
+          "row": "Servicing fees",
+          "column": "2018",
+          "scale_quote": "Year Ended December 31,",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "2,321",
+          "row": "Servicing fees",
+          "column": "2018",
+          "scale_quote": "Year Ended December 31,",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The servicing fee in 2018 is explicitly stated in the table as $2,321."
+    },
+    "usage": {
+      "completion_tokens": 198,
+      "prompt_tokens": 2582,
+      "total_tokens": 2780,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 57.446,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The cited caption or sentence does not establish the magnitude."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 57.446,
+  "reason": "The cited caption or sentence does not establish the magnitude."
+}

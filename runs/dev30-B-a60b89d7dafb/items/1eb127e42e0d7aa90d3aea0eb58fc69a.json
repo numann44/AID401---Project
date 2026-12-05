@@ -1,0 +1,300 @@
+{
+  "question_id": "1eb127e42e0d7aa90d3aea0eb58fc69a",
+  "document_id": "4bac0b8169e05a0e8d1220fab5e165d5",
+  "page": 1,
+  "image_path": "data/pages/dev/4bac0b8169e05a0e8d1220fab5e165d5.png",
+  "question": "What was the change in revenue from external customers from UK in 2019 from 2018?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "model_abstained",
+  "calls": 3,
+  "tools_used": 2,
+  "crop_attempts": 1,
+  "seconds": 174.786,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            62,
+            573,
+            907,
+            670
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    62,\n    573,\n    907,\n    670\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 57.227,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 1896,
+          "total_tokens": 1949,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        423,
+        1000,
+        745
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "4bac0b8169e05a0e8d1220fab5e165d5",
+          "page": 1,
+          "box": [
+            0.0,
+            0.423,
+            1.0,
+            0.745
+          ],
+          "crop_path": "runs/dev30-B-a60b89d7dafb/crops/1eb127e42e0d7aa90d3aea0eb58fc69a/1.png",
+          "size_px": [
+            2265,
+            1031
+          ],
+          "seconds": 0.104,
+          "sha256": "fc09a6a39c7bdc96f981079ede79fca0efc1adf1ccc964fd66f6c4cb4cdb2f6f"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Revenue from external customers by country\",\n      \"period\": \"2019\",\n      \"period_quote\": \"Year-ended 31 March 2019\",\n      \"value\": \"83.2\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"paragraph\"\n    },\n    {\n      \"label\": \"Revenue from external customers by country\",\n      \"period\": \"2018\",\n      \"period_quote\": \"Year-ended 31 March 2018 Restated See note 2\",\n      \"value\": \"73.5\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Revenue from external customers by country",
+                "period": "2019",
+                "period_quote": "Year-ended 31 March 2019",
+                "value": "83.2",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "paragraph",
+                "region_id": "4bac0b8169e05a0e8d1220fab5e165d5:p1:fc09a6a39c7b"
+              },
+              {
+                "label": "Revenue from external customers by country",
+                "period": "2018",
+                "period_quote": "Year-ended 31 March 2018 Restated See note 2",
+                "value": "73.5",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "paragraph",
+                "region_id": "4bac0b8169e05a0e8d1220fab5e165d5:p1:fc09a6a39c7b"
+              }
+            ]
+          },
+          "region_id": "4bac0b8169e05a0e8d1220fab5e165d5:p1:fc09a6a39c7b",
+          "usage": {
+            "completion_tokens": 208,
+            "prompt_tokens": 2428,
+            "total_tokens": 2636,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 96.173
+        },
+        "ocr": {
+          "region_id": "4bac0b8169e05a0e8d1220fab5e165d5:p1:fc09a6a39c7b",
+          "lines": [
+            "Germany",
+            "Other countries",
+            "Total non-current assets by country",
+            "5.1",
+            "22.4",
+            "92.0",
+            "5.9",
+            "19.0",
+            "86.8",
+            "Non-current assets by country excludes deferred tax assets and goodwill. Goodwill has been excluded as a split by country",
+            "is not available and the Directors consider that the cost to develop such analysis would be excessive.",
+            "Year-ended",
+            "31 March 2019",
+            "Revenue from external customers by country",
+            "UK",
+            "USA",
+            "Germany",
+            "Other countries",
+            "Total revenue from external customers by country",
+            "SM",
+            "83.2",
+            "222.2",
+            "143.5",
+            "261.7",
+            "710.6",
+            "Year-ended",
+            "31 March 2018",
+            "Restated",
+            "See note 2",
+            "$M",
+            "73.5",
+            "199.0",
+            "128.4",
+            "238.1",
+            "639.0",
+            "The Group's revenue is diversified across its entire end customer base and no single end user accounted for greater than",
+            "10 per cent of the Group's revenue in either 2018 or 2019. In 2019 two distributors accounted for 15 per cent each, and one",
+            "distributor for 11 per cent of Group billings which were attributable to all segments of the Group (2018: three distributors",
+            "accounted for 15 per cent, 14 per cent and 12 per cent each)."
+          ],
+          "seconds": 1.134
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "Germany | Other countries | Total non-current assets by country | 5.1 | 22.4 | 92.0 | 5.9 | 19.0 | 86.8 | Non-current assets by country excludes deferred tax assets and goodwill. Goodwill has been excluded as a split by country | is not available and the Directors consider that the cost to develop such analysis would be excessive. | Year-ended | 31 March 2019 | Revenue from external customers by country | UK | USA | Germany | Other countries | Total revenue from external cust"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 154.643,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "4bac0b8169e05a0e8d1220fab5e165d5:p1:fc09a6a39c7b",
+            "box": [
+              0,
+              423,
+              1000,
+              745
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Revenue from external customers by country",
+            "period": "2019",
+            "value": "83.2",
+            "unit": "dollar",
+            "scale": "million"
+          },
+          "r1v2": {
+            "label": "Revenue from external customers by country",
+            "period": "2018",
+            "value": "73.5",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "difference",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 1
+              }
+            ]
+          },
+          "visible_text_excerpt": "Germany | Other countries | Total non-current assets by country | 5.1 | 22.4 | 92.0 | 5.9 | 19.0 | 86.8 | Non-current assets by country excludes deferred tax assets and goodwill. Goodwill has been excluded as a split by country | is not available and the Directors consider that the cost to develop such analysis would be excessive. | Year-ended | 31 March 2019 | Revenue from external customers by country | UK | USA | Germany | Other countries | Total revenue from external cust"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The OCR failed to confirm the scale for the revenue figures, making direct calculation impossible.",
+          "action": "abstain",
+          "box": [],
+          "ids": [],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The OCR failed to confirm the scale for the revenue figures, making direct calculation impossible.\", \"action\": \"abstain\", \"box\": [],\"ids\": [],\"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 20.14,
+        "usage": {
+          "completion_tokens": 51,
+          "prompt_tokens": 2440,
+          "total_tokens": 2491,
+          "prompt_tokens_details": {
+            "cached_tokens": 1755
+          }
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "Germany | Other countries | Total non-current assets by country | 5.1 | 22.4 | 92.0 | 5.9 | 19.0 | 86.8 | Non-current assets by country excludes deferred tax assets and goodwill. Goodwill has been excluded as a split by country | is not available and the Directors consider that the cost to develop such analysis would be excessive. | Year-ended | 31 March 2019 | Revenue from external customers by country | UK | USA | Germany | Other countries | Total revenue from external cust"
+      },
+      "tool_cost": 0,
+      "tools_used": 2,
+      "elapsed_seconds": 174.785,
+      "stop_reason": "model_abstained"
+    }
+  ]
+}

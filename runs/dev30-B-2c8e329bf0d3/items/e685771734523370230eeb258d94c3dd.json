@@ -1,0 +1,459 @@
+{
+  "question_id": "e685771734523370230eeb258d94c3dd",
+  "document_id": "4019726b5c5f1860e8e050030da24a5a",
+  "page": 1,
+  "image_path": "data/pages/dev/4019726b5c5f1860e8e050030da24a5a.png",
+  "question": "What is the company's total other non-current assets as at December 31, 2018?",
+  "prediction": [
+    "8620",
+    "thousand"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_read",
+  "calls": 3,
+  "tools_used": 2,
+  "crop_attempts": 1,
+  "seconds": 92.771,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            104,
+            104,
+            867,
+            220
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    104,\n    104,\n    867,\n    220\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 36.092,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 2095,
+          "total_tokens": 2149,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        0,
+        1000,
+        295
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "4019726b5c5f1860e8e050030da24a5a",
+          "page": 1,
+          "box": [
+            0.0,
+            0.0,
+            1.0,
+            0.295
+          ],
+          "crop_path": "runs/dev30-B-2c8e329bf0d3/crops/e685771734523370230eeb258d94c3dd/1.png",
+          "size_px": [
+            2473,
+            944
+          ],
+          "seconds": 0.027,
+          "sha256": "60a8307f006cf0e6f699f45cb8250caf6d81c20b1850dca156b88f8b8a3ab47d"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Total other non-current assets\",\n      \"period\": \"2018\",\n      \"period_quote\": \"December 31, 2018\",\n      \"value\": \"$8,620\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Total other non-current assets",
+                "period": "2018",
+                "period_quote": "December 31, 2018",
+                "value": "$8,620",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "4019726b5c5f1860e8e050030da24a5a:p1:60a8307f006c"
+              }
+            ]
+          },
+          "region_id": "4019726b5c5f1860e8e050030da24a5a:p1:60a8307f006c",
+          "usage": {
+            "completion_tokens": 111,
+            "prompt_tokens": 2388,
+            "total_tokens": 2499,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 43.11
+        },
+        "ocr": {
+          "region_id": "4019726b5c5f1860e8e050030da24a5a:p1:60a8307f006c",
+          "lines": [
+            "Other non-current assets",
+            "Other non-current assets consisted of the following (in thousands):",
+            "Right of use assets ...",
+            "Deferred contract acquisition costs .",
+            "Deposits....",
+            "Other.......",
+            "Total other non-current assets ..",
+            "Accrued Liabilities",
+            "Accrued liabilities consisted of the following (in thousands):",
+            "December 31,",
+            "2019",
+            "$33,014",
+            "3,297",
+            "2,338",
+            "3,197",
+            "41,846",
+            "December 31.",
+            "December 31,",
+            "2018",
+            "$",
+            "3,184",
+            "1,975",
+            "3,461",
+            "$8,620",
+            "December 31."
+          ],
+          "layout": [
+            {
+              "box": [
+                0.14812703323055618,
+                0.20086178218674566,
+                0.3213241326741445,
+                0.24295688367256385
+              ],
+              "text": "Other non-current assets"
+            },
+            {
+              "box": [
+                0.14825581100917895,
+                0.2733050838551867,
+                0.5973837237232805,
+                0.3156779652111189
+              ],
+              "text": "Other non-current assets consisted of the following (in thousands):"
+            },
+            {
+              "box": [
+                0.11773255765232131,
+                0.4638783262252053,
+                0.26889534892373146,
+                0.5057034227111837
+              ],
+              "text": "Right of use assets ..."
+            },
+            {
+              "box": [
+                0.11627907110207913,
+                0.5209125467967619,
+                0.3604651147450283,
+                0.5627376432827403
+              ],
+              "text": "Deferred contract acquisition costs ."
+            },
+            {
+              "box": [
+                0.11773255807528035,
+                0.5741444868995755,
+                0.2049418602574278,
+                0.6121673000500137
+              ],
+              "text": "Deposits...."
+            },
+            {
+              "box": [
+                0.11734861837068873,
+                0.6267474957329496,
+                0.2139999469733123,
+                0.6696996291702841
+              ],
+              "text": "Other......."
+            },
+            {
+              "box": [
+                0.1336068088607165,
+                0.6918273546715302,
+                0.3503996872175021,
+                0.7315810119478778
+              ],
+              "text": "Total other non-current assets .."
+            },
+            {
+              "box": [
+                0.14680232679326738,
+                0.801906780115944,
+                0.27906976607192163,
+                0.8368644072345881
+              ],
+              "text": "Accrued Liabilities"
+            },
+            {
+              "box": [
+                0.1482558087237143,
+                0.8745247151418128,
+                0.5566860516090972,
+                0.9205508480163825
+              ],
+              "text": "Accrued liabilities consisted of the following (in thousands):"
+            },
+            {
+              "box": [
+                0.7063621936285751,
+                0.3645360299470508,
+                0.786370365037004,
+                0.40352480405270463
+              ],
+              "text": "December 31,"
+            },
+            {
+              "box": [
+                0.7296511630669471,
+                0.4030418260050985,
+                0.758720929433053,
+                0.4372623558199966
+              ],
+              "text": "2019"
+            },
+            {
+              "box": [
+                0.7165697660782806,
+                0.46387832725549116,
+                0.7718023267996263,
+                0.509505703036017
+              ],
+              "text": "$33,014"
+            },
+            {
+              "box": [
+                0.7340116274040005,
+                0.5171102663978655,
+                0.7732558143111158,
+                0.5627376421783913
+              ],
+              "text": "3,297"
+            },
+            {
+              "box": [
+                0.7338297326977088,
+                0.5729934474641991,
+                0.7719842206467934,
+                0.6171206208071464
+              ],
+              "text": "2,338"
+            },
+            {
+              "box": [
+                0.7339384114795658,
+                0.626919590808633,
+                0.7718755418640805,
+                0.669658355781643
+              ],
+              "text": "3,197"
+            },
+            {
+              "box": [
+                0.723712883602896,
+                0.6910182388267444,
+                0.7719266511456927,
+                0.7348372743406708
+              ],
+              "text": "41,846"
+            },
+            {
+              "box": [
+                0.7063953518356291,
+                0.9657794673887476,
+                0.7848837194822004,
+                0.9961977179090982
+              ],
+              "text": "December 31."
+            },
+            {
+              "box": [
+                0.8047111817937421,
+                0.3548028359110682,
+                0.8844560743304205,
+                0.4039379430161294
+              ],
+              "text": "December 31,"
+            },
+            {
+              "box": [
+                0.827034883831182,
+                0.4068441066029427,
+                0.8575581392865506,
+                0.4372623571232932
+              ],
+              "text": "2018"
+            },
+            {
+              "box": [
+                0.8183139536308487,
+                0.4638783269482283,
+                0.8299418601772909,
+                0.5019011400986666
+              ],
+              "text": "$"
+            },
+            {
+              "box": [
+                0.8268341762743312,
+                0.5183359708862215,
+                0.8666343344920613,
+                0.5623979913011881
+              ],
+              "text": "3,184"
+            },
+            {
+              "box": [
+                0.8284883719457249,
+                0.574144485893893,
+                0.8662790697635775,
+                0.6159695823798714
+              ],
+              "text": "1,975"
+            },
+            {
+              "box": [
+                0.8268965059545268,
+                0.6265810737973393,
+                0.86496395897966,
+                0.6737991540916736
+              ],
+              "text": "3,461"
+            },
+            {
+              "box": [
+                0.8197329592631196,
+                0.6917513234265482,
+                0.8663135522149751,
+                0.7341041897448145
+              ],
+              "text": "$8,620"
+            },
+            {
+              "box": [
+                0.803728028612054,
+                0.9648325709668741,
+                0.8837719724443157,
+                0.9971446135992196
+              ],
+              "text": "December 31."
+            }
+          ],
+          "seconds": 0.768
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "Other non-current assets | Other non-current assets consisted of the following (in thousands): | Right of use assets ... | Deferred contract acquisition costs . | Deposits.... | Other....... | Total other non-current assets .. | Accrued Liabilities | Accrued liabilities consisted of the following (in thousands): | December 31, | 2019 | $33,014 | 3,297 | 2,338 | 3,197 | 41,846 | December 31. | December 31, | 2018 | $ | 3,184 | 1,975 | 3,461 | $8,620 | December 31."
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 80.001,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "4019726b5c5f1860e8e050030da24a5a:p1:60a8307f006c",
+            "box": [
+              0,
+              0,
+              1000,
+              295
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Total other non-current assets",
+            "period": "2018",
+            "value": "$8,620",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "Other non-current assets | Other non-current assets consisted of the following (in thousands): | Right of use assets ... | Deferred contract acquisition costs . | Deposits.... | Other....... | Total other non-current assets .. | Accrued Liabilities | Accrued liabilities consisted of the following (in thousands): | December 31, | 2019 | $33,014 | 3,297 | 2,338 | 3,197 | 41,846 | December 31. | December 31, | 2018 | $ | 3,184 | 1,975 | 3,461 | $8,620 | December 31."
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The company's total other non-current assets as at December 31, 2018, is $8,620 (in thousands).",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1"
+          ],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The company's total other non-current assets as at December 31, 2018, is $8,620 (in thousands).\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\"],\n  \"operation\": \"read\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 12.768,
+        "usage": {
+          "completion_tokens": 82,
+          "prompt_tokens": 2600,
+          "total_tokens": 2682,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "source_ids": [
+          "r1v1"
+        ],
+        "prediction": [
+          "8620",
+          "thousand"
+        ]
+      },
+      "tool_cost": 0,
+      "tools_used": 2,
+      "elapsed_seconds": 92.771,
+      "stop_reason": "verified_read"
+    }
+  ]
+}

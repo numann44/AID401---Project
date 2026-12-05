@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "d30cfdbbc8b503082d4c440dcf8ce7d1d576b2a40be5d56e5c5f643ebf414c9b",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"1,758\", \"row\": \"Data Center Group\", \"column\": \"Acquisitions\", \"scale_quote\": \"Dec 29, 2018\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"7,155\", \"row\": \"Data Center Group\", \"column\": \"Other\", \"scale_quote\": \"Dec 28, 2019\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"5,424\", \"row\": \"Data Center Group\", \"column\": \"Other\", \"scale_quote\": \"Dec 29, 2018\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"5,421\", \"row\": \"Data Center Group\", \"column\": \"Other\", \"scale_quote\": \"Dec 30, 2017\", \"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"5,424\", \"row\": \"Data Center Group\", \"column\": \"Other\", \"scale_quote\": \"Dec 29, 2018\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"1,825\", \"row\": \"Total\", \"column\": \"Acquisitions\", \"scale_quote\": \"Dec 29, 2018\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"26,276\", \"row\": \"Total\", \"column\": \"Other\", \"scale_quote\": \"Dec 28, 2019\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"24,513\", \"row\": \"Total\", \"column\": \"Other\", \"scale_quote\": \"Dec 29, 2018\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The full-page draft incorrectly states that the goodwill acquisitions for Data Center Group in 20",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2861,
+      "total_tokens": 3481,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 101.11,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 101.11,
+  "reason": "The visual reader requests additional source context."
+}

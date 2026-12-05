@@ -1,0 +1,285 @@
+{
+  "question_id": "574ef06eba1d1aadbcf91abebc29badd",
+  "document_id": "a956b9e636892385294674ee71b0996f",
+  "page": 1,
+  "image_path": "data/pages/dev/a956b9e636892385294674ee71b0996f.png",
+  "question": "What was the total maturities and repayments of senior notes in fiscal 2019 and fiscal 2018?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "no_progress",
+  "calls": 3,
+  "tools_used": 3,
+  "crop_attempts": 2,
+  "seconds": 134.198,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect",
+          "action": "inspect",
+          "box": [
+            10,
+            437,
+            999,
+            470
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect\",\n  \"action\": \"inspect\",\n  \"box\": [\n    10,\n    437,\n    999,\n    470\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 44.752,
+        "usage": {
+          "completion_tokens": 51,
+          "prompt_tokens": 2100,
+          "total_tokens": 2151,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        10,
+        437,
+        999,
+        470
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "a956b9e636892385294674ee71b0996f",
+          "page": 1,
+          "box": [
+            0.01,
+            0.437,
+            0.999,
+            0.47
+          ],
+          "crop_path": "runs/dev30-C-985d1706171d/crops/574ef06eba1d1aadbcf91abebc29badd/1.png",
+          "size_px": [
+            2447,
+            106
+          ],
+          "seconds": 0.038,
+          "sha256": "1827ba0c969a60f083db8071adab22ffae25195876f3620bfea330565c397bf4"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"maturities and repayments of senior notes during fiscal 2019\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"$2.0 billion\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"billion\",\n      \"scale\": \"billion\",\n      \"scale_source\": \"paragraph\"\n    },\n    {\n      \"label\": \"maturities and repayments of senior notes during fiscal 2018\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"$6.0 billion\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"billion\",\n      \"scale\": \"billion\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "maturities and repayments of senior notes during fiscal 2019",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "$2.0 billion",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "billion",
+                "scale": "billion",
+                "scale_source": "paragraph",
+                "region_id": "a956b9e636892385294674ee71b0996f:p1:1827ba0c969a"
+              },
+              {
+                "label": "maturities and repayments of senior notes during fiscal 2018",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "$6.0 billion",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "billion",
+                "scale": "billion",
+                "scale_source": "paragraph",
+                "region_id": "a956b9e636892385294674ee71b0996f:p1:1827ba0c969a"
+              }
+            ]
+          },
+          "region_id": "a956b9e636892385294674ee71b0996f:p1:1827ba0c969a",
+          "usage": {
+            "completion_tokens": 212,
+            "prompt_tokens": 650,
+            "total_tokens": 862,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 22.977
+        },
+        "ocr": {
+          "region_id": "a956b9e636892385294674ee71b0996f:p1:1827ba0c969a",
+          "lines": [
+            "Interest expense increased in fiscal 2019 compared to fiscal 2018 primarily due to higher average borrowings resulting from our issuance of $10.0 billion of senior",
+            "notes in November 2017, which was partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of"
+          ],
+          "layout": [
+            {
+              "text": "Interest expense increased in fiscal 2019 compared to fiscal 2018 primarily due to higher average borrowings resulting from our issuance of $10.0 billion of senior",
+              "box": [
+                0.018878008515035568,
+                0.027032805471413845,
+                0.969499370341016,
+                0.39905097177954696
+              ]
+            },
+            {
+              "text": "notes in November 2017, which was partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of",
+              "box": [
+                0.01889536862145087,
+                0.43333333925587025,
+                0.9709302129139857,
+                0.7666666605933004
+              ]
+            }
+          ],
+          "seconds": 1.54
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "invalid_number",
+              "message": "Use a finite English-format number from the source.",
+              "operand": 0
+            },
+            {
+              "code": "invalid_number",
+              "message": "Use a finite English-format number from the source.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "Interest expense increased in fiscal 2019 compared to fiscal 2018 primarily due to higher average borrowings resulting from our issuance of $10.0 billion of senior | notes in November 2017, which was partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 0.0,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "a956b9e636892385294674ee71b0996f:p1:1827ba0c969a",
+            "box": [
+              10,
+              437,
+              999,
+              470
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "maturities and repayments of senior notes during fiscal 2019",
+            "period": "2019",
+            "value": "$2.0 billion",
+            "unit": "dollar",
+            "scale": "billion"
+          },
+          "r1v2": {
+            "label": "maturities and repayments of senior notes during fiscal 2018",
+            "period": "2018",
+            "value": "$6.0 billion",
+            "unit": "dollar",
+            "scale": "billion"
+          }
+        },
+        "feedback": {
+          "operation_read": "difference",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "invalid_number",
+                "message": "Use a finite English-format number from the source.",
+                "operand": 0
+              },
+              {
+                "code": "invalid_number",
+                "message": "Use a finite English-format number from the source.",
+                "operand": 1
+              }
+            ]
+          },
+          "visible_text_excerpt": "Interest expense increased in fiscal 2019 compared to fiscal 2018 primarily due to higher average borrowings resulting from our issuance of $10.0 billion of senior | notes in November 2017, which was partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "raw": "{\"observation\": \"The text states that interest expense increased in fiscal 2019 compared to fiscal 2018 primarily due to higher average borrowings, which was partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018.\", \"action\": \"inspect_excerpt\", \"box\": [10, 437, 999, 470]}",
+        "parsed": {
+          "action": "inspect",
+          "observation": "The text states that interest expense increased in fiscal 2019 compared to fiscal 2018 primarily due to higher average borrowings, which was partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018.",
+          "box": [
+            10,
+            437,
+            999,
+            470
+          ]
+        },
+        "available_actions": [
+          "inspect_headers",
+          "inspect_excerpt",
+          "abstain"
+        ],
+        "usage": {
+          "completion_tokens": 117,
+          "prompt_tokens": 2552,
+          "total_tokens": 2669,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        },
+        "seconds": 64.878,
+        "finish_reason": "stop",
+        "model_action": "inspect_excerpt"
+      },
+      "render_box": [
+        10,
+        437,
+        999,
+        470
+      ],
+      "feedback": {
+        "error": "unchanged_region",
+        "box": [
+          10,
+          437,
+          999,
+          470
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 64.878,
+      "stop_reason": "no_progress"
+    }
+  ],
+  "cached_first_step": true,
+  "suggested_header_box": null
+}

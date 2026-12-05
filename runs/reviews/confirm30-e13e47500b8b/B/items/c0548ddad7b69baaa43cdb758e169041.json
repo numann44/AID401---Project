@@ -1,0 +1,37 @@
+{
+  "question_id": "c0548ddad7b69baaa43cdb758e169041",
+  "document_id": "fb957b66856dace1199b5da998aa14e0",
+  "page": 1,
+  "image_path": "data/pages/confirm30/fb957b66856dace1199b5da998aa14e0.png",
+  "question": "What is the total percentage of revenue from Apple and Huawei in 2017?",
+  "prediction": [
+    "45",
+    "percent"
+  ],
+  "draft": [
+    "45",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 126.886,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/c0548ddad7b69baaa43cdb758e169041/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.198
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/c0548ddad7b69baaa43cdb758e169041/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 53.091
+    }
+  ]
+}

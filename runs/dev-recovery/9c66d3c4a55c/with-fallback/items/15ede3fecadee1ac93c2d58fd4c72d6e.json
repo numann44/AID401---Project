@@ -1,0 +1,18 @@
+{
+  "question_id": "15ede3fecadee1ac93c2d58fd4c72d6e",
+  "document_id": "65284013fe496c70e2976333eeb4abae",
+  "page": 1,
+  "image_path": "data/pages/dev/65284013fe496c70e2976333eeb4abae.png",
+  "question": "What was the income from vessel operations for Teekay LNG in 2018?",
+  "prediction": [
+    "148599",
+    "thousand"
+  ],
+  "answer_source": "agent",
+  "fallback_attempted": false,
+  "strict_stop": "verified_read",
+  "trace_path": "runs/dev30-C-985d1706171d/items/15ede3fecadee1ac93c2d58fd4c72d6e.json",
+  "baseline_item": null,
+  "calls": 3,
+  "seconds": 104.851
+}

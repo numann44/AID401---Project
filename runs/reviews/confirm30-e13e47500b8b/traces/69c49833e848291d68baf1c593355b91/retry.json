@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "128e5d8a896f8b039c29320b94aa4a623a8e87a3f88194ec3da105744cdbc010",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 350, 1000, 403], \"reason\": \"The table heading is missing from the previous region. The heading is necessary to correctly associate the row 'Outstanding at September 30, 2018' with the 'Number of Shares' column and the period 2018. The heading should be 'Stock Options' or similar to provide context for the table.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        350,
+        1000,
+        403
+      ],
+      "reason": "The table heading is missing from the previous region. The heading is necessary to correctly associate the row 'Outstanding at September 30, 2018' with the 'Number of Shares' column and the period 2018. The heading should be 'Stock Options' or similar to provide context for the table."
+    },
+    "usage": {
+      "completion_tokens": 104,
+      "prompt_tokens": 2439,
+      "total_tokens": 2543,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 14.633,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    154,
+    1000,
+    692
+  ]
+}

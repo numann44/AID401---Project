@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "dcfa69832299af2df48b4227117c0c668bcfb59a6da3056bb5fa37985cd92a83",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"34\", \"row\": \"Apple Inc. (\\\"Apple\\\")\", \"column\": \"2017\", \"scale_quote\": \"Fiscal Year\", \"period\": \"2017\", \"unit\": \"amount\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"11\", \"row\": \"Huawei Technologies Co., Ltd. (\\\"Huawei\\\")\", \"column\": \"2017\", \"scale_quote\": \"Fiscal Year\", \"period\": \"2017\", \"unit\": \"amount\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The table row for Apple Inc. (\\\"Apple\\\") under the 2017 column shows 34%. The table row for Huawei Technologies Co., Ltd. (\\\"Huawei\\\") under the 2017 column shows 11%. The sum of these two values is 45%. The full-page draft correctly states 45 percent, which matches the sum of the two values from the table.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "34",
+          "row": "Apple Inc. (\"Apple\")",
+          "column": "2017",
+          "scale_quote": "Fiscal Year",
+          "period": "2017",
+          "unit": "amount",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "11",
+          "row": "Huawei Technologies Co., Ltd. (\"Huawei\")",
+          "column": "2017",
+          "scale_quote": "Fiscal Year",
+          "period": "2017",
+          "unit": "amount",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table row for Apple Inc. (\"Apple\") under the 2017 column shows 34%. The table row for Huawei Technologies Co., Ltd. (\"Huawei\") under the 2017 column shows 11%. The sum of these two values is 45%. The full-page draft correctly states 45 percent, which matches the sum of the two values from the table."
+    },
+    "usage": {
+      "completion_tokens": 259,
+      "prompt_tokens": 2999,
+      "total_tokens": 3258,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 69.226,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 69.226,
+  "reason": "The visual reader requests additional source context."
+}

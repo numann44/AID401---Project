@@ -1,0 +1,37 @@
+{
+  "question_id": "6605e08aeaba15a6bae5ea42bd1a1c44",
+  "document_id": "b687a39070d35e4ed8fe2ea8635b09fa",
+  "page": 1,
+  "image_path": "data/pages/confirm30/b687a39070d35e4ed8fe2ea8635b09fa.png",
+  "question": "How much did North America expenses decrease by from 2018 to 2019?",
+  "prediction": [
+    "-2200000",
+    "thousand"
+  ],
+  "draft": [
+    "-2200000",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 100.845,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/6605e08aeaba15a6bae5ea42bd1a1c44/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 35.553999999999995
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/6605e08aeaba15a6bae5ea42bd1a1c44/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 32.567
+    }
+  ]
+}

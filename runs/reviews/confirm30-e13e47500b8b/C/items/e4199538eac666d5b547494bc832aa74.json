@@ -1,0 +1,58 @@
+{
+  "question_id": "e4199538eac666d5b547494bc832aa74",
+  "document_id": "01cbb28d73f2117a2bf155814a46806c",
+  "page": 1,
+  "image_path": "data/pages/confirm30/01cbb28d73f2117a2bf155814a46806c.png",
+  "question": "What was the servicing fee in 2018?",
+  "prediction": [
+    "2321",
+    ""
+  ],
+  "draft": [
+    "2321",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 294.235,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/e4199538eac666d5b547494bc832aa74/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.214
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/e4199538eac666d5b547494bc832aa74/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 57.446
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/e4199538eac666d5b547494bc832aa74/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 11.201
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/e4199538eac666d5b547494bc832aa74/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.632
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/e4199538eac666d5b547494bc832aa74/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 63.616
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "reading": {
+    "request_sha256": "c4e908ac43776e5a3c435602a7a16e6f008fe40554acdea597948160d5a1155e",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"3,366\", \"row\": \"In-game net bookings\", \"column\": \"2019\", \"scale_quote\": \"amounts in millions\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"4,203\", \"row\": \"In-game net bookings\", \"column\": \"2018\", \"scale_quote\": \"amounts in millions\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The decrease in Blizzard in-game net bookings for 2019, as compared to 2018, was $837 million, as shown in the table under the 'Increase (Decrease)' column for 'In-game net bookings'.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "3,366",
+          "row": "In-game net bookings",
+          "column": "2019",
+          "scale_quote": "amounts in millions",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "4,203",
+          "row": "In-game net bookings",
+          "column": "2018",
+          "scale_quote": "amounts in millions",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The decrease in Blizzard in-game net bookings for 2019, as compared to 2018, was $837 million, as shown in the table under the 'Increase (Decrease)' column for 'In-game net bookings'."
+    },
+    "usage": {
+      "completion_tokens": 230,
+      "prompt_tokens": 2638,
+      "total_tokens": 2868,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 61.116,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "3,366",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "In-game net bookings",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "Net bookings and in-game net bookings were as follows (amounts in millions):",
+        "value_text": "3,366",
+        "region_id": "5eca448e2f85a37b027c36c53c4b764a3370fa7e713834784f85ad0a555dead1"
+      },
+      {
+        "value": "4,203",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "In-game net bookings",
+        "period_quote": "6388 5 2018 7262 5",
+        "column": "6388 5 2018 7262 5",
+        "scale_quote": "Net bookings and in-game net bookings were as follows (amounts in millions):",
+        "value_text": "4,203",
+        "region_id": "5eca448e2f85a37b027c36c53c4b764a3370fa7e713834784f85ad0a555dead1"
+      }
+    ],
+    "operation": "difference"
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 67.284,
+  "calculator": {
+    "ok": true,
+    "answer": "-837",
+    "unit": "dollar",
+    "scale": "million",
+    "prediction": [
+      "-837",
+      "million"
+    ]
+  },
+  "judge": {
+    "request_sha256": "b1138cc76b43cddf11bc078c9879e1eed82bf7ddc3e5a34a0420f0effb440441",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2486,
+      "total_tokens": 2494,
+      "prompt_tokens_details": {
+        "cached_tokens": 2003
+      }
+    },
+    "seconds": 6.168,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "-837",
+    "million"
+  ],
+  "accepted": true
+}

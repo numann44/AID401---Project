@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "44364dca8c17cbadd4b3130fe15c22448dbada327bb79c3cbe11b0bd1c2e1a81",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 350, 984, 473], \"reason\": \"The table for 'Other assets' includes the necessary column headings (Fiscal year-end 2019 and 2018) and the row for 'Total other assets', which allows for the calculation of the change between the two years. The values are clearly presented.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        350,
+        984,
+        473
+      ],
+      "reason": "The table for 'Other assets' includes the necessary column headings (Fiscal year-end 2019 and 2018) and the row for 'Total other assets', which allows for the calculation of the change between the two years. The values are clearly presented."
+    },
+    "usage": {
+      "completion_tokens": 92,
+      "prompt_tokens": 2089,
+      "total_tokens": 2181,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 44.481,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    350,
+    984,
+    473
+  ]
+}

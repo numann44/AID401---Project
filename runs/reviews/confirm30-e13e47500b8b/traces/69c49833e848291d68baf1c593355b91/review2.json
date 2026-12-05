@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "32f12ca4cfe1c43cd48a1613f9abed2c9892badeaf73a4de23d623d3625c9c6e",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2,806,364\", \"row\": \"Outstanding at September 30, 2018\", \"column\": \"Number of Shares\", \"scale_quote\": \"Number of Shares\", \"period\": \"2018\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"4.75\", \"row\": \"Outstanding at September 30, 2018\", \"column\": \"Weighted-Average Exercise Price Per Share\", \"scale_quote\": \"Weighted-Average Exercise Price Per Share\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"4.6\", \"row\": \"Outstanding at September 30, 2018\", \"column\": \"Weighted-Average Remaining Contractual Term (in Years)\", \"scale_quote\": \"Weighted-Average Remaining Contractual Term (in Years)\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The table row 'Outstanding at September 30, 2018' under the 'Number of Shares' column explicitly states '2,806,364'.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "2,806,364",
+          "row": "Outstanding at September 30, 2018",
+          "column": "Number of Shares",
+          "scale_quote": "Number of Shares",
+          "period": "2018",
+          "unit": "shares",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "4.75",
+          "row": "Outstanding at September 30, 2018",
+          "column": "Weighted-Average Exercise Price Per Share",
+          "scale_quote": "Weighted-Average Exercise Price Per Share",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "4.6",
+          "row": "Outstanding at September 30, 2018",
+          "column": "Weighted-Average Remaining Contractual Term (in Years)",
+          "scale_quote": "Weighted-Average Remaining Contractual Term (in Years)",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table row 'Outstanding at September 30, 2018' under the 'Number of Shares' column explicitly states '2,806,364'."
+    },
+    "usage": {
+      "completion_tokens": 331,
+      "prompt_tokens": 3357,
+      "total_tokens": 3688,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 79.302,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 79.302,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

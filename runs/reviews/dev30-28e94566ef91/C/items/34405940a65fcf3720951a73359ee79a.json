@@ -1,0 +1,58 @@
+{
+  "question_id": "34405940a65fcf3720951a73359ee79a",
+  "document_id": "ad4a7e874ca9fb1684c3dd056b8cf966",
+  "page": 1,
+  "image_path": "data/pages/dev/ad4a7e874ca9fb1684c3dd056b8cf966.png",
+  "question": "What is the Total assets for 2019?",
+  "prediction": [
+    "19694",
+    "million"
+  ],
+  "draft": [
+    "19694",
+    "million"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 4,
+  "seconds": 201.258,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/34405940a65fcf3720951a73359ee79a/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 45.001999999999995
+    },
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/34405940a65fcf3720951a73359ee79a/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 64.577
+    },
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/34405940a65fcf3720951a73359ee79a/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 47.443
+    },
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/34405940a65fcf3720951a73359ee79a/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.5700000000000001
+    },
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/34405940a65fcf3720951a73359ee79a/review2.json",
+      "kind": "review",
+      "calls": 0,
+      "tools": 0,
+      "seconds": 0.0
+    }
+  ]
+}

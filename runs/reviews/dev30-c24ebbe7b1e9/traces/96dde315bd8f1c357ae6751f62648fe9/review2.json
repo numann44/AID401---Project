@@ -1,0 +1,42 @@
+{
+  "reading": {
+    "request_sha256": "a05e0464004dc82470887be5297d2eb24460a24f1aac52b68f858bf4372c0f15",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"13,477,758\", \"row\": \"Outstanding at end of period\", \"column\": \"2019 NO. OF RIGHTS\", \"scale_quote\": \"The following table summarises movements in outstanding rights:\",\"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"unknown\"}], \"output_scale\": \"million\", \"observation\": \"The table row 'Outstanding at end of period' under the column '2019 NO. OF RIGHTS' explicitly states the value 13,477,758. This matches the full-page draft's answer.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "13,477,758",
+          "row": "Outstanding at end of period",
+          "column": "2019 NO. OF RIGHTS",
+          "scale_quote": "The following table summarises movements in outstanding rights:",
+          "period": "2019",
+          "unit": "amount",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The table row 'Outstanding at end of period' under the column '2019 NO. OF RIGHTS' explicitly states the value 13,477,758. This matches the full-page draft's answer."
+    },
+    "usage": {
+      "completion_tokens": 170,
+      "prompt_tokens": 2965,
+      "total_tokens": 3135,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 61.095,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 61.095,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

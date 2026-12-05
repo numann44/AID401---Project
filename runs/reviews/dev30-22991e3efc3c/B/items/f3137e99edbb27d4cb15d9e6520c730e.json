@@ -1,0 +1,37 @@
+{
+  "question_id": "f3137e99edbb27d4cb15d9e6520c730e",
+  "document_id": "db42f6e5a29d64137be36d103f88f114",
+  "page": 1,
+  "image_path": "data/pages/dev/db42f6e5a29d64137be36d103f88f114.png",
+  "question": "What is the average investment income between 2018 and 2019? ",
+  "prediction": [
+    "559",
+    "million"
+  ],
+  "draft": [
+    "559",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 122.883,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/f3137e99edbb27d4cb15d9e6520c730e/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 48.67099999999999
+    },
+    {
+      "record": "runs/reviews/dev30-22991e3efc3c/traces/f3137e99edbb27d4cb15d9e6520c730e/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 38.558
+    }
+  ]
+}

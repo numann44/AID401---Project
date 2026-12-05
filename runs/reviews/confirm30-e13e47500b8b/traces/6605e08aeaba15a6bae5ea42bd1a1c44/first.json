@@ -1,0 +1,88 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect",
+      "action": "inspect",
+      "box": [
+        24,
+        577,
+        976,
+        627
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect\",\n  \"action\": \"inspect\",\n  \"box\": [\n    24,\n    577,\n    976,\n    627\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 34.907,
+    "usage": {
+      "completion_tokens": 51,
+      "prompt_tokens": 1893,
+      "total_tokens": 1944,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    24,
+    577,
+    976,
+    627
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "b687a39070d35e4ed8fe2ea8635b09fa",
+    "page": 1,
+    "box": [
+      0.024,
+      0.577,
+      0.976,
+      0.627
+    ],
+    "crop_path": "runs/reviews/confirm30-e13e47500b8b/crops/6605e08aeaba15a6bae5ea42bd1a1c44/1.png",
+    "size_px": [
+      2154,
+      161
+    ],
+    "sha256": "218668d61a977ea7c5bdc4cb03ff430c13d5500bd319142a8103c85501a2364d",
+    "seconds": 0.024
+  },
+  "layout": [
+    {
+      "text": "North America net revenues increased $710,000 in 2019 compared to 2018 (see #Revenues' above). North America expenses decreased $2.2 million from",
+      "box": [
+        0.03924418209814602,
+        0.09615384158609763,
+        0.9694767481453257,
+        0.3271604992218218
+      ]
+    },
+    {
+      "text": "2018 to 2019 primarily due to a $1.7 million decrease in salary and employee related expenses, $742,000 decrease in professional service expenses, a $584,000",
+      "box": [
+        -1.8485197338160818e-08,
+        0.32692307204505855,
+        0.963662811750701,
+        0.5576923118710254
+      ]
+    },
+    {
+      "text": "decrease in customer service costs and a $498,000 decrease in trade and brand marketing expenses, offset partially by a $1.2 million increase in member acquisition",
+      "box": [
+        0.0014535159753050132,
+        0.5740740704341064,
+        0.9898255536450473,
+        0.8086419716686744
+      ]
+    },
+    {
+      "text": "costs.",
+      "box": [
+        0.0014126959222766325,
+        0.8441206077668159,
+        0.0392849784977086,
+        0.9828024669127456
+      ]
+    }
+  ],
+  "ocr_seconds": 0.623
+}

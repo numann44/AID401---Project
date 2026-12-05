@@ -1,0 +1,18 @@
+{
+  "question_id": "d534bc8beaefb6a159e37407fcd17ee9",
+  "document_id": "1dcc49e0d122ddd39f5df46093f57e4d",
+  "page": 1,
+  "image_path": "data/pages/dev/1dcc49e0d122ddd39f5df46093f57e4d.png",
+  "question": "What was the fair value of derivatives non-current liability in 2019?",
+  "prediction": [
+    "41837",
+    ""
+  ],
+  "answer_source": "unverified_full_page",
+  "fallback_attempted": true,
+  "strict_stop": "insufficient_evidence",
+  "trace_path": "runs/dev-recovery/00acadfa7d19/rereads/d534bc8beaefb6a159e37407fcd17ee9.json",
+  "baseline_item": "runs/dev30-A-500dd8f158ff/items/d534bc8beaefb6a159e37407fcd17ee9.json",
+  "calls": 5,
+  "seconds": 219.956
+}

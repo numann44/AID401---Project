@@ -1,0 +1,74 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "8f9110a2af02383fbae1dd8502df63a0",
+    "page": 1,
+    "box": [
+      0.0,
+      0.677,
+      1.0,
+      0.748
+    ],
+    "crop_path": "runs/reviews/dev30-d3a968cd2de5/crops/4b5b7b3def65b832a683719f6cae1e21/2.png",
+    "size_px": [
+      2473,
+      228
+    ],
+    "sha256": "51266fc92426a6564a62622ae09dff7f64e326054d389c031e1c554726c4a796",
+    "seconds": 0.01
+  },
+  "layout": [
+    {
+      "text": "depreciation on qualifying assets placed in service during fiscal 2019.",
+      "box": [
+        0.08720930005001827,
+        0.06140350870248534,
+        0.5465116302212996,
+        0.24999999993055555
+      ]
+    },
+    {
+      "text": "Included in the deferred tax assets at October 31, 2019, is a federal NOL carryforward of $255.4 million. All of the NOL",
+      "box": [
+        0.08575580929687536,
+        0.4687499999797281,
+        0.879360469639438,
+        0.6718749999797281
+      ]
+    },
+    {
+      "text": "carryforward was incurred subsequent to the enactment of the TCJA and therefore has an indefinite carryforward period. The",
+      "box": [
+        0.0872093062689164,
+        0.6710526315607788,
+        0.908430228469174,
+        0.859649122788849
+      ]
+    },
+    {
+      "text": "Comnan has dionificant deferred tar liahilities nrimaril ralated to nr",
+      "box": [
+        0.08866278488214827,
+        0.874999999981207,
+        0.5494186103103517,
+        0.984374999981207
+      ]
+    },
+    {
+      "text": "nlant and eaiinment which are evnected to",
+      "box": [
+        0.5973837331259928,
+        0.8749999986328125,
+        0.8851744124408675,
+        0.9843749986328125
+      ]
+    }
+  ],
+  "ocr_seconds": 0.419,
+  "box": [
+    0,
+    677,
+    1000,
+    748
+  ]
+}

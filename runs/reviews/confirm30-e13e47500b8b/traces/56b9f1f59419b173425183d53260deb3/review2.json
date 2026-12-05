@@ -1,0 +1,100 @@
+{
+  "reading": {
+    "request_sha256": "a2cf5f4fb77928a56e9a2000d8182eb37588acb2847b5a93dd428c4dd90bc38b",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"191\", \"row\": \"Modules\", \"column\": \"2019 over 2018\", \"scale_quote\": \"Change\", \"period\": \"2019 over 2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"502,001\", \"row\": \"Modules\", \"column\": \"2018\", \"scale_quote\": \"Change\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"1,460,116\", \"row\": \"Modules\", \"column\": \"2019\", \"scale_quote\": \"Change\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The table row 'Modules' under the '2019 over 2018' column heading 'Change' explicitly states '191 %' as the percentage increase from 2018 to 2019. The text below the table confirms this, stating 'Net sales from our modules segment increased by $958.1 million in 2019 primarily due to a 180% increase in the volume of watts sold and a 4% increase in the average selling price per watt.' While the text mentions a 180% increase in volume and a 4% increase in price, the table's calculated percentage change (191%) is the correct answer for the overall percentage increase in modules sales from 2018 to 2019, as it reflects the total change in net sales, not just volume or price. The table is the authoritative source for the percentage change metric requested.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "191",
+          "row": "Modules",
+          "column": "2019 over 2018",
+          "scale_quote": "Change",
+          "period": "2019 over 2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "502,001",
+          "row": "Modules",
+          "column": "2018",
+          "scale_quote": "Change",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "1,460,116",
+          "row": "Modules",
+          "column": "2019",
+          "scale_quote": "Change",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table row 'Modules' under the '2019 over 2018' column heading 'Change' explicitly states '191 %' as the percentage increase from 2018 to 2019. The text below the table confirms this, stating 'Net sales from our modules segment increased by $958.1 million in 2019 primarily due to a 180% increase in the volume of watts sold and a 4% increase in the average selling price per watt.' While the text mentions a 180% increase in volume and a 4% increase in price, the table's calculated percentage change (191%) is the correct answer for the overall percentage increase in modules sales from 2018 to 2019, as it reflects the total change in net sales, not just volume or price. The table is the authoritative source for the percentage change metric requested."
+    },
+    "usage": {
+      "completion_tokens": 442,
+      "prompt_tokens": 3063,
+      "total_tokens": 3505,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 86.035,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "191",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2019 over 2018",
+        "label": "Modules..........",
+        "period_quote": "2019 over 2018",
+        "column": "2019 over 2018",
+        "scale_quote": "(Dollars in thousands)",
+        "value_text": "191 % $",
+        "region_id": "2c83339f86436c7e89a0b4dda295ec05bb7ee3a3bedc1f3fa02f6a8cf17dd03d"
+      },
+      {
+        "value": "502,001",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "Modules..........",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(Dollars in thousands)",
+        "value_text": "502,001",
+        "region_id": "2c83339f86436c7e89a0b4dda295ec05bb7ee3a3bedc1f3fa02f6a8cf17dd03d"
+      },
+      {
+        "value": "1,460,116",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Modules..........",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(Dollars in thousands)",
+        "value_text": "1,460,116",
+        "region_id": "2c83339f86436c7e89a0b4dda295ec05bb7ee3a3bedc1f3fa02f6a8cf17dd03d"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 86.035,
+  "reason": "No calculator call remains."
+}

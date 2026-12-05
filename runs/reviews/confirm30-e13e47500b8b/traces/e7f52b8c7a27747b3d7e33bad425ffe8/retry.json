@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "dd0791fefb35a3d3fd82322d820a303c1c83c1bd1179d18e07e661dc760ad785",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 137, 1000, 448], \"reason\": \"The previous region is adequate except for a heading above it. The table heading 'Contractual Obligations' is necessary to correctly bind the data to its context.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        137,
+        1000,
+        448
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The table heading 'Contractual Obligations' is necessary to correctly bind the data to its context."
+    },
+    "usage": {
+      "completion_tokens": 69,
+      "prompt_tokens": 2418,
+      "total_tokens": 2487,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 11.259,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    488
+  ]
+}

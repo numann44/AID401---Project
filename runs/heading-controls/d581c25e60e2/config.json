@@ -1,0 +1,9 @@
+{
+  "base_config": "runs/dev30-C-985d1706171d/config.json",
+  "base_config_sha256": "4f4b96dc5e3fe0d718c131ce82d032675cf578f29783b2f0e5f413c1cf174941",
+  "pilot_sha256": "edbbe71880b55b1e2dde2a0e9dfba591d583259aebf7cd1cbf0408f85e9e0a58",
+  "script_sha256": "030df30459e9417b906b340ddda52180743bf836ac3b45a24c34a3e3d3b72a8e",
+  "question_id": "62cc75239e8cda1ae5668c5d3a7adb27",
+  "first_crop_minimum_page_y": 0.19,
+  "intervention": "Render only the portion below the cutoff on the first model-selected crop."
+}

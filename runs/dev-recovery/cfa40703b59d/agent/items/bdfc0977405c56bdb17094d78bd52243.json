@@ -1,0 +1,19 @@
+{
+  "question_id": "bdfc0977405c56bdb17094d78bd52243",
+  "document_id": "a439e497dcd9dba6faef30e08235b44a",
+  "page": 1,
+  "image_path": "data/pages/dev/a439e497dcd9dba6faef30e08235b44a.png",
+  "question": "What is the percentage change in the fair value for real estate in 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "answer_source": "unanswered",
+  "fallback_attempted": false,
+  "strict_stop": "no_progress",
+  "trace_path": "runs/dev-recovery/00acadfa7d19/rereads/bdfc0977405c56bdb17094d78bd52243.json",
+  "baseline_item": null,
+  "calls": 3,
+  "seconds": 163.366,
+  "selected_policy": "runs/dev-recovery/00acadfa7d19"
+}

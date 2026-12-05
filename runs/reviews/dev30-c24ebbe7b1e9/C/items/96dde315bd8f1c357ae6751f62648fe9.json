@@ -1,0 +1,58 @@
+{
+  "question_id": "96dde315bd8f1c357ae6751f62648fe9",
+  "document_id": "ee28934335672ebab5b099ae67bbd83c",
+  "page": 1,
+  "image_path": "data/pages/dev/ee28934335672ebab5b099ae67bbd83c.png",
+  "question": "What is the outstanding number of rights at end of period in 2019?",
+  "prediction": [
+    "13477758",
+    ""
+  ],
+  "draft": [
+    "13477758",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 296.153,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/96dde315bd8f1c357ae6751f62648fe9/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 56.048
+    },
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/96dde315bd8f1c357ae6751f62648fe9/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 101.737
+    },
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/96dde315bd8f1c357ae6751f62648fe9/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 41.398
+    },
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/96dde315bd8f1c357ae6751f62648fe9/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.553
+    },
+    {
+      "record": "runs/reviews/dev30-c24ebbe7b1e9/traces/96dde315bd8f1c357ae6751f62648fe9/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 61.095
+    }
+  ]
+}

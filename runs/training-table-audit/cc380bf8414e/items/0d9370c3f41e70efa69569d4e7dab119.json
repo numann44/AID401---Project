@@ -1,0 +1,85 @@
+{
+  "question_id": "0d9370c3f41e70efa69569d4e7dab119",
+  "document_id": "66fb49591d15552196072f9fc5191d5e",
+  "question": "What was the percentage change in allowance for product returns between 2018 and 2019?",
+  "pdf_sha256": "c79458e6ad3e8e29ca2a48a790ca5dd4765f71614966d6add81da836ead22b64",
+  "prediction": [
+    "-156.14",
+    "percent"
+  ],
+  "actions": {
+    "proposal": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "(1,915)",
+          "row_id": 47,
+          "value_id": 59,
+          "period_id": 56,
+          "column_id": 56,
+          "period": "2018",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 43,
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "1,075",
+          "row_id": 47,
+          "value_id": 52,
+          "period_id": 49,
+          "column_id": 49,
+          "period": "2019",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 43,
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "auto"
+    },
+    "verification": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "(1,915)",
+          "scale": "thousand",
+          "unit": "amount",
+          "period": "2018",
+          "label": "Allowance for product returns",
+          "period_quote": "2018",
+          "column": "2018",
+          "scale_quote": "The components of accounts receivable, net are as follows (in thousands):",
+          "value_text": "(1,915)",
+          "region_id": "a072c1f51708117908db67ce0f62e5eb07de9d6f93301d5a778b89e5afeee4fe"
+        },
+        {
+          "value": "1,075",
+          "scale": "thousand",
+          "unit": "amount",
+          "period": "2019",
+          "label": "Allowance for product returns",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "The components of accounts receivable, net are as follows (in thousands):",
+          "value_text": "(1,075",
+          "region_id": "a072c1f51708117908db67ce0f62e5eb07de9d6f93301d5a778b89e5afeee4fe"
+        }
+      ],
+      "operation": "percent_change"
+    },
+    "result": {
+      "ok": true,
+      "answer": "-156.14",
+      "unit": "rate",
+      "scale": "percent",
+      "prediction": [
+        "-156.14",
+        "percent"
+      ]
+    }
+  }
+}

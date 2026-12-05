@@ -1,0 +1,18 @@
+{
+  "decision": {
+    "request_sha256": "33e66caa3acb3b4d8e78e8f3f0bc64b92d447b9b3fe6e41216fabc48a800a9b9",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 220, 1000, 245], \"reason\": \"The text explicitly states the number of antidilutive shares excluded for 2019, but the table row containing this information is not visible in the provided region. The heading 'Weighted average common shares outstanding for the years ended September 30, 2019, 2018, and 2017 were as follows:' is visible, but the actual row with the antidilutive shares data is not. To properly bind the value to its row, period, and unit, I need to inspect the table heading to understand the structure and context of the table",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 155,
+      "prompt_tokens": 2667,
+      "total_tokens": 2822,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 56.63,
+    "finish_reason": "length"
+  },
+  "box": null
+}

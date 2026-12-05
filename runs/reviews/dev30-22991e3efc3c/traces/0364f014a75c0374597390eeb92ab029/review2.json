@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "a47fe20ec529e7a895c232a250d8b0f1b9fa8871b2a2a96db43fbcd927768d2e",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"(19)\", \"row\": \"Forfeited\", \"column\": \"Nonvested at January 1, 2017\", \"scale_quote\": \"in thousands\", \"period\": \"January 1, 2017\", \"unit\": \"shares\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"(41)\", \"row\": \"Forfeited\", \"column\": \"Nonvested at December 29, 2019\", \"scale_quote\": \"in thousands\", \"period\": \"December 29, 2019\", \"unit\": \"shares\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The full-page draft incorrectly references the forfeiture amount for the period between December 30, 2018 and December 29, 2019 as (41) thousand, which is actually the forfeiture amount for the ending balance on December 29, 2019. The correct forfeiture amount for the period between December 30, 2018 and December 29, 2019 is not explicitly stated in the table. The table shows a forfeiture of (18) thousand for the period ending December 30, 2018, and (41) thousand for the period ending December 29, 2019. The average of these two values is (19 + 41) / 2 = 30 thousand. However, the question asks for the average number of nonvested shares forfeited on January 1, 2017 and between December 30, 2018 and December 29, 2019. The table does not provide a direct value for the forfeiture between December 30, 2018 and December 29, 2019. The only values provided are for the beginning and ending balances. Therefore, the correct answer is unknown.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "(19)",
+          "row": "Forfeited",
+          "column": "Nonvested at January 1, 2017",
+          "scale_quote": "in thousands",
+          "period": "January 1, 2017",
+          "unit": "shares",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "(41)",
+          "row": "Forfeited",
+          "column": "Nonvested at December 29, 2019",
+          "scale_quote": "in thousands",
+          "period": "December 29, 2019",
+          "unit": "shares",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The full-page draft incorrectly references the forfeiture amount for the period between December 30, 2018 and December 29, 2019 as (41) thousand, which is actually the forfeiture amount for the ending balance on December 29, 2019. The correct forfeiture amount for the period between December 30, 2018 and December 29, 2019 is not explicitly stated in the table. The table shows a forfeiture of (18) thousand for the period ending December 30, 2018, and (41) thousand for the period ending December 29, 2019. The average of these two values is (19 + 41) / 2 = 30 thousand. However, the question asks for the average number of nonvested shares forfeited on January 1, 2017 and between December 30, 2018 and December 29, 2019. The table does not provide a direct value for the forfeiture between December 30, 2018 and December 29, 2019. The only values provided are for the beginning and ending balances. Therefore, the correct answer is unknown."
+    },
+    "usage": {
+      "completion_tokens": 467,
+      "prompt_tokens": 2112,
+      "total_tokens": 2579,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 69.171,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 69.171,
+  "reason": "The visual reader requests additional source context."
+}

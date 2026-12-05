@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "5f581593813323e06b041afbda910940a6d84bad1126fdc484e99df9e7525f62",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"4\", \"row\": \"Salaries and fees\", \"column\": \"2019\", \"scale_quote\": \"€m\", \"period\": \"2019\", \"unit\": \"EUR\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"4\", \"row\": \"Salaries and fees\", \"column\": \"2018\", \"scale_quote\": \"€m\", \"period\": \"2018\", \"unit\": \"EUR\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"4\", \"row\": \"Salaries and fees\", \"column\": \"2017\", \"scale_quote\": \"€m\", \"period\": \"2017\", \"unit\": \"EUR\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The table row 'Salaries and fees' under 'Directors' shows 4 in the 2019 column, which is labeled '2019 €m'. This matches the full-page draft's assertion that the 2019 salaries and fees are 4 million.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "4",
+          "row": "Salaries and fees",
+          "column": "2019",
+          "scale_quote": "€m",
+          "period": "2019",
+          "unit": "EUR",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "4",
+          "row": "Salaries and fees",
+          "column": "2018",
+          "scale_quote": "€m",
+          "period": "2018",
+          "unit": "EUR",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "4",
+          "row": "Salaries and fees",
+          "column": "2017",
+          "scale_quote": "€m",
+          "period": "2017",
+          "unit": "EUR",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The table row 'Salaries and fees' under 'Directors' shows 4 in the 2019 column, which is labeled '2019 €m'. This matches the full-page draft's assertion that the 2019 salaries and fees are 4 million."
+    },
+    "usage": {
+      "completion_tokens": 278,
+      "prompt_tokens": 1717,
+      "total_tokens": 1995,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 49.917,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 49.917,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

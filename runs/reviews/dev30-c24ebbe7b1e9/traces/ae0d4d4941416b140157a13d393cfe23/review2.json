@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "a232b85e0a5f4eb870b2c5e372baae7ceafc831a641f1aa05f203b3e6fd79f73",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"18,111\", \"row\": \"Other assets(1)\", \"column\": \"2019\", \"scale_quote\": \"Fiscal year-end\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"9,521\", \"row\": \"Other assets(1)\", \"column\": \"2018\", \"scale_quote\": \"Fiscal year-end\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The change in Other assets in 2019 from 2018 is $8,590 (18,111 - 9,521).\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "18,111",
+          "row": "Other assets(1)",
+          "column": "2019",
+          "scale_quote": "Fiscal year-end",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "9,521",
+          "row": "Other assets(1)",
+          "column": "2018",
+          "scale_quote": "Fiscal year-end",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The change in Other assets in 2019 from 2018 is $8,590 (18,111 - 9,521)."
+    },
+    "usage": {
+      "completion_tokens": 209,
+      "prompt_tokens": 1411,
+      "total_tokens": 1620,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 41.322,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 41.322,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

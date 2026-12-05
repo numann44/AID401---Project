@@ -1,0 +1,241 @@
+{
+  "variant": "C",
+  "split": "train2",
+  "manifest_sha256": "3f7d195c440be7f3184103afcc0ef2123fbb0cefc206562c06feb2fbe5befb6c",
+  "sources": {
+    "5234f98bb83149f43344086a551cb9b2": {
+      "png": "265685a126218718dbf83ebe10ff686dc220f9504df3db6e4ac316ed3ddf5715",
+      "pdf": "2232089b5c8affd6e61de275da439299c901674c53a8cd18c0c41c68756273bd"
+    },
+    "1a6355211f4927c88d1a7c1325562cdc": {
+      "png": "d7a7e5cdd9a6779c4dbee82b3d96708ef191388955b8c91beb0297f7e61b6994",
+      "pdf": "21ee42f2b504a54cdc14642ba0efc814f2f01070f49a53445740519bfe03b2e0"
+    }
+  },
+  "dataset_revision": "bc46208b22f0bfe47152c98fd0938d238ce868c2",
+  "model_revision": "f982a07559d4a2f6c8744d840bf6fccab30eea96",
+  "weights": "Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+  "projector": "mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf",
+  "code_sha256": {
+    "run_agent.py": "3c774aee1502ce06ec2ebfb91f52e0957243243f8e38f56d088cf9c3b3b07192",
+    "agent_loop.py": "cfab0aa9d757b4d276a7d22ad9fffdb375332f0d381dfe228d19049fbd07b2c3",
+    "evidence_tools.py": "442170689a48b43926cb182983dfcc667c2daef7138c77cc603ac3ce3613e180",
+    "document_tools.py": "37df74e02b092e23c9063570eea90775461433b56c3762ddda9f1c9af087b085",
+    "financial_tools.py": "a216c7d71d5330d1c99707aec458129ccc2e5475fe972613d2ccf63589475ee9",
+    "ocr_crop.swift": "b683112d467f2a512b76d878d7deeb25e4db9b03d9aa25608ceb769e39357c18",
+    "table_evidence.py": "6ab971b012a73840598d016e461c3e0c74cadd22e7d748c6e11bef37003321c4",
+    "run_examples.py": "e0b139b783d8332aa7fb51924ec5fce5ce1757281b62b832f9b73f8e83480917",
+    "prepare_examples.py": "bcda8d106f6bd9e09ee4fc12e0abe274aa531a2318298ff4a9bb85001db52627"
+  },
+  "llama_cpp": "version: 0.7.0 (build 11669, commit 620d2225c)\nbuilt with AppleClang 21.0.0.21000334 for Darwin arm64",
+  "python": "3.12.13",
+  "macos": "27.2.1",
+  "packages": [
+    "numpy==1.26.4",
+    "pandas==2.2.3",
+    "pillow==11.3.0",
+    "pypdfium2==4.30.0",
+    "python-dateutil==4.0.0",
+    "pytz==2026.6",
+    "scipy==1.15.3",
+    "tzdata==2026.6"
+  ],
+  "server_args": [
+    "--ctx-size",
+    "4096",
+    "--image-max-tokens",
+    "2048",
+    "--parallel",
+    "1"
+  ],
+  "long_edge": 1600,
+  "crop_long_edge": 3200,
+  "first_prompt": "Look at the full financial report page and the question. Locate the requested row or\nparagraph. Name the visible evidence you need. Choose inspect_table for a table row: point to\nthe row including its values and the tool adds surrounding space above and beside it for column\nheadings and the unit caption. Choose inspect for an exact text region such as a self-contained\nparagraph. Return its bounding box on the FULL page in integer coordinates 0..1000, origin top\nleft, in order [left,top,right,bottom].",
+  "decision_prompt": "You are controlling a financial document QA agent. The image is the original FULL page.\nUse actual source IDs from the observations. Decide the next action from the tool feedback.\nanswer: for a supported direct reading set ids to its one source ID. If calculator_result is\npresent and appropriate, submit it using answer with ids=[].\ncalculate: select a named operation and the source IDs in order. For a change use difference\nwith new,old; for percent_change use old,new. Use output_scale=auto unless another scale is requested.\nexpand: when the previous crop shows the relevant row but its date or scale is missing,\nchoose expand with box=[] to zoom out around that row and include the caption and headings above.\ninspect: if a different part of the document is needed and another crop is allowed, choose a new box\non the full page (integers 0..1000). Use inspect_table to include context around a newly located row.\nRead visible_text_excerpt to locate what was missed. Repeating the same view stops the session.\nDo not submit source IDs whose validation failed without resolving the reported problem. abstain when you cannot\nsupport an answer. Use empty lists for unused ids/box, read for an unused operation. Each crop\nuses one tool call, plus one for OCR when available. Calculations and rejected submissions use one.\nGive a short factual observation and purpose for your choice.",
+  "first_schema": {
+    "type": "object",
+    "properties": {
+      "observation": {
+        "type": "string"
+      },
+      "action": {
+        "enum": [
+          "inspect_table",
+          "inspect"
+        ]
+      },
+      "box": {
+        "type": "array",
+        "items": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "minItems": 4,
+        "maxItems": 4
+      }
+    },
+    "required": [
+      "observation",
+      "action",
+      "box"
+    ],
+    "additionalProperties": false
+  },
+  "decision_schema": {
+    "type": "object",
+    "properties": {
+      "observation": {
+        "type": "string"
+      },
+      "action": {
+        "enum": [
+          "answer",
+          "calculate",
+          "expand",
+          "inspect_table",
+          "inspect",
+          "abstain"
+        ]
+      },
+      "box": {
+        "type": "array",
+        "items": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        }
+      },
+      "ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "operation": {
+        "enum": [
+          "read",
+          "sum",
+          "average",
+          "difference",
+          "ratio",
+          "percent_change",
+          "percentage_point_change"
+        ]
+      },
+      "output_scale": {
+        "enum": [
+          "auto",
+          "",
+          "thousand",
+          "million",
+          "billion",
+          "percent"
+        ]
+      }
+    },
+    "required": [
+      "observation",
+      "action",
+      "box",
+      "ids",
+      "operation",
+      "output_scale"
+    ],
+    "additionalProperties": false
+  },
+  "generation": {
+    "temperature": 0,
+    "seed": 401,
+    "max_tokens": 320
+  },
+  "reader_prompt": "Extract source evidence from this image. First read the caption and sentences ABOVE the\ntable. Look for a parenthesis describing the size of ALL amounts. Then read the year headings,\nthe relevant row and its signed numbers. Report the following for EACH operand:\n- scale_quote: copy the words giving the magnitude. Map a visible plural to the singular\n  scale token (thousand, million, billion) and a visible % to percent. Apply a\n  table-wide caption to every applicable row. A sentence above the table is source paragraph.\n  Use unknown only when there is no visible scale. An explicitly unscaled count or ratio has scale \"\".\n- unit_quote: copy the currency symbol or unit words separately. A $ sign elsewhere in the\n  same column applies to the row: unit_quote=\"$\", unit=dollar. A magnitude alone cannot identify\n  a currency. Use amount for a monetary amount without a visible currency, rate for a percentage,\n  and ratio for a multiple.\n- period and period_quote: for a question about years, use only the four-digit year in BOTH\n  fields. For a question about a month, quarter or day, quote the corresponding detail too.\n  Transcribe only headings that can actually be seen. If no period is visible, leave BOTH\n  period and period_quote empty, even when the question names a year. Use not_applicable only\n  for genuinely time-independent quantities.\n- label and value: transcribe the row/phrase, any distinguishing column qualifier, and number as\n  printed. Keep commas, signs and parentheses. Keep partial evidence if context is missing.\nChoose read for one direct value. For arithmetic put operands in operation order: difference\n= minuend then subtrahend (ordinary change: new, old), ratio = numerator, denominator;\npercent_change and percentage_point_change = old, new. Do not calculate. Question: ",
+  "reader_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "operation",
+      "evidence"
+    ],
+    "properties": {
+      "operation": {
+        "enum": [
+          "read",
+          "sum",
+          "average",
+          "difference",
+          "ratio",
+          "percent_change",
+          "percentage_point_change",
+          "unknown"
+        ]
+      },
+      "evidence": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "period": {
+              "type": "string"
+            },
+            "period_quote": {
+              "type": "string"
+            },
+            "value": {
+              "type": "string"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "unit_quote": {
+              "type": "string"
+            },
+            "scale_quote": {
+              "type": "string"
+            },
+            "scale": {
+              "enum": [
+                "unknown",
+                "",
+                "thousand",
+                "million",
+                "billion",
+                "percent"
+              ]
+            },
+            "scale_source": {
+              "enum": [
+                "unknown",
+                "cell",
+                "table_header",
+                "paragraph"
+              ]
+            }
+          },
+          "required": [
+            "label",
+            "period",
+            "period_quote",
+            "value",
+            "unit",
+            "unit_quote",
+            "scale_quote",
+            "scale",
+            "scale_source"
+          ]
+        }
+      }
+    }
+  },
+  "reader_generation": {
+    "temperature": 0,
+    "seed": 401,
+    "max_tokens": 800
+  },
+  "max_tools": 5,
+  "max_crop_attempts": 3
+}

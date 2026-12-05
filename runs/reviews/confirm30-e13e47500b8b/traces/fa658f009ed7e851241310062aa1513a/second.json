@@ -1,0 +1,120 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "5e2992e1d78cef4ae7369ce2eaf8e6e7",
+    "page": 1,
+    "box": [
+      0.037,
+      0.542,
+      0.962,
+      0.737
+    ],
+    "crop_path": "runs/reviews/confirm30-e13e47500b8b/crops/fa658f009ed7e851241310062aa1513a/2.png",
+    "size_px": [
+      2289,
+      625
+    ],
+    "sha256": "273008dc286ee9d96379f95dc676c3ab98c28a1d3da8bf056a6d944584e1ae39",
+    "seconds": 0.044
+  },
+  "layout": [
+    {
+      "box": [
+        0.047805150152342275,
+        0.021818700391198598,
+        0.8656428744632048,
+        0.11144272139119238
+      ],
+      "text": "The results for the year ended December 31, 2017 do not reflect income tax expense because, prior to the"
+    },
+    {
+      "box": [
+        0.04783598706822205,
+        0.10833333231119535,
+        0.9510250606558311,
+        0.19169329133769042
+      ],
+      "text": "Reorganization Transactions, the consolidated GSLLC (and subsequently GS Holdings) pass-through entity was not"
+    },
+    {
+      "box": [
+        0.04669703867737307,
+        0.19583333265464642,
+        0.2357630968404121,
+        0.26677316144810814
+      ],
+      "text": "subject to corporate tax."
+    },
+    {
+      "box": [
+        0.11161732463562914,
+        0.3333333325137374,
+        0.9202733358255853,
+        0.4125000008054083
+      ],
+      "text": "The Company's income before income tax expense of $88,848, $133,514 and $138,668 during the years"
+    },
+    {
+      "box": [
+        0.04667268400573416,
+        0.41468502579396793,
+        0.9294054918148226,
+        0.5031350158196923
+      ],
+      "text": "ended December 31, 2019, 2018 and 2017, respectively, consisted entirely of income earned in the United States."
+    },
+    {
+      "box": [
+        0.1116173248015716,
+        0.5541666660370199,
+        0.7847380283530181,
+        0.6293929714288616
+      ],
+      "text": "Components of income tax expense consisted of the following for the years indicated:"
+    },
+    {
+      "box": [
+        0.7241693812099912,
+        0.7116905566079522,
+        0.9250644657743334,
+        0.7920446926270404
+      ],
+      "text": "Year Ended December 31,"
+    },
+    {
+      "box": [
+        0.7379022318357559,
+        0.8070176892838913,
+        0.7757651944502568,
+        0.8638156431241532
+      ],
+      "text": "2019"
+    },
+    {
+      "box": [
+        0.8701174826701517,
+        0.8120747029178237,
+        0.9077868452339054,
+        0.8629252969234694
+      ],
+      "text": "2018"
+    },
+    {
+      "box": [
+        0.05233440176221434,
+        0.9081669170437049,
+        0.33831902410118814,
+        0.9727218505855848
+      ],
+      "text": "Current income tax expense (benefit):"
+    }
+  ],
+  "ocr_seconds": 0.675,
+  "box": [
+    37,
+    542,
+    962,
+    737
+  ],
+  "reinspection": true
+}

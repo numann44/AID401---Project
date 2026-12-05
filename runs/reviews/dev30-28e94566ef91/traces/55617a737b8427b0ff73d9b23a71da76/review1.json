@@ -1,0 +1,68 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "87,128",
+        "row_id": 10,
+        "value_id": 21,
+        "period_id": 15,
+        "column_id": 15,
+        "period": "FY19",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 14,
+        "scale": ""
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "87,128",
+        "scale": "",
+        "unit": "amount",
+        "period": "FY19",
+        "label": "Total gross emissions (Scope 1 and 2)",
+        "period_quote": "FY19**",
+        "column": "FY19**",
+        "scale_quote": "Emissions reported in tonnes CO,e*",
+        "value_text": "87,128",
+        "region_id": "6dff44c1d18a7ece6aa924594cd27c67392e878e6dfe34d34acf223c65e02dbd"
+      }
+    ],
+    "prediction": [
+      "87128",
+      ""
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 32.497,
+  "judge": {
+    "request_sha256": "e686f4291f5d83ecaeb8d0074546375ae71f1633b2d117cf3c83b1c5814ee15c",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2064,
+      "total_tokens": 2072,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 32.497,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "87128",
+    ""
+  ],
+  "accepted": true
+}

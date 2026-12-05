@@ -1,0 +1,11 @@
+{
+  "question_id": "12d2e5cd1faa642bf48031a1f3e3a553",
+  "document_id": "99be38102c5a5649ff92542975888ffa",
+  "question": "What was the charterhire expenses in 2017?",
+  "pdf_sha256": "256390cc8d8216fe6f33d847913eb5a70b424dffe9c760263cc5b54b789ad8fc",
+  "prediction": [
+    null,
+    ""
+  ],
+  "actions": null
+}

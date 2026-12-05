@@ -1,0 +1,18 @@
+{
+  "raw": "{\n  \"reason\": \"The exact source quote 'The increase of $2.9 million in the valuation allowance in the current fiscal year' directly answers the question 'What was the increase in valuation allowance in current fiscal year?' by providing the specific amount and explicitly stating it is an increase for the current fiscal year. The wording matches the question's request for the increase amount and period.\",\n  \"directly_answers\": true\n}",
+  "accepted": true,
+  "finish_reason": "stop",
+  "seconds": 14.223,
+  "evidence": {
+    "prediction": [
+      "2.9",
+      "million"
+    ],
+    "quote": "The increase of $2.9 million in the valuation allowance in the current fiscal year",
+    "region_id": "fa6d3bb564fd09c1211f53e9836af30d:p1:4c363d237c39",
+    "crop_path": "runs/dev-recovery/00acadfa7d19/crops/13810cb0adb9693515fef4a5d9b05649/2.png",
+    "crop_sha256": "4c363d237c3907076e647b0e8e192f104b7d704ee98b48f41670b3b25885fed6",
+    "unit": "dollar",
+    "scale": "million"
+  }
+}

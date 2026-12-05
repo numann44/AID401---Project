@@ -1,0 +1,109 @@
+{
+  "reading": {
+    "request_sha256": "c741e856b9973db586b085e0bce0c242ee31bf95761cf827e57363ab5aad3571",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"416\", \"row\": \"U.S. government obligations\", \"column\": \"Unrealized Gains\", \"scale_quote\": \"As of December 31, 2018\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"14,650\", \"row\": \"Total\", \"column\": \"Unrealized Gains\", \"scale_quote\": \"As of December 31, 2018\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The table for As of December 31, 2018 shows Unrealized Gains for U.S. government obligations as $416,000 (in thousands) and Total Unrealized Gains as $14,650,000 (in thousands). The percentage is calculated as (416 / 14650) * 100 = 2.84%. The full-page draft correctly states this value.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "416",
+          "row": "U.S. government obligations",
+          "column": "Unrealized Gains",
+          "scale_quote": "As of December 31, 2018",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "14,650",
+          "row": "Total",
+          "column": "Unrealized Gains",
+          "scale_quote": "As of December 31, 2018",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table for As of December 31, 2018 shows Unrealized Gains for U.S. government obligations as $416,000 (in thousands) and Total Unrealized Gains as $14,650,000 (in thousands). The percentage is calculated as (416 / 14650) * 100 = 2.84%. The full-page draft correctly states this value."
+    },
+    "usage": {
+      "completion_tokens": 288,
+      "prompt_tokens": 3316,
+      "total_tokens": 3604,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 75.678,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "416",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "U.S. government obligations",
+        "period_quote": "As of December 31, 2018",
+        "column": "The following tables summarize the unrealized gains and losses related to our restricted investments, by major security",
+        "scale_quote": "type, as of December 31, 2019 and 2018 (in thousands):",
+        "value_text": "416",
+        "region_id": "169be6b1172e7b9d72de860ee94aced63d5d6085ac86bceaad62b843de95d36c"
+      },
+      {
+        "value": "14,650",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "Total.",
+        "period_quote": "As of December 31, 2018",
+        "column": "The following tables summarize the unrealized gains and losses related to our restricted investments, by major security",
+        "scale_quote": "type, as of December 31, 2019 and 2018 (in thousands):",
+        "value_text": "14,650",
+        "region_id": "169be6b1172e7b9d72de860ee94aced63d5d6085ac86bceaad62b843de95d36c"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 82.128,
+  "calculator": {
+    "ok": true,
+    "answer": "3421.63",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "3421.63",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "141143ea135537caad08fb3e7614ba7664eba65a7f6e0f0f29ca930372289f22",
+    "raw": "{\"verdict\": \"insufficient_context\"}",
+    "parsed": {
+      "verdict": "insufficient_context"
+    },
+    "usage": {
+      "completion_tokens": 14,
+      "prompt_tokens": 2522,
+      "total_tokens": 2536,
+      "prompt_tokens_details": {
+        "cached_tokens": 2014
+      }
+    },
+    "seconds": 6.45,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "3421.63",
+    "percent"
+  ],
+  "reason": "Another view is needed to see the source or disambiguate the question."
+}

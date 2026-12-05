@@ -1,0 +1,37 @@
+{
+  "question_id": "65d7d440dfa49d5b225c85ded9aff4ed",
+  "document_id": "354eb1815ff939a06de1e27501c65ece",
+  "page": 1,
+  "image_path": "data/pages/confirm30/354eb1815ff939a06de1e27501c65ece.png",
+  "question": "What is the income from Swiss in 2017?",
+  "prediction": [
+    "161544",
+    "thousand"
+  ],
+  "draft": [
+    "161544",
+    ""
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 103.127,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/65d7d440dfa49d5b225c85ded9aff4ed/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.497
+    },
+    {
+      "record": "runs/reviews/confirm30-e13e47500b8b/traces/65d7d440dfa49d5b225c85ded9aff4ed/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 37.263
+    }
+  ]
+}

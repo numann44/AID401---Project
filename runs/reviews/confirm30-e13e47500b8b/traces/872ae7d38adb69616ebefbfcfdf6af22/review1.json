@@ -1,0 +1,82 @@
+{
+  "reading": {
+    "request_sha256": "d3360b9cd43a1f75c1666a0a3f15369a5602452b6433b4e1391dbb453a7a2a44",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"103.6\", \"row\": \"Income before Income Taxes\", \"column\": \"April 27, 2019 (1)\", \"scale_quote\": \"(In Millions, Except Percentages and Per Share Amounts) \",\"period\": \"Fiscal Year Ended April 27, 2019 (1)\",\"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"123.8\", \"row\": \"Income before Income Taxes\", \"column\": \"April 28, 2018 (2)\", \"scale_quote\": \"(In Millions, Except Percentages and Per Share Amounts) \",\"period\": \"Fiscal Year Ended April 28, 2018 (2)\",\"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"115.9\", \"row\": \"Income before Income Taxes\", \"column\": \"April 29, 2017 (3)\", \"scale_quote\": \"(In Millions, Except Percentages and Per Share Amounts) \",\"period\": \"Fiscal Year Ended April 29, 2017 (3)\",\"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"110.9\", \"row\": \"Income before Income Taxes\", \"column\": \"April 30, 2016 (4)\", \"scale_quote\": \"(In Millions, Except Percentages and Per Share Amounts) \",\"period\": \"Fiscal Year Ended April 30, 2016 (4)\",\"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"120.8\", \"row\": \"Income before Income Taxes\", \"column\": \"May 2, 2015 (5)\", \"scale_quote\": \"(In Millions, Except Percentages and Per Share Amounts) \",\"period\": \"Fiscal Year Ended May 2, 2015 (5)\",\"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The table does not list a specific pre-tax legal expense for Hetronic litigation for fiscal 2016. The footnote (1) mentions fiscal 2019 and fiscal 2018 expenses, but not fiscal 2016. Footnote (2) discusses fiscal 2018, and footnote (1) discusses fiscal 2019. There is no mention of fiscal 2016 in the footnotes or in the main table.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "103.6",
+          "row": "Income before Income Taxes",
+          "column": "April 27, 2019 (1)",
+          "scale_quote": "(In Millions, Except Percentages and Per Share Amounts) ",
+          "period": "Fiscal Year Ended April 27, 2019 (1)",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "123.8",
+          "row": "Income before Income Taxes",
+          "column": "April 28, 2018 (2)",
+          "scale_quote": "(In Millions, Except Percentages and Per Share Amounts) ",
+          "period": "Fiscal Year Ended April 28, 2018 (2)",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "115.9",
+          "row": "Income before Income Taxes",
+          "column": "April 29, 2017 (3)",
+          "scale_quote": "(In Millions, Except Percentages and Per Share Amounts) ",
+          "period": "Fiscal Year Ended April 29, 2017 (3)",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "110.9",
+          "row": "Income before Income Taxes",
+          "column": "April 30, 2016 (4)",
+          "scale_quote": "(In Millions, Except Percentages and Per Share Amounts) ",
+          "period": "Fiscal Year Ended April 30, 2016 (4)",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "120.8",
+          "row": "Income before Income Taxes",
+          "column": "May 2, 2015 (5)",
+          "scale_quote": "(In Millions, Except Percentages and Per Share Amounts) ",
+          "period": "Fiscal Year Ended May 2, 2015 (5)",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The table does not list a specific pre-tax legal expense for Hetronic litigation for fiscal 2016. The footnote (1) mentions fiscal 2019 and fiscal 2018 expenses, but not fiscal 2016. Footnote (2) discusses fiscal 2018, and footnote (1) discusses fiscal 2019. There is no mention of fiscal 2016 in the footnotes or in the main table."
+    },
+    "usage": {
+      "completion_tokens": 615,
+      "prompt_tokens": 2852,
+      "total_tokens": 3467,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 99.357,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 99.357,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,32 @@
+{
+  "split": "train2",
+  "questions": 2,
+  "correct": 2,
+  "exact_match": 1.0,
+  "f1": 1.0,
+  "metric_revision": "870accc41953dcde885aabeb963d94aabdc0fbc3",
+  "items": {
+    "6a975fc1177a270b3c97d52577eafef7": {
+      "answer": "37.8",
+      "scale": "million",
+      "reference": [
+        "37.8"
+      ],
+      "reference_scale": "million",
+      "exact_match": 1.0
+    },
+    "7928b32690d0fee58874309708bd6d09": {
+      "answer": "-1893",
+      "scale": "thousand",
+      "reference": -1893,
+      "reference_scale": "thousand",
+      "exact_match": 1.0
+    }
+  },
+  "timing": {
+    "total_request_seconds": 227.382,
+    "mean_seconds": 113.691,
+    "median_seconds": 113.691,
+    "model_calls": 7
+  }
+}

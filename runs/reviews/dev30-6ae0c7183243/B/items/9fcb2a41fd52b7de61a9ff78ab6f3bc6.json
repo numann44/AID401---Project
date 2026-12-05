@@ -1,0 +1,37 @@
+{
+  "question_id": "9fcb2a41fd52b7de61a9ff78ab6f3bc6",
+  "document_id": "2eb8a980ff3bad122310a5878d3dab80",
+  "page": 1,
+  "image_path": "data/pages/dev/2eb8a980ff3bad122310a5878d3dab80.png",
+  "question": "How much is the 2019 salaries and fees ?",
+  "prediction": [
+    "4",
+    "million"
+  ],
+  "draft": [
+    "4",
+    "million"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 2,
+  "seconds": 85.451,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-6ae0c7183243/traces/9fcb2a41fd52b7de61a9ff78ab6f3bc6/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 52.074999999999996
+    },
+    {
+      "record": "runs/reviews/dev30-6ae0c7183243/traces/9fcb2a41fd52b7de61a9ff78ab6f3bc6/review1.json",
+      "kind": "review",
+      "calls": 0,
+      "tools": 0,
+      "seconds": 0.0
+    }
+  ]
+}

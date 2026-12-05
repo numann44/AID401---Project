@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "be9ff700872ba372fafe27c11093b00da3eb01019b59488680e47933f5531178",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"18,111\", \"row\": \"Other assets(1)\", \"column\": \"2019\", \"scale_quote\": \"Other assets(1)\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"9,521\", \"row\": \"Other assets(1)\", \"column\": \"2018\", \"scale_quote\": \"Other assets(1)\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The change in Other assets in 2019 from 2018 is 8,590 thousand dollars, calculated as 18,111 minus 9,521.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "18,111",
+          "row": "Other assets(1)",
+          "column": "2019",
+          "scale_quote": "Other assets(1)",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "9,521",
+          "row": "Other assets(1)",
+          "column": "2018",
+          "scale_quote": "Other assets(1)",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The change in Other assets in 2019 from 2018 is 8,590 thousand dollars, calculated as 18,111 minus 9,521."
+    },
+    "usage": {
+      "completion_tokens": 219,
+      "prompt_tokens": 1329,
+      "total_tokens": 1548,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 37.564,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 37.564,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

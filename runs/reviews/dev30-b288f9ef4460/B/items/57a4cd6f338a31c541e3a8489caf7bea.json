@@ -1,0 +1,37 @@
+{
+  "question_id": "57a4cd6f338a31c541e3a8489caf7bea",
+  "document_id": "c0f59dc0805b69629226d293243600c6",
+  "page": 1,
+  "image_path": "data/pages/dev/c0f59dc0805b69629226d293243600c6.png",
+  "question": "What were the total Assets as reported?",
+  "prediction": [
+    "64509",
+    ""
+  ],
+  "draft": [
+    "64509",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 113.879,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-b288f9ef4460/traces/57a4cd6f338a31c541e3a8489caf7bea/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.262
+    },
+    {
+      "record": "runs/reviews/dev30-b288f9ef4460/traces/57a4cd6f338a31c541e3a8489caf7bea/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 52.064
+    }
+  ]
+}

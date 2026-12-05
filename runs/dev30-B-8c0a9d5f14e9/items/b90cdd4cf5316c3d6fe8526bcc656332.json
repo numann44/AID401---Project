@@ -1,0 +1,698 @@
+{
+  "question_id": "b90cdd4cf5316c3d6fe8526bcc656332",
+  "document_id": "2d0a18481b593ddb25ad895e642c8b6c",
+  "page": 1,
+  "image_path": "data/pages/dev/2d0a18481b593ddb25ad895e642c8b6c.png",
+  "question": "What is the percentage change in the company's 2018 and 2019 income tax expense?",
+  "prediction": [
+    "38.23",
+    "percent"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_calculation",
+  "calls": 4,
+  "tools_used": 3,
+  "crop_attempts": 1,
+  "seconds": 83.307,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            97,
+            150,
+            897,
+            267
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    97,\n    150,\n    897,\n    267\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 24.023,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2096,
+          "total_tokens": 2149,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        0,
+        1000,
+        342
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "2d0a18481b593ddb25ad895e642c8b6c",
+          "page": 1,
+          "box": [
+            0.0,
+            0.0,
+            1.0,
+            0.342
+          ],
+          "crop_path": "runs/dev30-B-8c0a9d5f14e9/crops/b90cdd4cf5316c3d6fe8526bcc656332/1.png",
+          "size_px": [
+            2473,
+            1095
+          ],
+          "seconds": 0.038,
+          "sha256": "c07759181bac203ba20fbc82bb7c671cbd76474f71283d7ff8fd41aebfab0110"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"percent_change\",\n  \"evidence\": [\n    {\n      \"label\": \"Income tax expense\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"1,609,000\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"paragraph\"\n    },\n    {\n      \"label\": \"Income tax expense\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"1,164,000\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "percent_change",
+            "evidence": [
+              {
+                "label": "Income tax expense",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "1,609,000",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac"
+              },
+              {
+                "label": "Income tax expense",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "1,164,000",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "paragraph",
+                "region_id": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac"
+              }
+            ]
+          },
+          "region_id": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac",
+          "usage": {
+            "completion_tokens": 197,
+            "prompt_tokens": 2458,
+            "total_tokens": 2655,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 37.944
+        },
+        "ocr": {
+          "region_id": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac",
+          "lines": [
+            "7. INCOME TAXES:",
+            "The components of income tax expense from operations for fiscal 2019 and fiscal 2018 consisted of the following:",
+            "Current: Federal",
+            "Current: State",
+            "Deferred: Federal",
+            "Deferred: State",
+            "Income tax expense",
+            "2019",
+            "$ 1,139,927",
+            "428,501ł",
+            "1,568,428",
+            "34,466",
+            "6,106",
+            "40,572",
+            "$ 1,609,000",
+            "2018",
+            "$ 1,294,253",
+            "423,209",
+            "1,717,46źął",
+            "(470,166łą",
+            "(83,296)",
+            "(553,462)",
+            "$",
+            "1,164,000",
+            "The difference between the Company's income tax expense in the accompanying consolidated financial statements and",
+            "that which would be calculated using the statutory income tax rate of approximately 21% and 24% for fiscal 2019 and",
+            "fiscal 2018, respectively, on income before income taxes is as follows:"
+          ],
+          "layout": [
+            {
+              "text": "7. INCOME TAXES:",
+              "box": [
+                0.10174418495120852,
+                0.2360655745882182,
+                0.25581395440114413,
+                0.27868852367331454
+              ]
+            },
+            {
+              "text": "The components of income tax expense from operations for fiscal 2019 and fiscal 2018 consisted of the following:",
+              "box": [
+                0.10174417917393114,
+                0.32459016478974134,
+                0.854651169687775,
+                0.3672131138748378
+              ]
+            },
+            {
+              "text": "Current: Federal",
+              "box": [
+                0.10174418339202636,
+                0.45245901576425474,
+                0.21220930483471784,
+                0.4885245907443849
+              ]
+            },
+            {
+              "text": "Current: State",
+              "box": [
+                0.10029069858050368,
+                0.4950819675768856,
+                0.1962209291305681,
+                0.5282846714287386
+              ]
+            },
+            {
+              "text": "Deferred: Federal",
+              "box": [
+                0.10174418738879673,
+                0.5836065577491357,
+                0.2209302310317459,
+                0.6167883207925046
+              ]
+            },
+            {
+              "text": "Deferred: State",
+              "box": [
+                0.10174418552216055,
+                0.6259124083732179,
+                0.2034883724292758,
+                0.6590163930110701
+              ]
+            },
+            {
+              "text": "Income tax expense",
+              "box": [
+                0.0986966095193186,
+                0.7144850260234518,
+                0.23414820158461014,
+                0.7518600915554957
+              ]
+            },
+            {
+              "text": "2019",
+              "box": [
+                0.7209302332777028,
+                0.41311475339286363,
+                0.7499999996438087,
+                0.4426229507874644
+              ]
+            },
+            {
+              "text": "$ 1,139,927",
+              "box": [
+                0.6874477180410012,
+                0.4486263960638668,
+                0.782029025997262,
+                0.4956358989481121
+              ]
+            },
+            {
+              "text": "428,501ł",
+              "box": [
+                0.7234508037273383,
+                0.4892494326388801,
+                0.7809096612459222,
+                0.5402587639452819
+              ]
+            },
+            {
+              "text": "1,568,428",
+              "box": [
+                0.7122093035508454,
+                0.5344262292972216,
+                0.7819767428294997,
+                0.5803278689153643
+              ]
+            },
+            {
+              "text": "34,466",
+              "box": [
+                0.7324632270369676,
+                0.579761465422177,
+                0.7820716565347998,
+                0.62351722296982
+              ]
+            },
+            {
+              "text": "6,106",
+              "box": [
+                0.7411891521407786,
+                0.6225103638874863,
+                0.7820666616626577,
+                0.6660142261153229
+              ]
+            },
+            {
+              "text": "40,572",
+              "box": [
+                0.7325018288598513,
+                0.6652635424467351,
+                0.7820330546826268,
+                0.7117856377023432
+              ]
+            },
+            {
+              "text": "$ 1,609,000",
+              "box": [
+                0.6873586536066454,
+                0.7066676414451203,
+                0.7821180897306159,
+                0.7556274378912036
+              ]
+            },
+            {
+              "text": "2018",
+              "box": [
+                0.8343023260504231,
+                0.41639344235136844,
+                0.8633720924165291,
+                0.4426229509532045
+              ]
+            },
+            {
+              "text": "$ 1,294,253",
+              "box": [
+                0.8006437972392492,
+                0.44655814200958877,
+                0.8954590691826954,
+                0.4932128502036254
+              ]
+            },
+            {
+              "text": "423,209",
+              "box": [
+                0.8371853943973938,
+                0.4916487449661212,
+                0.8953727449920154,
+                0.5378594516351699
+              ]
+            },
+            {
+              "text": "1,717,46źął",
+              "box": [
+                0.8255323606430699,
+                0.5340440825601601,
+                0.8953978718719597,
+                0.580710015570512
+              ]
+            },
+            {
+              "text": "(470,166łą",
+              "box": [
+                0.8313953473301957,
+                0.5803278686534895,
+                0.8997093036872464,
+                0.6262295082716323
+              ]
+            },
+            {
+              "text": "(83,296)",
+              "box": [
+                0.8386627909797598,
+                0.6229508204833363,
+                0.899709301890497,
+                0.6655737695684326
+              ]
+            },
+            {
+              "text": "(553,462)",
+              "box": [
+                0.8313953473301957,
+                0.6655737713014926,
+                0.8997093036872464,
+                0.708196720386589
+              ]
+            },
+            {
+              "text": "$",
+              "box": [
+                0.8008720931388384,
+                0.7114754106108723,
+                0.8110465113669756,
+                0.7475409821104392
+              ]
+            },
+            {
+              "text": "1,164,000",
+              "box": [
+                0.8196702052673227,
+                0.7073680894028871,
+                0.8954460733678337,
+                0.7549269922268991
+              ]
+            },
+            {
+              "text": "The difference between the Company's income tax expense in the accompanying consolidated financial statements and",
+              "box": [
+                0.09999998827870271,
+                0.8411214948106764,
+                0.895833344637964,
+                0.8878504677816806
+              ]
+            },
+            {
+              "text": "that which would be calculated using the statutory income tax rate of approximately 21% and 24% for fiscal 2019 and",
+              "box": [
+                0.1017441779909672,
+                0.8914233582053575,
+                0.8968023335904518,
+                0.9245901635283804
+              ]
+            },
+            {
+              "text": "fiscal 2018, respectively, on income before income taxes is as follows:",
+              "box": [
+                0.10174419457090512,
+                0.9311475418418257,
+                0.5668604564286001,
+                0.973770490926922
+              ]
+            }
+          ],
+          "seconds": 0.689
+        }
+      },
+      "feedback": {
+        "operation_read": "percent_change",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "operand_order",
+              "message": "For percent_change, supply 2018 first, then 2019.",
+              "operand": null
+            }
+          ],
+          "shared_scale": {
+            "region": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac",
+            "row": "Income tax expense",
+            "cells": [
+              {
+                "year": "2019",
+                "printed": "$1,609,000",
+                "symbol": "$"
+              },
+              {
+                "year": "2018",
+                "printed": "$1,164,000",
+                "symbol": "$"
+              }
+            ]
+          }
+        },
+        "visible_text_excerpt": "7. INCOME TAXES: | The components of income tax expense from operations for fiscal 2019 and fiscal 2018 consisted of the following: | Current: Federal | Current: State | Deferred: Federal | Deferred: State | Income tax expense | 2019 | $ 1,139,927 | 428,501ł | 1,568,428 | 34,466 | 6,106 | 40,572 | $ 1,609,000 | 2018 | $ 1,294,253 | 423,209 | 1,717,46źął | (470,166łą | (83,296) | (553,462) | $ | 1,164,000 | The difference between the Company's income tax expense in the accompa"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 62.7,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac",
+            "box": [
+              0,
+              0,
+              1000,
+              342
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Income tax expense",
+            "period": "2019",
+            "value": "1,609,000",
+            "unit": "dollar",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Income tax expense",
+            "period": "2018",
+            "value": "1,164,000",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "percent_change",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "operand_order",
+                "message": "For percent_change, supply 2018 first, then 2019.",
+                "operand": null
+              }
+            ],
+            "shared_scale": {
+              "region": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac",
+              "row": "Income tax expense",
+              "cells": [
+                {
+                  "year": "2019",
+                  "printed": "$1,609,000",
+                  "symbol": "$"
+                },
+                {
+                  "year": "2018",
+                  "printed": "$1,164,000",
+                  "symbol": "$"
+                }
+              ]
+            }
+          },
+          "visible_text_excerpt": "7. INCOME TAXES: | The components of income tax expense from operations for fiscal 2019 and fiscal 2018 consisted of the following: | Current: Federal | Current: State | Deferred: Federal | Deferred: State | Income tax expense | 2019 | $ 1,139,927 | 428,501ł | 1,568,428 | 34,466 | 6,106 | 40,572 | $ 1,609,000 | 2018 | $ 1,294,253 | 423,209 | 1,717,46źął | (470,166łą | (83,296) | (553,462) | $ | 1,164,000 | The difference between the Company's income tax expense in the accompa"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The income tax expense for 2019 is $1,609,000 and for 2018 is $1,164,000. The percent change calculation requires the 2018 value as the base and the 2019 value as the new value.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v2",
+            "r1v1"
+          ],
+          "operation": "percent_change",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The income tax expense for 2019 is $1,609,000 and for 2018 is $1,164,000. The percent change calculation requires the 2018 value as the base and the 2019 value as the new value.\", \"action\": \"calculate\", \"box\": [], \"ids\": [\"r1v2\", \"r1v1\"], \"operation\": \"percent_change\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 12.763,
+        "usage": {
+          "completion_tokens": 112,
+          "prompt_tokens": 2863,
+          "total_tokens": 2975,
+          "prompt_tokens_details": {
+            "cached_tokens": 1955
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "answer": "38.23",
+        "unit": "rate",
+        "scale": "percent",
+        "shared_scale": {
+          "region": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac",
+          "row": "Income tax expense",
+          "cells": [
+            {
+              "year": "2018",
+              "printed": "$1,164,000",
+              "symbol": "$"
+            },
+            {
+              "year": "2019",
+              "printed": "$1,609,000",
+              "symbol": "$"
+            }
+          ]
+        }
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 75.464,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac",
+            "box": [
+              0,
+              0,
+              1000,
+              342
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Income tax expense",
+            "period": "2019",
+            "value": "1,609,000",
+            "unit": "dollar",
+            "scale": "thousand"
+          },
+          "r1v2": {
+            "label": "Income tax expense",
+            "period": "2018",
+            "value": "1,164,000",
+            "unit": "dollar",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "ok": true,
+          "answer": "38.23",
+          "unit": "rate",
+          "scale": "percent",
+          "shared_scale": {
+            "region": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac",
+            "row": "Income tax expense",
+            "cells": [
+              {
+                "year": "2018",
+                "printed": "$1,164,000",
+                "symbol": "$"
+              },
+              {
+                "year": "2019",
+                "printed": "$1,609,000",
+                "symbol": "$"
+              }
+            ]
+          }
+        },
+        "calculator_result": {
+          "ids": [
+            "r1v2",
+            "r1v1"
+          ],
+          "operation": "percent_change",
+          "ok": true,
+          "answer": "38.23",
+          "unit": "rate",
+          "scale": "percent",
+          "shared_scale": {
+            "region": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac",
+            "row": "Income tax expense",
+            "cells": [
+              {
+                "year": "2018",
+                "printed": "$1,164,000",
+                "symbol": "$"
+              },
+              {
+                "year": "2019",
+                "printed": "$1,609,000",
+                "symbol": "$"
+              }
+            ]
+          }
+        },
+        "tools_left": 2,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The percentage change in the company's income tax expense from 2018 to 2019 is 38.23%.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v2",
+            "r1v1"
+          ],
+          "operation": "percent_change",
+          "output_scale": "percent"
+        },
+        "raw": "{\n  \"observation\": \"The percentage change in the company's income tax expense from 2018 to 2019 is 38.23%.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v2\", \"r1v1\"],\n  \"operation\": \"percent_change\",\n  \"output_scale\": \"percent\"\n}",
+        "finish_reason": "stop",
+        "seconds": 7.841,
+        "usage": {
+          "completion_tokens": 87,
+          "prompt_tokens": 2709,
+          "total_tokens": 2796,
+          "prompt_tokens_details": {
+            "cached_tokens": 2421
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "calculator_result": {
+          "ids": [
+            "r1v2",
+            "r1v1"
+          ],
+          "operation": "percent_change",
+          "ok": true,
+          "answer": "38.23",
+          "unit": "rate",
+          "scale": "percent",
+          "shared_scale": {
+            "region": "2d0a18481b593ddb25ad895e642c8b6c:p1:c07759181bac",
+            "row": "Income tax expense",
+            "cells": [
+              {
+                "year": "2018",
+                "printed": "$1,164,000",
+                "symbol": "$"
+              },
+              {
+                "year": "2019",
+                "printed": "$1,609,000",
+                "symbol": "$"
+              }
+            ]
+          }
+        }
+      },
+      "tool_cost": 0,
+      "tools_used": 3,
+      "elapsed_seconds": 83.307,
+      "stop_reason": "verified_calculation"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "19,694",
+        "row_id": 51,
+        "value_id": 58,
+        "period_id": 44,
+        "column_id": 44,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 30,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "19,694",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Total assets",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(in millions)",
+        "value_text": "$ 19,694",
+        "region_id": "0eeb65246dc5f6cc4a41fe9d717a145c3feb524fb44a5fda98f967ff345d86e8"
+      }
+    ],
+    "prediction": [
+      "19694",
+      "million"
+    ]
+  },
+  "calls": 0,
+  "tools": 0,
+  "seconds": 0.0,
+  "candidate": [
+    "19694",
+    "million"
+  ],
+  "accepted": true,
+  "corroborated_draft": true
+}

@@ -1,0 +1,100 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "difference",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "25,600",
+        "row_id": 20,
+        "value_id": 22,
+        "period_id": 4,
+        "column_id": 4,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 1,
+        "scale": "thousand"
+      },
+      {
+        "kind": "table",
+        "printed": "26,700",
+        "row_id": 20,
+        "value_id": 23,
+        "period_id": 5,
+        "column_id": 5,
+        "period": "2017",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 1,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "25,600",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Total debt (2)",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(In thousands)",
+        "value_text": "$25,600",
+        "region_id": "bc07cb8d518ce9dd37cdbe1d638ed08f81917349ea22c47766bb914f57e78cd2"
+      },
+      {
+        "value": "26,700",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2017",
+        "label": "Total debt (2)",
+        "period_quote": "2017",
+        "column": "2017",
+        "scale_quote": "(In thousands)",
+        "value_text": "$26,700",
+        "region_id": "bc07cb8d518ce9dd37cdbe1d638ed08f81917349ea22c47766bb914f57e78cd2"
+      }
+    ],
+    "operation": "difference"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 39.485,
+  "calculator": {
+    "ok": true,
+    "answer": "-1100",
+    "unit": "amount",
+    "scale": "thousand",
+    "prediction": [
+      "-1100",
+      "thousand"
+    ]
+  },
+  "judge": {
+    "request_sha256": "49dd475c2556cf14dea8ef78d630b47e895ee66032431dc895f69e23fc1828da",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2414,
+      "total_tokens": 2422,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 39.485,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "-1100",
+    "thousand"
+  ],
+  "accepted": true
+}

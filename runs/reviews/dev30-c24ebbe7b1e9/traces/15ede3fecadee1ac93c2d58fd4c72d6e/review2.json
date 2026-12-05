@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "792f01f08ebe3afedb8353f764c9047e221ecc3ce5e6dbda3579cf0af9c5169f",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"148,599\", \"row\": \"Income from vessel operations\", \"column\": \"2018\", \"scale_quote\": \"(in thousands of U.S. dollars, except calendar-ship-days) \",\n\n\"period\": \"2018\", \"unit\": \"amount\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"148,599\", \"row\": \"Income from vessel operations\", \"column\": \"2018\", \"scale_quote\": \"(in thousands of U.S. dollars, except calendar-ship-days) \",\n\n\"period\": \"2018\", \"unit\": \"amount\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The full-page draft correctly identifies the value as 148,599 (in thousands of U.S. dollars) for 2018. The OCR has minor errors in the last two rows (e.g., '148,59ął' and '299,25ššŚ'), but these are typographical artifacts and do not affect the correct value for 'Income from vessel operations' in 2018, which is explicitly stated as 148,599 in the table. The full-page draft is accurate.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "148,599",
+          "row": "Income from vessel operations",
+          "column": "2018",
+          "scale_quote": "(in thousands of U.S. dollars, except calendar-ship-days) ",
+          "period": "2018",
+          "unit": "amount",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "148,599",
+          "row": "Income from vessel operations",
+          "column": "2018",
+          "scale_quote": "(in thousands of U.S. dollars, except calendar-ship-days) ",
+          "period": "2018",
+          "unit": "amount",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The full-page draft correctly identifies the value as 148,599 (in thousands of U.S. dollars) for 2018. The OCR has minor errors in the last two rows (e.g., '148,59ął' and '299,25ššŚ'), but these are typographical artifacts and do not affect the correct value for 'Income from vessel operations' in 2018, which is explicitly stated as 148,599 in the table. The full-page draft is accurate."
+    },
+    "usage": {
+      "completion_tokens": 323,
+      "prompt_tokens": 2792,
+      "total_tokens": 3115,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 74.345,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 74.345,
+  "reason": "The visual reader requests additional source context."
+}

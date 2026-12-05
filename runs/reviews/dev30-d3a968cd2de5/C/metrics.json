@@ -1,0 +1,574 @@
+{
+  "split": "dev30",
+  "metric_revision": "870accc41953dcde885aabeb963d94aabdc0fbc3",
+  "correct": 21,
+  "questions": 30,
+  "exact_match": 0.7,
+  "by_group": {
+    "direct": {
+      "correct": 12,
+      "questions": 15
+    },
+    "arithmetic": {
+      "correct": 9,
+      "questions": 15
+    }
+  },
+  "unanswered": 0,
+  "scale_only_recoverable": 3,
+  "performed_actions": {
+    "render": 47,
+    "ocr": 47,
+    "reading": 34,
+    "second_region": 17,
+    "judge": 12,
+    "draft_formula": 2,
+    "calculator": 9,
+    "matched_annual_row": 11
+  },
+  "answer_sources": {
+    "draft": 17,
+    "source_review": 13
+  },
+  "model_calls": 124,
+  "median_model_calls": 5.0,
+  "charged_tools": 103,
+  "total_seconds": 5715.923,
+  "median_seconds": 202.377,
+  "evidence_only": {
+    "correct": 13,
+    "questions": 30,
+    "unanswered": 17,
+    "exact_match": 0.43333333333333335,
+    "precision_among_verified": 1.0
+  },
+  "items": {
+    "13810cb0adb9693515fef4a5d9b05649": {
+      "exact_match": 1,
+      "prediction": [
+        "2900",
+        "thousand"
+      ],
+      "group": "direct",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1,
+        "judge": 1
+      },
+      "first_review_issue": "The visual reader requests additional source context."
+    },
+    "b90cdd4cf5316c3d6fe8526bcc656332": {
+      "exact_match": 1,
+      "prediction": [
+        "38.23",
+        "percent"
+      ],
+      "group": "arithmetic",
+      "answer_source": "source_review",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 1,
+        "ocr": 1,
+        "draft_formula": 1,
+        "judge": 1,
+        "calculator": 1
+      },
+      "first_review_issue": null
+    },
+    "57a4cd6f338a31c541e3a8489caf7bea": {
+      "exact_match": 0,
+      "prediction": [
+        "64509",
+        ""
+      ],
+      "group": "arithmetic",
+      "answer_source": "draft",
+      "scale_only_matches": [
+        "thousand"
+      ],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1
+      },
+      "first_review_issue": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+    },
+    "bdfc0977405c56bdb17094d78bd52243": {
+      "exact_match": 1,
+      "prediction": [
+        "25.07",
+        "percent"
+      ],
+      "group": "arithmetic",
+      "answer_source": "source_review",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 1,
+        "ocr": 1,
+        "draft_formula": 1,
+        "judge": 1,
+        "calculator": 1
+      },
+      "first_review_issue": null
+    },
+    "ae0d4d4941416b140157a13d393cfe23": {
+      "exact_match": 0,
+      "prediction": [
+        "29215",
+        "thousand"
+      ],
+      "group": "arithmetic",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "matched_annual_row": 1,
+        "judge": 1,
+        "calculator": 1,
+        "second_region": 1,
+        "reading": 1
+      },
+      "first_review_issue": "Incomplete model judgment."
+    },
+    "62cc75239e8cda1ae5668c5d3a7adb27": {
+      "exact_match": 1,
+      "prediction": [
+        "439606",
+        "thousand"
+      ],
+      "group": "direct",
+      "answer_source": "source_review",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 1,
+        "ocr": 1,
+        "matched_annual_row": 1,
+        "judge": 1
+      },
+      "first_review_issue": null
+    },
+    "15ede3fecadee1ac93c2d58fd4c72d6e": {
+      "exact_match": 0,
+      "prediction": [
+        "148599",
+        "thousand"
+      ],
+      "group": "direct",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 1,
+        "ocr": 1,
+        "reading": 1
+      },
+      "first_review_issue": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+    },
+    "0364f014a75c0374597390eeb92ab029": {
+      "exact_match": 1,
+      "prediction": [
+        "30",
+        "thousand"
+      ],
+      "group": "arithmetic",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1
+      },
+      "first_review_issue": "The visual reader requests additional source context."
+    },
+    "55617a737b8427b0ff73d9b23a71da76": {
+      "exact_match": 1,
+      "prediction": [
+        "87128",
+        ""
+      ],
+      "group": "direct",
+      "answer_source": "source_review",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 1,
+        "ocr": 1,
+        "matched_annual_row": 1,
+        "judge": 1
+      },
+      "first_review_issue": null
+    },
+    "1eb127e42e0d7aa90d3aea0eb58fc69a": {
+      "exact_match": 1,
+      "prediction": [
+        "9.7",
+        "million"
+      ],
+      "group": "arithmetic",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1
+      },
+      "first_review_issue": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+    },
+    "574ef06eba1d1aadbcf91abebc29badd": {
+      "exact_match": 0,
+      "prediction": [
+        "2000",
+        "million"
+      ],
+      "group": "arithmetic",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1
+      },
+      "first_review_issue": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+    },
+    "56cd1a7ae45aeebbbf8da9d0e9f72134": {
+      "exact_match": 1,
+      "prediction": [
+        "268000",
+        ""
+      ],
+      "group": "direct",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1
+      },
+      "first_review_issue": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+    },
+    "4b5b7b3def65b832a683719f6cae1e21": {
+      "exact_match": 1,
+      "prediction": [
+        "68462.5",
+        "thousand"
+      ],
+      "group": "arithmetic",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1
+      },
+      "first_review_issue": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+    },
+    "b4b5fe81716ce629e10bf92f968e95a4": {
+      "exact_match": 1,
+      "prediction": [
+        "1758",
+        "million"
+      ],
+      "group": "direct",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1
+      },
+      "first_review_issue": "The visual reader requests additional source context."
+    },
+    "32a3f7e8334a22c49ca63463f8c1b562": {
+      "exact_match": 1,
+      "prediction": [
+        "5.46",
+        "percent"
+      ],
+      "group": "arithmetic",
+      "answer_source": "source_review",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 1,
+        "ocr": 1,
+        "matched_annual_row": 1,
+        "judge": 1,
+        "calculator": 1
+      },
+      "first_review_issue": null
+    },
+    "0f1bd1c1c768f7a45639ec1ac8ef42ba": {
+      "exact_match": 0,
+      "prediction": [
+        "0.25",
+        "percent"
+      ],
+      "group": "arithmetic",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1,
+        "judge": 1,
+        "calculator": 1
+      },
+      "first_review_issue": "The visual reader requests additional source context."
+    },
+    "34405940a65fcf3720951a73359ee79a": {
+      "exact_match": 1,
+      "prediction": [
+        "19694",
+        "million"
+      ],
+      "group": "direct",
+      "answer_source": "source_review",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 1,
+        "second_region": 1,
+        "matched_annual_row": 1
+      },
+      "first_review_issue": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+    },
+    "29aa12b11b3ff8328db92dfd1d0751f3": {
+      "exact_match": 0,
+      "prediction": [
+        "-17.28",
+        "percent"
+      ],
+      "group": "arithmetic",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "matched_annual_row": 1,
+        "judge": 1,
+        "calculator": 1,
+        "second_region": 1,
+        "reading": 1
+      },
+      "first_review_issue": "Incomplete model judgment."
+    },
+    "2b5b48daa4919257fe36f8aca528dc92": {
+      "exact_match": 1,
+      "prediction": [
+        "238",
+        "thousand"
+      ],
+      "group": "direct",
+      "answer_source": "source_review",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 1,
+        "ocr": 1,
+        "reading": 1
+      },
+      "first_review_issue": null
+    },
+    "28e65b6770f0908e3049b919714bffdd": {
+      "exact_match": 1,
+      "prediction": [
+        "497",
+        "million"
+      ],
+      "group": "direct",
+      "answer_source": "source_review",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 1,
+        "ocr": 1,
+        "reading": 1
+      },
+      "first_review_issue": null
+    },
+    "04a9008e7f01fe2c9ce7218c2f3657dd": {
+      "exact_match": 1,
+      "prediction": [
+        "-1100",
+        "thousand"
+      ],
+      "group": "arithmetic",
+      "answer_source": "source_review",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 1,
+        "ocr": 1,
+        "matched_annual_row": 1,
+        "judge": 1,
+        "calculator": 1
+      },
+      "first_review_issue": null
+    },
+    "f3137e99edbb27d4cb15d9e6520c730e": {
+      "exact_match": 1,
+      "prediction": [
+        "559",
+        "million"
+      ],
+      "group": "arithmetic",
+      "answer_source": "source_review",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 1,
+        "ocr": 1,
+        "matched_annual_row": 1,
+        "judge": 1,
+        "calculator": 1
+      },
+      "first_review_issue": null
+    },
+    "e685771734523370230eeb258d94c3dd": {
+      "exact_match": 0,
+      "prediction": [
+        "8620",
+        "thousand"
+      ],
+      "group": "direct",
+      "answer_source": "draft",
+      "scale_only_matches": [
+        ""
+      ],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1
+      },
+      "first_review_issue": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+    },
+    "a54fea68abb8811e205a225872303372": {
+      "exact_match": 1,
+      "prediction": [
+        "73",
+        "thousand"
+      ],
+      "group": "arithmetic",
+      "answer_source": "source_review",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 1,
+        "ocr": 1,
+        "matched_annual_row": 1,
+        "judge": 1,
+        "calculator": 1
+      },
+      "first_review_issue": null
+    },
+    "6e1d1948dfce647d26e335cfc5d102fa": {
+      "exact_match": 1,
+      "prediction": [
+        "738.7",
+        "million"
+      ],
+      "group": "direct",
+      "answer_source": "source_review",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 1,
+        "ocr": 1,
+        "matched_annual_row": 1
+      },
+      "first_review_issue": null
+    },
+    "4db1602aaf9f7887ddd4f1cfea6609c5": {
+      "exact_match": 0,
+      "prediction": [
+        "1447",
+        ""
+      ],
+      "group": "arithmetic",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1
+      },
+      "first_review_issue": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+    },
+    "abc8e017a0a00200732876f6e4fa412c": {
+      "exact_match": 1,
+      "prediction": [
+        "14775",
+        "thousand"
+      ],
+      "group": "direct",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1
+      },
+      "first_review_issue": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+    },
+    "9fcb2a41fd52b7de61a9ff78ab6f3bc6": {
+      "exact_match": 1,
+      "prediction": [
+        "4",
+        "million"
+      ],
+      "group": "direct",
+      "answer_source": "source_review",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 1,
+        "ocr": 1,
+        "matched_annual_row": 1
+      },
+      "first_review_issue": null
+    },
+    "96dde315bd8f1c357ae6751f62648fe9": {
+      "exact_match": 1,
+      "prediction": [
+        "13477758",
+        ""
+      ],
+      "group": "direct",
+      "answer_source": "draft",
+      "scale_only_matches": [],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1
+      },
+      "first_review_issue": "The visual reader requests additional source context."
+    },
+    "d534bc8beaefb6a159e37407fcd17ee9": {
+      "exact_match": 0,
+      "prediction": [
+        "41837",
+        ""
+      ],
+      "group": "direct",
+      "answer_source": "draft",
+      "scale_only_matches": [
+        "thousand"
+      ],
+      "actions": {
+        "render": 2,
+        "ocr": 2,
+        "reading": 2,
+        "second_region": 1
+      },
+      "first_review_issue": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+    }
+  }
+}

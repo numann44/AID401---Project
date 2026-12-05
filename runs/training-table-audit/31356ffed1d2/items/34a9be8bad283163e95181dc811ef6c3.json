@@ -1,0 +1,85 @@
+{
+  "question_id": "34a9be8bad283163e95181dc811ef6c3",
+  "document_id": "9cdc7ba8f8e5576b0726a9d2cbc782e5",
+  "question": "What is the change in the dividend yield from 2018 to 2019?",
+  "pdf_sha256": "30b378790f2291b5d225fbb7552bdac149ebee10fd567345d91bd031f08be3e9",
+  "prediction": [
+    "1.44",
+    ""
+  ],
+  "actions": {
+    "proposal": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "2.49",
+          "row_id": 89,
+          "value_id": 95,
+          "period_id": 91,
+          "column_id": 91,
+          "period": "2019",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 51,
+          "scale": ""
+        },
+        {
+          "kind": "table",
+          "printed": "1.05",
+          "row_id": 89,
+          "value_id": 102,
+          "period_id": 98,
+          "column_id": 98,
+          "period": "2018",
+          "unit": "amount",
+          "scale_quote": "",
+          "scale_id": 51,
+          "scale": ""
+        }
+      ],
+      "output_scale": "auto"
+    },
+    "verification": {
+      "ok": true,
+      "operands": [
+        {
+          "value": "2.49",
+          "scale": "",
+          "unit": "amount",
+          "period": "2019",
+          "label": "Dividend yield",
+          "period_quote": "2019",
+          "column": "2019",
+          "scale_quote": "Number of",
+          "value_text": "2.49%",
+          "region_id": "7306019a95eda3b5d76f9157e0c5d3c495780345e9255f202398ed15cc8189a2"
+        },
+        {
+          "value": "1.05",
+          "scale": "",
+          "unit": "amount",
+          "period": "2018",
+          "label": "Dividend yield",
+          "period_quote": "2018",
+          "column": "2018",
+          "scale_quote": "Number of",
+          "value_text": "1.05%",
+          "region_id": "7306019a95eda3b5d76f9157e0c5d3c495780345e9255f202398ed15cc8189a2"
+        }
+      ],
+      "operation": "difference"
+    },
+    "result": {
+      "ok": true,
+      "answer": "1.44",
+      "unit": "amount",
+      "scale": "",
+      "prediction": [
+        "1.44",
+        ""
+      ]
+    }
+  }
+}

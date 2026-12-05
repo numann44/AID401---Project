@@ -1,0 +1,24 @@
+{
+  "question_id": "6605e08aeaba15a6bae5ea42bd1a1c44",
+  "document_id": "b687a39070d35e4ed8fe2ea8635b09fa",
+  "page": 1,
+  "image_path": "data/pages/confirm30/b687a39070d35e4ed8fe2ea8635b09fa.png",
+  "question": "How much did North America expenses decrease by from 2018 to 2019?",
+  "raw": "{\n  \"working\": \"North America expenses decreased $2.2 million from 2018 to 2019 (as stated in the text).\",\n  \"answer\": -2200000,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "-2200000",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 32.724,
+  "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 1861,
+    "total_tokens": 1924,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,878 @@
+{
+  "question_id": "0f1bd1c1c768f7a45639ec1ac8ef42ba",
+  "document_id": "655b1f6aa9c1e5daf366f0ab9014687b",
+  "page": 1,
+  "image_path": "data/pages/dev/655b1f6aa9c1e5daf366f0ab9014687b.png",
+  "question": "What is the year on year percentage change in domestic discount rate between 2018 and 2019?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "insufficient_evidence",
+  "calls": 4,
+  "tools_used": 4,
+  "crop_attempts": 2,
+  "seconds": 210.771,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            123,
+            203,
+            875,
+            250
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    123,\n    203,\n    875,\n    250\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 41.224,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 2097,
+          "total_tokens": 2151,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        53,
+        1000,
+        325
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "655b1f6aa9c1e5daf366f0ab9014687b",
+          "page": 1,
+          "box": [
+            0.0,
+            0.053,
+            1.0,
+            0.325
+          ],
+          "crop_path": "runs/dev30-C-985d1706171d/crops/0f1bd1c1c768f7a45639ec1ac8ef42ba/1.png",
+          "size_px": [
+            2473,
+            871
+          ],
+          "seconds": 0.738,
+          "sha256": "70c3e36bc0a3f4dcbcde148694b745354f0d4a4d31bbf2fa298ba5c55b913516"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"percent_change\",\n  \"evidence\": [\n    {\n      \"label\": \"Discount rate: Domestic September 30, 2019\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"3.00 %\",\n      \"unit\": \"percent\",\n      \"unit_quote\": \"%\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"paragraph\"\n    },\n    {\n      \"label\": \"Discount rate: Domestic September 30, 2018\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"4.00 %\",\n      \"unit\": \"percent\",\n      \"unit_quote\": \"%\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "percent_change",
+            "evidence": [
+              {
+                "label": "Discount rate: Domestic September 30, 2019",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "3.00 %",
+                "unit": "percent",
+                "unit_quote": "%",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "paragraph",
+                "region_id": "655b1f6aa9c1e5daf366f0ab9014687b:p1:70c3e36bc0a3"
+              },
+              {
+                "label": "Discount rate: Domestic September 30, 2018",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "4.00 %",
+                "unit": "percent",
+                "unit_quote": "%",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "paragraph",
+                "region_id": "655b1f6aa9c1e5daf366f0ab9014687b:p1:70c3e36bc0a3"
+              }
+            ]
+          },
+          "region_id": "655b1f6aa9c1e5daf366f0ab9014687b:p1:70c3e36bc0a3",
+          "usage": {
+            "completion_tokens": 205,
+            "prompt_tokens": 2395,
+            "total_tokens": 2600,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 64.471
+        },
+        "ocr": {
+          "region_id": "655b1f6aa9c1e5daf366f0ab9014687b:p1:70c3e36bc0a3",
+          "lines": [
+            "Table of Contents",
+            "Assumptions:",
+            "The following table provides the weighted average actuarial assumptions used to determine the actuarial present value of",
+            "projected benefit obligations at:",
+            "Discount rate:",
+            "Expected return on plan assets:",
+            "Rate of compensation increase:",
+            "Domestic",
+            "September 30,",
+            "2019",
+            "3.00% -2018",
+            "4.00 %",
+            "International",
+            "September 30,",
+            "2019",
+            "2018",
+            "1.90 %",
+            "2.90 %",
+            "3.40 %",
+            "3.80 %",
+            "— %",
+            "— %",
+            "The following table provides the weighted average actuarial assumptions used to determine net periodic benefit cost",
+            "for years ended:",
+            "Domestic",
+            "September 30,",
+            "International",
+            "September 30,"
+          ],
+          "layout": [
+            {
+              "box": [
+                0.12354651055310989,
+                0.02057613140687442,
+                0.22819767563875054,
+                0.06192660545825368
+              ],
+              "text": "Table of Contents"
+            },
+            {
+              "box": [
+                0.17582650581566606,
+                0.19678195662507214,
+                0.2587665172371842,
+                0.2394320350398491
+              ],
+              "text": "Assumptions:"
+            },
+            {
+              "box": [
+                0.17587209008220597,
+                0.2958715588811909,
+                0.8750000027963076,
+                0.34174311851421835
+              ],
+              "text": "The following table provides the weighted average actuarial assumptions used to determine the actuarial present value of"
+            },
+            {
+              "box": [
+                0.12354651225867484,
+                0.3451834864654212,
+                0.30813953408014944,
+                0.39105504609844877
+              ],
+              "text": "projected benefit obligations at:"
+            },
+            {
+              "box": [
+                0.1218259435047756,
+                0.5668300706235259,
+                0.2081008144674752,
+                0.6120918823961436
+              ],
+              "text": "Discount rate:"
+            },
+            {
+              "box": [
+                0.11482558057814497,
+                0.6213991767480777,
+                0.3052325587566704,
+                0.6666666668200656
+              ],
+              "text": "Expected return on plan assets:"
+            },
+            {
+              "box": [
+                0.119186043671634,
+                0.6707818927943071,
+                0.3052325607500306,
+                0.7160493828662949
+              ],
+              "text": "Rate of compensation increase:"
+            },
+            {
+              "box": [
+                0.6002906970209755,
+                0.4485596706972885,
+                0.6526162795637958,
+                0.48148148145988645
+              ],
+              "text": "Domestic"
+            },
+            {
+              "box": [
+                0.5857558130173033,
+                0.48967889957661104,
+                0.6642441868315339,
+                0.5267489705082818
+              ],
+              "text": "September 30,"
+            },
+            {
+              "box": [
+                0.5726522896313028,
+                0.5265996124438728,
+                0.6003128260311502,
+                0.5598201398128207
+              ],
+              "text": "2019"
+            },
+            {
+              "box": [
+                0.5826096161717053,
+                0.5142834629263081,
+                0.6851308541363816,
+                0.6400024896143501
+              ],
+              "text": "3.00% -2018"
+            },
+            {
+              "box": [
+                0.6540697687356384,
+                0.5676605515487055,
+                0.7122093014678502,
+                0.613532111181733
+              ],
+              "text": "4.00 %"
+            },
+            {
+              "box": [
+                0.7543604659774392,
+                0.4485596711344433,
+                0.8255813943453562,
+                0.477366254731469
+              ],
+              "text": "International"
+            },
+            {
+              "box": [
+                0.7499999994209463,
+                0.48967889957661104,
+                0.8270348841459141,
+                0.5267489705082818
+              ],
+              "text": "September 30,"
+            },
+            {
+              "box": [
+                0.7354651155569052,
+                0.530864197833403,
+                0.7630813959175781,
+                0.5596707814304288
+              ],
+              "text": "2019"
+            },
+            {
+              "box": [
+                0.816860464398152,
+                0.5308641978376145,
+                0.8444767447588248,
+                0.5596707814346403
+              ],
+              "text": "2018"
+            },
+            {
+              "box": [
+                0.7485465112241207,
+                0.5720164614822214,
+                0.7936046514044571,
+                0.609053497223065
+              ],
+              "text": "1.90 %"
+            },
+            {
+              "box": [
+                0.8298049534439007,
+                0.5707813478333045,
+                0.8751369068580406,
+                0.6144038372025481
+              ],
+              "text": "2.90 %"
+            },
+            {
+              "box": [
+                0.7484993656394001,
+                0.6209340250753564,
+                0.7936517969948326,
+                0.6589013635498752
+              ],
+              "text": "3.40 %"
+            },
+            {
+              "box": [
+                0.8299030670262147,
+                0.6210172375312393,
+                0.8750387932764832,
+                0.6588181532755658
+              ],
+              "text": "3.80 %"
+            },
+            {
+              "box": [
+                0.7616279064146421,
+                0.6707818930095264,
+                0.7950581400485361,
+                0.7121559639382575
+              ],
+              "text": "— %"
+            },
+            {
+              "box": [
+                0.8401162797515573,
+                0.6707818934207305,
+                0.8749999993908845,
+                0.7078189291615741
+              ],
+              "text": "— %"
+            },
+            {
+              "box": [
+                0.1773255732867152,
+                0.7694954130998962,
+                0.8473837288861998,
+                0.8153669727329238
+              ],
+              "text": "The following table provides the weighted average actuarial assumptions used to determine net periodic benefit cost"
+            },
+            {
+              "box": [
+                0.12203493488644428,
+                0.817921315556693,
+                0.21808134563439485,
+                0.8652062533365308
+              ],
+              "text": "for years ended:"
+            },
+            {
+              "box": [
+                0.6016880554259049,
+                0.920993764124035,
+                0.6526724095298752,
+                0.9514342193070117
+              ],
+              "text": "Domestic"
+            },
+            {
+              "box": [
+                0.5857558130173033,
+                0.9629629628985364,
+                0.6642441868315339,
+                0.9958847736611343
+              ],
+              "text": "September 30,"
+            },
+            {
+              "box": [
+                0.7543604659759252,
+                0.9218106999403891,
+                0.8255813943438423,
+                0.9506172835374148
+              ],
+              "text": "International"
+            },
+            {
+              "box": [
+                0.7499999994209463,
+                0.9629629628985364,
+                0.8270348841459141,
+                0.9958847736611343
+              ],
+              "text": "September 30,"
+            }
+          ],
+          "seconds": 3.185
+        }
+      },
+      "feedback": {
+        "operation_read": "percent_change",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 1
+            },
+            {
+              "code": "operand_order",
+              "message": "For percent_change, supply 2018 first, then 2019.",
+              "operand": null
+            }
+          ]
+        },
+        "visible_text_excerpt": "Table of Contents | Assumptions: | The following table provides the weighted average actuarial assumptions used to determine the actuarial present value of | projected benefit obligations at: | Discount rate: | Expected return on plan assets: | Rate of compensation increase: | Domestic | September 30, | 2019 | 3.00% -2018 | 4.00 % | International | September 30, | 2019 | 2018 | 1.90 % | 2.90 % | 3.40 % | 3.80 % | — % | — % | The following table provides the weighted average a"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 0.0,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "655b1f6aa9c1e5daf366f0ab9014687b:p1:70c3e36bc0a3",
+            "box": [
+              0,
+              53,
+              1000,
+              325
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Discount rate: Domestic September 30, 2019",
+            "period": "2019",
+            "value": "3.00 %",
+            "unit": "percent",
+            "scale": "unknown"
+          },
+          "r1v2": {
+            "label": "Discount rate: Domestic September 30, 2018",
+            "period": "2018",
+            "value": "4.00 %",
+            "unit": "percent",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "operation_read": "percent_change",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 0
+              },
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 1
+              },
+              {
+                "code": "operand_order",
+                "message": "For percent_change, supply 2018 first, then 2019.",
+                "operand": null
+              }
+            ]
+          },
+          "visible_text_excerpt": "Table of Contents | Assumptions: | The following table provides the weighted average actuarial assumptions used to determine the actuarial present value of | projected benefit obligations at: | Discount rate: | Expected return on plan assets: | Rate of compensation increase: | Domestic | September 30, | 2019 | 3.00% -2018 | 4.00 % | International | September 30, | 2019 | 2018 | 1.90 % | 2.90 % | 3.40 % | 3.80 % | — % | — % | The following table provides the weighted average a"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "raw": "{\"observation\": \"The domestic discount rate was 4.00% in 2018 and 3.00% in 2019. The year-on-year percentage change is calculated as ((New Value - Old Value) / Old Value) * 100. This equals ((3.00 - 4.00) / 4.00) * 100 = -25%. The negative sign indicates a decrease.\", \"action\": \"inspect_excerpt\", \"box\": [130, 195, 870, 230]}",
+        "parsed": {
+          "action": "inspect",
+          "observation": "The domestic discount rate was 4.00% in 2018 and 3.00% in 2019. The year-on-year percentage change is calculated as ((New Value - Old Value) / Old Value) * 100. This equals ((3.00 - 4.00) / 4.00) * 100 = -25%. The negative sign indicates a decrease.",
+          "box": [
+            130,
+            195,
+            870,
+            230
+          ]
+        },
+        "available_actions": [
+          "inspect_headers",
+          "inspect_excerpt",
+          "abstain"
+        ],
+        "usage": {
+          "completion_tokens": 130,
+          "prompt_tokens": 2656,
+          "total_tokens": 2786,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        },
+        "seconds": 68.934,
+        "finish_reason": "stop",
+        "model_action": "inspect_excerpt"
+      },
+      "render_box": [
+        130,
+        195,
+        870,
+        230
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "655b1f6aa9c1e5daf366f0ab9014687b",
+          "page": 1,
+          "box": [
+            0.13,
+            0.195,
+            0.87,
+            0.23
+          ],
+          "crop_path": "runs/dev-recovery/00acadfa7d19/crops/0f1bd1c1c768f7a45639ec1ac8ef42ba/2.png",
+          "size_px": [
+            1831,
+            112
+          ],
+          "seconds": 0.217,
+          "sha256": "935d6e3ee6ede810c9662b4a401ded802a92483e8b2d25193445f914adaabc76"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"percent_change\",\n  \"evidence\": [\n    {\n      \"label\": \"Discount rate:\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"4.00 %\",\n      \"unit\": \"percent\",\n      \"unit_quote\": \"percent\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"unknown\"\n    },\n    {\n      \"label\": \"Discount rate:\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"3.00 %\",\n      \"unit\": \"percent\",\n      \"unit_quote\": \"percent\",\n      \"scale_quote\": \"unknown\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"unknown\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "percent_change",
+            "evidence": [
+              {
+                "label": "Discount rate:",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "4.00 %",
+                "unit": "percent",
+                "unit_quote": "percent",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "unknown",
+                "region_id": "655b1f6aa9c1e5daf366f0ab9014687b:p1:935d6e3ee6ed"
+              },
+              {
+                "label": "Discount rate:",
+                "period": "2019",
+                "period_quote": "2019",
+                "value": "3.00 %",
+                "unit": "percent",
+                "unit_quote": "percent",
+                "scale_quote": "unknown",
+                "scale": "unknown",
+                "scale_source": "unknown",
+                "region_id": "655b1f6aa9c1e5daf366f0ab9014687b:p1:935d6e3ee6ed"
+              }
+            ]
+          },
+          "region_id": "655b1f6aa9c1e5daf366f0ab9014687b:p1:935d6e3ee6ed",
+          "usage": {
+            "completion_tokens": 183,
+            "prompt_tokens": 728,
+            "total_tokens": 911,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 30.1
+        },
+        "ocr": {
+          "region_id": "655b1f6aa9c1e5daf366f0ab9014687b:p1:935d6e3ee6ed",
+          "layout": [
+            {
+              "text": "Discount rate:",
+              "box": [
+                -0.00022085778881861747,
+                0.3892532117982679,
+                0.10197805531897426,
+                0.6681093359950017
+              ]
+            },
+            {
+              "text": "txnected return on nlan assets",
+              "box": [
+                2.2739319209741517e-09,
+                0.7857142882163155,
+                0.23546510615630092,
+                0.9761904673392403
+              ]
+            },
+            {
+              "text": "2019",
+              "box": [
+                0.5973837213902289,
+                0.07142857372576228,
+                0.6322674412551199,
+                0.3095238061443676
+              ]
+            },
+            {
+              "text": "3.00 %",
+              "box": [
+                0.6125000008744267,
+                0.33035713925315635,
+                0.6833333319866846,
+                0.7333333285940203
+              ]
+            },
+            {
+              "text": "2018",
+              "box": [
+                0.7077726353430082,
+                0.06841872650608749,
+                0.742808759859791,
+                0.31253365338924
+              ]
+            },
+            {
+              "text": "4.00 %",
+              "box": [
+                0.7260761295144651,
+                0.3215516702885082,
+                0.7870052696637106,
+                0.7260673794843263
+              ]
+            },
+            {
+              "text": "2019",
+              "box": [
+                0.8182683150100245,
+                0.06963354579605419,
+                0.8532433127511907,
+                0.31131883408907524
+              ]
+            },
+            {
+              "text": "1.90 %",
+              "box": [
+                0.8366886844172184,
+                0.345404893900392,
+                0.8987208842601795,
+                0.7243554897561049
+              ]
+            },
+            {
+              "text": "3 40 %",
+              "box": [
+                0.8372093031011856,
+                0.7589285738974298,
+                0.8968023247105626,
+                0.9761904758210181
+              ]
+            },
+            {
+              "text": "2018",
+              "box": [
+                0.9287790702239775,
+                0.07142857369999445,
+                0.9636627900888687,
+                0.30952380611859964
+              ]
+            },
+            {
+              "text": "2.90",
+              "box": [
+                0.9462209299220357,
+                0.38095238613881766,
+                0.9985465118016307,
+                0.7142857081188854
+              ]
+            },
+            {
+              "text": "3 80 0",
+              "box": [
+                0.9476744198201114,
+                0.7857142822410487,
+                0.9985465104221366,
+                0.976190478393872
+              ]
+            }
+          ],
+          "lines": [
+            "Discount rate:",
+            "txnected return on nlan assets",
+            "2019",
+            "3.00 %",
+            "2018",
+            "4.00 %",
+            "2019",
+            "1.90 %",
+            "3 40 %",
+            "2018",
+            "2.90",
+            "3 80 0"
+          ],
+          "seconds": 1.878
+        }
+      },
+      "feedback": {
+        "operation_read": "percent_change",
+        "source_ids_in_order": [
+          "r2v1",
+          "r2v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "Discount rate: | txnected return on nlan assets | 2019 | 3.00 % | 2018 | 4.00 % | 2019 | 1.90 % | 3 40 % | 2018 | 2.90 | 3 80 0"
+      },
+      "tool_cost": 2,
+      "tools_used": 4,
+      "elapsed_seconds": 101.142,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "655b1f6aa9c1e5daf366f0ab9014687b:p1:70c3e36bc0a3",
+            "box": [
+              0,
+              53,
+              1000,
+              325
+            ]
+          },
+          {
+            "region": "655b1f6aa9c1e5daf366f0ab9014687b:p1:935d6e3ee6ed",
+            "box": [
+              130,
+              195,
+              870,
+              230
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Discount rate: Domestic September 30, 2019",
+            "period": "2019",
+            "value": "3.00 %",
+            "unit": "percent",
+            "scale": "unknown"
+          },
+          "r1v2": {
+            "label": "Discount rate: Domestic September 30, 2018",
+            "period": "2018",
+            "value": "4.00 %",
+            "unit": "percent",
+            "scale": "unknown"
+          },
+          "r2v1": {
+            "label": "Discount rate:",
+            "period": "2018",
+            "value": "4.00 %",
+            "unit": "percent",
+            "scale": "unknown"
+          },
+          "r2v2": {
+            "label": "Discount rate:",
+            "period": "2019",
+            "value": "3.00 %",
+            "unit": "percent",
+            "scale": "unknown"
+          }
+        },
+        "feedback": {
+          "operation_read": "percent_change",
+          "source_ids_in_order": [
+            "r2v1",
+            "r2v2"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 0
+              },
+              {
+                "code": "missing_scale",
+                "message": "Find a visible cell, heading or phrase establishing the scale.",
+                "operand": 1
+              }
+            ]
+          },
+          "visible_text_excerpt": "Discount rate: | txnected return on nlan assets | 2019 | 3.00 % | 2018 | 4.00 % | 2019 | 1.90 % | 3 40 % | 2018 | 2.90 | 3 80 0"
+        },
+        "calculator_result": null,
+        "tools_left": 1,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "action": "abstain"
+        },
+        "local_stop": true,
+        "available_actions": [
+          "abstain"
+        ],
+        "reason": "No supported submission or funded crop plus OCR remains."
+      },
+      "feedback": {
+        "operation_read": "percent_change",
+        "source_ids_in_order": [
+          "r2v1",
+          "r2v2"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 0
+            },
+            {
+              "code": "missing_scale",
+              "message": "Find a visible cell, heading or phrase establishing the scale.",
+              "operand": 1
+            }
+          ]
+        },
+        "visible_text_excerpt": "Discount rate: | txnected return on nlan assets | 2019 | 3.00 % | 2018 | 4.00 % | 2019 | 1.90 % | 3 40 % | 2018 | 2.90 | 3 80 0"
+      },
+      "tool_cost": 0,
+      "tools_used": 4,
+      "elapsed_seconds": 101.142,
+      "stop_reason": "insufficient_evidence"
+    }
+  ],
+  "cached_first_step": true,
+  "suggested_header_box": null
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "7c27ebc8ac884cda4febb9f399d296e0",
+  "document_id": "6e24627ee35a3397ec552af56e6bd595",
+  "page": 1,
+  "image_path": "data/pages/confirm30/6e24627ee35a3397ec552af56e6bd595.png",
+  "question": "What was the decrease in Blizzard in-game net bookings for 2019, as compared to 2018?",
+  "raw": "{\n  \"working\": \"The document does not provide specific data for 'Blizzard in-game net bookings' for 2019 and 2018. It only provides total 'Net bookings' and 'In-game net bookings' figures, and attributes the overall decrease in net bookings to Blizzard and Activision, but not specifically for in-game net bookings. Therefore, the exact decrease in Blizzard in-game net bookings cannot be calculated from the given data.\",\n  \"answer\": null,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "calls": 1,
+  "seconds": 97.741,
+  "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 2066,
+    "total_tokens": 2178,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

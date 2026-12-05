@@ -1,0 +1,18 @@
+{
+  "decision": {
+    "request_sha256": "1ab5c43318a651de7316743b45ba54c98fd2d1f0420ec0c04eddc008053ed0f7",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [10, 770, 990, 800], \"reason\": \"The previous region is adequate except for a heading above it. The sentence 'As of December 31, 2019, there was $60.3 million unrecognized stock-based compensation expense of which $13.9 million is related to stock options and ESPP and $46.4 million is related to RSUs.' contains the exact value and context needed. The heading 'Stock-based Compensation Expense' is above it, but the sentence itself is complete and self-contained with the required data. Therefore, inspecting the sentence as a new region is appropriate to verify the value and",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 155,
+      "prompt_tokens": 2608,
+      "total_tokens": 2763,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 21.444,
+    "finish_reason": "length"
+  },
+  "box": null
+}

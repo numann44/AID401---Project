@@ -1,0 +1,515 @@
+{
+  "question_id": "62cc75239e8cda1ae5668c5d3a7adb27",
+  "document_id": "e0e37989c1b2a2a688220c3057f07276",
+  "page": 1,
+  "image_path": "data/pages/dev/e0e37989c1b2a2a688220c3057f07276.png",
+  "question": "What was the Basic weighted average common shares outstanding in 2018?",
+  "prediction": [
+    null,
+    ""
+  ],
+  "status": "unanswered",
+  "stop_reason": "no_progress",
+  "calls": 3,
+  "tools_used": 3,
+  "crop_attempts": 2,
+  "seconds": 85.469,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 3
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            62,
+            223,
+            937,
+            252
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    62,\n    223,\n    937,\n    252\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 37.735,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 2038,
+          "total_tokens": 2091,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      "render_box": [
+        0,
+        73,
+        1000,
+        327
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "e0e37989c1b2a2a688220c3057f07276",
+          "page": 1,
+          "box": [
+            0.0,
+            0.19,
+            1.0,
+            0.327
+          ],
+          "crop_path": "runs/heading-controls/d581c25e60e2/crops/62cc75239e8cda1ae5668c5d3a7adb27/1.png",
+          "size_px": [
+            2456,
+            439
+          ],
+          "requested_box": [
+            0.0,
+            0.073,
+            1.0,
+            0.327
+          ],
+          "seconds": 0.048,
+          "sha256": "a68fe6aa1ec79747ca5d0fea51059572906c4dcb34e5eee26aeadb78b3f51e18"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Basic weighted average common shares outstanding\",\n      \"period\": \"2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"442,319\",\n      \"unit\": \"shares\",\n      \"unit_quote\": \"shares\",\n      \"scale_quote\": \"thousand\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"table_header\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "read",
+            "evidence": [
+              {
+                "label": "Basic weighted average common shares outstanding",
+                "period": "2018",
+                "period_quote": "2018",
+                "value": "442,319",
+                "unit": "shares",
+                "unit_quote": "shares",
+                "scale_quote": "thousand",
+                "scale": "thousand",
+                "scale_source": "table_header",
+                "region_id": "e0e37989c1b2a2a688220c3057f07276:p1:a68fe6aa1ec7"
+              }
+            ]
+          },
+          "region_id": "e0e37989c1b2a2a688220c3057f07276:p1:a68fe6aa1ec7",
+          "usage": {
+            "completion_tokens": 109,
+            "prompt_tokens": 1488,
+            "total_tokens": 1597,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 30.475
+        },
+        "ocr": {
+          "region_id": "e0e37989c1b2a2a688220c3057f07276:p1:a68fe6aa1ec7",
+          "lines": [
+            "Net income attributable to American Tower Corporation common stockholders",
+            "$",
+            "1,887.8",
+            "Basic weighted average common shares outstanding",
+            "Dilutive securıties",
+            "Diluted weighted average common shares outstanding",
+            "Basic net income attributable to American Tower Corporation common",
+            "stockholders per common share",
+            "Dilnted net income attributable to American Tower Cornoration common",
+            "442,319",
+            "3,201",
+            "445,520ł",
+            "4.27",
+            "$",
+            "$",
+            "1,227.0",
+            "439,606",
+            "3,354",
+            "442,960",
+            "2.79",
+            "$",
+            "$",
+            "1,151.5",
+            "428,181",
+            "3,507",
+            "431,688",
+            "2.69"
+          ],
+          "layout": [
+            {
+              "text": "Net income attributable to American Tower Corporation common stockholders",
+              "box": [
+                0.0726744260425212,
+                0.015909091734354286,
+                0.6061046435742038,
+                0.11363636446162695
+              ]
+            },
+            {
+              "text": "$",
+              "box": [
+                0.627906976903218,
+                0.02419354715571398,
+                0.6380813950202316,
+                0.10483870956471608
+              ]
+            },
+            {
+              "text": "1,887.8",
+              "box": [
+                0.6613062470749226,
+                0.015648694169593025,
+                0.7180542179044918,
+                0.12951259582808472
+              ]
+            },
+            {
+              "text": "Basic weighted average common shares outstanding",
+              "box": [
+                0.07083333643852642,
+                0.27906976566046526,
+                0.4291666631448069,
+                0.39545454498369637
+              ]
+            },
+            {
+              "text": "Dilutive securıties",
+              "box": [
+                0.07249575465756598,
+                0.417694972692337,
+                0.19785528055555812,
+                0.5089565329590051
+              ]
+            },
+            {
+              "text": "Diluted weighted average common shares outstanding",
+              "box": [
+                0.07267441332616281,
+                0.547727273965109,
+                0.4389534934965364,
+                0.6454545466923817
+              ]
+            },
+            {
+              "text": "Basic net income attributable to American Tower Corporation common",
+              "box": [
+                0.07258007310781227,
+                0.6618824300607304,
+                0.5538882056149377,
+                0.7796341064467834
+              ]
+            },
+            {
+              "text": "stockholders per common share",
+              "box": [
+                0.07108412127061597,
+                0.7699815280444798,
+                0.2879365144054134,
+                0.8788460175131411
+              ]
+            },
+            {
+              "text": "Dilnted net income attributable to American Tower Cornoration common",
+              "box": [
+                0.07083333291666664,
+                0.8837209296509826,
+                0.5708333329166666,
+                0.9772727257838506
+              ]
+            },
+            {
+              "text": "442,319",
+              "box": [
+                0.6596434264986292,
+                0.2783269079399666,
+                0.7182635500978027,
+                0.39909244658909215
+              ]
+            },
+            {
+              "text": "3,201",
+              "box": [
+                0.6758720923726407,
+                0.4112903241813779,
+                0.7165697679471267,
+                0.5241935463521209
+              ]
+            },
+            {
+              "text": "445,520ł",
+              "box": [
+                0.6598616727810888,
+                0.5399633071892697,
+                0.7194987921861332,
+                0.6535850796085922
+              ]
+            },
+            {
+              "text": "4.27",
+              "box": [
+                0.6845930229339242,
+                0.7741935492840022,
+                0.7180232559977618,
+                0.8629032244659979
+              ]
+            },
+            {
+              "text": "$",
+              "box": [
+                0.7311046510359344,
+                0.02419354715571398,
+                0.7427325581210423,
+                0.10483870956471608
+              ]
+            },
+            {
+              "text": "$",
+              "box": [
+                0.7311046510463164,
+                0.7822580633807524,
+                0.7427325581314245,
+                0.8629032257897545
+              ]
+            },
+            {
+              "text": "1,227.0",
+              "box": [
+                0.7674418591683554,
+                0.016129033919108693,
+                0.8226744197641381,
+                0.1290322560898518
+              ]
+            },
+            {
+              "text": "439,606",
+              "box": [
+                0.7645051836985913,
+                0.27375271472142093,
+                0.8227041187444611,
+                0.3956021215706751
+              ]
+            },
+            {
+              "text": "3,354",
+              "box": [
+                0.7802231809923789,
+                0.39993946037941885,
+                0.8229744932482382,
+                0.5274798927025279
+              ]
+            },
+            {
+              "text": "442,960",
+              "box": [
+                0.7630322475624419,
+                0.5394990975527151,
+                0.8241770546138116,
+                0.6540492892585922
+              ]
+            },
+            {
+              "text": "2.79",
+              "box": [
+                0.789157609489492,
+                0.7732662413929097,
+                0.8227609950171618,
+                0.8718950484607807
+              ]
+            },
+            {
+              "text": "$",
+              "box": [
+                0.8357558138266319,
+                0.02419354715571398,
+                0.84738372091174,
+                0.10483870956471608
+              ]
+            },
+            {
+              "text": "$",
+              "box": [
+                0.835755813837014,
+                0.7822580633807524,
+                0.8473837209221221,
+                0.8629032257897545
+              ]
+            },
+            {
+              "text": "1,151.5",
+              "box": [
+                0.8719337614522271,
+                0.01368419444337765,
+                0.9274848430568274,
+                0.13147709556919884
+              ]
+            },
+            {
+              "text": "428,181",
+              "box": [
+                0.8690377139960774,
+                0.27992282555511416,
+                0.9260204253904465,
+                0.39749652897419263
+              ]
+            },
+            {
+              "text": "3,507",
+              "box": [
+                0.883720929709255,
+                0.40322580520937734,
+                0.9273255816667141,
+                0.5241935488228806
+              ]
+            },
+            {
+              "text": "431,688",
+              "box": [
+                0.8676090601683935,
+                0.5382829850720651,
+                0.9274490792205076,
+                0.6552654017452051
+              ]
+            },
+            {
+              "text": "2.69",
+              "box": [
+                0.893895348511686,
+                0.7741935466184976,
+                0.9273255815755236,
+                0.8709677432432534
+              ]
+            }
+          ],
+          "seconds": 0.737
+        }
+      },
+      "feedback": {
+        "operation_read": "read",
+        "source_ids_in_order": [
+          "r1v1"
+        ],
+        "validation": {
+          "ok": false,
+          "issues": [
+            {
+              "code": "unconfirmed_year",
+              "message": "The crop OCR could not confirm the claimed year.",
+              "operand": 0
+            },
+            {
+              "code": "unconfirmed_scale",
+              "message": "The crop OCR could not confirm the claimed magnitude.",
+              "operand": 0
+            }
+          ]
+        },
+        "visible_text_excerpt": "Net income attributable to American Tower Corporation common stockholders | $ | 1,887.8 | Basic weighted average common shares outstanding | Dilutive securıties | Diluted weighted average common shares outstanding | Basic net income attributable to American Tower Corporation common | stockholders per common share | Dilnted net income attributable to American Tower Cornoration common | 442,319 | 3,201 | 445,520ł | 4.27 | $ | $ | 1,227.0 | 439,606 | 3,354 | 442,960 | 2.79 | $ |"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 69.003,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "e0e37989c1b2a2a688220c3057f07276:p1:a68fe6aa1ec7",
+            "box": [
+              0,
+              73,
+              1000,
+              327
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Basic weighted average common shares outstanding",
+            "period": "2018",
+            "value": "442,319",
+            "unit": "shares",
+            "scale": "thousand"
+          }
+        },
+        "feedback": {
+          "operation_read": "read",
+          "source_ids_in_order": [
+            "r1v1"
+          ],
+          "validation": {
+            "ok": false,
+            "issues": [
+              {
+                "code": "unconfirmed_year",
+                "message": "The crop OCR could not confirm the claimed year.",
+                "operand": 0
+              },
+              {
+                "code": "unconfirmed_scale",
+                "message": "The crop OCR could not confirm the claimed magnitude.",
+                "operand": 0
+              }
+            ]
+          },
+          "visible_text_excerpt": "Net income attributable to American Tower Corporation common stockholders | $ | 1,887.8 | Basic weighted average common shares outstanding | Dilutive securıties | Diluted weighted average common shares outstanding | Basic net income attributable to American Tower Corporation common | stockholders per common share | Dilnted net income attributable to American Tower Cornoration common | 442,319 | 3,201 | 445,520ł | 4.27 | $ | $ | 1,227.0 | 439,606 | 3,354 | 442,960 | 2.79 | $ |"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 2
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The OCR result for the Basic weighted average common shares outstanding in 2018 is 442,319, but the validation failed due to unconfirmed year and scale.",
+          "action": "inspect",
+          "box": [
+            0,
+            73,
+            1000,
+            327
+          ],
+          "ids": [],
+          "operation": "read",
+          "output_scale": "auto"
+        },
+        "raw": "{\"observation\": \"The OCR result for the Basic weighted average common shares outstanding in 2018 is 442,319, but the validation failed due to unconfirmed year and scale.\", \"action\": \"inspect\", \"box\": [0, 73, 1000, 327], \"ids\": [],\"operation\": \"read\", \"output_scale\": \"auto\"}",
+        "finish_reason": "stop",
+        "seconds": 16.464,
+        "usage": {
+          "completion_tokens": 88,
+          "prompt_tokens": 2580,
+          "total_tokens": 2668,
+          "prompt_tokens_details": {
+            "cached_tokens": 1905
+          }
+        }
+      },
+      "render_box": [
+        0,
+        73,
+        1000,
+        327
+      ],
+      "feedback": {
+        "error": "unchanged_region",
+        "box": [
+          0,
+          73,
+          1000,
+          327
+        ]
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 85.469,
+      "stop_reason": "no_progress"
+    }
+  ]
+}

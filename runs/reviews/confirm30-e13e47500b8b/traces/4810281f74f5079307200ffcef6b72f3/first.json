@@ -1,0 +1,376 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        100,
+        300,
+        770,
+        390
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    100,\n    300,\n    770,\n    390\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 39.835,
+    "usage": {
+      "completion_tokens": 54,
+      "prompt_tokens": 2085,
+      "total_tokens": 2139,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    150,
+    937,
+    465
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "d7046a455688707967b8cdc411c16b2d",
+    "page": 1,
+    "box": [
+      0.0,
+      0.15,
+      0.937,
+      0.465
+    ],
+    "crop_path": "runs/reviews/confirm30-e13e47500b8b/crops/4810281f74f5079307200ffcef6b72f3/1.png",
+    "size_px": [
+      2318,
+      1008
+    ],
+    "sha256": "c3d7c935d24eb7bc5976a8ee6386045a8aa34e009bbe1538041b27886815acb7",
+    "seconds": 0.058
+  },
+  "layout": [
+    {
+      "box": [
+        0.06976743946155084,
+        0.002976190184699634,
+        0.998546521475949,
+        0.03678929776606521
+      ],
+      "text": "design and our production capabilities and capacity. We have fostered our financial health and the strength of our balance sheet putting us in a good position to react"
+    },
+    {
+      "box": [
+        0.06976744363107609,
+        0.043478260959875614,
+        0.7848837190267567,
+        0.07357859521818222
+      ],
+      "text": "to changes in the marketplace as they occur. We remain confident that our strategies will enable our continued long-term success."
+    },
+    {
+      "box": [
+        0.06945080418878666,
+        0.1329288594144371,
+        0.22270322231847145,
+        0.18119531376292564
+      ],
+      "text": "Results of Operations"
+    },
+    {
+      "box": [
+        0.06976745281005131,
+        0.22408026705821915,
+        0.5479651051841347,
+        0.26785714250871684
+      ],
+      "text": "Year Ended March 31, 2019 compared to Year Ended March 31, 2018"
+    },
+    {
+      "box": [
+        0.09447673309069696,
+        0.3075396820802181,
+        0.8662790807166137,
+        0.34821428525482134
+      ],
+      "text": "Net sales for the fiscal year ended March 31, 2019 were $1,791.8 million compared to $1,562.5 million for the fiscal year ended March 31, 2018."
+    },
+    {
+      "box": [
+        0.09447675023629122,
+        0.3846153853574269,
+        0.665697668221893,
+        0.421626984141253
+      ],
+      "text": "The table below represents product group revenues for the fiscal years ended March 31, 2018 and 2019."
+    },
+    {
+      "box": [
+        0.0959302352349741,
+        0.4648829428968977,
+        0.23110464832849492,
+        0.4920634915950808
+      ],
+      "text": "Net sales (in thousands)"
+    },
+    {
+      "box": [
+        0.09572711990939392,
+        0.5013392643039852,
+        0.21382231379370287,
+        0.5337757865304702
+      ],
+      "text": "Ceramic Components"
+    },
+    {
+      "box": [
+        0.09573385967238869,
+        0.5389229789303593,
+        0.22110649536317817,
+        0.5738048167146572
+      ],
+      "text": "Tantalum Components"
+    },
+    {
+      "box": [
+        0.09571153453421295,
+        0.5783708581523491,
+        0.22839611874945775,
+        0.6143158308718142
+      ],
+      "text": "Advanced Components"
+    },
+    {
+      "box": [
+        0.1175874587450897,
+        0.6186321988339067,
+        0.2806598752991301,
+        0.6535984803160583
+      ],
+      "text": "Total Electronic Components"
+    },
+    {
+      "box": [
+        0.09440498237555446,
+        0.658893535408757,
+        0.33439308394311,
+        0.6971739202899128
+      ],
+      "text": "Interconnect, Sensing and Control Devices"
+    },
+    {
+      "box": [
+        0.11897049460630901,
+        0.7059344199016642,
+        0.20515292515999214,
+        0.7394388567881639
+      ],
+      "text": "Total Net Sales"
+    },
+    {
+      "box": [
+        0.6235465114928581,
+        0.5016722412502336,
+        0.6322674418210955,
+        0.5284280926628099
+      ],
+      "text": "$"
+    },
+    {
+      "box": [
+        0.6539877035419923,
+        0.46433136052086943,
+        0.6875820637619001,
+        0.49219037848337055
+      ],
+      "text": "2018"
+    },
+    {
+      "box": [
+        0.6773255806720548,
+        0.501672240843852,
+        0.7209302331360846,
+        0.5317725751021586
+      ],
+      "text": "226,204"
+    },
+    {
+      "box": [
+        0.7252906975787393,
+        0.5016722412502336,
+        0.7427325582352142,
+        0.5284280926628099
+      ],
+      "text": "$"
+    },
+    {
+      "box": [
+        0.6773121716327067,
+        0.5417134430610993,
+        0.7209436421755289,
+        0.5753434130061289
+      ],
+      "text": "366,194"
+    },
+    {
+      "box": [
+        0.6767625430720717,
+        0.5768584038215299,
+        0.72001167496678,
+        0.615005819255141
+      ],
+      "text": "642,775"
+    },
+    {
+      "box": [
+        0.6686046517206328,
+        0.6187290960466437,
+        0.7194767435191929,
+        0.6521739131506806
+      ],
+      "text": "1,235,173"
+    },
+    {
+      "box": [
+        0.6773120301712857,
+        0.6620941503759298,
+        0.7194902952467059,
+        0.689076418073582
+      ],
+      "text": "327,301"
+    },
+    {
+      "box": [
+        0.6684647388775597,
+        0.7010394531012148,
+        0.7196166563293804,
+        0.7337431555131692
+      ],
+      "text": "1,562,474"
+    },
+    {
+      "box": [
+        0.7644934170723228,
+        0.4613042756334378,
+        0.796553093972533,
+        0.49187298129817836
+      ],
+      "text": "2019"
+    },
+    {
+      "box": [
+        0.7862946627033129,
+        0.5013769379823788,
+        0.8299844069433637,
+        0.535412359535491
+      ],
+      "text": "421,849"
+    },
+    {
+      "box": [
+        0.7862714420813862,
+        0.5413475386656206,
+        0.830007627545266,
+        0.575709317409304
+      ],
+      "text": "382,905"
+    },
+    {
+      "box": [
+        0.7862706701807715,
+        0.5780781187459598,
+        0.8300083992969529,
+        0.6092128509318081
+      ],
+      "text": "485,208"
+    },
+    {
+      "box": [
+        0.7773656049966254,
+        0.617304911719142,
+        0.8302825720117314,
+        0.6533613356632822
+      ],
+      "text": "1,289,96ąźął"
+    },
+    {
+      "box": [
+        0.786295735680135,
+        0.6618458241892052,
+        0.8299833339472632,
+        0.6893247442780792
+      ],
+      "text": "501,828"
+    },
+    {
+      "box": [
+        0.7776007146485913,
+        0.7022120461352498,
+        0.8299574247451859,
+        0.7359150440695004
+      ],
+      "text": "1,791,790"
+    },
+    {
+      "box": [
+        0.09447672941667236,
+        0.7993311044227169,
+        0.998546526251228,
+        0.836309523287618
+      ],
+      "text": "Electronic Component sales were $1,290.0 million for the fiscal year ended March 31, 2019 compared to $1,235.2 million during the fiscal year ended March 31, 2018."
+    },
+    {
+      "box": [
+        0.06976743567008245,
+        0.8361204014298745,
+        0.9985465176844807,
+        0.8662207356881811
+      ],
+      "text": "The sales increase in Electronic Components product sales was driven by increased volume and a favorable pricing environment in our Ceramic and Tantalum"
+    },
+    {
+      "box": [
+        0.0697674358538043,
+        0.872909698459006,
+        0.9985465178682025,
+        0.9067460310375137
+      ],
+      "text": "Components across most markets resulting from favorable global market conditions and increased demand for our electronic component products resulting from"
+    },
+    {
+      "box": [
+        0.06976744525733546,
+        0.9096989967891222,
+        0.9985465272717337,
+        0.9464882929544675
+      ],
+      "text": "technological advances across a broad range of industries driven by IoT and an increasingly connected world led by the automotive, industrial, telecommunications,"
+    },
+    {
+      "box": [
+        0.06831395709077683,
+        0.9494047623319585,
+        0.9985465078821378,
+        0.9871031750303711
+      ],
+      "text": "networking, and computer markets. Fiscal year 2019 Advanced Components group sales include $113.3 million of Ethertronics product as compared to $12.7 million for"
+    },
+    {
+      "box": [
+        0.6816860463964758,
+        0.9866220735544963,
+        0.7122093021338858,
+        0.9966555183072652
+      ],
+      "text": "0100"
+    },
+    {
+      "box": [
+        0.8401162791924892,
+        0.986622073582367,
+        0.8677325578795393,
+        0.9966555183351359
+      ],
+      "text": "A010"
+    }
+  ],
+  "ocr_seconds": 0.808
+}

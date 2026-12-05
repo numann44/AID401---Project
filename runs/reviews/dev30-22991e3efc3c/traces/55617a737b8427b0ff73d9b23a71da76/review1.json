@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "427cbfb3c2be08c9d1704f0912a08d7f820e7f6d4ab6abd96edc11b5e8668b8a",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"87,128\", \"row\": \"Total gross emissions (Scope 1 and 2)\", \"column\": \"FY19**\", \"scale_quote\": \"Emissions reported in tonnes CO₂e* \",\n\n\"period\": \"FY19\", \"unit\": \"EUR\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"87,128\", \"row\": \"Total gross emissions (Scope 1 and 2)\", \"column\": \"FY19**\", \"scale_quote\": \"Emissions reported in tonnes CO₂e* \",\n\n\"period\": \"FY19\", \"unit\": \"EUR\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table row 'Total gross emissions (Scope 1 and 2)' under column 'FY19**' explicitly states the value 87,128. The caption 'Emissions reported in tonnes CO₂e*' confirms the unit is tonnes CO₂e, and the scale is implied to be in tonnes, not thousands, but the value is explicitly printed as 87,128 without a multiplier. The full-page draft incorrectly added 'thousand' as a scale, which is not supported by the literal evidence. The correct answer is 87,128, with no scale multiplier.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "87,128",
+          "row": "Total gross emissions (Scope 1 and 2)",
+          "column": "FY19**",
+          "scale_quote": "Emissions reported in tonnes CO₂e* ",
+          "period": "FY19",
+          "unit": "EUR",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "87,128",
+          "row": "Total gross emissions (Scope 1 and 2)",
+          "column": "FY19**",
+          "scale_quote": "Emissions reported in tonnes CO₂e* ",
+          "period": "FY19",
+          "unit": "EUR",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table row 'Total gross emissions (Scope 1 and 2)' under column 'FY19**' explicitly states the value 87,128. The caption 'Emissions reported in tonnes CO₂e*' confirms the unit is tonnes CO₂e, and the scale is implied to be in tonnes, not thousands, but the value is explicitly printed as 87,128 without a multiplier. The full-page draft incorrectly added 'thousand' as a scale, which is not supported by the literal evidence. The correct answer is 87,128, with no scale multiplier."
+    },
+    "usage": {
+      "completion_tokens": 327,
+      "prompt_tokens": 2383,
+      "total_tokens": 2710,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 66.142,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The operation and number of selected source values disagree."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 66.142,
+  "reason": "The operation and number of selected source values disagree."
+}

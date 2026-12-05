@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "d24ba2d53c58fc16cbc0d539f224897da12dc1a94f981001bc16ce7f0b77d426",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 677, 1000, 748], \"reason\": \"The previous region is inadequate because it does not include the complete row for 'Net deferred tax liabilities' with its corresponding year headings and unit caption. The new region will include the entire row for 'Net deferred tax liabilities' along with the year headings and unit caption to ensure the value can be uniquely bound.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        677,
+        1000,
+        748
+      ],
+      "reason": "The previous region is inadequate because it does not include the complete row for 'Net deferred tax liabilities' with its corresponding year headings and unit caption. The new region will include the entire row for 'Net deferred tax liabilities' along with the year headings and unit caption to ensure the value can be uniquely bound."
+    },
+    "usage": {
+      "completion_tokens": 97,
+      "prompt_tokens": 2161,
+      "total_tokens": 2258,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 43.72,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    677,
+    1000,
+    748
+  ]
+}

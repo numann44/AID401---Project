@@ -1,0 +1,18 @@
+{
+  "question_id": "b4b5fe81716ce629e10bf92f968e95a4",
+  "document_id": "a571916433e6c8333e7d86057e82613b",
+  "page": 1,
+  "image_path": "data/pages/dev/a571916433e6c8333e7d86057e82613b.png",
+  "question": "How much amount of goodwill acquisitions for Data Center Group was done in 2019?",
+  "prediction": [
+    "7155",
+    "million"
+  ],
+  "answer_source": "agent",
+  "fallback_attempted": false,
+  "strict_stop": "verified_read",
+  "trace_path": "runs/dev30-C-985d1706171d/items/b4b5fe81716ce629e10bf92f968e95a4.json",
+  "baseline_item": null,
+  "calls": 3,
+  "seconds": 118.531
+}

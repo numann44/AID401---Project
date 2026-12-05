@@ -1,0 +1,181 @@
+{
+  "split": "dev30",
+  "policy": "4a2a5b858e30d04e29f0f484b5a4651af583a378da4412a100d691b16116f291",
+  "totals": {
+    "A": {
+      "correct": 16,
+      "questions": 30,
+      "exact_match": 0.5333333333333333,
+      "by_group": {
+        "direct": {
+          "correct": 10,
+          "questions": 15
+        },
+        "arithmetic": {
+          "correct": 6,
+          "questions": 15
+        }
+      },
+      "unanswered": 0,
+      "scale_only_recoverable": 6,
+      "performed_actions": {},
+      "answer_sources": {
+        "single_pass": 30
+      },
+      "model_calls": 30,
+      "median_model_calls": 1.0,
+      "charged_tools": 0,
+      "total_seconds": 1063.007,
+      "median_seconds": 37.713
+    },
+    "B": {
+      "correct": 22,
+      "questions": 30,
+      "exact_match": 0.7333333333333333,
+      "by_group": {
+        "direct": {
+          "correct": 12,
+          "questions": 15
+        },
+        "arithmetic": {
+          "correct": 10,
+          "questions": 15
+        }
+      },
+      "unanswered": 0,
+      "scale_only_recoverable": 3,
+      "performed_actions": {
+        "render": 30,
+        "ocr": 30,
+        "reading": 18,
+        "draft_formula": 2,
+        "judge": 10,
+        "calculator": 8,
+        "matched_annual_row": 10
+      },
+      "answer_sources": {
+        "draft": 17,
+        "source_review": 13
+      },
+      "model_calls": 88,
+      "median_model_calls": 3.0,
+      "charged_tools": 68,
+      "total_seconds": 3942.338,
+      "median_seconds": 133.855,
+      "evidence_only": {
+        "correct": 13,
+        "questions": 30,
+        "unanswered": 17,
+        "exact_match": 0.43333333333333335,
+        "precision_among_verified": 1.0
+      }
+    },
+    "C": {
+      "correct": 24,
+      "questions": 30,
+      "exact_match": 0.8,
+      "by_group": {
+        "direct": {
+          "correct": 13,
+          "questions": 15
+        },
+        "arithmetic": {
+          "correct": 11,
+          "questions": 15
+        }
+      },
+      "unanswered": 0,
+      "scale_only_recoverable": 2,
+      "performed_actions": {
+        "render": 43,
+        "ocr": 43,
+        "reading": 29,
+        "draft_formula": 2,
+        "judge": 12,
+        "calculator": 9,
+        "second_region": 13,
+        "matched_annual_row": 11,
+        "prose_period_amounts": 1,
+        "draft_row_unit": 1
+      },
+      "answer_sources": {
+        "draft": 14,
+        "source_review": 16
+      },
+      "model_calls": 118,
+      "median_model_calls": 4.0,
+      "charged_tools": 95,
+      "total_seconds": 5583.467,
+      "median_seconds": 194.37,
+      "evidence_only": {
+        "correct": 16,
+        "questions": 30,
+        "unanswered": 14,
+        "exact_match": 0.5333333333333333,
+        "precision_among_verified": 1.0
+      }
+    }
+  },
+  "paired": {
+    "C-A": {
+      "gained": 8,
+      "lost": 0,
+      "net": 8,
+      "gained_ids": [
+        "b90cdd4cf5316c3d6fe8526bcc656332",
+        "bdfc0977405c56bdb17094d78bd52243",
+        "62cc75239e8cda1ae5668c5d3a7adb27",
+        "55617a737b8427b0ff73d9b23a71da76",
+        "574ef06eba1d1aadbcf91abebc29badd",
+        "29aa12b11b3ff8328db92dfd1d0751f3",
+        "a54fea68abb8811e205a225872303372",
+        "d534bc8beaefb6a159e37407fcd17ee9"
+      ],
+      "lost_ids": []
+    },
+    "B-A": {
+      "gained": 6,
+      "lost": 0,
+      "net": 6,
+      "gained_ids": [
+        "b90cdd4cf5316c3d6fe8526bcc656332",
+        "bdfc0977405c56bdb17094d78bd52243",
+        "62cc75239e8cda1ae5668c5d3a7adb27",
+        "55617a737b8427b0ff73d9b23a71da76",
+        "29aa12b11b3ff8328db92dfd1d0751f3",
+        "a54fea68abb8811e205a225872303372"
+      ],
+      "lost_ids": []
+    },
+    "C-B": {
+      "gained": 2,
+      "lost": 0,
+      "net": 2,
+      "gained_ids": [
+        "574ef06eba1d1aadbcf91abebc29badd",
+        "d534bc8beaefb6a159e37407fcd17ee9"
+      ],
+      "lost_ids": []
+    }
+  },
+  "additional_sample_sizes": {
+    "frozen_dev6": {
+      "A": 1,
+      "B": 4,
+      "C": 4
+    }
+  },
+  "rereads": {
+    "questions_with_second_region": 13,
+    "newly_source_supported": 3,
+    "newly_supported_ids": [
+      "574ef06eba1d1aadbcf91abebc29badd",
+      "34405940a65fcf3720951a73359ee79a",
+      "d534bc8beaefb6a159e37407fcd17ee9"
+    ],
+    "newly_supported_correct": 3,
+    "answers_changed": 2,
+    "corrected": 2,
+    "lost": 0
+  }
+}

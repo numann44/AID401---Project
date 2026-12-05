@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "f54588f81cf2f1935e86930b456b50ff9e5e5c455d8e0966b2e800901f9f5962",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"49\", \"row\": \"The ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019.\", \"column\": \"unknown\", \"scale_quote\": \"The ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019.\", \"period\": \"2019\", \"unit\": \"ratio\", \"scale\": \"percent\"}, {\"kind\": \"prose\", \"printed\": \"53\", \"row\": \"The ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019.\", \"column\": \"unknown\", \"scale_quote\": \"The ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019.\", \"period\": \"2019\", \"unit\": \"ratio\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The text explicitly states: 'The ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019.' The proportion is given as 49%.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "49",
+          "row": "The ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019.",
+          "column": "unknown",
+          "scale_quote": "The ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019.",
+          "period": "2019",
+          "unit": "ratio",
+          "scale": "percent"
+        },
+        {
+          "kind": "prose",
+          "printed": "53",
+          "row": "The ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019.",
+          "column": "unknown",
+          "scale_quote": "The ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019.",
+          "period": "2019",
+          "unit": "ratio",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The text explicitly states: 'The ten largest customers represented 49% (53%) of the total trade receivables and contract assets in 2019.' The proportion is given as 49%."
+    },
+    "usage": {
+      "completion_tokens": 301,
+      "prompt_tokens": 2104,
+      "total_tokens": 2405,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 55.712,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 55.712,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

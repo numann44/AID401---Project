@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "7eadd941d804b311554fb0a8ab85559ccaab4d2a63c76b91eb8316e7f69f54f3",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"83.2\", \"row\": \"UK\", \"column\": \"$M\", \"scale_quote\": \"Revenue from external customers by country\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"73.5\", \"row\": \"UK\", \"column\": \"See note 2 $M\", \"scale_quote\": \"Revenue from external customers by country\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The change in revenue from external customers from UK in 2019 from 2018 was 9.7 million dollars, calculated as 83.2 minus 73.5.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "83.2",
+          "row": "UK",
+          "column": "$M",
+          "scale_quote": "Revenue from external customers by country",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "73.5",
+          "row": "UK",
+          "column": "See note 2 $M",
+          "scale_quote": "Revenue from external customers by country",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The change in revenue from external customers from UK in 2019 from 2018 was 9.7 million dollars, calculated as 83.2 minus 73.5."
+    },
+    "usage": {
+      "completion_tokens": 204,
+      "prompt_tokens": 1191,
+      "total_tokens": 1395,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 32.44,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 32.44,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

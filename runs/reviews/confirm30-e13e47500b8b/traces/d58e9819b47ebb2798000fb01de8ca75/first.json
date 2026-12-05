@@ -1,0 +1,51 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect",
+      "action": "inspect",
+      "box": [
+        48,
+        527,
+        467,
+        543
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect\",\n  \"action\": \"inspect\",\n  \"box\": [\n    48,\n    527,\n    467,\n    543\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 38.183,
+    "usage": {
+      "completion_tokens": 51,
+      "prompt_tokens": 2098,
+      "total_tokens": 2149,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    48,
+    527,
+    467,
+    543
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "168d8b4e350cd1466e20530e331c8765",
+    "page": 1,
+    "box": [
+      0.048,
+      0.527,
+      0.467,
+      0.543
+    ],
+    "crop_path": "runs/reviews/confirm30-e13e47500b8b/crops/d58e9819b47ebb2798000fb01de8ca75/1.png",
+    "size_px": [
+      1036,
+      52
+    ],
+    "sha256": "6167145ec4be289de1320dda13ca3716521572c6d98d73b525d29d70d54b1111",
+    "seconds": 0.017
+  },
+  "layout": [],
+  "ocr_seconds": 0.688
+}

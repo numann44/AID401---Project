@@ -1,0 +1,112 @@
+{
+  "reading": {
+    "request_sha256": "bd2a04193e0c6126bb1554c5caffe8b40eda3350098338dac502ac170cd7cb1d",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"4\", \"row\": \"Salaries and fees\", \"column\": \"2019\", \"scale_quote\": \"€m\", \"period\": \"2019\", \"unit\": \"EUR\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"4\", \"row\": \"Salaries and fees\", \"column\": \"2018\", \"scale_quote\": \"€m\", \"period\": \"2018\", \"unit\": \"EUR\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"4\", \"row\": \"Salaries and fees\", \"column\": \"2017\", \"scale_quote\": \"€m\", \"period\": \"2017\", \"unit\": \"EUR\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"2\", \"row\": \"Incentive schemes\", \"column\": \"2019\", \"scale_quote\": \"€m\", \"period\": \"2019\", \"unit\": \"EUR\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"3\", \"row\": \"Incentive schemes\", \"column\": \"2018\", \"scale_quote\": \"€m\", \"period\": \"2018\", \"unit\": \"EUR\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"2\", \"row\": \"Incentive schemes\", \"column\": \"2017\", \"scale_quote\": \"€m\", \"period\": \"2017\", \"unit\": \"EUR\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"1\", \"row\": \"Other benefits\", \"column\": \"2018\", \"scale_quote\": \"€m\", \"period\": \"2018\", \"unit\": \"EUR\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"1\", \"row\": \"Other benefits\", \"column\": \"2017\", \"scale_quote\": \"€m\", \"period\": \"2017\", \"unit\": \"EUR\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The table row 'Salaries and fees' under the 'Directors' section for the year 2019 shows the value 4 in the column labeled '2019 €m'. The scale unit is explicitly stated as '€m' (euros million) in the column heading. The full-page draft correctly identifies this value as 4 million euros.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "4",
+          "row": "Salaries and fees",
+          "column": "2019",
+          "scale_quote": "€m",
+          "period": "2019",
+          "unit": "EUR",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "4",
+          "row": "Salaries and fees",
+          "column": "2018",
+          "scale_quote": "€m",
+          "period": "2018",
+          "unit": "EUR",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "4",
+          "row": "Salaries and fees",
+          "column": "2017",
+          "scale_quote": "€m",
+          "period": "2017",
+          "unit": "EUR",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "2",
+          "row": "Incentive schemes",
+          "column": "2019",
+          "scale_quote": "€m",
+          "period": "2019",
+          "unit": "EUR",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "3",
+          "row": "Incentive schemes",
+          "column": "2018",
+          "scale_quote": "€m",
+          "period": "2018",
+          "unit": "EUR",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "2",
+          "row": "Incentive schemes",
+          "column": "2017",
+          "scale_quote": "€m",
+          "period": "2017",
+          "unit": "EUR",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "1",
+          "row": "Other benefits",
+          "column": "2018",
+          "scale_quote": "€m",
+          "period": "2018",
+          "unit": "EUR",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "1",
+          "row": "Other benefits",
+          "column": "2017",
+          "scale_quote": "€m",
+          "period": "2017",
+          "unit": "EUR",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The table row 'Salaries and fees' under the 'Directors' section for the year 2019 shows the value 4 in the column labeled '2019 €m'. The scale unit is explicitly stated as '€m' (euros million) in the column heading. The full-page draft correctly identifies this value as 4 million euros."
+    },
+    "usage": {
+      "completion_tokens": 584,
+      "prompt_tokens": 2498,
+      "total_tokens": 3082,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 94.521,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 94.521,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

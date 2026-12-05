@@ -1,0 +1,781 @@
+{
+  "question_id": "1eb127e42e0d7aa90d3aea0eb58fc69a",
+  "document_id": "4bac0b8169e05a0e8d1220fab5e165d5",
+  "page": 1,
+  "image_path": "data/pages/dev/4bac0b8169e05a0e8d1220fab5e165d5.png",
+  "question": "What was the change in revenue from external customers from UK in 2019 from 2018?",
+  "prediction": [
+    "9.7",
+    "million"
+  ],
+  "status": "answered",
+  "stop_reason": "verified_calculation",
+  "calls": 5,
+  "tools_used": 4,
+  "crop_attempts": 1,
+  "seconds": 125.248,
+  "trace": [
+    {
+      "step": 1,
+      "context": {
+        "previous_boxes": [],
+        "sources": {},
+        "feedback": {},
+        "calculator_result": null,
+        "tools_left": 5,
+        "crop_attempts_left": 1
+      },
+      "decision": {
+        "parsed": {
+          "observation": "inspect_table",
+          "action": "inspect_table",
+          "box": [
+            62,
+            573,
+            907,
+            670
+          ]
+        },
+        "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    62,\n    573,\n    907,\n    670\n  ]\n}",
+        "finish_reason": "stop",
+        "seconds": 33.702,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 1896,
+          "total_tokens": 1949,
+          "prompt_tokens_details": {
+            "cached_tokens": 4
+          }
+        }
+      },
+      "render_box": [
+        0,
+        423,
+        1000,
+        745
+      ],
+      "inspection": {
+        "crop": {
+          "ok": true,
+          "document_id": "4bac0b8169e05a0e8d1220fab5e165d5",
+          "page": 1,
+          "box": [
+            0.0,
+            0.423,
+            1.0,
+            0.745
+          ],
+          "crop_path": "runs/dev30-B-2c8e329bf0d3/crops/1eb127e42e0d7aa90d3aea0eb58fc69a/1.png",
+          "size_px": [
+            2265,
+            1031
+          ],
+          "seconds": 0.057,
+          "sha256": "fc09a6a39c7bdc96f981079ede79fca0efc1adf1ccc964fd66f6c4cb4cdb2f6f"
+        },
+        "observation": {
+          "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Revenue from external customers by country\",\n      \"period\": \"2019\",\n      \"period_quote\": \"Year-ended 31 March 2019\",\n      \"value\": \"83.2\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"paragraph\"\n    },\n    {\n      \"label\": \"Revenue from external customers by country\",\n      \"period\": \"2018\",\n      \"period_quote\": \"Year-ended 31 March 2018 Restated See note 2\",\n      \"value\": \"73.5\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"million\",\n      \"scale\": \"million\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+          "reading": {
+            "operation": "difference",
+            "evidence": [
+              {
+                "label": "Revenue from external customers by country",
+                "period": "2019",
+                "period_quote": "Year-ended 31 March 2019",
+                "value": "83.2",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "paragraph",
+                "region_id": "4bac0b8169e05a0e8d1220fab5e165d5:p1:fc09a6a39c7b"
+              },
+              {
+                "label": "Revenue from external customers by country",
+                "period": "2018",
+                "period_quote": "Year-ended 31 March 2018 Restated See note 2",
+                "value": "73.5",
+                "unit": "dollar",
+                "unit_quote": "$",
+                "scale_quote": "million",
+                "scale": "million",
+                "scale_source": "paragraph",
+                "region_id": "4bac0b8169e05a0e8d1220fab5e165d5:p1:fc09a6a39c7b"
+              }
+            ]
+          },
+          "region_id": "4bac0b8169e05a0e8d1220fab5e165d5:p1:fc09a6a39c7b",
+          "usage": {
+            "completion_tokens": 208,
+            "prompt_tokens": 2428,
+            "total_tokens": 2636,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            }
+          },
+          "finish_reason": "stop",
+          "seconds": 57.716
+        },
+        "ocr": {
+          "region_id": "4bac0b8169e05a0e8d1220fab5e165d5:p1:fc09a6a39c7b",
+          "lines": [
+            "Germany",
+            "Other countries",
+            "Total non-current assets by country",
+            "5.1",
+            "22.4",
+            "92.0",
+            "5.9",
+            "19.0",
+            "86.8",
+            "Non-current assets by country excludes deferred tax assets and goodwill. Goodwill has been excluded as a split by country",
+            "is not available and the Directors consider that the cost to develop such analysis would be excessive.",
+            "Year-ended",
+            "31 March 2019",
+            "Revenue from external customers by country",
+            "UK",
+            "USA",
+            "Germany",
+            "Other countries",
+            "Total revenue from external customers by country",
+            "SM",
+            "83.2",
+            "222.2",
+            "143.5",
+            "261.7",
+            "710.6",
+            "Year-ended",
+            "31 March 2018",
+            "Restated",
+            "See note 2",
+            "$M",
+            "73.5",
+            "199.0",
+            "128.4",
+            "238.1",
+            "639.0",
+            "The Group's revenue is diversified across its entire end customer base and no single end user accounted for greater than",
+            "10 per cent of the Group's revenue in either 2018 or 2019. In 2019 two distributors accounted for 15 per cent each, and one",
+            "distributor for 11 per cent of Group billings which were attributable to all segments of the Group (2018: three distributors",
+            "accounted for 15 per cent, 14 per cent and 12 per cent each)."
+          ],
+          "layout": [
+            {
+              "box": [
+                0.075555382527669,
+                0.01891742850347966,
+                0.13374694290086583,
+                0.05751569241405419
+              ],
+              "text": "Germany"
+            },
+            {
+              "box": [
+                0.07550621411813134,
+                0.06913585004077216,
+                0.1715868089679493,
+                0.10920809708021217
+              ],
+              "text": "Other countries"
+            },
+            {
+              "box": [
+                0.07412790627400996,
+                0.1240310069270677,
+                0.2892441865965773,
+                0.15923566883606766
+              ],
+              "text": "Total non-current assets by country"
+            },
+            {
+              "box": [
+                0.7412790695825084,
+                0.019108279718040966,
+                0.7659883721429898,
+                0.05732484102809199
+              ],
+              "text": "5.1"
+            },
+            {
+              "box": [
+                0.734011627314154,
+                0.07006369372028076,
+                0.7659883725964004,
+                0.10828025503033167
+              ],
+              "text": "22.4"
+            },
+            {
+              "box": [
+                0.7340116283702899,
+                0.121019107561535,
+                0.7645348830880435,
+                0.15923566887158602
+              ],
+              "text": "92.0"
+            },
+            {
+              "box": [
+                0.8750000000643505,
+                0.015923565964838793,
+                0.8982558137437889,
+                0.05732484133346272
+              ],
+              "text": "5.9"
+            },
+            {
+              "box": [
+                0.8677325575429853,
+                0.07006369373987897,
+                0.8997093028252318,
+                0.10828025504993
+              ],
+              "text": "19.0"
+            },
+            {
+              "box": [
+                0.8677325586485024,
+                0.1210191077330196,
+                0.898255813366256,
+                0.15923566904307052
+              ],
+              "text": "86.8"
+            },
+            {
+              "box": [
+                0.07118311679767267,
+                0.20956541938746587,
+                0.8808555675644423,
+                0.25801098052292804
+              ],
+              "text": "Non-current assets by country excludes deferred tax assets and goodwill. Goodwill has been excluded as a split by country"
+            },
+            {
+              "box": [
+                0.06827385097138064,
+                0.2591410361894452,
+                0.7326086658123725,
+                0.30115922240380355
+              ],
+              "text": "is not available and the Directors consider that the cost to develop such analysis would be excessive."
+            },
+            {
+              "box": [
+                0.6931213899287368,
+                0.3418750154537925,
+                0.7647150962398475,
+                0.3790069644423595
+              ],
+              "text": "Year-ended"
+            },
+            {
+              "box": [
+                0.6756885811554104,
+                0.3710050260783322,
+                0.7647383690892179,
+                0.41347526685610925
+              ],
+              "text": "31 March 2019"
+            },
+            {
+              "box": [
+                0.07558138993282712,
+                0.4745222925799255,
+                0.34156977267464916,
+                0.5127388538899766
+              ],
+              "text": "Revenue from external customers by country"
+            },
+            {
+              "box": [
+                0.07558139566247173,
+                0.5286624205509541,
+                0.09738372046086716,
+                0.5605095537438594
+              ],
+              "text": "UK"
+            },
+            {
+              "box": [
+                0.07558139523318781,
+                0.5796178342438554,
+                0.10465116275334828,
+                0.6146496814953335
+              ],
+              "text": "USA"
+            },
+            {
+              "box": [
+                0.07527530055193174,
+                0.6289874467289128,
+                0.13401040646543572,
+                0.6683197811142746
+              ],
+              "text": "Germany"
+            },
+            {
+              "box": [
+                0.07558139698530437,
+                0.6812015501903518,
+                0.1715116260982443,
+                0.7165605095805633
+              ],
+              "text": "Other countries"
+            },
+            {
+              "box": [
+                0.0741279043817329,
+                0.7383720938376461,
+                0.3720930256720021,
+                0.7707006366504962
+              ],
+              "text": "Total revenue from external customers by country"
+            },
+            {
+              "box": [
+                0.7441860468243973,
+                0.47452229278880453,
+                0.7659883716227927,
+                0.5095541400402827
+              ],
+              "text": "SM"
+            },
+            {
+              "box": [
+                0.7340116272862023,
+                0.5254777065105796,
+                0.7659883725684488,
+                0.5636942678206306
+              ],
+              "text": "83.2"
+            },
+            {
+              "box": [
+                0.7252906972725366,
+                0.576433120482372,
+                0.7659883724741411,
+                0.6146496817924231
+              ],
+              "text": "222.2"
+            },
+            {
+              "box": [
+                0.7266758371931129,
+                0.6270491407783049,
+                0.7660567213215589,
+                0.6659444890240883
+              ],
+              "text": "143.5"
+            },
+            {
+              "box": [
+                0.7281976744633802,
+                0.6815286619405159,
+                0.7659883719028988,
+                0.7197452232505669
+              ],
+              "text": "261.7"
+            },
+            {
+              "box": [
+                0.7267279341155588,
+                0.7324067985233772,
+                0.7645511356039763,
+                0.7707779142152793
+              ],
+              "text": "710.6"
+            },
+            {
+              "box": [
+                0.8254519141024036,
+                0.3482573916790075,
+                0.8954687666470686,
+                0.3754466371987195
+              ],
+              "text": "Year-ended"
+            },
+            {
+              "box": [
+                0.8081395352840764,
+                0.3788759687308467,
+                0.896802325042151,
+                0.40794573617270713
+              ],
+              "text": "31 March 2018"
+            },
+            {
+              "box": [
+                0.8369825228427273,
+                0.4083755750479574,
+                0.8985024452995276,
+                0.44692037035780774
+              ],
+              "text": "Restated"
+            },
+            {
+              "box": [
+                0.8327991929993821,
+                0.43911073816099266,
+                0.8983054572642625,
+                0.48127142660561817
+              ],
+              "text": "See note 2"
+            },
+            {
+              "box": [
+                0.8750000000699409,
+                0.47452229280003266,
+                0.8982558137493794,
+                0.5095541400515108
+              ],
+              "text": "$M"
+            },
+            {
+              "box": [
+                0.8677325586149603,
+                0.525477706505551,
+                0.8982558133327139,
+                0.5636942678156021
+              ],
+              "text": "73.5"
+            },
+            {
+              "box": [
+                0.8603916455235788,
+                0.5792338565279999,
+                0.8983292845630654,
+                0.6150336592637943
+              ],
+              "text": "199.0"
+            },
+            {
+              "box": [
+                0.8589687426580979,
+                0.6303413206010977,
+                0.8982986990629429,
+                0.6658370232115572
+              ],
+              "text": "128.4"
+            },
+            {
+              "box": [
+                0.8604651163238454,
+                0.6815286619405159,
+                0.8982558137633639,
+                0.7197452232505669
+              ],
+              "text": "238.1"
+            },
+            {
+              "box": [
+                0.8604244694164527,
+                0.7322903339782608,
+                0.8982964606472145,
+                0.7708943790773269
+              ],
+              "text": "639.0"
+            },
+            {
+              "box": [
+                0.07122092640626933,
+                0.828025477302826,
+                0.8619186083416731,
+                0.8662790692690855
+              ],
+              "text": "The Group's revenue is diversified across its entire end customer base and no single end user accounted for greater than"
+            },
+            {
+              "box": [
+                0.0712209247174671,
+                0.8691860460259613,
+                0.8822674476205729,
+                0.9108527126926279
+              ],
+              "text": "10 per cent of the Group's revenue in either 2018 or 2019. In 2019 two distributors accounted for 15 per cent each, and one"
+            },
+            {
+              "box": [
+                0.07116483370977211,
+                0.9097758185010333,
+                0.8619786063439568,
+                0.9616738026434846
+              ],
+              "text": "distributor for 11 per cent of Group billings which were attributable to all segments of the Group (2018: three distributors"
+            },
+            {
+              "box": [
+                0.06971298140238803,
+                0.9606698288940199,
+                0.47390152304032385,
+                0.9999214114611018
+              ],
+              "text": "accounted for 15 per cent, 14 per cent and 12 per cent each)."
+            }
+          ],
+          "seconds": 0.693
+        }
+      },
+      "feedback": {
+        "operation_read": "difference",
+        "source_ids_in_order": [
+          "r1v1",
+          "r1v2"
+        ],
+        "validation": {
+          "ok": true,
+          "issues": []
+        },
+        "visible_text_excerpt": "Germany | Other countries | Total non-current assets by country | 5.1 | 22.4 | 92.0 | 5.9 | 19.0 | 86.8 | Non-current assets by country excludes deferred tax assets and goodwill. Goodwill has been excluded as a split by country | is not available and the Directors consider that the cost to develop such analysis would be excessive. | Year-ended | 31 March 2019 | Revenue from external customers by country | UK | USA | Germany | Other countries | Total revenue from external cust"
+      },
+      "tool_cost": 2,
+      "tools_used": 2,
+      "elapsed_seconds": 92.171,
+      "stop_reason": null
+    },
+    {
+      "step": 2,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "4bac0b8169e05a0e8d1220fab5e165d5:p1:fc09a6a39c7b",
+            "box": [
+              0,
+              423,
+              1000,
+              745
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Revenue from external customers by country",
+            "period": "2019",
+            "value": "83.2",
+            "unit": "dollar",
+            "scale": "million"
+          },
+          "r1v2": {
+            "label": "Revenue from external customers by country",
+            "period": "2018",
+            "value": "73.5",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "operation_read": "difference",
+          "source_ids_in_order": [
+            "r1v1",
+            "r1v2"
+          ],
+          "validation": {
+            "ok": true,
+            "issues": []
+          },
+          "visible_text_excerpt": "Germany | Other countries | Total non-current assets by country | 5.1 | 22.4 | 92.0 | 5.9 | 19.0 | 86.8 | Non-current assets by country excludes deferred tax assets and goodwill. Goodwill has been excluded as a split by country | is not available and the Directors consider that the cost to develop such analysis would be excessive. | Year-ended | 31 March 2019 | Revenue from external customers by country | UK | USA | Germany | Other countries | Total revenue from external cust"
+        },
+        "calculator_result": null,
+        "tools_left": 3,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The revenue from external customers in the UK increased from $73.5 million in 2018 to $83.2 million in 2019.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The revenue from external customers in the UK increased from $73.5 million in 2018 to $83.2 million in 2019.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\n    \"r1v1\",\n    \"r1v2\"\n  ],\n  \"operation\": \"difference\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 15.754,
+        "usage": {
+          "completion_tokens": 96,
+          "prompt_tokens": 2396,
+          "total_tokens": 2492,
+          "prompt_tokens_details": {
+            "cached_tokens": 1755
+          }
+        }
+      },
+      "feedback": {
+        "error": "calculation_required",
+        "message": "Use calculate with IDs for arithmetic evidence."
+      },
+      "tool_cost": 1,
+      "tools_used": 3,
+      "elapsed_seconds": 107.926,
+      "stop_reason": null
+    },
+    {
+      "step": 3,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "4bac0b8169e05a0e8d1220fab5e165d5:p1:fc09a6a39c7b",
+            "box": [
+              0,
+              423,
+              1000,
+              745
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Revenue from external customers by country",
+            "period": "2019",
+            "value": "83.2",
+            "unit": "dollar",
+            "scale": "million"
+          },
+          "r1v2": {
+            "label": "Revenue from external customers by country",
+            "period": "2018",
+            "value": "73.5",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "error": "calculation_required",
+          "message": "Use calculate with IDs for arithmetic evidence."
+        },
+        "calculator_result": null,
+        "tools_left": 2,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The revenue from external customers in the UK increased from $73.5 million in 2018 to $83.2 million in 2019.",
+          "action": "calculate",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The revenue from external customers in the UK increased from $73.5 million in 2018 to $83.2 million in 2019.\",\n  \"action\": \"calculate\",\n  \"box\": [],\n  \"ids\": [\n    \"r1v1\",\n    \"r1v2\"\n  ],\n  \"operation\": \"difference\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 8.502,
+        "usage": {
+          "completion_tokens": 96,
+          "prompt_tokens": 2256,
+          "total_tokens": 2352,
+          "prompt_tokens_details": {
+            "cached_tokens": 2218
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "answer": "9.7",
+        "unit": "dollar",
+        "scale": "million"
+      },
+      "tool_cost": 1,
+      "tools_used": 4,
+      "elapsed_seconds": 116.432,
+      "stop_reason": null
+    },
+    {
+      "step": 4,
+      "context": {
+        "previous_boxes": [
+          {
+            "region": "4bac0b8169e05a0e8d1220fab5e165d5:p1:fc09a6a39c7b",
+            "box": [
+              0,
+              423,
+              1000,
+              745
+            ]
+          }
+        ],
+        "sources": {
+          "r1v1": {
+            "label": "Revenue from external customers by country",
+            "period": "2019",
+            "value": "83.2",
+            "unit": "dollar",
+            "scale": "million"
+          },
+          "r1v2": {
+            "label": "Revenue from external customers by country",
+            "period": "2018",
+            "value": "73.5",
+            "unit": "dollar",
+            "scale": "million"
+          }
+        },
+        "feedback": {
+          "ok": true,
+          "answer": "9.7",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        "calculator_result": {
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "ok": true,
+          "answer": "9.7",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        "tools_left": 1,
+        "crop_attempts_left": 0
+      },
+      "decision": {
+        "parsed": {
+          "observation": "The revenue from external customers in the UK increased from $73.5 million in 2018 to $83.2 million in 2019.",
+          "action": "answer",
+          "box": [],
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "output_scale": "auto"
+        },
+        "raw": "{\n  \"observation\": \"The revenue from external customers in the UK increased from $73.5 million in 2018 to $83.2 million in 2019.\",\n  \"action\": \"answer\",\n  \"box\": [],\n  \"ids\": [\"r1v1\", \"r1v2\"],\n  \"operation\": \"difference\",\n  \"output_scale\": \"auto\"\n}",
+        "finish_reason": "stop",
+        "seconds": 8.814,
+        "usage": {
+          "completion_tokens": 91,
+          "prompt_tokens": 2291,
+          "total_tokens": 2382,
+          "prompt_tokens_details": {
+            "cached_tokens": 2218
+          }
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "calculator_result": {
+          "ids": [
+            "r1v1",
+            "r1v2"
+          ],
+          "operation": "difference",
+          "ok": true,
+          "answer": "9.7",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      },
+      "tool_cost": 0,
+      "tools_used": 4,
+      "elapsed_seconds": 125.248,
+      "stop_reason": "verified_calculation"
+    }
+  ]
+}

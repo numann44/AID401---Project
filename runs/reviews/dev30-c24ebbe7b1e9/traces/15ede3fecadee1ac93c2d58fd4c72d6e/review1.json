@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "8aacacd03ad18b7f66e43ccb73258f7e45729f7548796b90a338319c95a53ec3",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"148,599\", \"row\": \"Income from vessel operations\", \"column\": \"2018\", \"scale_quote\": \"(in thousands of U.S. dollars, except calendar-ship-days) \",\n\n\"period\": \"2018\", \"unit\": \"amount\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"148,599\", \"row\": \"Income from vessel operations\", \"column\": \"2018\", \"scale_quote\": \"(in thousands of U.S. dollars, except calendar-ship-days) \",\n\n\"period\": \"2018\", \"unit\": \"amount\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The value 148,599 is explicitly stated in the row 'Income from vessel operations' under the column for 2018. The caption confirms the unit is 'in thousands of U.S. dollars'. The full-page draft correctly identifies this value.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "148,599",
+          "row": "Income from vessel operations",
+          "column": "2018",
+          "scale_quote": "(in thousands of U.S. dollars, except calendar-ship-days) ",
+          "period": "2018",
+          "unit": "amount",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "148,599",
+          "row": "Income from vessel operations",
+          "column": "2018",
+          "scale_quote": "(in thousands of U.S. dollars, except calendar-ship-days) ",
+          "period": "2018",
+          "unit": "amount",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The value 148,599 is explicitly stated in the row 'Income from vessel operations' under the column for 2018. The caption confirms the unit is 'in thousands of U.S. dollars'. The full-page draft correctly identifies this value."
+    },
+    "usage": {
+      "completion_tokens": 256,
+      "prompt_tokens": 2602,
+      "total_tokens": 2858,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 60.1,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 60.1,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "abc8e017a0a00200732876f6e4fa412c",
+  "document_id": "4b528eb35807a61dcad7b7f9c3b994a2",
+  "page": 1,
+  "image_path": "data/pages/dev/4b528eb35807a61dcad7b7f9c3b994a2.png",
+  "question": "What was the net cash provided by financing activites in 2019?",
+  "prediction": [
+    "14775",
+    "thousand"
+  ],
+  "draft": [
+    "14775",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 150.25,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/abc8e017a0a00200732876f6e4fa412c/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 42.980000000000004
+    },
+    {
+      "record": "runs/reviews/dev30-28e94566ef91/traces/abc8e017a0a00200732876f6e4fa412c/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 68.472
+    }
+  ]
+}
