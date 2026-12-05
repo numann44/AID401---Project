@@ -1,0 +1,43 @@
+{
+  "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Novasentis\",\n      \"period\": \"March 31, 2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"977\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousands\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"paragraph\"\n    },\n    {\n      \"label\": \"Novasentis\",\n      \"period\": \"March 31, 2018\",\n      \"period_quote\": \"2018\",\n      \"value\": \"2,870\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"thousands\",\n      \"scale\": \"thousand\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+  "reading": {
+    "operation": "difference",
+    "evidence": [
+      {
+        "label": "Novasentis",
+        "period": "March 31, 2019",
+        "period_quote": "2019",
+        "value": "977",
+        "unit": "dollar",
+        "unit_quote": "$",
+        "scale_quote": "thousands",
+        "scale": "thousand",
+        "scale_source": "paragraph",
+        "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:545a5ddab3d4"
+      },
+      {
+        "label": "Novasentis",
+        "period": "March 31, 2018",
+        "period_quote": "2018",
+        "value": "2,870",
+        "unit": "dollar",
+        "unit_quote": "$",
+        "scale_quote": "thousands",
+        "scale": "thousand",
+        "scale_source": "paragraph",
+        "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:545a5ddab3d4"
+      }
+    ]
+  },
+  "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:545a5ddab3d4",
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 1450,
+    "total_tokens": 1650,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop",
+  "seconds": 23.504
+}

@@ -1,0 +1,47 @@
+{
+  "black-knight": {
+    "ok": false,
+    "issues": [
+      {
+        "code": "period_conflict",
+        "message": "The claimed period does not appear in its quoted header.",
+        "operand": 0
+      }
+    ]
+  },
+  "kemet": {
+    "ok": false,
+    "issues": [
+      {
+        "code": "period_conflict",
+        "message": "The claimed period does not appear in its quoted header.",
+        "operand": 0
+      },
+      {
+        "code": "period_conflict",
+        "message": "The claimed period does not appear in its quoted header.",
+        "operand": 1
+      }
+    ]
+  },
+  "black-knight-no-header": {
+    "ok": false,
+    "issues": [
+      {
+        "code": "invalid_arity",
+        "message": "Identify one source for a direct reading and all operands for a calculation.",
+        "operand": null
+      },
+      {
+        "code": "missing_unit",
+        "message": "Find the unit symbol or unit description in the crop.",
+        "operand": 0
+      },
+      {
+        "code": "missing_unit",
+        "message": "Find the unit symbol or unit description in the crop.",
+        "operand": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Contract assets\",\n      \"period\": \"2019\",\n      \"period_quote\": \"2019\",\n      \"value\": \"37.8\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"in billions\",\n      \"scale\": \"billion\",\n      \"scale_source\": \"paragraph\"\n    },\n    {\n      \"label\": \"Contract assets\",\n      \"period\": \"2020\",\n      \"period_quote\": \"2020\",\n      \"value\": \"17.0\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"in billions\",\n      \"scale\": \"billion\",\n      \"scale_source\": \"paragraph\"\n    }\n  ]\n}",
+  "reading": {
+    "operation": "read",
+    "evidence": [
+      {
+        "label": "Contract assets",
+        "period": "2019",
+        "period_quote": "2019",
+        "value": "37.8",
+        "unit": "amount",
+        "unit_quote": "",
+        "scale_quote": "in billions",
+        "scale": "billion",
+        "scale_source": "paragraph",
+        "region_id": "5234f98bb83149f43344086a551cb9b2:p1:0e749494a44e"
+      },
+      {
+        "label": "Contract assets",
+        "period": "2020",
+        "period_quote": "2020",
+        "value": "17.0",
+        "unit": "amount",
+        "unit_quote": "",
+        "scale_quote": "in billions",
+        "scale": "billion",
+        "scale_source": "paragraph",
+        "region_id": "5234f98bb83149f43344086a551cb9b2:p1:0e749494a44e"
+      }
+    ]
+  },
+  "region_id": "5234f98bb83149f43344086a551cb9b2:p1:0e749494a44e",
+  "usage": {
+    "completion_tokens": 180,
+    "prompt_tokens": 499,
+    "total_tokens": 679,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop",
+  "seconds": 14.366
+}

@@ -1,0 +1,52 @@
+{
+  "black-knight": {
+    "ok": false,
+    "issues": [
+      {
+        "code": "unit_conflict",
+        "message": "The quoted unit does not support the reported unit.",
+        "operand": 0
+      },
+      {
+        "code": "missing_scale",
+        "message": "Find a visible cell, heading or phrase establishing the scale.",
+        "operand": 0
+      }
+    ]
+  },
+  "kemet": {
+    "ok": false,
+    "issues": [
+      {
+        "code": "missing_scale",
+        "message": "Find a visible cell, heading or phrase establishing the scale.",
+        "operand": 0
+      },
+      {
+        "code": "missing_scale",
+        "message": "Find a visible cell, heading or phrase establishing the scale.",
+        "operand": 1
+      }
+    ]
+  },
+  "black-knight-no-header": {
+    "ok": false,
+    "issues": [
+      {
+        "code": "missing_period",
+        "message": "Find the header or phrase assigning the value to a period.",
+        "operand": 0
+      },
+      {
+        "code": "missing_unit",
+        "message": "Find the unit symbol or unit description in the crop.",
+        "operand": 0
+      },
+      {
+        "code": "missing_scale",
+        "message": "Find a visible cell, heading or phrase establishing the scale.",
+        "operand": 0
+      }
+    ]
+  }
+}

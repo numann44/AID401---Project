@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "document_id": "5234f98bb83149f43344086a551cb9b2",
+  "page": 1,
+  "box": [
+    0.075,
+    0.303,
+    0.927,
+    0.429
+  ],
+  "crop_path": "runs/evidence-checks/f8512fdc9f95/black-knight/crop.png",
+  "size_px": [
+    2108,
+    404
+  ],
+  "sha256": "255b876cf6df260a545e69d9149ba1f3a160761ed696ce0ab403284eb3a7fe8f",
+  "region_id": "5234f98bb83149f43344086a551cb9b2:p1:255b876cf6df"
+}

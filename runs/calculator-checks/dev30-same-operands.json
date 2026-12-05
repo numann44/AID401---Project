@@ -1,0 +1,198 @@
+{
+  "run": "runs/dev30-A-500dd8f158ff",
+  "eligible": 14,
+  "arithmetic_questions": 15,
+  "model_em": 6,
+  "calculator_em": 8,
+  "items": {
+    "b90cdd4cf5316c3d6fe8526bcc656332": {
+      "model_working": "((1609000 - 1164000) / 1164000) * 100",
+      "model_answer": "38.2",
+      "scale": "percent",
+      "operation": "percent_change",
+      "ordered_operands": [
+        "1164000",
+        "1609000"
+      ],
+      "calculator_answer": "38.23",
+      "model_em": 0,
+      "calculator_em": 1
+    },
+    "57a4cd6f338a31c541e3a8489caf7bea": {
+      "model_working": "Sum of Assets as reported: $19,373 + $22,626 + $22,510 = $64,509",
+      "model_answer": "64509",
+      "scale": "",
+      "operation": "sum",
+      "ordered_operands": [
+        "19,373",
+        "22,626",
+        "22,510"
+      ],
+      "calculator_answer": "64509",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "bdfc0977405c56bdb17094d78bd52243": {
+      "model_working": "((948 - 758) / 758) * 100",
+      "model_answer": "25.73",
+      "scale": "percent",
+      "operation": "percent_change",
+      "ordered_operands": [
+        "758",
+        "948"
+      ],
+      "calculator_answer": "25.07",
+      "model_em": 0,
+      "calculator_em": 1
+    },
+    "ae0d4d4941416b140157a13d393cfe23": {
+      "model_working": "140964 - 111749",
+      "model_answer": "29215",
+      "scale": "thousand",
+      "operation": "difference",
+      "ordered_operands": [
+        "140964",
+        "111749"
+      ],
+      "calculator_answer": "29215",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "0364f014a75c0374597390eeb92ab029": {
+      "model_working": "Forfeited on Jan 1, 2017: (19) thousand; Forfeited between Dec 30, 2018 and Dec 29, 2019: (41) thousand. Average = (19 + 41) / 2 = 30.",
+      "model_answer": "30",
+      "scale": "thousand",
+      "operation": "average",
+      "ordered_operands": [
+        "19",
+        "41"
+      ],
+      "calculator_answer": "30",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "1eb127e42e0d7aa90d3aea0eb58fc69a": {
+      "model_working": "83.2 - 73.5",
+      "model_answer": "9.7",
+      "scale": "million",
+      "operation": "difference",
+      "ordered_operands": [
+        "83.2",
+        "73.5"
+      ],
+      "calculator_answer": "9.7",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "574ef06eba1d1aadbcf91abebc29badd": {
+      "model_working": "In the 'Interest Expense' section, the text states: '...partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018.'",
+      "model_answer": "2000",
+      "scale": "million",
+      "exclusion": "No explicit operation in the saved model working."
+    },
+    "4b5b7b3def65b832a683719f6cae1e21": {
+      "model_working": "($74,132 + $62,793) / 2",
+      "model_answer": "68462.5",
+      "scale": "thousand",
+      "operation": "average",
+      "ordered_operands": [
+        "74,132",
+        "62,793"
+      ],
+      "calculator_answer": "68462.5",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "32a3f7e8334a22c49ca63463f8c1b562": {
+      "model_working": "((2019 value - 2018 value) / 2018 value) * 100 = ((1911 - 1812) / 1812) * 100",
+      "model_answer": "5.46",
+      "scale": "percent",
+      "operation": "percent_change",
+      "ordered_operands": [
+        "1812",
+        "1911"
+      ],
+      "calculator_answer": "5.46",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "0f1bd1c1c768f7a45639ec1ac8ef42ba": {
+      "model_working": "4.00% - 3.75% = 0.25%",
+      "model_answer": "0.25",
+      "scale": "percent",
+      "operation": "difference",
+      "ordered_operands": [
+        "4.00",
+        "3.75"
+      ],
+      "calculator_answer": "0.25",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "29aa12b11b3ff8328db92dfd1d0751f3": {
+      "model_working": "134 - 162 = -28; (-28 / 162) * 100 = -17.28456790741358",
+      "model_answer": "-17.28",
+      "scale": "percent",
+      "operation": "percent_change",
+      "ordered_operands": [
+        "162",
+        "134"
+      ],
+      "calculator_answer": "-17.28",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "04a9008e7f01fe2c9ce7218c2f3657dd": {
+      "model_working": "25600 - 26700",
+      "model_answer": "-1100",
+      "scale": "thousand",
+      "operation": "difference",
+      "ordered_operands": [
+        "25600",
+        "26700"
+      ],
+      "calculator_answer": "-1100",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "f3137e99edbb27d4cb15d9e6520c730e": {
+      "model_working": "Average = (433 + 685) / 2",
+      "model_answer": "559",
+      "scale": "million",
+      "operation": "average",
+      "ordered_operands": [
+        "433",
+        "685"
+      ],
+      "calculator_answer": "559",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "a54fea68abb8811e205a225872303372": {
+      "model_working": "2019 Value added tax receivables, net, noncurrent: $592; 2018 Value added tax receivables, net, noncurrent: $519; Change = 592 - 519 = 73",
+      "model_answer": "73",
+      "scale": "",
+      "operation": "difference",
+      "ordered_operands": [
+        "592",
+        "519"
+      ],
+      "calculator_answer": "73",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "4db1602aaf9f7887ddd4f1cfea6609c5": {
+      "model_working": "143.4 + 1,303.6",
+      "model_answer": "1447",
+      "scale": "",
+      "operation": "sum",
+      "ordered_operands": [
+        "143.4",
+        "1,303.6"
+      ],
+      "calculator_answer": "1447",
+      "model_em": 0,
+      "calculator_em": 0
+    }
+  }
+}

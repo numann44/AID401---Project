@@ -1,0 +1,25 @@
+{
+  "black-knight": {
+    "ok": true,
+    "issues": []
+  },
+  "kemet": {
+    "ok": true,
+    "issues": []
+  },
+  "black-knight-no-header": {
+    "ok": false,
+    "issues": [
+      {
+        "code": "missing_scale",
+        "message": "Find a visible cell, heading or phrase establishing the scale.",
+        "operand": 0
+      },
+      {
+        "code": "unconfirmed_year",
+        "message": "The crop OCR could not confirm the claimed year.",
+        "operand": 0
+      }
+    ]
+  }
+}

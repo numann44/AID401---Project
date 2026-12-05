@@ -1,0 +1,154 @@
+{
+  "split": "train2",
+  "selection": "manual visual controls",
+  "dataset_revision": "bc46208b22f0bfe47152c98fd0938d238ce868c2",
+  "model_revision": "f982a07559d4a2f6c8744d840bf6fccab30eea96",
+  "weights": "Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+  "projector": "mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf",
+  "llama_cpp": "version: 0.7.0 (build 11669, commit 620d2225c)\nbuilt with AppleClang 21.0.0.21000334 for Darwin arm64",
+  "server_args": [
+    "--ctx-size",
+    "4096",
+    "--image-max-tokens",
+    "2048",
+    "--parallel",
+    "1"
+  ],
+  "prompt": "Read the attached crop of a financial document to collect evidence for the question.\nChoose read for a single printed value, otherwise select the required arithmetic operation.\nReturn one evidence item per operand, in operation order: difference = minuend then subtrahend\n(ordinary change = new minus old), ratio = numerator then denominator, percent_change and\npercentage_point_change = old then new. Copy the row label or identifying phrase, the signed\nvalue as printed (including commas, parentheses), and the period applying to that value.\nInclude any column qualifier needed to distinguish different measures for the same row and period.\nCopy the visible period heading in period_quote. Never take a year or unit from the question.\nIf the heading is missing, leave the period and period_quote empty. Use not_applicable for\na genuinely time-independent quantity only. Cite short visible text separately for unit and\nscale. For $ use unit dollar, for percentages use rate, for a dimensionless multiple use ratio,\nfor amounts with no identified currency use amount. Use scale \"\" only for an explicitly\nunscaled unit, count or ratio, and \"unknown\" when the scale is not visible. Identify where\nthe scale was read: cell, table_header or paragraph. Copy a short exact phrase such as the\nscale heading into scale_quote. Keep partial evidence when a number is visible but context is\nmissing. Never invent a header. Do not calculate the answer. Question: ",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "operation",
+      "evidence"
+    ],
+    "properties": {
+      "operation": {
+        "enum": [
+          "read",
+          "sum",
+          "average",
+          "difference",
+          "ratio",
+          "percent_change",
+          "percentage_point_change",
+          "unknown"
+        ]
+      },
+      "evidence": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "period": {
+              "type": "string"
+            },
+            "period_quote": {
+              "type": "string"
+            },
+            "value": {
+              "type": "string"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "unit_quote": {
+              "type": "string"
+            },
+            "scale_quote": {
+              "type": "string"
+            },
+            "scale": {
+              "enum": [
+                "unknown",
+                "",
+                "thousand",
+                "million",
+                "billion",
+                "percent"
+              ]
+            },
+            "scale_source": {
+              "enum": [
+                "unknown",
+                "cell",
+                "table_header",
+                "paragraph"
+              ]
+            }
+          },
+          "required": [
+            "label",
+            "period",
+            "period_quote",
+            "value",
+            "unit",
+            "unit_quote",
+            "scale_quote",
+            "scale",
+            "scale_source"
+          ]
+        }
+      }
+    }
+  },
+  "generation": {
+    "temperature": 0,
+    "seed": 401,
+    "max_tokens": 800
+  },
+  "crop_long_edge": 3200,
+  "cases": {
+    "black-knight": {
+      "question_id": "6a975fc1177a270b3c97d52577eafef7",
+      "document_id": "5234f98bb83149f43344086a551cb9b2",
+      "page": 1,
+      "image_path": "data/examples/5234f98bb83149f43344086a551cb9b2.png",
+      "question": "What were the amount of contract assets in 2019?",
+      "pdf": "data/examples/5234f98bb83149f43344086a551cb9b2.pdf",
+      "pdf_sha256": "2232089b5c8affd6e61de275da439299c901674c53a8cd18c0c41c68756273bd",
+      "box": [
+        0.075,
+        0.303,
+        0.927,
+        0.429
+      ]
+    },
+    "kemet": {
+      "question_id": "7928b32690d0fee58874309708bd6d09",
+      "document_id": "1a6355211f4927c88d1a7c1325562cdc",
+      "page": 1,
+      "image_path": "data/examples/1a6355211f4927c88d1a7c1325562cdc.png",
+      "question": "What was the change in the investments into Novasentis between 2018 and 2019?",
+      "pdf": "data/examples/1a6355211f4927c88d1a7c1325562cdc.pdf",
+      "pdf_sha256": "21ee42f2b504a54cdc14642ba0efc814f2f01070f49a53445740519bfe03b2e0",
+      "box": [
+        0.065,
+        0.623,
+        0.94,
+        0.786
+      ]
+    },
+    "black-knight-no-header": {
+      "question_id": "6a975fc1177a270b3c97d52577eafef7",
+      "document_id": "5234f98bb83149f43344086a551cb9b2",
+      "page": 1,
+      "image_path": "data/examples/5234f98bb83149f43344086a551cb9b2.png",
+      "question": "What were the amount of contract assets in 2019?",
+      "pdf": "data/examples/5234f98bb83149f43344086a551cb9b2.pdf",
+      "pdf_sha256": "2232089b5c8affd6e61de275da439299c901674c53a8cd18c0c41c68756273bd",
+      "box": [
+        0.075,
+        0.411,
+        0.927,
+        0.429
+      ]
+    }
+  },
+  "reader_sha256": "1a992ae6dd0a27003c928349bff5831121fb198fd0399f18d281fcb2a5bda03d",
+  "crop_tool_sha256": "37df74e02b092e23c9063570eea90775461433b56c3762ddda9f1c9af087b085"
+}

@@ -1,0 +1,49 @@
+{
+  "question_id": "bdfc0977405c56bdb17094d78bd52243",
+  "source_item": "runs/dev30-A-500dd8f158ff/items/bdfc0977405c56bdb17094d78bd52243.json",
+  "source_item_sha256": "f41464ec75e06b79c5d1bf2fcbce2f923f0eafed41e5c3a610bed82b808da892",
+  "report": "bce-inc_2019.pdf",
+  "document_id": "a439e497dcd9dba6faef30e08235b44a",
+  "page": 1,
+  "source_table": {
+    "header": "FOR THE YEAR ENDED DECEMBER 31 2019 2018",
+    "row": "Real estate 948 758"
+  },
+  "baseline_response": {
+    "working": "((948 - 758) / 758) * 100",
+    "answer": 25.73,
+    "scale": "percent"
+  },
+  "calculator_request": {
+    "operation": "percent_change",
+    "operands": [
+      {
+        "value": "758",
+        "period": "2018",
+        "unit": "table_unit",
+        "scale": ""
+      },
+      {
+        "value": "948",
+        "period": "2019",
+        "unit": "table_unit",
+        "scale": ""
+      }
+    ],
+    "places": 2
+  },
+  "calculator_response": {
+    "ok": true,
+    "answer": "25.07",
+    "unit": "rate",
+    "scale": "percent"
+  },
+  "reference": {
+    "answer": 25.07,
+    "scale": "percent"
+  },
+  "exact_match": {
+    "baseline": 0.0,
+    "calculator": 1.0
+  }
+}

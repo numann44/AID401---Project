@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "document_id": "1a6355211f4927c88d1a7c1325562cdc",
+  "page": 1,
+  "box": [
+    0.065,
+    0.623,
+    0.94,
+    0.786
+  ],
+  "crop_path": "runs/evidence-checks/d6b317b10157/kemet/crop.png",
+  "size_px": [
+    2158,
+    522
+  ],
+  "sha256": "545a5ddab3d48380f7b11de8c0b18ebab4c3935ca85200745902a2ed54c32dc3",
+  "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:545a5ddab3d4"
+}

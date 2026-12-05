@@ -1,0 +1,31 @@
+{
+  "raw": "{\n  \"operation\": \"read\",\n  \"evidence\": [\n    {\n      \"label\": \"Contract assets\",\n      \"period\": \"2019\",\n      \"period_quote\": \"\",\n      \"value\": \"37.8\",\n      \"unit\": \"amount\",\n      \"unit_quote\": \"\",\n      \"scale_quote\": \"\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"cell\"\n    }\n  ]\n}",
+  "reading": {
+    "operation": "read",
+    "evidence": [
+      {
+        "label": "Contract assets",
+        "period": "2019",
+        "period_quote": "",
+        "value": "37.8",
+        "unit": "amount",
+        "unit_quote": "",
+        "scale_quote": "",
+        "scale": "unknown",
+        "scale_source": "cell",
+        "region_id": "5234f98bb83149f43344086a551cb9b2:p1:0e749494a44e"
+      }
+    ]
+  },
+  "region_id": "5234f98bb83149f43344086a551cb9b2:p1:0e749494a44e",
+  "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 448,
+    "total_tokens": 538,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop",
+  "seconds": 7.789
+}

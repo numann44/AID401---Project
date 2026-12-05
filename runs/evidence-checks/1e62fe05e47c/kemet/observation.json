@@ -1,0 +1,43 @@
+{
+  "raw": "{\n  \"operation\": \"difference\",\n  \"evidence\": [\n    {\n      \"label\": \"Novasentis\",\n      \"period\": \"March 31, 2019\",\n      \"period_quote\": \"March 31, 2019\",\n      \"value\": \"977\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"amount\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"cell\"\n    },\n    {\n      \"label\": \"Novasentis\",\n      \"period\": \"March 31, 2018\",\n      \"period_quote\": \"March 31, 2018\",\n      \"value\": \"2,870\",\n      \"unit\": \"dollar\",\n      \"unit_quote\": \"$\",\n      \"scale_quote\": \"amount\",\n      \"scale\": \"unknown\",\n      \"scale_source\": \"cell\"\n    }\n  ]\n}",
+  "reading": {
+    "operation": "difference",
+    "evidence": [
+      {
+        "label": "Novasentis",
+        "period": "March 31, 2019",
+        "period_quote": "March 31, 2019",
+        "value": "977",
+        "unit": "dollar",
+        "unit_quote": "$",
+        "scale_quote": "amount",
+        "scale": "unknown",
+        "scale_source": "cell",
+        "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:545a5ddab3d4"
+      },
+      {
+        "label": "Novasentis",
+        "period": "March 31, 2018",
+        "period_quote": "March 31, 2018",
+        "value": "2,870",
+        "unit": "dollar",
+        "unit_quote": "$",
+        "scale_quote": "amount",
+        "scale": "unknown",
+        "scale_source": "cell",
+        "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:545a5ddab3d4"
+      }
+    ]
+  },
+  "region_id": "1a6355211f4927c88d1a7c1325562cdc:p1:545a5ddab3d4",
+  "usage": {
+    "completion_tokens": 208,
+    "prompt_tokens": 1399,
+    "total_tokens": 1607,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop",
+  "seconds": 23.408
+}
