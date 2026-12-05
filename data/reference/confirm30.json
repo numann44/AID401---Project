@@ -1,0 +1,841 @@
+{
+  "5d498dd135de07dbce4caf66b5013818": {
+    "uid": "5d498dd135de07dbce4caf66b5013818",
+    "order": 4,
+    "question": "What is the company's total purchase obligations that are due within 5 years? ",
+    "answer": 79570,
+    "derivation": "55,755 + 16,220 + 7,595 ",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "16,220",
+      "55,755",
+      "7,595"
+    ],
+    "block_mapping": [
+      {
+        "b97f94c5-88a0-44ac-baaa-e2c492026787": [
+          21,
+          27
+        ]
+      },
+      {
+        "b97f94c5-88a0-44ac-baaa-e2c492026787": [
+          28,
+          34
+        ]
+      },
+      {
+        "b97f94c5-88a0-44ac-baaa-e2c492026787": [
+          35,
+          40
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "ringcentral_2019.pdf"
+  },
+  "65d7d440dfa49d5b225c85ded9aff4ed": {
+    "uid": "65d7d440dfa49d5b225c85ded9aff4ed",
+    "order": 8,
+    "question": "What is the income from Swiss in 2017?",
+    "answer": [
+      "$161,544"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "$161,544"
+    ],
+    "block_mapping": [
+      {
+        "b9e6b43f-43d3-4a38-bd06-8b14fc69265f": [
+          28,
+          35
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "logitech-international-sa_2019.pdf"
+  },
+  "56b9f1f59419b173425183d53260deb3": {
+    "uid": "56b9f1f59419b173425183d53260deb3",
+    "order": 3,
+    "question": "What was the percentage increase in modules sales from 2018 to 2019?",
+    "answer": [
+      "191%"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "191%"
+    ],
+    "block_mapping": [
+      {
+        "e7f16cd1-019a-45b8-b072-0e1eba7b500d": [
+          120,
+          123
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "first-solar-inc_2019.pdf"
+  },
+  "1c2f96bd3ad88817cc4fd3c7e98a4fa1": {
+    "uid": "1c2f96bd3ad88817cc4fd3c7e98a4fa1",
+    "order": 2,
+    "question": "What was the In-game net revenues in 2019?",
+    "answer": [
+      "3,376"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "3,376"
+    ],
+    "block_mapping": [
+      {
+        "ae2550b5-1d87-466d-a908-289d8c83f34c": [
+          25,
+          30
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "activision-blizzard-inc_2019.pdf"
+  },
+  "1dcec0486e992984508c4b2fa098d0f5": {
+    "uid": "1dcec0486e992984508c4b2fa098d0f5",
+    "order": 6,
+    "question": "What is the value of Kyocera resale products as a percentage of AVX's total sales in 2018? ",
+    "answer": 1136.66,
+    "derivation": "296,316/26,069 ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "26,069",
+      "296,316"
+    ],
+    "block_mapping": [
+      {
+        "1bce8ba4-7bcd-42a3-b613-1480939dc55a": [
+          53,
+          59
+        ]
+      },
+      {
+        "c1210d63-307e-4a8c-8985-d0eb885706de": [
+          420,
+          427
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "avx-corporation_2019.pdf"
+  },
+  "e7f52b8c7a27747b3d7e33bad425ffe8": {
+    "uid": "e7f52b8c7a27747b3d7e33bad425ffe8",
+    "order": 8,
+    "question": "What is the value of Finjan Mobile future commitment that are due in less than one year as a percentage of the total contractual obligations?",
+    "answer": 18.99,
+    "derivation": "650/3,423 ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "3,423",
+      "650"
+    ],
+    "block_mapping": [
+      {
+        "7aac8bea-e783-42a3-a0df-54c365acdf50": [
+          8,
+          13
+        ]
+      },
+      {
+        "dd5942fe-febe-45da-9571-9b2e6dedc637": [
+          32,
+          35
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "finjan-holding-inc_2019.pdf"
+  },
+  "f5a0be7f4e2eb64f6d02125e5fd8fc6f": {
+    "uid": "f5a0be7f4e2eb64f6d02125e5fd8fc6f",
+    "order": 9,
+    "question": "What was the amount of unrecognized stock-based compensation expense related to RSUs as of December 31, 2019?",
+    "answer": [
+      "$46.4 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$46.4 million"
+    ],
+    "block_mapping": [
+      {
+        "e1a7a969-db78-4ea2-9e40-68cd497489ad": [
+          20,
+          35
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "quotient-technology-inc_2019.pdf"
+  },
+  "4810281f74f5079307200ffcef6b72f3": {
+    "uid": "4810281f74f5079307200ffcef6b72f3",
+    "order": 1,
+    "question": "What is the total net sales in 2019?",
+    "answer": [
+      "$1,791,790"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "$1,791,790"
+    ],
+    "block_mapping": [
+      {
+        "4e926d80-55db-4c62-ac45-f65f25046821": [
+          30,
+          39
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "avx-corporation_2019.pdf"
+  },
+  "401e530166050ab76833ef32249a987e": {
+    "uid": "401e530166050ab76833ef32249a987e",
+    "order": 3,
+    "question": "What is the  total compensation cost not yet recognized related to unvested RSUs as of December 31, 2019?",
+    "answer": [
+      "$0.8 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$0.8 million"
+    ],
+    "block_mapping": [
+      {
+        "3e75af82-7f35-437c-9265-9dd5c0c09f89": [
+          119,
+          132
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "finjan-holding-inc_2019.pdf"
+  },
+  "7a4e428d41f636ad7347dc97f23db73d": {
+    "uid": "7a4e428d41f636ad7347dc97f23db73d",
+    "order": 6,
+    "question": "What is the average quarterly low price for 2019?",
+    "answer": 10.3,
+    "derivation": "(9.47+10.26+12.61+8.87)/4",
+    "answer_type": "arithmetic",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "10.26",
+      "12.61",
+      "8.87",
+      "9.47"
+    ],
+    "block_mapping": [
+      {
+        "92c2374b-fc79-4140-bc25-145242eb4465": [
+          25,
+          29
+        ]
+      },
+      {
+        "b1f43054-75c7-4637-ac2f-1a619a3ecf13": [
+          24,
+          29
+        ]
+      },
+      {
+        "628da6e7-b771-4252-bded-410d7a5901a6": [
+          25,
+          30
+        ]
+      },
+      {
+        "6e1f7706-0e84-4e04-a28a-a72de38275dd": [
+          24,
+          28
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "travelzoo_2019.pdf"
+  },
+  "7c27ebc8ac884cda4febb9f399d296e0": {
+    "uid": "7c27ebc8ac884cda4febb9f399d296e0",
+    "order": 1,
+    "question": "What was the decrease in Blizzard in-game net bookings for 2019, as compared to 2018?",
+    "answer": [
+      "$539"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "$539"
+    ],
+    "block_mapping": [],
+    "group": "direct",
+    "source": "activision-blizzard-inc_2019.pdf"
+  },
+  "8059019885658bda0149de21119784fb": {
+    "uid": "8059019885658bda0149de21119784fb",
+    "order": 8,
+    "question": "What was the percentage change in Total (loan) in 2019 from 2018?",
+    "answer": -6.38,
+    "derivation": "(828.8-885.3)/885.3",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "828.8",
+      "885.3"
+    ],
+    "block_mapping": [
+      {
+        "494f8eaa-6c73-4658-9325-89dba6d94958": [
+          13,
+          18
+        ]
+      },
+      {
+        "494f8eaa-6c73-4658-9325-89dba6d94958": [
+          19,
+          24
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "torm_2019.pdf"
+  },
+  "e4199538eac666d5b547494bc832aa74": {
+    "uid": "e4199538eac666d5b547494bc832aa74",
+    "order": 3,
+    "question": "What was the servicing fee in 2018?",
+    "answer": [
+      "2,321"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "2,321"
+    ],
+    "block_mapping": [
+      {
+        "1c64fd1c-bf56-4875-b452-7589efb0ed67": [
+          181,
+          186
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "greensky-inc_2019.pdf"
+  },
+  "ac4709e2553cc3778570952bc0d1e03c": {
+    "uid": "ac4709e2553cc3778570952bc0d1e03c",
+    "order": 4,
+    "question": "What was the change in the (Loss)/profit before taxation from 2018 to 2019?",
+    "answer": -63.6,
+    "derivation": "-42.7 - 20.9",
+    "answer_type": "arithmetic",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "20.9",
+      "42.7"
+    ],
+    "block_mapping": [
+      {
+        "2f58d21f-0274-4c61-85be-341b763b83ec": [
+          67,
+          71
+        ]
+      },
+      {
+        "2f58d21f-0274-4c61-85be-341b763b83ec": [
+          61,
+          65
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "premier-foods-plc_2019.pdf"
+  },
+  "47bfa4d7e43177a0a2ee09d5b8917250": {
+    "uid": "47bfa4d7e43177a0a2ee09d5b8917250",
+    "order": 5,
+    "question": "What is the percentage change of the Japanese Yen exchange rate from 2018 to 2019?",
+    "answer": -1.29,
+    "derivation": "(109.01-110.43)/110.43 ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "109.01",
+      "110.43"
+    ],
+    "block_mapping": [
+      {
+        "463d54a1-51f3-4500-9b4e-1ff9cab981f8": [
+          13,
+          19
+        ]
+      },
+      {
+        "463d54a1-51f3-4500-9b4e-1ff9cab981f8": [
+          20,
+          26
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "neonode-inc_2019.pdf"
+  },
+  "cfc883aaac4b43fb360560544cd6f14e": {
+    "uid": "cfc883aaac4b43fb360560544cd6f14e",
+    "order": 8,
+    "question": "What is the average of the amount of net balances at September 30, 2019 for Cubic Transportation Systems, Cubic Mission Solutions and Cubic Global Defense?",
+    "answer": 192699,
+    "derivation": "(254,592+181,424+142,081)/3",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "142,081",
+      "181,424",
+      "254,592"
+    ],
+    "block_mapping": [
+      {
+        "0574adbc-be59-4659-8a51-3b2d5bf62e67": [
+          47,
+          54
+        ]
+      },
+      {
+        "0574adbc-be59-4659-8a51-3b2d5bf62e67": [
+          37,
+          44
+        ]
+      },
+      {
+        "0574adbc-be59-4659-8a51-3b2d5bf62e67": [
+          57,
+          64
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "cubic-corp_2019.pdf"
+  },
+  "fa658f009ed7e851241310062aa1513a": {
+    "uid": "fa658f009ed7e851241310062aa1513a",
+    "order": 3,
+    "question": "How much was the company's income before income tax expense in 2019?",
+    "answer": [
+      "88,848"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "88,848"
+    ],
+    "block_mapping": [
+      {
+        "2690dd4c-3a8f-4b18-bba4-32b3358c65ff": [
+          51,
+          57
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "greensky-inc_2019.pdf"
+  },
+  "872ae7d38adb69616ebefbfcfdf6af22": {
+    "uid": "872ae7d38adb69616ebefbfcfdf6af22",
+    "order": 1,
+    "question": "How much was pre-tax legal expense relating to the Hetronic litigation during fiscal 2016?",
+    "answer": [
+      "$9.9 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$9.9 million"
+    ],
+    "block_mapping": [],
+    "group": "direct",
+    "source": "methode-electronics-inc_2019.pdf"
+  },
+  "4939cee1312575d9d0a6ea18acfb6ff4": {
+    "uid": "4939cee1312575d9d0a6ea18acfb6ff4",
+    "order": 8,
+    "question": "What is the change in the Selling, general and administrative expense from 2018 to 2019?",
+    "answer": -2315,
+    "derivation": "12,305 - 14,620",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "12,305",
+      "14,620"
+    ],
+    "block_mapping": [
+      {
+        "08cd005d-887e-4368-b219-4396ce59db4d": [
+          36,
+          42
+        ]
+      },
+      {
+        "08cd005d-887e-4368-b219-4396ce59db4d": [
+          43,
+          49
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "macom-technology_2019.pdf"
+  },
+  "c56fe85015fe59efb909ba18030773ab": {
+    "uid": "c56fe85015fe59efb909ba18030773ab",
+    "order": 6,
+    "question": "What percentage of the total unrealized gain is generated from U.S. government obligations in 2018?",
+    "answer": 2.84,
+    "derivation": "416/14,650 ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "14,650",
+      "416"
+    ],
+    "block_mapping": [
+      {
+        "1ee711cd-efe6-420c-ab35-acbc4ea9e0ca": [
+          165,
+          168
+        ]
+      },
+      {
+        "1ee711cd-efe6-420c-ab35-acbc4ea9e0ca": [
+          203,
+          209
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "first-solar-inc_2019.pdf"
+  },
+  "6605e08aeaba15a6bae5ea42bd1a1c44": {
+    "uid": "6605e08aeaba15a6bae5ea42bd1a1c44",
+    "order": 3,
+    "question": "How much did North America expenses decrease by from 2018 to 2019?",
+    "answer": [
+      "$2.2 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$2.2 million"
+    ],
+    "block_mapping": [
+      {
+        "e07712ac-1043-4cdc-ae66-3e56cf3c2766": [
+          127,
+          141
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "travelzoo_2019.pdf"
+  },
+  "09cd3c4b49a5ce383645509f15c12ded": {
+    "uid": "09cd3c4b49a5ce383645509f15c12ded",
+    "order": 6,
+    "question": "What is the company's average revenue from maintenance between 2018 and 2019?",
+    "answer": 247117,
+    "derivation": "(239,310 + 254,924)/2 ",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "239,310",
+      "254,924"
+    ],
+    "block_mapping": [
+      {
+        "d3f1aed7-b6c4-4e90-af60-95fc2d689ac4": [
+          24,
+          31
+        ]
+      },
+      {
+        "d3f1aed7-b6c4-4e90-af60-95fc2d689ac4": [
+          12,
+          19
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "pegasystems-inc_2019.pdf"
+  },
+  "c03b6873f228b52787f6cc26bc37ddfa": {
+    "uid": "c03b6873f228b52787f6cc26bc37ddfa",
+    "order": 4,
+    "question": "What is the change in prepaid expenses between 2018 and 2019?",
+    "answer": 523,
+    "derivation": "2,303-1,780",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "1,780",
+      "2,303"
+    ],
+    "block_mapping": [
+      {
+        "7d63ccaa-8863-43de-b7f3-e4ab5cd53b71": [
+          19,
+          24
+        ]
+      },
+      {
+        "7d63ccaa-8863-43de-b7f3-e4ab5cd53b71": [
+          27,
+          32
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "travelzoo_2019.pdf"
+  },
+  "c0548ddad7b69baaa43cdb758e169041": {
+    "uid": "c0548ddad7b69baaa43cdb758e169041",
+    "order": 4,
+    "question": "What is the total percentage of revenue from Apple and Huawei in 2017?",
+    "answer": 45,
+    "derivation": "34% + 11% ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "11",
+      "34"
+    ],
+    "block_mapping": [
+      {
+        "449ca336-666a-4aef-ba96-a212878790a4": [
+          81,
+          83
+        ]
+      },
+      {
+        "449ca336-666a-4aef-ba96-a212878790a4": [
+          29,
+          31
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "qorvo-inc_2019.pdf"
+  },
+  "74de221be23e0da948bd6fbe15cb934f": {
+    "uid": "74de221be23e0da948bd6fbe15cb934f",
+    "order": 8,
+    "question": "What is the average adjusted EBITDA in 2018 and 2019?",
+    "answer": 30.3,
+    "derivation": "(34.4+26.2)/2",
+    "answer_type": "arithmetic",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "26.2",
+      "34.4"
+    ],
+    "block_mapping": [
+      {
+        "4014f6af-1fd9-4f38-bc92-08e7f213890d": [
+          21,
+          25
+        ]
+      },
+      {
+        "4014f6af-1fd9-4f38-bc92-08e7f213890d": [
+          16,
+          20
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "cubic-corp_2019.pdf"
+  },
+  "d58e9819b47ebb2798000fb01de8ca75": {
+    "uid": "d58e9819b47ebb2798000fb01de8ca75",
+    "order": 2,
+    "question": "What is proportion of the 10 largest customers in total trade receivables and contract assets in 2019?",
+    "answer": [
+      "49%"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "49%"
+    ],
+    "block_mapping": [
+      {
+        "dc2843ac-45a2-4050-a7a2-2114de554bc7": [
+          188,
+          193
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "lm-ericsson-telephone-company_2019.pdf"
+  },
+  "a2254c3ed409241dc0d878fab62d23fa": {
+    "uid": "a2254c3ed409241dc0d878fab62d23fa",
+    "order": 6,
+    "question": "What is the average accrued payroll and employee benefits for 2018 and 2019?",
+    "answer": 111.4,
+    "derivation": "(116.9+105.9)/2",
+    "answer_type": "arithmetic",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "105.9",
+      "116.9"
+    ],
+    "block_mapping": [
+      {
+        "89a6c2fb-caff-45a5-8d7c-d92b739f8e6f": [
+          63,
+          68
+        ]
+      },
+      {
+        "89a6c2fb-caff-45a5-8d7c-d92b739f8e6f": [
+          71,
+          76
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "godaddy-inc_2019.pdf"
+  },
+  "fdd7de798664a0e9cd59ff5ccf5378c1": {
+    "uid": "fdd7de798664a0e9cd59ff5ccf5378c1",
+    "order": 2,
+    "question": "How much was borrowed under credit facilities during 2019?",
+    "answer": [
+      "$72.3 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$72.3 million"
+    ],
+    "block_mapping": [
+      {
+        "8568f33c-6586-40be-bc1c-062a8cbb257a": [
+          11,
+          26
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "freshpet-inc_2019.pdf"
+  },
+  "48bf35fd064a0c9b963c0856bb2c3431": {
+    "uid": "48bf35fd064a0c9b963c0856bb2c3431",
+    "order": 1,
+    "question": "How much was the income tax expense from continuing operations in 2019?",
+    "answer": [
+      "$39,000"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$39,000"
+    ],
+    "block_mapping": [
+      {
+        "92e306be-cd1f-4a79-9818-cb8f7bf4e19f": [
+          259,
+          268
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "westell-technologies-inc_2019.pdf"
+  },
+  "69c49833e848291d68baf1c593355b91": {
+    "uid": "69c49833e848291d68baf1c593355b91",
+    "order": 3,
+    "question": "What is the number of shares outstanding as of September 30, 2018?",
+    "answer": [
+      "2,806,364"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "2,806,364"
+    ],
+    "block_mapping": [
+      {
+        "bc41c674-5400-49b6-a35f-7014ea075c63": [
+          34,
+          43
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "mitek-systems_2019.pdf"
+  }
+}

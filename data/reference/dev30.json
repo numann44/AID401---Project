@@ -1,0 +1,834 @@
+{
+  "13810cb0adb9693515fef4a5d9b05649": {
+    "uid": "13810cb0adb9693515fef4a5d9b05649",
+    "order": 2,
+    "question": "What was the increase in valuation allowance in current fiscal year?",
+    "answer": [
+      "$2.9 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$2.9 million"
+    ],
+    "block_mapping": [
+      {
+        "6940e3b1-f0a3-4647-9cdc-e36ee5018063": [
+          359,
+          373
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "guidewire-software-inc_2019.pdf"
+  },
+  "b90cdd4cf5316c3d6fe8526bcc656332": {
+    "uid": "b90cdd4cf5316c3d6fe8526bcc656332",
+    "order": 4,
+    "question": "What is the percentage change in the company's 2018 and 2019 income tax expense?",
+    "answer": 38.23,
+    "derivation": "(1,609,000 - 1,164,000)/1,164,000  ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "1,164,000",
+      "1,609,000"
+    ],
+    "block_mapping": [
+      {
+        "7089f457-bcb7-43f6-bd2d-5825054af95c": [
+          33,
+          42
+        ]
+      },
+      {
+        "7089f457-bcb7-43f6-bd2d-5825054af95c": [
+          21,
+          30
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "amcon-distributing-company_2019.pdf"
+  },
+  "57a4cd6f338a31c541e3a8489caf7bea": {
+    "uid": "57a4cd6f338a31c541e3a8489caf7bea",
+    "order": 3,
+    "question": "What were the total Assets as reported?",
+    "answer": 64509,
+    "derivation": "(19,373+22,626+22,510)",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "19,373",
+      "22,510",
+      "22,626"
+    ],
+    "block_mapping": [
+      {
+        "cf944122-cd40-4b56-97ac-0d94ca896150": [
+          163,
+          169
+        ]
+      },
+      {
+        "cf944122-cd40-4b56-97ac-0d94ca896150": [
+          200,
+          206
+        ]
+      },
+      {
+        "cf944122-cd40-4b56-97ac-0d94ca896150": [
+          112,
+          118
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "calamp-corp_2019.pdf"
+  },
+  "bdfc0977405c56bdb17094d78bd52243": {
+    "uid": "bdfc0977405c56bdb17094d78bd52243",
+    "order": 8,
+    "question": "What is the percentage change in the fair value for real estate in 2019?",
+    "answer": 25.07,
+    "derivation": "(948-758)/758",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "758",
+      "948"
+    ],
+    "block_mapping": [
+      {
+        "331d876f-f8ba-4d29-aed4-d844afa18248": [
+          12,
+          15
+        ]
+      },
+      {
+        "331d876f-f8ba-4d29-aed4-d844afa18248": [
+          16,
+          19
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "bce-inc_2019.pdf"
+  },
+  "ae0d4d4941416b140157a13d393cfe23": {
+    "uid": "ae0d4d4941416b140157a13d393cfe23",
+    "order": 6,
+    "question": "What was the change in Other assets in 2019 from 2018?",
+    "answer": 8590,
+    "derivation": "18,111-9,521",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "18,111",
+      "9,521"
+    ],
+    "block_mapping": [
+      {
+        "db40d79f-0dcf-4fc0-ae57-72fb56d9d9ce": [
+          155,
+          161
+        ]
+      },
+      {
+        "db40d79f-0dcf-4fc0-ae57-72fb56d9d9ce": [
+          162,
+          167
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "coherent-inc_2019.pdf"
+  },
+  "62cc75239e8cda1ae5668c5d3a7adb27": {
+    "uid": "62cc75239e8cda1ae5668c5d3a7adb27",
+    "order": 2,
+    "question": "What was the Basic weighted average common shares outstanding in 2018?",
+    "answer": [
+      "439,606"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "439,606"
+    ],
+    "block_mapping": [
+      {
+        "5a360ac1-e90d-4214-af29-0911e50438fc": [
+          57,
+          64
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "american-tower-corporation_2019.pdf"
+  },
+  "15ede3fecadee1ac93c2d58fd4c72d6e": {
+    "uid": "15ede3fecadee1ac93c2d58fd4c72d6e",
+    "order": 8,
+    "question": "What was the income from vessel operations for Teekay LNG in 2018?",
+    "answer": [
+      "$148.6 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$148.6 million"
+    ],
+    "block_mapping": [
+      {
+        "1ee4bc89-6c08-4c59-8580-b3baf9081306": [
+          92,
+          108
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "teekay-corporation_2019.pdf"
+  },
+  "0364f014a75c0374597390eeb92ab029": {
+    "uid": "0364f014a75c0374597390eeb92ab029",
+    "order": 8,
+    "question": "What is the average number of nonvested shares forfeited on January 1, 2017 and between December 30, 2018 and December 29, 2019?",
+    "answer": 30,
+    "derivation": "(19 + 41)/2 ",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "19",
+      "41"
+    ],
+    "block_mapping": [
+      {
+        "0e2d2b5a-400a-4915-922d-5c8e578ef496": [
+          11,
+          13
+        ]
+      },
+      {
+        "07717e0e-0d15-4054-aa81-e3700766c88e": [
+          312,
+          314
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "quicklogic-corporation_2019.pdf"
+  },
+  "55617a737b8427b0ff73d9b23a71da76": {
+    "uid": "55617a737b8427b0ff73d9b23a71da76",
+    "order": 1,
+    "question": "What is the total gross emissions (Scope 1 and 2) for FY19?",
+    "answer": [
+      "87,128"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "87,128"
+    ],
+    "block_mapping": [
+      {
+        "38cfc40d-fa16-4e42-a8d4-bbde5d5d484d": [
+          38,
+          44
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "greencore-group-plc_2019.pdf"
+  },
+  "1eb127e42e0d7aa90d3aea0eb58fc69a": {
+    "uid": "1eb127e42e0d7aa90d3aea0eb58fc69a",
+    "order": 6,
+    "question": "What was the change in revenue from external customers from UK in 2019 from 2018?",
+    "answer": 9.7,
+    "derivation": "83.2-73.5",
+    "answer_type": "arithmetic",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "73.5",
+      "83.2"
+    ],
+    "block_mapping": [
+      {
+        "6329c525-6f61-457b-a1b2-1387b5383477": [
+          3,
+          7
+        ]
+      },
+      {
+        "6329c525-6f61-457b-a1b2-1387b5383477": [
+          8,
+          12
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "sophos-group_2019.pdf"
+  },
+  "574ef06eba1d1aadbcf91abebc29badd": {
+    "uid": "574ef06eba1d1aadbcf91abebc29badd",
+    "order": 5,
+    "question": "What was the total maturities and repayments of senior notes in fiscal 2019 and fiscal 2018?",
+    "answer": 8,
+    "derivation": "2+6 ",
+    "answer_type": "arithmetic",
+    "scale": "billion",
+    "req_comparison": false,
+    "facts": [
+      "2",
+      "6"
+    ],
+    "block_mapping": [
+      {
+        "4d007f81-f62f-4aaa-bef7-6e9edd3ef51e": [
+          361,
+          362
+        ]
+      },
+      {
+        "8e26299c-73a8-4f3a-9043-75454bcf3ef8": [
+          88,
+          90
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "oracle-corporation_2019.pdf"
+  },
+  "56cd1a7ae45aeebbbf8da9d0e9f72134": {
+    "uid": "56cd1a7ae45aeebbbf8da9d0e9f72134",
+    "order": 1,
+    "question": "How many antidilutive shares were excluded for the year ended September 30, 2019?",
+    "answer": [
+      "268,000"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "268,000"
+    ],
+    "block_mapping": [
+      {
+        "dbbd373f-db2e-4719-948f-066ea6ba8315": [
+          11,
+          18
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "clearfield-inc_2019.pdf"
+  },
+  "4b5b7b3def65b832a683719f6cae1e21": {
+    "uid": "4b5b7b3def65b832a683719f6cae1e21",
+    "order": 4,
+    "question": "What is the average Net deferred tax liabilities for fiscal years 2019 and 2018?",
+    "answer": 68462.5,
+    "derivation": "(74,132+ 62,793)/2",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "62,793",
+      "74,132"
+    ],
+    "block_mapping": [
+      {
+        "02103013-a30f-41b4-8618-40f0f5d0a22c": [
+          31,
+          37
+        ]
+      },
+      {
+        "02103013-a30f-41b4-8618-40f0f5d0a22c": [
+          40,
+          46
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "sanderson-farms_2019.pdf"
+  },
+  "b4b5fe81716ce629e10bf92f968e95a4": {
+    "uid": "b4b5fe81716ce629e10bf92f968e95a4",
+    "order": 2,
+    "question": "How much amount of goodwill acquisitions for Data Center Group was done in 2019?",
+    "answer": [
+      "1,758"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "1,758"
+    ],
+    "block_mapping": [
+      {
+        "1fcc1941-bd96-4249-b19b-b8e88b3065f4": [
+          28,
+          33
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "intel-corporation_2019.pdf"
+  },
+  "32a3f7e8334a22c49ca63463f8c1b562": {
+    "uid": "32a3f7e8334a22c49ca63463f8c1b562",
+    "order": 8,
+    "question": "What was the percentage change in the other assets from 2018 to 2019?",
+    "answer": 5.46,
+    "derivation": "1,911 / 1,812 - 1",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "1,812",
+      "1,911"
+    ],
+    "block_mapping": [
+      {
+        "b507519e-5be5-4fc6-9bd9-9a78bca396e2": [
+          13,
+          18
+        ]
+      },
+      {
+        "b507519e-5be5-4fc6-9bd9-9a78bca396e2": [
+          19,
+          24
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "verizon-communications-inc_2019.pdf"
+  },
+  "0f1bd1c1c768f7a45639ec1ac8ef42ba": {
+    "uid": "0f1bd1c1c768f7a45639ec1ac8ef42ba",
+    "order": 6,
+    "question": "What is the year on year percentage change in domestic discount rate between 2018 and 2019?",
+    "answer": 6.67,
+    "derivation": "(4.00 - 3.75)/3.75 ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "3.75",
+      "4.00"
+    ],
+    "block_mapping": [
+      {
+        "41f072f0-8c89-4258-85f1-cd3231a7ec26": [
+          22,
+          26
+        ]
+      },
+      {
+        "9872a45d-00be-4f10-bed7-c0cba3e415c3": [
+          22,
+          26
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "csp-inc_2019.pdf"
+  },
+  "34405940a65fcf3720951a73359ee79a": {
+    "uid": "34405940a65fcf3720951a73359ee79a",
+    "order": 1,
+    "question": "What is the Total assets for 2019?",
+    "answer": [
+      "$ 19,694"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "$ 19,694"
+    ],
+    "block_mapping": [
+      {
+        "b1b24ee4-f090-4cca-ac4b-0ad8eefbe015": [
+          12,
+          22
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "te-connectivity-ltd_2019.pdf"
+  },
+  "29aa12b11b3ff8328db92dfd1d0751f3": {
+    "uid": "29aa12b11b3ff8328db92dfd1d0751f3",
+    "order": 8,
+    "question": "What is the percentage change in Other for deferred tax assets?",
+    "answer": 4.34,
+    "derivation": "(577-553)/553",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "553",
+      "577"
+    ],
+    "block_mapping": [
+      {
+        "696c1b75-5784-46dc-b388-55209fe04653": [
+          193,
+          196
+        ]
+      },
+      {
+        "696c1b75-5784-46dc-b388-55209fe04653": [
+          189,
+          192
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "centurylink-inc_2019.pdf"
+  },
+  "2b5b48daa4919257fe36f8aca528dc92": {
+    "uid": "2b5b48daa4919257fe36f8aca528dc92",
+    "order": 3,
+    "question": "What is the loss allowance provision for current receivables?",
+    "answer": [
+      "238"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "238"
+    ],
+    "block_mapping": [
+      {
+        "82aeb97f-74ba-4451-bea4-fb280089cedd": [
+          588,
+          591
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "Nextdc-Ltd_2019.pdf"
+  },
+  "28e65b6770f0908e3049b919714bffdd": {
+    "uid": "28e65b6770f0908e3049b919714bffdd",
+    "order": 3,
+    "question": "What was the Free Cash flow in 2019?",
+    "answer": [
+      "$497 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$497 million"
+    ],
+    "block_mapping": [
+      {
+        "03699b1d-e733-4e42-95ef-e7ad76c732f3": [
+          27,
+          41
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "stmicroelectronics_2019.pdf"
+  },
+  "04a9008e7f01fe2c9ce7218c2f3657dd": {
+    "uid": "04a9008e7f01fe2c9ce7218c2f3657dd",
+    "order": 6,
+    "question": "What was the change in total debt between 2017 and 2018?",
+    "answer": -1100,
+    "derivation": "$25,600-$26,700",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "25,600",
+      "26,700"
+    ],
+    "block_mapping": [
+      {
+        "90921e66-9169-4a8b-8723-5e05582bba0e": [
+          24,
+          30
+        ]
+      },
+      {
+        "90921e66-9169-4a8b-8723-5e05582bba0e": [
+          32,
+          38
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "adtran-inc_2019.pdf"
+  },
+  "f3137e99edbb27d4cb15d9e6520c730e": {
+    "uid": "f3137e99edbb27d4cb15d9e6520c730e",
+    "order": 4,
+    "question": "What is the average investment income between 2018 and 2019? ",
+    "answer": 559,
+    "derivation": "(433+685)/2",
+    "answer_type": "arithmetic",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "433",
+      "685"
+    ],
+    "block_mapping": [
+      {
+        "ec1f598b-38a8-4a3b-9675-b0a5c968b0f6": [
+          38,
+          41
+        ]
+      },
+      {
+        "ec1f598b-38a8-4a3b-9675-b0a5c968b0f6": [
+          34,
+          37
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "vodafone-group-plc_2019.pdf"
+  },
+  "e685771734523370230eeb258d94c3dd": {
+    "uid": "e685771734523370230eeb258d94c3dd",
+    "order": 2,
+    "question": "What is the company's total other non-current assets as at December 31, 2018?",
+    "answer": [
+      "$8,620"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$8,620"
+    ],
+    "block_mapping": [
+      {
+        "7168c15b-ed94-40f6-8c60-eb9f3176925c": [
+          39,
+          46
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "a10-networks-inc_2019.pdf"
+  },
+  "a54fea68abb8811e205a225872303372": {
+    "uid": "a54fea68abb8811e205a225872303372",
+    "order": 6,
+    "question": "What was the change in Value added tax receivables, net, noncurrent in 2019 from 2018?",
+    "answer": 73,
+    "derivation": "592-519",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "519",
+      "592"
+    ],
+    "block_mapping": [
+      {
+        "e265e14a-1076-4c32-8ea2-d89ff6211a5e": [
+          49,
+          52
+        ]
+      },
+      {
+        "e265e14a-1076-4c32-8ea2-d89ff6211a5e": [
+          45,
+          48
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "sykes-enterprises-incorporated_2019.pdf"
+  },
+  "6e1d1948dfce647d26e335cfc5d102fa": {
+    "uid": "6e1d1948dfce647d26e335cfc5d102fa",
+    "order": 2,
+    "question": "What was the beginning balance in 2019?",
+    "answer": [
+      "$ 738.7"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "$ 738.7"
+    ],
+    "block_mapping": [
+      {
+        "51884008-dff5-496d-bcea-d106e013b1e2": [
+          17,
+          26
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "hc2-holdings-inc_2019.pdf"
+  },
+  "4db1602aaf9f7887ddd4f1cfea6609c5": {
+    "uid": "4db1602aaf9f7887ddd4f1cfea6609c5",
+    "order": 4,
+    "question": "What is the total goodwill acquired in the Network Software & Systems segment from 2018 to 2019?",
+    "answer": 1336.7,
+    "derivation": "33.1+1,303.6 ",
+    "answer_type": "arithmetic",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "1,303.6",
+      "33.1"
+    ],
+    "block_mapping": [
+      {
+        "28edba5d-d431-427f-a432-41591a2bb9b7": [
+          24,
+          31
+        ]
+      },
+      {
+        "83d405d2-24f7-464c-9257-6447f89f57ab": [
+          24,
+          28
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "roper-technologies_2019.pdf"
+  },
+  "abc8e017a0a00200732876f6e4fa412c": {
+    "uid": "abc8e017a0a00200732876f6e4fa412c",
+    "order": 3,
+    "question": "What was the net cash provided by financing activites in 2019?",
+    "answer": [
+      "14,775"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "14,775"
+    ],
+    "block_mapping": [
+      {
+        "1ba14555-fb83-4a44-8eab-021266b5d85c": [
+          52,
+          58
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "cornerstone-ondemand-inc_2019.pdf"
+  },
+  "9fcb2a41fd52b7de61a9ff78ab6f3bc6": {
+    "uid": "9fcb2a41fd52b7de61a9ff78ab6f3bc6",
+    "order": 3,
+    "question": "How much is the 2019 salaries and fees ?",
+    "answer": [
+      "4"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "4"
+    ],
+    "block_mapping": [
+      {
+        "517e0b0e-4abd-4ac5-911e-80712f906593": [
+          42,
+          43
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "vodafone-group-plc_2019.pdf"
+  },
+  "96dde315bd8f1c357ae6751f62648fe9": {
+    "uid": "96dde315bd8f1c357ae6751f62648fe9",
+    "order": 2,
+    "question": "What is the outstanding number of rights at end of period in 2019?",
+    "answer": [
+      "13,477,758"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "13,477,758"
+    ],
+    "block_mapping": [
+      {
+        "bd4aec2d-aea0-4f2d-8697-1114b4d03a3d": [
+          221,
+          231
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "Woolworths-Limited_2019.pdf"
+  },
+  "d534bc8beaefb6a159e37407fcd17ee9": {
+    "uid": "d534bc8beaefb6a159e37407fcd17ee9",
+    "order": 3,
+    "question": "What was the fair value of derivatives non-current liability in 2019?",
+    "answer": [
+      "41,837"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "41,837"
+    ],
+    "block_mapping": [
+      {
+        "d80efd8a-e203-4089-8176-dd3bd2ac97a4": [
+          131,
+          137
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "gaslog-ltd_2019.pdf"
+  }
+}

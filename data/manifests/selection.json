@@ -1,0 +1,31 @@
+{
+  "dataset_revision": "bc46208b22f0bfe47152c98fd0938d238ce868c2",
+  "seed": 401,
+  "selection": "SHA-256(TAT-DQA/401/question_id); direct first, one question per document; exclude the two smoke-test reports and all dev reports from test",
+  "dev30": {
+    "eligible_questions_on_single_pages": {
+      "direct": 289,
+      "arithmetic": 619
+    },
+    "selected": {
+      "direct": 15,
+      "arithmetic": 15
+    },
+    "documents": 30,
+    "source_reports": 29,
+    "manifest_sha256": "3e530f6178d553363ce766aac39f7d68d1b9b64278c1933e4226a1775d135e70"
+  },
+  "test100": {
+    "eligible_questions_on_single_pages": {
+      "direct": 285,
+      "arithmetic": 610
+    },
+    "selected": {
+      "arithmetic": 50,
+      "direct": 50
+    },
+    "documents": 100,
+    "source_reports": 67,
+    "manifest_sha256": "c19caa58f8a73fd9635d2c72c2423ea211ad5bbe68c95143198ba3881b79b5b7"
+  }
+}

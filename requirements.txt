@@ -1,0 +1,5 @@
+pypdfium2==4.30.0
+Pillow==11.3.0
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.3

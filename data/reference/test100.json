@@ -1,0 +1,2822 @@
+{
+  "4b1be2c26a3f6df52ebb093c1394c219": {
+    "uid": "4b1be2c26a3f6df52ebb093c1394c219",
+    "order": 8,
+    "question": "What is the increase/ (decrease) in media revenue from 2017 to 2018?",
+    "answer": 15,
+    "derivation": "2,168-2,153",
+    "answer_type": "arithmetic",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "2,153",
+      "2,168"
+    ],
+    "block_mapping": [
+      {
+        "2f7dfd6e-1fb1-4771-8712-00a06f2a5568": [
+          63,
+          68
+        ]
+      },
+      {
+        "2f7dfd6e-1fb1-4771-8712-00a06f2a5568": [
+          57,
+          62
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "rogers-communications-inc_2019.pdf"
+  },
+  "ea58f1b247c68304f6b13ca2e6bd775d": {
+    "uid": "ea58f1b247c68304f6b13ca2e6bd775d",
+    "order": 6,
+    "question": "What was the change in Dividend shares awarded in 2019 from 2018?",
+    "answer": 2037,
+    "derivation": "3,343-1,306",
+    "answer_type": "arithmetic",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "1,306",
+      "3,343"
+    ],
+    "block_mapping": [
+      {
+        "9260a5e5-25f3-4e1d-9e42-6c97c424a843": [
+          30,
+          35
+        ]
+      },
+      {
+        "9260a5e5-25f3-4e1d-9e42-6c97c424a843": [
+          24,
+          29
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "Auto-Trader_2019.pdf"
+  },
+  "20a8b3b2f3027534eda1a1ce1526e1df": {
+    "uid": "20a8b3b2f3027534eda1a1ce1526e1df",
+    "order": 3,
+    "question": "What was the Intrinsic value of SARS exercised in 2017?",
+    "answer": [
+      "$5,053"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "$5,053"
+    ],
+    "block_mapping": [
+      {
+        "b4dc6b75-e95c-486a-b3f2-73a63d381d50": [
+          50,
+          55
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "jabil-circuit-inc_2019.pdf"
+  },
+  "19d37bb0fdcb3d547ce344e1ce72eeea": {
+    "uid": "19d37bb0fdcb3d547ce344e1ce72eeea",
+    "order": 1,
+    "question": "What was the cash and cash equivalents in 2019?",
+    "answer": [
+      "$121,398"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "$121,398"
+    ],
+    "block_mapping": [
+      {
+        "54581222-713e-43e9-9a92-ab1f5f838415": [
+          28,
+          35
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "aci-worldwide-inc_2019.pdf"
+  },
+  "647fcf75a45e4b25b4813595d50d5641": {
+    "uid": "647fcf75a45e4b25b4813595d50d5641",
+    "order": 6,
+    "question": "What is the percentage change in Net recognized amounts of identifiable assets acquired and liabilities assumed between 2018 and 2019?",
+    "answer": 13.92,
+    "derivation": "(4,779 - 4,195)/4,195 ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "4,195",
+      "4,779"
+    ],
+    "block_mapping": [
+      {
+        "17440b0a-20af-439c-a62a-9c3db673b9cd": [
+          79,
+          84
+        ]
+      },
+      {
+        "17440b0a-20af-439c-a62a-9c3db673b9cd": [
+          89,
+          94
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "ricebran-technologies_2019.pdf"
+  },
+  "3d0d640a8a63cef330ccffb57cf87ceb": {
+    "uid": "3d0d640a8a63cef330ccffb57cf87ceb",
+    "order": 8,
+    "question": "What is the total number of exercisable shares excluded for 2019 and 2018 altogether?",
+    "answer": 2475500,
+    "derivation": "1,216,000+1,259,500",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "1,216,000",
+      "1,259,500"
+    ],
+    "block_mapping": [
+      {
+        "b2b9a485-361b-45df-a4d2-4f93afe4f213": [
+          242,
+          251
+        ]
+      },
+      {
+        "b2b9a485-361b-45df-a4d2-4f93afe4f213": [
+          228,
+          237
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "frequency-electronics-inc_2019.pdf"
+  },
+  "d936b3cdf8b18f9559a9568e7fbdc76c": {
+    "uid": "d936b3cdf8b18f9559a9568e7fbdc76c",
+    "order": 3,
+    "question": "What was the net accounts receivable in 2019?",
+    "answer": [
+      "51,932"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "51,932"
+    ],
+    "block_mapping": [
+      {
+        "2fb220bf-1051-4ae1-84e7-6749053ea153": [
+          27,
+          33
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "navios-maritime-holdings-inc_2019.pdf"
+  },
+  "bb741115f47e1edd1da34d48b9953377": {
+    "uid": "bb741115f47e1edd1da34d48b9953377",
+    "order": 6,
+    "question": "What is the total sum of the top 3 prepaid expenses in 2018?",
+    "answer": 502,
+    "derivation": "252 + 199 + 51",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "199",
+      "252",
+      "51"
+    ],
+    "block_mapping": [
+      {
+        "f74feca0-cf49-4870-a577-018c56df0bc7": [
+          45,
+          48
+        ]
+      },
+      {
+        "8ed4e12e-ac2a-43b1-bb6d-ee7d880002cf": [
+          48,
+          50
+        ]
+      },
+      {
+        "d051ede5-0cf1-4fbe-ad4b-ec93c1ccfaff": [
+          25,
+          28
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "parkervision_2019.pdf"
+  },
+  "cc6823f9305ced1af85ac2ce5f77f3df": {
+    "uid": "cc6823f9305ced1af85ac2ce5f77f3df",
+    "order": 4,
+    "question": "What is the total operating accruals in 2018 and 2019?",
+    "answer": 47715,
+    "derivation": "($24,020 + $23,695) ",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "23,695",
+      "24,020"
+    ],
+    "block_mapping": [
+      {
+        "0b4d49d0-36f1-4388-b170-b85181feae35": [
+          53,
+          59
+        ]
+      },
+      {
+        "0b4d49d0-36f1-4388-b170-b85181feae35": [
+          44,
+          50
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "cogent-communications-group-inc_2019.pdf"
+  },
+  "accb6822f54c2c318d11195c5e0e1e70": {
+    "uid": "accb6822f54c2c318d11195c5e0e1e70",
+    "order": 8,
+    "question": "What is the percentage change of the ending balance from 2017 to 2018?",
+    "answer": 13.19,
+    "derivation": "(42,432-36,836)/42,432",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "36,836",
+      "42,432"
+    ],
+    "block_mapping": [
+      {
+        "aca0151a-b542-4198-a9f8-02dd2af977ba": [
+          30,
+          36
+        ]
+      },
+      {
+        "aca0151a-b542-4198-a9f8-02dd2af977ba": [
+          21,
+          27
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "fitbit-inc_2019.pdf"
+  },
+  "0dbe4d05378cd2a3e3be41e7374e565d": {
+    "uid": "0dbe4d05378cd2a3e3be41e7374e565d",
+    "order": 6,
+    "question": "What is the total percentage net sales allocated under the 2019 Plan for Barry Litwin and Thomas Clark?",
+    "answer": 20,
+    "derivation": "20 + 0 ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "0",
+      "20"
+    ],
+    "block_mapping": [
+      {
+        "1cbe9b5b-c521-44b3-90e0-264237cf43be": [
+          11,
+          12
+        ]
+      },
+      {
+        "1cbe9b5b-c521-44b3-90e0-264237cf43be": [
+          9,
+          12
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "systemax-inc_2019.pdf"
+  },
+  "7fe35c434c8e1861fa8c6a6cde246d0a": {
+    "uid": "7fe35c434c8e1861fa8c6a6cde246d0a",
+    "order": 8,
+    "question": "What is the company's total cost of revenues in 2018 and 2019?",
+    "answer": 49997,
+    "derivation": " 27,154 + 22,843 ",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "22,843",
+      "27,154"
+    ],
+    "block_mapping": [
+      {
+        "1ecf57b4-bde3-4c11-a556-6404b316d7a6": [
+          28,
+          34
+        ]
+      },
+      {
+        "1ecf57b4-bde3-4c11-a556-6404b316d7a6": [
+          19,
+          25
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "marin-software-inc_2019.pdf"
+  },
+  "db1107483af4d2c267972a5dcb6a86ca": {
+    "uid": "db1107483af4d2c267972a5dcb6a86ca",
+    "order": 4,
+    "question": "What was the increase / (decrease) in operating activities from 2018 to 2019?",
+    "answer": 367,
+    "derivation": "7,241 - 6,874",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "6,874",
+      "7,241"
+    ],
+    "block_mapping": [
+      {
+        "9418ce97-247e-45ee-a082-0653196ebc41": [
+          63,
+          68
+        ]
+      },
+      {
+        "9418ce97-247e-45ee-a082-0653196ebc41": [
+          55,
+          60
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "agilysys-inc_2019.pdf"
+  },
+  "2d576f19aa66f83b74e574d65c35b39e": {
+    "uid": "2d576f19aa66f83b74e574d65c35b39e",
+    "order": 6,
+    "question": "What was the percentage increase / (decrease) in cash from Investing activities?",
+    "answer": 448.26,
+    "derivation": "(-26,936 / -4,913) - 1",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "26,936",
+      "4,913"
+    ],
+    "block_mapping": [
+      {
+        "8ceee552-2284-4e73-a66a-87676c2ff87d": [
+          22,
+          28
+        ]
+      },
+      {
+        "8ceee552-2284-4e73-a66a-87676c2ff87d": [
+          31,
+          36
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "international-business-machines-corp_2019.pdf"
+  },
+  "c0f850593350bd8776f80b40b644394d": {
+    "uid": "c0f850593350bd8776f80b40b644394d",
+    "order": 6,
+    "question": "What is the value of the voyage expenses in 2019 as a percentage of the voyage revenue in 2019?",
+    "answer": 44.69,
+    "derivation": "141,770/317,220 ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "141,770",
+      "317,220"
+    ],
+    "block_mapping": [
+      {
+        "e0ba611a-733e-4aa1-bda9-75c3bbb0f377": [
+          17,
+          24
+        ]
+      },
+      {
+        "3dfc7488-044f-4a9e-847d-092af0c49bdb": [
+          16,
+          23
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "nordic-american-tankers-limited_2019.pdf"
+  },
+  "6096137019a10c6956daad12b03449d7": {
+    "uid": "6096137019a10c6956daad12b03449d7",
+    "order": 6,
+    "question": "What is the change in Depreciation and amortization between 2018 and 2019?",
+    "answer": 8751,
+    "derivation": "46,209-37,458",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "37,458",
+      "46,209"
+    ],
+    "block_mapping": [
+      {
+        "d49fd858-7e0a-4b8d-b2fe-911b29b2fa0b": [
+          168,
+          174
+        ]
+      },
+      {
+        "d49fd858-7e0a-4b8d-b2fe-911b29b2fa0b": [
+          175,
+          181
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "insight-enterprises-inc_2019.pdf"
+  },
+  "ecd9a0d6cbb8ebf2c523a0254c461cbc": {
+    "uid": "ecd9a0d6cbb8ebf2c523a0254c461cbc",
+    "order": 6,
+    "question": "What was the change in Balance outstanding between 2018 and 2019?",
+    "answer": 49700,
+    "derivation": "99,700-50,000",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "50,000",
+      "99,700"
+    ],
+    "block_mapping": [
+      {
+        "21dda5f6-6049-4510-9515-aacf88591ef2": [
+          31,
+          37
+        ]
+      },
+      {
+        "21dda5f6-6049-4510-9515-aacf88591ef2": [
+          22,
+          28
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "cts-corporation_2019.pdf"
+  },
+  "15f17f90e7f8f4fa381627277244c930": {
+    "uid": "15f17f90e7f8f4fa381627277244c930",
+    "order": 2,
+    "question": "What was the Current Federal provision for income tax in 2019?",
+    "answer": [
+      "26"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "26"
+    ],
+    "block_mapping": [
+      {
+        "7d48fc71-d976-4445-ac88-3dc20750e788": [
+          6,
+          8
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "netapp-inc_2019.pdf"
+  },
+  "77ccdc4a2f152ed1708466fec79576fb": {
+    "uid": "77ccdc4a2f152ed1708466fec79576fb",
+    "order": 3,
+    "question": "What was the sales and marketing expense in 2017?",
+    "answer": [
+      "9,184"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "9,184"
+    ],
+    "block_mapping": [
+      {
+        "e9355a7c-bfd2-4f92-a0c1-023e7f6907c8": [
+          244,
+          249
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "cisco-systems-inc_2019.pdf"
+  },
+  "c19e59e3ac49b36d6cb63fcd0443f4fd": {
+    "uid": "c19e59e3ac49b36d6cb63fcd0443f4fd",
+    "order": 4,
+    "question": "What is the percentage change in the revenue from 2018 to 2019?",
+    "answer": 23.07,
+    "derivation": "(172,752-140,368)/140,368 ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "140,368",
+      "172,752"
+    ],
+    "block_mapping": [
+      {
+        "80745009-24a7-4406-832d-85a3f35018af": [
+          8,
+          15
+        ]
+      },
+      {
+        "80745009-24a7-4406-832d-85a3f35018af": [
+          16,
+          23
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "altium-limited_2019.pdf"
+  },
+  "65f3019f7719398d2e925044d1e73af3": {
+    "uid": "65f3019f7719398d2e925044d1e73af3",
+    "order": 4,
+    "question": "What is the proportion of net income over gross margin of the company in 2017?",
+    "answer": 0.6,
+    "derivation": "5,089/8,436 ",
+    "answer_type": "arithmetic",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "5,089",
+      "8,436"
+    ],
+    "block_mapping": [
+      {
+        "62fdedb9-453e-41cf-a7c6-f013bba3d031": [
+          62,
+          67
+        ]
+      },
+      {
+        "9da44be5-ec56-4ea2-a232-47e94ba94d95": [
+          37,
+          42
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "micron-technology-inc_2019.pdf"
+  },
+  "e2feec99bc3b99c450a0ad1ef83bbc8a": {
+    "uid": "e2feec99bc3b99c450a0ad1ef83bbc8a",
+    "order": 4,
+    "question": "What is the difference in warranty reserve from beginning to end of period 2019?",
+    "answer": 2134,
+    "derivation": "10,354 - 8,220",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "10,354",
+      "8,220"
+    ],
+    "block_mapping": [
+      {
+        "8ff7f93f-557d-40a5-871b-95348b0b9413": [
+          40,
+          45
+        ]
+      },
+      {
+        "d0578f5d-77a4-459a-9255-64c8ec431ac1": [
+          34,
+          40
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "acacia-communications-inc_2019.pdf"
+  },
+  "bc2171eaf3888041c97557e13d73a5d4": {
+    "uid": "bc2171eaf3888041c97557e13d73a5d4",
+    "order": 4,
+    "question": "What is the total revenue earned in both 2017 and 2018?",
+    "answer": 485257,
+    "derivation": "272,098 + 213,159 ",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "213,159",
+      "272,098"
+    ],
+    "block_mapping": [
+      {
+        "7c2e58ed-984e-438c-b933-7d2b03b1c844": [
+          26,
+          33
+        ]
+      },
+      {
+        "7c2e58ed-984e-438c-b933-7d2b03b1c844": [
+          16,
+          23
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "avalara_2019.pdf"
+  },
+  "4c309d1eb940630e20f4996998ab95bd": {
+    "uid": "4c309d1eb940630e20f4996998ab95bd",
+    "order": 6,
+    "question": "What is the total goodwill impairment and restructuring charges in 2017 and 2018?",
+    "answer": 18344,
+    "derivation": "9,174 + 9,170 ",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "9,170",
+      "9,174"
+    ],
+    "block_mapping": [
+      {
+        "82c1c317-f215-48a9-8d15-970813ebc7b5": [
+          20,
+          25
+        ]
+      },
+      {
+        "43c534fd-96cf-4c6b-9518-6f7bd0602fee": [
+          62,
+          67
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "avalara_2019.pdf"
+  },
+  "dcf3008c61d97c04c7dd9fc741aa28af": {
+    "uid": "dcf3008c61d97c04c7dd9fc741aa28af",
+    "order": 3,
+    "question": "What was the revenue from AMER for Aerospace/Defense?",
+    "answer": [
+      "317,558"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "317,558"
+    ],
+    "block_mapping": [
+      {
+        "43e268b5-48a7-401b-a0a3-d7fafe3d25c0": [
+          18,
+          25
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "plexus-corp_2019.pdf"
+  },
+  "cae49496d2fc55436a2bb9d00df5dcec": {
+    "uid": "cae49496d2fc55436a2bb9d00df5dcec",
+    "order": 3,
+    "question": "What were the RSAs granted in 2019?",
+    "answer": [
+      "551,214"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "551,214"
+    ],
+    "block_mapping": [
+      {
+        "b472893a-6cea-4b8c-ae32-eee455660b56": [
+          13,
+          20
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "consolidated-communications-holdings-inc_2019.pdf"
+  },
+  "c447c5ff9ca6cfb0b23f273af3ac9a27": {
+    "uid": "c447c5ff9ca6cfb0b23f273af3ac9a27",
+    "order": 3,
+    "question": "What was the percentage change in Cash and cash equivalents, beginning of the year from 2018 to 2019?",
+    "answer": [
+      "(59.9)"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "(59.9)"
+    ],
+    "block_mapping": [
+      {
+        "00731b65-5776-4446-8d5d-39a00a72af46": [
+          63,
+          70
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "cogeco-inc_2019.pdf"
+  },
+  "f2414f849b38b9f022d679416f43267e": {
+    "uid": "f2414f849b38b9f022d679416f43267e",
+    "order": 4,
+    "question": "What was the change in the lease liability from 2018 to 2019?",
+    "answer": 4017,
+    "derivation": "4,295 - 278",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "278",
+      "4,295"
+    ],
+    "block_mapping": [
+      {
+        "e7580fd4-33a5-498f-bb6b-4e9489cbf749": [
+          26,
+          29
+        ]
+      },
+      {
+        "e7580fd4-33a5-498f-bb6b-4e9489cbf749": [
+          18,
+          23
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "everbridge-inc_2019.pdf"
+  },
+  "9aa04f2968dfabe3144285c4bf9277f9": {
+    "uid": "9aa04f2968dfabe3144285c4bf9277f9",
+    "order": 3,
+    "question": "What was the common stockholders, basic for Classes A and B Net income per weighted-average share attributable to VMware, Inc. common stockholders, basic for Classes A and B in Q2 2020?",
+    "answer": [
+      "12.72"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "12.72"
+    ],
+    "block_mapping": [
+      {
+        "9aa9bb95-ed84-4c44-9702-0ffa6a933ba1": [
+          123,
+          128
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "vmware-inc_2019.pdf"
+  },
+  "b9052616463aee5ec89dd6da25bc73a2": {
+    "uid": "b9052616463aee5ec89dd6da25bc73a2",
+    "order": 8,
+    "question": "What is the increase/ (decrease) in Total inventories from 2018 to 2019?",
+    "answer": -6,
+    "derivation": "460-466",
+    "answer_type": "arithmetic",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "460",
+      "466"
+    ],
+    "block_mapping": [
+      {
+        "d16b79ba-42df-4a66-bb4f-cfb381d9ce7d": [
+          22,
+          25
+        ]
+      },
+      {
+        "d16b79ba-42df-4a66-bb4f-cfb381d9ce7d": [
+          18,
+          21
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "rogers-communications-inc_2019.pdf"
+  },
+  "d8ece346036d06776f8d935127548064": {
+    "uid": "d8ece346036d06776f8d935127548064",
+    "order": 8,
+    "question": "What was the percentage change in the projected benefit obligation discount rate between 2018 and 2019?",
+    "answer": -0.5,
+    "derivation": "1.7-2.2",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "1.7",
+      "2.2"
+    ],
+    "block_mapping": [
+      {
+        "64bfdeaf-7482-417b-8696-577124142a56": [
+          152,
+          155
+        ]
+      },
+      {
+        "64bfdeaf-7482-417b-8696-577124142a56": [
+          322,
+          325
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "jabil-circuit-inc_2019.pdf"
+  },
+  "eaa072997ece2f2ead3b10656816135a": {
+    "uid": "eaa072997ece2f2ead3b10656816135a",
+    "order": 2,
+    "question": "What was the amount of Repurchases in 2018?",
+    "answer": [
+      "(342,100)"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "(342,100)"
+    ],
+    "block_mapping": [
+      {
+        "7c993ebd-3efc-4ded-949e-12a1deb9ccf6": [
+          21,
+          31
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "cts-corporation_2019.pdf"
+  },
+  "96befaa0c44ad3b87b7ae3ecbebecc15": {
+    "uid": "96befaa0c44ad3b87b7ae3ecbebecc15",
+    "order": 2,
+    "question": "What was the target allocation for Equity Securities in 2020?",
+    "answer": [
+      "13"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "13"
+    ],
+    "block_mapping": [
+      {
+        "d1b6a65a-36b6-40cd-b9ec-8288316df95b": [
+          18,
+          20
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "cts-corporation_2019.pdf"
+  },
+  "97bd54f9e3a19194e08d60efcd8bacc6": {
+    "uid": "97bd54f9e3a19194e08d60efcd8bacc6",
+    "order": 8,
+    "question": "In fiscal year ended June 30, 2017, what is the percentage constitution of cash remuneration among the total compensation to the Board of directors?",
+    "answer": 17.53,
+    "derivation": "388/2,213",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "2,213",
+      "388"
+    ],
+    "block_mapping": [
+      {
+        "78e6a4b9-7bee-48d0-a407-32186437db50": [
+          18,
+          23
+        ]
+      },
+      {
+        "41d842cd-8b12-4cf4-a0cf-aa9efe6f452e": [
+          32,
+          35
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "atlassian-corp-plc_2019.pdf"
+  },
+  "fabca2d9eefc1a3f5d08db488553b999": {
+    "uid": "fabca2d9eefc1a3f5d08db488553b999",
+    "order": 4,
+    "question": "What is the percentage change in the cash flows from operating activities from 2018 to 2019?",
+    "answer": -89.18,
+    "derivation": "(11.1-102.6)/102.6",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "102.6",
+      "11.1"
+    ],
+    "block_mapping": [
+      {
+        "250d10a0-21cc-4b6e-b4c7-a6ff279169c0": [
+          51,
+          55
+        ]
+      },
+      {
+        "250d10a0-21cc-4b6e-b4c7-a6ff279169c0": [
+          56,
+          61
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "Intu-Properties_2019.pdf"
+  },
+  "02d93b87f7211a93332d0df152b9f299": {
+    "uid": "02d93b87f7211a93332d0df152b9f299",
+    "order": 8,
+    "question": "What percentage of total Micron shareholders' equity contributing to total equity in 2019?",
+    "answer": 97.58,
+    "derivation": "35,881/36,770 ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "35,881",
+      "36,770"
+    ],
+    "block_mapping": [
+      {
+        "aee63f3f-b1f1-4e88-a8b0-6328cb203b36": [
+          34,
+          40
+        ]
+      },
+      {
+        "18c1b806-c4ca-40ba-beb9-118e03799873": [
+          13,
+          19
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "micron-technology-inc_2019.pdf"
+  },
+  "61c8f7e1310ea7b6474d55ad96663426": {
+    "uid": "61c8f7e1310ea7b6474d55ad96663426",
+    "order": 8,
+    "question": "What is the percentage increase / (decrease) in Tax fees from 2018 to 2019?",
+    "answer": -8.39,
+    "derivation": "3,943 / 4,304 - 1",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "3,943",
+      "4,304"
+    ],
+    "block_mapping": [
+      {
+        "5046ccb9-21b3-4ada-8f41-f5cf6be3cb6d": [
+          148,
+          153
+        ]
+      },
+      {
+        "5046ccb9-21b3-4ada-8f41-f5cf6be3cb6d": [
+          154,
+          159
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "united-micro-electronics-corp_2019.pdf"
+  },
+  "d8462618b22a2624204cbae37f0e95aa": {
+    "uid": "d8462618b22a2624204cbae37f0e95aa",
+    "order": 3,
+    "question": "What was the total debt obligations?",
+    "answer": [
+      "$341,250"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "$341,250"
+    ],
+    "block_mapping": [
+      {
+        "01619f96-175d-406c-9a01-60142fd24e69": [
+          86,
+          93
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "advanced-energy_2019.pdf"
+  },
+  "5c555d5a100b743cec1990d4c2cce66f": {
+    "uid": "5c555d5a100b743cec1990d4c2cce66f",
+    "order": 6,
+    "question": "What is the percentage change of the average price paid per share between fiscal year 2018 and 2019?",
+    "answer": -59.72,
+    "derivation": "(2.55-6.33)/6.33",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "2.55",
+      "6.33"
+    ],
+    "block_mapping": [
+      {
+        "ec57fa77-35b9-40bd-bf02-0988e0d293f3": [
+          27,
+          31
+        ]
+      },
+      {
+        "9e17d17a-01fb-48eb-826c-fcf3d913aae4": [
+          27,
+          31
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "lifeway-foods-inc_2019.pdf"
+  },
+  "f83d005780a68744c7f63f815eac1141": {
+    "uid": "f83d005780a68744c7f63f815eac1141",
+    "order": 3,
+    "question": "What was the total income in 2017?",
+    "answer": [
+      "2,596"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "2,596"
+    ],
+    "block_mapping": [
+      {
+        "1d71c6a2-c061-400d-b7ff-e02e24e4ce26": [
+          30,
+          35
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "extreme-networks-inc_2019.pdf"
+  },
+  "e9ef8058f7facc1df8b1ae4d2c0e1330": {
+    "uid": "e9ef8058f7facc1df8b1ae4d2c0e1330",
+    "order": 8,
+    "question": "What is the increase / (decrease) in the Others from 2017 to 2018?",
+    "answer": 1,
+    "derivation": "9.9% - 8.9%",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "8.9",
+      "9.9"
+    ],
+    "block_mapping": [
+      {
+        "4ff6d895-f5ea-4926-8c0d-b142053e9820": [
+          142,
+          145
+        ]
+      },
+      {
+        "4ff6d895-f5ea-4926-8c0d-b142053e9820": [
+          146,
+          149
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "united-micro-electronics-corp_2019.pdf"
+  },
+  "29caae87f7472e7a795629d3752bb631": {
+    "uid": "29caae87f7472e7a795629d3752bb631",
+    "order": 8,
+    "question": "What was the percentage change in total accrued liabilities between 2018 and 2019?",
+    "answer": 242.9,
+    "derivation": "(787.3-229.6)/229.6",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "229.6",
+      "787.3"
+    ],
+    "block_mapping": [
+      {
+        "5f4fa8a4-3389-4cbf-add4-2b682192e884": [
+          28,
+          33
+        ]
+      },
+      {
+        "5f4fa8a4-3389-4cbf-add4-2b682192e884": [
+          36,
+          41
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "microchip-technology-inc_2019.pdf"
+  },
+  "bb6b3c241b6359e3b01d24144e5ef860": {
+    "uid": "bb6b3c241b6359e3b01d24144e5ef860",
+    "order": 2,
+    "question": "What was the revenue from Applications in 2019?",
+    "answer": [
+      "5,803"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "5,803"
+    ],
+    "block_mapping": [
+      {
+        "c1a42ee9-b1a9-4ced-915e-cdb7dfca0ec9": [
+          132,
+          137
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "cisco-systems-inc_2019.pdf"
+  },
+  "6e4e40783e5a0e72e00fd35299ee5a98": {
+    "uid": "6e4e40783e5a0e72e00fd35299ee5a98",
+    "order": 2,
+    "question": "What is the change in Products and Licensing revenue between December 31, 2018 and 2019?",
+    "answer": 22541352,
+    "derivation": "44,491,041-21,949,689",
+    "answer_type": "arithmetic",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "21,949,689",
+      "44,491,041"
+    ],
+    "block_mapping": [
+      {
+        "a35e2c0a-2049-4d47-9fd5-13ee1737facb": [
+          33,
+          43
+        ]
+      },
+      {
+        "a35e2c0a-2049-4d47-9fd5-13ee1737facb": [
+          46,
+          56
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "luna-innovations-incorporated_2019.pdf"
+  },
+  "034331bcf19c8055b79280249f2ff6f0": {
+    "uid": "034331bcf19c8055b79280249f2ff6f0",
+    "order": 2,
+    "question": "How much was the amount capitalized related to the Company’s U.S. build-to-suit facility as of March 31, 2018?",
+    "answer": [
+      "$39.4 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$39.4 million"
+    ],
+    "block_mapping": [
+      {
+        "d7e61c42-04f2-4885-8881-0ba98987ccd3": [
+          106,
+          121
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "mimecast-limited_2019.pdf"
+  },
+  "ab007d8a4c643492a9312c096956dffe": {
+    "uid": "ab007d8a4c643492a9312c096956dffe",
+    "order": 6,
+    "question": "What was the change in PSP payments for the Group in 2019 from 2018?",
+    "answer": 0.3,
+    "derivation": "2.1-1.8",
+    "answer_type": "arithmetic",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "1.8",
+      "2.1"
+    ],
+    "block_mapping": [
+      {
+        "2b32d7e9-fe09-419a-b403-5d7650e075d7": [
+          35,
+          38
+        ]
+      },
+      {
+        "2b32d7e9-fe09-419a-b403-5d7650e075d7": [
+          31,
+          34
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "Auto-Trader_2019.pdf"
+  },
+  "db7c302d1e4c5bd19dba0aa072dddfb8": {
+    "uid": "db7c302d1e4c5bd19dba0aa072dddfb8",
+    "order": 2,
+    "question": "What was the cost of internally-developed software in 2019?",
+    "answer": [
+      "$6.5 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$6.5 million"
+    ],
+    "block_mapping": [
+      {
+        "dd8c6590-d9a3-49c0-9f19-79c4e05451aa": [
+          574,
+          588
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "everbridge-inc_2019.pdf"
+  },
+  "2aa9a20ee0ceefef42f85575bba879d8": {
+    "uid": "2aa9a20ee0ceefef42f85575bba879d8",
+    "order": 3,
+    "question": "What was the service revenue from EMEA in 2018?",
+    "answer": [
+      "2,754"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "2,754"
+    ],
+    "block_mapping": [
+      {
+        "249313a9-5076-47ad-b8a1-3f584d656b4b": [
+          218,
+          223
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "cisco-systems-inc_2019.pdf"
+  },
+  "653397f888b9461a9d37b7bc372cc33b": {
+    "uid": "653397f888b9461a9d37b7bc372cc33b",
+    "order": 8,
+    "question": "What is the percentage difference from 2018 to 2019 for Property and equipment, net values expressed as a percentage to Accumulated depreciation and amortization?",
+    "answer": 3.92,
+    "derivation": "(1,141.9/2,378.2)-(1,036.2/2,350.0)",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "1,036.2",
+      "1,141.9",
+      "2,350.0",
+      "2,378.2"
+    ],
+    "block_mapping": [
+      {
+        "f88d8222-1442-4989-ad3d-d48957a2e4af": [
+          102,
+          109
+        ]
+      },
+      {
+        "f88d8222-1442-4989-ad3d-d48957a2e4af": [
+          92,
+          99
+        ]
+      },
+      {
+        "f88d8222-1442-4989-ad3d-d48957a2e4af": [
+          43,
+          50
+        ]
+      },
+      {
+        "f88d8222-1442-4989-ad3d-d48957a2e4af": [
+          53,
+          60
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "sealed-air-corporation_2019.pdf"
+  },
+  "b610b2e2b8975ae32ecd9774c45d7979": {
+    "uid": "b610b2e2b8975ae32ecd9774c45d7979",
+    "order": 5,
+    "question": "What is the proportion of investor relations and consultants over the total operating expense in 2019?",
+    "answer": 0.02,
+    "derivation": "(105,639+245,386)/19,133,139 ",
+    "answer_type": "arithmetic",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "105,639",
+      "19,133,139",
+      "245,386"
+    ],
+    "block_mapping": [
+      {
+        "67239050-eb1e-4570-8452-65a441caed0f": [
+          26,
+          36
+        ]
+      },
+      {
+        "1a6dbb8b-2151-4b00-a771-c227e42189ef": [
+          12,
+          19
+        ]
+      },
+      {
+        "5873a603-1fd7-4375-809a-271d78b08c75": [
+          19,
+          26
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "optimizerx-corporation_2019.pdf"
+  },
+  "86547ff699ef3b43dc524f0aceb79496": {
+    "uid": "86547ff699ef3b43dc524f0aceb79496",
+    "order": 2,
+    "question": "In 2019, what was the pension settlement charge recognized?",
+    "answer": [
+      "$6.7 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$6.7 million"
+    ],
+    "block_mapping": [
+      {
+        "de27a364-7d8f-42f1-aba9-ac1d48c53479": [
+          552,
+          566
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "consolidated-communications-holdings-inc_2019.pdf"
+  },
+  "fb55ce5f77e259845830e2895c65d9fa": {
+    "uid": "fb55ce5f77e259845830e2895c65d9fa",
+    "order": 1,
+    "question": "What was the fair value of the company's equity interest in LNTL?",
+    "answer": [
+      "$80 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$80 million"
+    ],
+    "block_mapping": [
+      {
+        "36185098-fee5-47e7-8c7b-19a50363bd26": [
+          481,
+          493
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "netapp-inc_2019.pdf"
+  },
+  "26feaea6d5580fed35f9b06439f05bb1": {
+    "uid": "26feaea6d5580fed35f9b06439f05bb1",
+    "order": 2,
+    "question": "What was the foreign pretax income in 2018?",
+    "answer": [
+      "150,051"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "150,051"
+    ],
+    "block_mapping": [
+      {
+        "d1d5fff3-ddee-4183-b920-5e2ba97a0599": [
+          57,
+          64
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "advanced-energy_2019.pdf"
+  },
+  "d9b81db920283c307bd37d6000baafcb": {
+    "uid": "d9b81db920283c307bd37d6000baafcb",
+    "order": 6,
+    "question": "What was the average cable expenditure?",
+    "answer": 1291,
+    "derivation": "(1,153 + 1,429) / 2",
+    "answer_type": "arithmetic",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "1,153",
+      "1,429"
+    ],
+    "block_mapping": [
+      {
+        "48de6422-6ad5-4366-8576-e491fede5590": [
+          53,
+          58
+        ]
+      },
+      {
+        "48de6422-6ad5-4366-8576-e491fede5590": [
+          59,
+          64
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "rogers-communications-inc_2019.pdf"
+  },
+  "f005fbea468ed191b98d44c447b868ba": {
+    "uid": "f005fbea468ed191b98d44c447b868ba",
+    "order": 1,
+    "question": "What was the increase in the research and development in 2018?",
+    "answer": [
+      "$19.1 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "$19.1 million"
+    ],
+    "block_mapping": [
+      {
+        "c6f09433-7eaf-425e-904b-fa3048c2e0a8": [
+          45,
+          60
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "everbridge-inc_2019.pdf"
+  },
+  "4bdef511635af0081cac39f9fdbded24": {
+    "uid": "4bdef511635af0081cac39f9fdbded24",
+    "order": 6,
+    "question": "What is the change in Weighted-Average Grant Date Fair Value of Nonvested shares of RSUs from year ended December 31, 2018 to 2019?",
+    "answer": 4.25,
+    "derivation": "20.84-16.59",
+    "answer_type": "arithmetic",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "16.59",
+      "20.84"
+    ],
+    "block_mapping": [
+      {
+        "f2b14a11-d42a-441d-83d0-f1527f360f62": [
+          50,
+          55
+        ]
+      },
+      {
+        "90a6b6c0-1c15-4f5e-83ba-92a95fa15d00": [
+          52,
+          57
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "on-semiconductor_2019.pdf"
+  },
+  "cc1a08b8d9e702e797bc5d11692a68c2": {
+    "uid": "cc1a08b8d9e702e797bc5d11692a68c2",
+    "order": 3,
+    "question": "What was the net lease receivables in 2019?",
+    "answer": [
+      "2,326"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "2,326"
+    ],
+    "block_mapping": [
+      {
+        "09ead6f0-c7c2-4a6d-9e42-3702e033d1fd": [
+          75,
+          80
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "cisco-systems-inc_2019.pdf"
+  },
+  "114006f0423a8985c53cc8f3f90a3edf": {
+    "uid": "114006f0423a8985c53cc8f3f90a3edf",
+    "order": 1,
+    "question": "What was the increase in operating income from AMER between 2018 and 2019?",
+    "answer": [
+      "19.2"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "19.2"
+    ],
+    "block_mapping": [
+      {
+        "65112550-1f46-489d-97f2-26668187ef84": [
+          34,
+          38
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "plexus-corp_2019.pdf"
+  },
+  "1b7436649beee022312bcaca2bf518b3": {
+    "uid": "1b7436649beee022312bcaca2bf518b3",
+    "order": 1,
+    "question": "What is the number of outstanding shares at the beginning of the period in 2019?",
+    "answer": [
+      "547,949"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "547,949"
+    ],
+    "block_mapping": [
+      {
+        "46ec116c-26ec-4bd6-be5f-bfc0db8f06ff": [
+          43,
+          50
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "iselect-ltd_2019.pdf"
+  },
+  "a826e6d3ba7cb22927eb1c5c8cd21d52": {
+    "uid": "a826e6d3ba7cb22927eb1c5c8cd21d52",
+    "order": 1,
+    "question": "What was the income tax benefit related to share-based compensation in 2019?",
+    "answer": [
+      "$1.8 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$1.8 million"
+    ],
+    "block_mapping": [
+      {
+        "af460b84-fcdc-43b1-b560-37232f906de4": [
+          72,
+          85
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "consolidated-communications-holdings-inc_2019.pdf"
+  },
+  "468c66eae0519507e989ecf48d8c818d": {
+    "uid": "468c66eae0519507e989ecf48d8c818d",
+    "order": 6,
+    "question": "What is the difference between the total charges for fiscal year 2019 to 2018?",
+    "answer": 6508,
+    "derivation": "35,719-29,211",
+    "answer_type": "arithmetic",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "29,211",
+      "35,719"
+    ],
+    "block_mapping": [
+      {
+        "7ec3b8bf-2df8-472e-b08b-c5b766259f78": [
+          221,
+          227
+        ]
+      },
+      {
+        "7ec3b8bf-2df8-472e-b08b-c5b766259f78": [
+          230,
+          236
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "opentext-corporation_2019.pdf"
+  },
+  "7676ec4c855457713914ceea0c6da8f8": {
+    "uid": "7676ec4c855457713914ceea0c6da8f8",
+    "order": 6,
+    "question": "What was the average balance at the end of the period over the 3 year period from 2017 to 2019?",
+    "answer": 397.33,
+    "derivation": "(434+397+361)/(2019-2017+1) ",
+    "answer_type": "arithmetic",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "1",
+      "2017",
+      "2019",
+      "361",
+      "397",
+      "434"
+    ],
+    "block_mapping": [
+      {
+        "370ee971-8829-4930-ba5b-373448efcd28": [
+          31,
+          34
+        ]
+      },
+      {
+        "38472dd5-6fb2-46bb-b6bf-825dd18acb72": [
+          20,
+          24
+        ]
+      },
+      {
+        "370ee971-8829-4930-ba5b-373448efcd28": [
+          37,
+          40
+        ]
+      },
+      {
+        "38472dd5-6fb2-46bb-b6bf-825dd18acb72": [
+          20,
+          24
+        ]
+      },
+      {
+        "38472dd5-6fb2-46bb-b6bf-825dd18acb72": [
+          30,
+          34
+        ]
+      },
+      {
+        "ae12c246-18f3-438a-9dd9-46d084b5b3ee": [
+          25,
+          28
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "microsoft-corporation_2019.pdf"
+  },
+  "e198d6dc9f95e12d962246c0c5fe5c3f": {
+    "uid": "e198d6dc9f95e12d962246c0c5fe5c3f",
+    "order": 3,
+    "question": "What is the general and administrative expenses for year ended 2019 ?",
+    "answer": [
+      "$ 178,934"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "$ 178,934"
+    ],
+    "block_mapping": [
+      {
+        "9a8fdb9b-32db-4700-95e9-ca2b063b3dac": [
+          26,
+          37
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "shopify-inc_2019.pdf"
+  },
+  "15e4d550e10a33bb0402bebb5b791458": {
+    "uid": "15e4d550e10a33bb0402bebb5b791458",
+    "order": 1,
+    "question": "What was the total assets from AMER in 2018?",
+    "answer": [
+      "645,791"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "645,791"
+    ],
+    "block_mapping": [
+      {
+        "4e13ff19-60b5-44f5-9840-176eec106777": [
+          17,
+          24
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "plexus-corp_2019.pdf"
+  },
+  "167d6179bc67cd2b7a926872c516ac2e": {
+    "uid": "167d6179bc67cd2b7a926872c516ac2e",
+    "order": 8,
+    "question": "What was the percentage change in Other in 2019 from 2018?",
+    "answer": 114.89,
+    "derivation": "(1,472-685)/685",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "1,472",
+      "685"
+    ],
+    "block_mapping": [
+      {
+        "5dd62ec5-090a-4542-b8bf-676372f19510": [
+          384,
+          387
+        ]
+      },
+      {
+        "5dd62ec5-090a-4542-b8bf-676372f19510": [
+          378,
+          383
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "teradyne-inc_2019.pdf"
+  },
+  "9db7088d9ff2398e66be8c187cfb04d6": {
+    "uid": "9db7088d9ff2398e66be8c187cfb04d6",
+    "order": 8,
+    "question": "What is the percentage change in Net earnings from operations from 2018 to 2019?",
+    "answer": 109.39,
+    "derivation": "( 329,013 - 157,133)/157,133 ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "157,133",
+      "329,013"
+    ],
+    "block_mapping": [
+      {
+        "35e76403-f091-49db-9fcb-876097447863": [
+          29,
+          36
+        ]
+      },
+      {
+        "35e76403-f091-49db-9fcb-876097447863": [
+          37,
+          44
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "asm-international-nv_2019.pdf"
+  },
+  "3edf0e07fc00acf51f3c2141d97aa0d1": {
+    "uid": "3edf0e07fc00acf51f3c2141d97aa0d1",
+    "order": 1,
+    "question": "What was the 2019 year-on-year percentage change in VAS revenues?",
+    "answer": [
+      "13%"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "13%"
+    ],
+    "block_mapping": [
+      {
+        "641f89da-ba3d-4061-b8be-636c58994750": [
+          45,
+          50
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "tencent_2019.pdf"
+  },
+  "59beedc93d4f89e5315506756fcd92b8": {
+    "uid": "59beedc93d4f89e5315506756fcd92b8",
+    "order": 6,
+    "question": "What was the change in Raw materials and supplies in 2019 from 2018?",
+    "answer": 12.3,
+    "derivation": "169.8-157.5",
+    "answer_type": "arithmetic",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "157.5",
+      "169.8"
+    ],
+    "block_mapping": [
+      {
+        "b316d487-7aec-4b02-bdeb-22610d3a27c3": [
+          64,
+          69
+        ]
+      },
+      {
+        "b316d487-7aec-4b02-bdeb-22610d3a27c3": [
+          72,
+          77
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "carpenter-technology-corp_2019.pdf"
+  },
+  "f6647f46037f82005ef3f04cda1052d3": {
+    "uid": "f6647f46037f82005ef3f04cda1052d3",
+    "order": 5,
+    "question": "How much was the difference in net increase(decrease) in cash and cash equivalents from 2017 to 2018? ",
+    "answer": 1958.1,
+    "derivation": "1,294.8-(-663.3)",
+    "answer_type": "arithmetic",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "1,294.8",
+      "663.3"
+    ],
+    "block_mapping": [
+      {
+        "4d4b653e-4c99-495b-a514-7fdbeb1b9d2c": [
+          66,
+          71
+        ]
+      },
+      {
+        "4d4b653e-4c99-495b-a514-7fdbeb1b9d2c": [
+          75,
+          82
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "adobe-systems-inc_2019.pdf"
+  },
+  "c66f4f0f271745770edfb7f393accfd6": {
+    "uid": "c66f4f0f271745770edfb7f393accfd6",
+    "order": 4,
+    "question": "What is the change in revenue between 2018 and 2019?",
+    "answer": -4.3,
+    "derivation": "64.0-68.3",
+    "answer_type": "arithmetic",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "64.0",
+      "68.3"
+    ],
+    "block_mapping": [
+      {
+        "8c980b4f-07f3-48b8-8b11-19dfd84bf263": [
+          13,
+          17
+        ]
+      },
+      {
+        "8c980b4f-07f3-48b8-8b11-19dfd84bf263": [
+          8,
+          12
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "Intu-Properties_2019.pdf"
+  },
+  "0ee5e6bc8b2685ee486d89e58031eaf1": {
+    "uid": "0ee5e6bc8b2685ee486d89e58031eaf1",
+    "order": 2,
+    "question": "What is the average Cost of net revenue, for the Years Ended December 31, 2019 to 2018?",
+    "answer": 162859,
+    "derivation": "(149,495+176,223) / 2",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "149,495",
+      "176,223"
+    ],
+    "block_mapping": [
+      {
+        "d0c7d38d-22d3-4404-930d-29c325a3c5bd": [
+          22,
+          29
+        ]
+      },
+      {
+        "d0c7d38d-22d3-4404-930d-29c325a3c5bd": [
+          32,
+          39
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "maxlinear-inc_2019.pdf"
+  },
+  "bf0f732e7286dad472c3a7a3848415a2": {
+    "uid": "bf0f732e7286dad472c3a7a3848415a2",
+    "order": 6,
+    "question": "What is the average fee earned or paid in cash compensation for all non-employee directors?",
+    "answer": 77111,
+    "derivation": "(106,000+55,333+70,000+81,000+68,333+82,000)/6 ",
+    "answer_type": "arithmetic",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "106,000",
+      "55,333",
+      "68,333",
+      "70,000",
+      "81,000",
+      "82,000"
+    ],
+    "block_mapping": [
+      {
+        "0cbcbabc-21e1-40e1-b00c-eda3199752d5": [
+          16,
+          22
+        ]
+      },
+      {
+        "566befad-1bfb-4a7f-a2d0-1a94c1d112f1": [
+          23,
+          29
+        ]
+      },
+      {
+        "00412520-fa0b-4ab5-91ec-0a57bc09a82f": [
+          18,
+          25
+        ]
+      },
+      {
+        "0e3b1c89-28af-4ccc-9581-3a18f09a55af": [
+          19,
+          25
+        ]
+      },
+      {
+        "8f5c3043-8edb-4bf1-bb2a-f09e3cb9b6f4": [
+          19,
+          25
+        ]
+      },
+      {
+        "373ce9c2-6437-4ac9-9590-bf1a31425b85": [
+          19,
+          25
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "xperi-corporation_2019.pdf"
+  },
+  "50d6a01be8a0986d1b43bdb3a32e3446": {
+    "uid": "50d6a01be8a0986d1b43bdb3a32e3446",
+    "order": 4,
+    "question": "What was the change in the Loss from discontinued operations from 2017 to 2018?",
+    "answer": -60921,
+    "derivation": "-72,836 - (-11,915)",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "11,915",
+      "72,836"
+    ],
+    "block_mapping": [
+      {
+        "87d0ab2c-f959-4f9e-9b34-f125f91c0bbb": [
+          41,
+          47
+        ]
+      },
+      {
+        "87d0ab2c-f959-4f9e-9b34-f125f91c0bbb": [
+          52,
+          58
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "allscripts-healthcare-solutions-inc_2019.pdf"
+  },
+  "ce93cfca1db46a3799ae96c2598be864": {
+    "uid": "ce93cfca1db46a3799ae96c2598be864",
+    "order": 6,
+    "question": "What is the average share capital across the 2 years?",
+    "answer": 4127,
+    "derivation": "(4,127 + 4,127) /2",
+    "answer_type": "arithmetic",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "4,127"
+    ],
+    "block_mapping": [
+      {
+        "444f8b29-97ef-43a3-8838-63c4e007c736": [
+          14,
+          19
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "singapore-telecommunications-ltd_2019.pdf"
+  },
+  "b9bdfe0738767c12fcc4c79ab2b35fdd": {
+    "uid": "b9bdfe0738767c12fcc4c79ab2b35fdd",
+    "order": 1,
+    "question": "What is the company's Number of Shares to be Issued Upon Exercise of Outstanding Options?",
+    "answer": [
+      "19,536,441"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "19,536,441"
+    ],
+    "block_mapping": [
+      {
+        "806f641f-0a5d-4f8b-9242-69ade543b066": [
+          6,
+          16
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "accenture-plc_2019.pdf"
+  },
+  "8f9d48bbbe6dcd36ee8023c9173097f3": {
+    "uid": "8f9d48bbbe6dcd36ee8023c9173097f3",
+    "order": 6,
+    "question": "What is the percentage change in exercise price between 2018 and 2019?",
+    "answer": 0,
+    "derivation": "(1.25 - 1.25)/1.25 ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "1.25"
+    ],
+    "block_mapping": [
+      {
+        "72e5be3d-4125-4cfe-b1d5-97077ff6040d": [
+          15,
+          19
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "protagenic-therapeutics-inc_2019.pdf"
+  },
+  "16dc9955cb35073dea8cd55be34d3991": {
+    "uid": "16dc9955cb35073dea8cd55be34d3991",
+    "order": 8,
+    "question": "What is the percentage change in total accrued liabilities in 2018 and 2019?",
+    "answer": 73.68,
+    "derivation": "(15,562 - 8,960)/8,960 ",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "15,562",
+      "8,960"
+    ],
+    "block_mapping": [
+      {
+        "72c19c4b-7b23-4389-9437-8ff8e99661ea": [
+          32,
+          37
+        ]
+      },
+      {
+        "72c19c4b-7b23-4389-9437-8ff8e99661ea": [
+          25,
+          31
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "nordic-american-tankers-limited_2019.pdf"
+  },
+  "01b08155e7ac7669ff4b7268a48733b8": {
+    "uid": "01b08155e7ac7669ff4b7268a48733b8",
+    "order": 3,
+    "question": "How much is the core beginning balance as at June 30, 2019?",
+    "answer": [
+      "$195,956"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$195,956"
+    ],
+    "block_mapping": [
+      {
+        "b5dcd91b-b5f2-4e65-984f-5e81beac21fe": [
+          20,
+          27
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "jack-henry-associates-inc_2019.pdf"
+  },
+  "ca377d98215cea2372b367c005c102a8": {
+    "uid": "ca377d98215cea2372b367c005c102a8",
+    "order": 4,
+    "question": "What is the percentage change of net derivative gains (losses) allocated to Grocery & Snacks from the fiscal year 2017 to 2018?",
+    "answer": -94.12,
+    "derivation": "(0.2-3.4)/3.4",
+    "answer_type": "arithmetic",
+    "scale": "percent",
+    "req_comparison": false,
+    "facts": [
+      "0.2",
+      "3.4"
+    ],
+    "block_mapping": [
+      {
+        "7d265885-8ba5-4a4b-aec7-e536d6cf8672": [
+          79,
+          82
+        ]
+      },
+      {
+        "7d265885-8ba5-4a4b-aec7-e536d6cf8672": [
+          73,
+          76
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "conagra-brands-inc_2019.pdf"
+  },
+  "4d01ba962642e28c284761f7f8edde1e": {
+    "uid": "4d01ba962642e28c284761f7f8edde1e",
+    "order": 4,
+    "question": "What is the average software-as-a-service related revenue in 2018 and 2019?",
+    "answer": 69238.5,
+    "derivation": "(65,646 +  72,831)/2 ",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "65,646",
+      "72,831"
+    ],
+    "block_mapping": [
+      {
+        "6a2098ac-422f-4950-9adb-d98f82455a14": [
+          41,
+          47
+        ]
+      },
+      {
+        "6a2098ac-422f-4950-9adb-d98f82455a14": [
+          32,
+          38
+        ]
+      }
+    ],
+    "group": "arithmetic",
+    "source": "nanthealth-inc_2019.pdf"
+  },
+  "880f3d970b2e7e51e2d2200733264b72": {
+    "uid": "880f3d970b2e7e51e2d2200733264b72",
+    "order": 3,
+    "question": "What was the cost of sales in 2019?",
+    "answer": [
+      "624"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "624"
+    ],
+    "block_mapping": [
+      {
+        "04fa9813-d035-4d56-ac6f-51312d4b9ebf": [
+          117,
+          120
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "cisco-systems-inc_2019.pdf"
+  },
+  "9123da58f13c1c8bef77a49ea2a56b65": {
+    "uid": "9123da58f13c1c8bef77a49ea2a56b65",
+    "order": 3,
+    "question": "What is the value of trade payables in 2019?",
+    "answer": [
+      "3,486"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "3,486"
+    ],
+    "block_mapping": [
+      {
+        "f93d9205-c948-47d9-b9a0-114eeeb5ef71": [
+          15,
+          20
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "national-storage-reit_2019.pdf"
+  },
+  "b8730a5013ed27f310f4d165b4d82b49": {
+    "uid": "b8730a5013ed27f310f4d165b4d82b49",
+    "order": 1,
+    "question": "How much was the increase in revenue?",
+    "answer": [
+      "$199 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$199 million"
+    ],
+    "block_mapping": [
+      {
+        "d476357e-81d9-47f1-8b83-9552c64daf3e": [
+          17,
+          31
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "nortonlifelock-inc_2019.pdf"
+  },
+  "63fffb36e0042affba1d4d1af514000c": {
+    "uid": "63fffb36e0042affba1d4d1af514000c",
+    "order": 3,
+    "question": "What was the accrued running costs in 2018?",
+    "answer": [
+      "42,212"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "42,212"
+    ],
+    "block_mapping": [
+      {
+        "d150f5f9-8831-45ee-9dfc-80dc442026e7": [
+          24,
+          30
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "navios-maritime-holdings-inc_2019.pdf"
+  },
+  "87357c3dea83f72328308430fae24267": {
+    "uid": "87357c3dea83f72328308430fae24267",
+    "order": 1,
+    "question": "What was the unrecognized compensation cost in 2020?",
+    "answer": [
+      "$12 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$12 million"
+    ],
+    "block_mapping": [
+      {
+        "479329ba-cb43-4312-8040-9f3b548c2dca": [
+          32,
+          45
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "leidos-holdings_2019.pdf"
+  },
+  "06724e67d9a699cd29d3b626cebb0428": {
+    "uid": "06724e67d9a699cd29d3b626cebb0428",
+    "order": 1,
+    "question": "What is the Sitting Fees for attending board/ committee meetings for Aman Mehta?",
+    "answer": [
+      "4.80"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "4.80"
+    ],
+    "block_mapping": [
+      {
+        "8e35e5ba-cc6e-4827-aeb4-78b52803e476": [
+          36,
+          40
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "tata-consultancy-services-ltd_2019.pdf"
+  },
+  "a81efaae1f1dad5df753e99f22fa6e21": {
+    "uid": "a81efaae1f1dad5df753e99f22fa6e21",
+    "order": 3,
+    "question": "What is Gregory S. Clark's base salary?",
+    "answer": [
+      "1,000,000"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "1,000,000"
+    ],
+    "block_mapping": [
+      {
+        "00aefab6-684b-42d1-ac5a-b6718e097f27": [
+          23,
+          32
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "nortonlifelock-inc_2019.pdf"
+  },
+  "2ea1b267a5f3a8eeb7dd51d349501f02": {
+    "uid": "2ea1b267a5f3a8eeb7dd51d349501f02",
+    "order": 1,
+    "question": "How much income tax benefit are included in net income of fiscal 2018?",
+    "answer": [
+      "$75.8 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$75.8 million"
+    ],
+    "block_mapping": [
+      {
+        "a98497ab-69ea-4638-8539-207b52e232eb": [
+          60,
+          75
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "formfactor_2019.pdf"
+  },
+  "82a48abedc1e5cfed2abad3c9a10ae56": {
+    "uid": "82a48abedc1e5cfed2abad3c9a10ae56",
+    "order": 2,
+    "question": "What was the maximum group operating profit in 2019? ",
+    "answer": [
+      "283.8"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "283.8"
+    ],
+    "block_mapping": [
+      {
+        "5d16c61c-e102-4ab3-b9aa-ff2dc87f696d": [
+          119,
+          124
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "spirax-sarco-engineering-plc_2019.pdf"
+  },
+  "4402d5c57f53d23d6bdfe28ffdca56cb": {
+    "uid": "4402d5c57f53d23d6bdfe28ffdca56cb",
+    "order": 1,
+    "question": "What were the inventories of work in progress in 2018?",
+    "answer": [
+      "6,644"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "6,644"
+    ],
+    "block_mapping": [
+      {
+        "f3ec765a-9efa-4254-ba4d-dad6961fa753": [
+          70,
+          75
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "advanced-energy_2019.pdf"
+  },
+  "4cac8704d20d5c746d09258b90c49b09": {
+    "uid": "4cac8704d20d5c746d09258b90c49b09",
+    "order": 3,
+    "question": "What was the Issued and paid up capital in 2019?",
+    "answer": [
+      "66,128"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "66,128"
+    ],
+    "block_mapping": [
+      {
+        "be3110bf-6d8f-4cda-8f87-fb75ce41725e": [
+          34,
+          40
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "national-storage-reit_2019.pdf"
+  },
+  "16d57c87245823674d260f04de86ec1f": {
+    "uid": "16d57c87245823674d260f04de86ec1f",
+    "order": 2,
+    "question": "What is the research and development labour resources as of fiscal year 2019?",
+    "answer": [
+      "3,667"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "3,667"
+    ],
+    "block_mapping": [
+      {
+        "5f295ad6-c650-4f00-9931-7408b0194c6f": [
+          115,
+          120
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "opentext-corporation_2019.pdf"
+  },
+  "b6b9d21c799743ac0c5566a4601a093d": {
+    "uid": "b6b9d21c799743ac0c5566a4601a093d",
+    "order": 1,
+    "question": "How much did sales and marketing expenses increase by for year ended 2019 compared to year ended 2018?",
+    "answer": [
+      "$122.8 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$122.8 million"
+    ],
+    "block_mapping": [
+      {
+        "556df180-f3b5-4781-a3c2-cefa786b52e0": [
+          38,
+          53
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "shopify-inc_2019.pdf"
+  },
+  "7e10a1d1085d4dc82fcb0feb81580db7": {
+    "uid": "7e10a1d1085d4dc82fcb0feb81580db7",
+    "order": 3,
+    "question": "What is the expected volatility as at December 31, 2019?",
+    "answer": [
+      "50.7%"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "50.7%"
+    ],
+    "block_mapping": [
+      {
+        "0b4535e5-6475-4967-a99a-3d51fea97762": [
+          19,
+          26
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "shopify-inc_2019.pdf"
+  },
+  "a35070ef4178b97257e072f7d2510581": {
+    "uid": "a35070ef4178b97257e072f7d2510581",
+    "order": 3,
+    "question": "How many devices were sold in 2019?",
+    "answer": [
+      "15,988"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "15,988"
+    ],
+    "block_mapping": [
+      {
+        "9494769d-c27a-4131-be80-a67ff5109ad0": [
+          13,
+          19
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "fitbit-inc_2019.pdf"
+  },
+  "9f8cf40f681b7cb032a8daf0a641f823": {
+    "uid": "9f8cf40f681b7cb032a8daf0a641f823",
+    "order": 3,
+    "question": "How much did the costs of closed restaurants and other increased by from 2018 to 2019?",
+    "answer": [
+      "$3.8 million"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$3.8 million"
+    ],
+    "block_mapping": [
+      {
+        "cba3cb87-bb53-4b9c-9cc7-3e22524addd3": [
+          73,
+          86
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "jack-in-the-box-inc_2019.pdf"
+  },
+  "112ca174c6f821d3b4df1c9e5f430757": {
+    "uid": "112ca174c6f821d3b4df1c9e5f430757",
+    "order": 2,
+    "question": "What is the total amount of deferred income in 2019?",
+    "answer": [
+      "66.8"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "66.8"
+    ],
+    "block_mapping": [
+      {
+        "172ba6d6-390e-4e5c-b01b-0b42ccb7336c": [
+          0,
+          4
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "spirent-communications-plc_2019.pdf"
+  },
+  "d3916f1eb990b4f3086630052d8d8216": {
+    "uid": "d3916f1eb990b4f3086630052d8d8216",
+    "order": 2,
+    "question": "What was the total stock-based compensation expense amount in 2018?",
+    "answer": [
+      "$4,055"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "",
+    "req_comparison": false,
+    "facts": [
+      "$4,055"
+    ],
+    "block_mapping": [
+      {
+        "ef68f007-c214-48d8-a0ce-a4dc8a5a48bc": [
+          49,
+          54
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "virnetx-holding-corp_2019.pdf"
+  },
+  "451727e561f0530ffca89ac9a5bd7ec4": {
+    "uid": "451727e561f0530ffca89ac9a5bd7ec4",
+    "order": 2,
+    "question": "What is the Net income (loss) for 2019?",
+    "answer": [
+      "$ (20.0)"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "$ (20.0)"
+    ],
+    "block_mapping": [
+      {
+        "9b1f0d5e-cd6d-4379-ac28-c95985787bf1": [
+          17,
+          27
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "consolidated-communications-holdings-inc_2019.pdf"
+  },
+  "ff973662834f26a04e0efb598dc8a544": {
+    "uid": "ff973662834f26a04e0efb598dc8a544",
+    "order": 3,
+    "question": "What is the amount for  Balance as of June 30, 2017?",
+    "answer": [
+      "$9,198"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "$9,198"
+    ],
+    "block_mapping": [
+      {
+        "f21b4240-4971-4906-86d5-a2441cf95ee0": [
+          41,
+          46
+        ]
+      }
+    ],
+    "group": "direct",
+    "source": "atlassian-corp-plc_2019.pdf"
+  }
+}

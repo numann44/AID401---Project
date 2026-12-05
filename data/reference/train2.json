@@ -1,0 +1,55 @@
+{
+  "6a975fc1177a270b3c97d52577eafef7": {
+    "uid": "6a975fc1177a270b3c97d52577eafef7",
+    "order": 2,
+    "question": "What were the amount of contract assets in 2019?",
+    "answer": [
+      "37.8"
+    ],
+    "derivation": "",
+    "answer_type": "span",
+    "scale": "million",
+    "req_comparison": false,
+    "facts": [
+      "37.8"
+    ],
+    "block_mapping": [
+      {
+        "d7013ab8-cb62-4fe6-b312-86d811e9610d": [
+          16,
+          20
+        ]
+      }
+    ],
+    "source": "black-knight-financial-services-inc_2019.pdf"
+  },
+  "7928b32690d0fee58874309708bd6d09": {
+    "uid": "7928b32690d0fee58874309708bd6d09",
+    "order": 6,
+    "question": "What was the change in the investments into Novasentis between 2018 and 2019?",
+    "answer": -1893,
+    "derivation": "977-2,870",
+    "answer_type": "arithmetic",
+    "scale": "thousand",
+    "req_comparison": false,
+    "facts": [
+      "2,870",
+      "977"
+    ],
+    "block_mapping": [
+      {
+        "55f4f9b8-65cf-4efd-bae5-1617e3371319": [
+          11,
+          14
+        ]
+      },
+      {
+        "55f4f9b8-65cf-4efd-bae5-1617e3371319": [
+          15,
+          20
+        ]
+      }
+    ],
+    "source": "kemet-corporation_2019.pdf"
+  }
+}

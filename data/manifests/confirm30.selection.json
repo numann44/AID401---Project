@@ -1,0 +1,12 @@
+{
+  "split": "confirm30",
+  "source_split": "dev",
+  "selection": "Same SHA-256 rank and eligibility as dev30; exclude reports in train2, dev30 and test100",
+  "manifest_sha256": "0f858add89766116f646dab1c985714114c1f4f960d88d20e3d69479eac7db0a",
+  "groups": {
+    "arithmetic": 15,
+    "direct": 15
+  },
+  "distinct_documents": 30,
+  "distinct_reports": 22
+}
