@@ -1,0 +1,24 @@
+{
+  "question_id": "28e65b6770f0908e3049b919714bffdd",
+  "document_id": "0069c940cfca223b2789cbbcc846b038",
+  "page": 1,
+  "image_path": "data/pages/dev/0069c940cfca223b2789cbbcc846b038.png",
+  "question": "What was the Free Cash flow in 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Free Cash Flow (non-U.S. GAAP measure)' and the column '2019'. The value is $497 million.\",\n  \"answer\": 497,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "497",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 40.092,
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 1853,
+    "total_tokens": 1918,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "29aa12b11b3ff8328db92dfd1d0751f3",
+  "document_id": "784ffc40b8607b94b6f8b8f5a750ad65",
+  "page": 1,
+  "image_path": "data/pages/dev/784ffc40b8607b94b6f8b8f5a750ad65.png",
+  "question": "What is the percentage change in Other for deferred tax assets?",
+  "raw": "{\n  \"working\": \"134 - 162 = -28; (-28 / 162) * 100 = -17.28456790741358\",\n  \"answer\": -17.28,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "-17.28",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 40.988,
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 2002,
+    "total_tokens": 2080,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "4b5b7b3def65b832a683719f6cae1e21",
+  "document_id": "8f9110a2af02383fbae1dd8502df63a0",
+  "page": 1,
+  "image_path": "data/pages/dev/8f9110a2af02383fbae1dd8502df63a0.png",
+  "question": "What is the average Net deferred tax liabilities for fiscal years 2019 and 2018?",
+  "raw": "{\n  \"working\": \"($74,132 + $62,793) / 2\",\n  \"answer\": 68462.5,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "68462.5",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 35.457,
+  "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 2063,
+    "total_tokens": 2117,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

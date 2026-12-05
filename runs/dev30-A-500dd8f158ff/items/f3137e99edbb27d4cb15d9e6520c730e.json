@@ -1,0 +1,24 @@
+{
+  "question_id": "f3137e99edbb27d4cb15d9e6520c730e",
+  "document_id": "db42f6e5a29d64137be36d103f88f114",
+  "page": 1,
+  "image_path": "data/pages/dev/db42f6e5a29d64137be36d103f88f114.png",
+  "question": "What is the average investment income between 2018 and 2019? ",
+  "raw": "{\n  \"working\": \"Average = (433 + 685) / 2\",\n  \"answer\": 559,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "559",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 35.654,
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 1860,
+    "total_tokens": 1906,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "57a4cd6f338a31c541e3a8489caf7bea",
+  "document_id": "c0f59dc0805b69629226d293243600c6",
+  "page": 1,
+  "image_path": "data/pages/dev/c0f59dc0805b69629226d293243600c6.png",
+  "question": "What were the total Assets as reported?",
+  "raw": "{\n  \"working\": \"Sum of Assets as reported: $19,373 + $22,626 + $22,510 = $64,509\",\n  \"answer\": 64509,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "64509",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 24.553,
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 2048,
+    "total_tokens": 2115,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

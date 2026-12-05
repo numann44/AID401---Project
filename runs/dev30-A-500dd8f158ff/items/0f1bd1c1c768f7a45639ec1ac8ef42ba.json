@@ -1,0 +1,24 @@
+{
+  "question_id": "0f1bd1c1c768f7a45639ec1ac8ef42ba",
+  "document_id": "655b1f6aa9c1e5daf366f0ab9014687b",
+  "page": 1,
+  "image_path": "data/pages/dev/655b1f6aa9c1e5daf366f0ab9014687b.png",
+  "question": "What is the year on year percentage change in domestic discount rate between 2018 and 2019?",
+  "raw": "{\n  \"working\": \"4.00% - 3.75% = 0.25%\",\n  \"answer\": 0.25,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "0.25",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 41.994,
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 2065,
+    "total_tokens": 2114,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

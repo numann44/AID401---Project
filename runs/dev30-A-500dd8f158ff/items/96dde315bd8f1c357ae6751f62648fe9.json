@@ -1,0 +1,24 @@
+{
+  "question_id": "96dde315bd8f1c357ae6751f62648fe9",
+  "document_id": "ee28934335672ebab5b099ae67bbd83c",
+  "page": 1,
+  "image_path": "data/pages/dev/ee28934335672ebab5b099ae67bbd83c.png",
+  "question": "What is the outstanding number of rights at end of period in 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Outstanding at end of period' and column '2019 NO. OF RIGHTS' from the table. The value is 13,477,758.\",\n  \"answer\": 13477758,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "13477758",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 35.322,
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 1858,
+    "total_tokens": 1932,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

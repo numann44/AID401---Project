@@ -1,0 +1,24 @@
+{
+  "question_id": "56cd1a7ae45aeebbbf8da9d0e9f72134",
+  "document_id": "13c5057e813cedb2666f3422749a2070",
+  "page": 1,
+  "image_path": "data/pages/dev/13c5057e813cedb2666f3422749a2070.png",
+  "question": "How many antidilutive shares were excluded for the year ended September 30, 2019?",
+  "raw": "{\n  \"working\": \"The text states: 'There were 268,000 and 108,000 shares for the years ended September 30, 2019 and 2018, respectively, that were excluded from the above calculation as they were considered antidilutive in nature.'\",\n  \"answer\": 268000,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "268000",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 38.77,
+  "usage": {
+    "completion_tokens": 96,
+    "prompt_tokens": 2063,
+    "total_tokens": 2159,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

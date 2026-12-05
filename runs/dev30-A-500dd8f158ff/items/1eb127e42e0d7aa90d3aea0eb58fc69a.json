@@ -1,0 +1,24 @@
+{
+  "question_id": "1eb127e42e0d7aa90d3aea0eb58fc69a",
+  "document_id": "4bac0b8169e05a0e8d1220fab5e165d5",
+  "page": 1,
+  "image_path": "data/pages/dev/4bac0b8169e05a0e8d1220fab5e165d5.png",
+  "question": "What was the change in revenue from external customers from UK in 2019 from 2018?",
+  "raw": "{\n  \"working\": \"83.2 - 73.5\",\n  \"answer\": 9.7,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "9.7",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 30.111,
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 1864,
+    "total_tokens": 1904,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

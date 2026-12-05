@@ -1,0 +1,24 @@
+{
+  "question_id": "9fcb2a41fd52b7de61a9ff78ab6f3bc6",
+  "document_id": "2eb8a980ff3bad122310a5878d3dab80",
+  "page": 1,
+  "image_path": "data/pages/dev/2eb8a980ff3bad122310a5878d3dab80.png",
+  "question": "How much is the 2019 salaries and fees ?",
+  "raw": "{\n  \"working\": \"Read the row 'Salaries and fees' under 'Directors' for the year 2019. The value is 4 £m.\",\n  \"answer\": 4,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "4",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 33.376,
+  "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 1853,
+    "total_tokens": 1912,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

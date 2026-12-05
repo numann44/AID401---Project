@@ -1,0 +1,26 @@
+{
+  "split": "train2",
+  "questions": 2,
+  "correct": 1,
+  "exact_match": 0.5,
+  "f1": 0.5,
+  "metric_revision": "870accc41953dcde885aabeb963d94aabdc0fbc3",
+  "items": {
+    "6a975fc1177a270b3c97d52577eafef7": {
+      "answer": "37.8",
+      "scale": "",
+      "reference": [
+        "37.8"
+      ],
+      "reference_scale": "million",
+      "exact_match": 0.0
+    },
+    "7928b32690d0fee58874309708bd6d09": {
+      "answer": "-1893",
+      "scale": "thousand",
+      "reference": -1893,
+      "reference_scale": "thousand",
+      "exact_match": 1.0
+    }
+  }
+}

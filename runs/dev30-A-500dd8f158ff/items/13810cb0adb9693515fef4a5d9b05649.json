@@ -1,0 +1,24 @@
+{
+  "question_id": "13810cb0adb9693515fef4a5d9b05649",
+  "document_id": "fa6d3bb564fd09c1211f53e9836af30d",
+  "page": 1,
+  "image_path": "data/pages/dev/fa6d3bb564fd09c1211f53e9836af30d.png",
+  "question": "What was the increase in valuation allowance in current fiscal year?",
+  "raw": "{\n  \"working\": \"The text states: 'The increase of $2.9 million in the valuation allowance in the current fiscal year relates primarily to net operating losses and income tax credits incurred in certain tax jurisdictions for which no tax benefit was recognized.'\",\n  \"answer\": 2900,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "2900",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 23.455,
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 2052,
+    "total_tokens": 2129,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

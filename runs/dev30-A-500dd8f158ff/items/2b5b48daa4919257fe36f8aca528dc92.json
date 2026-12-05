@@ -1,0 +1,24 @@
+{
+  "question_id": "2b5b48daa4919257fe36f8aca528dc92",
+  "document_id": "58a8d5da810e598c75396aac32e5d364",
+  "page": 1,
+  "image_path": "data/pages/dev/58a8d5da810e598c75396aac32e5d364.png",
+  "question": "What is the loss allowance provision for current receivables?",
+  "raw": "{\n  \"working\": \"From the table, under '30 June 2019', the row 'Loss allowance provision' and column 'Current' shows the value 238. The unit is $'000.\",\n  \"answer\": 238,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "238",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 38.762,
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 1852,
+    "total_tokens": 1926,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "15ede3fecadee1ac93c2d58fd4c72d6e",
+  "document_id": "65284013fe496c70e2976333eeb4abae",
+  "page": 1,
+  "image_path": "data/pages/dev/65284013fe496c70e2976333eeb4abae.png",
+  "question": "What was the income from vessel operations for Teekay LNG in 2018?",
+  "raw": "{\n  \"working\": \"Read the row 'Income from vessel operations' and the column for 2018. The value is 148,599 (in thousands of U.S. dollars).\",\n  \"answer\": 148599,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "148599",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 32.674,
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 2059,
+    "total_tokens": 2132,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

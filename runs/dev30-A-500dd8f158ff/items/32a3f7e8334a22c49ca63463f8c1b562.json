@@ -1,0 +1,24 @@
+{
+  "question_id": "32a3f7e8334a22c49ca63463f8c1b562",
+  "document_id": "5564a04e9402d5a3d313fc72a7e028e3",
+  "page": 1,
+  "image_path": "data/pages/dev/5564a04e9402d5a3d313fc72a7e028e3.png",
+  "question": "What was the percentage change in the other assets from 2018 to 2019?",
+  "raw": "{\n  \"working\": \"((2019 value - 2018 value) / 2018 value) * 100 = ((1911 - 1812) / 1812) * 100\",\n  \"answer\": 5.46,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "5.46",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 39.173,
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 2012,
+    "total_tokens": 2095,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

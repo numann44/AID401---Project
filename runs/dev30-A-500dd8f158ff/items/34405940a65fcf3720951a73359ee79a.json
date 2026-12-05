@@ -1,0 +1,24 @@
+{
+  "question_id": "34405940a65fcf3720951a73359ee79a",
+  "document_id": "ad4a7e874ca9fb1684c3dd056b8cf966",
+  "page": 1,
+  "image_path": "data/pages/dev/ad4a7e874ca9fb1684c3dd056b8cf966.png",
+  "question": "What is the Total assets for 2019?",
+  "raw": "{\n  \"working\": \"Read the 'Total assets' row under 'Segment Assets Fiscal Year End' for 2019. The value is $19,694 million.\",\n  \"answer\": 19694,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "19694",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 43.666,
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 2002,
+    "total_tokens": 2069,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

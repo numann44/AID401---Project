@@ -1,0 +1,24 @@
+{
+  "question_id": "b90cdd4cf5316c3d6fe8526bcc656332",
+  "document_id": "2d0a18481b593ddb25ad895e642c8b6c",
+  "page": 1,
+  "image_path": "data/pages/dev/2d0a18481b593ddb25ad895e642c8b6c.png",
+  "question": "What is the percentage change in the company's 2018 and 2019 income tax expense?",
+  "raw": "{\n  \"working\": \"((1609000 - 1164000) / 1164000) * 100\",\n  \"answer\": 38.2,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "38.2",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 23.485,
+  "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 2064,
+    "total_tokens": 2128,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

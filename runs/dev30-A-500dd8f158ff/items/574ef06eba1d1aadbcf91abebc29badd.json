@@ -1,0 +1,24 @@
+{
+  "question_id": "574ef06eba1d1aadbcf91abebc29badd",
+  "document_id": "a956b9e636892385294674ee71b0996f",
+  "page": 1,
+  "image_path": "data/pages/dev/a956b9e636892385294674ee71b0996f.png",
+  "question": "What was the total maturities and repayments of senior notes in fiscal 2019 and fiscal 2018?",
+  "raw": "{\n  \"working\": \"In the 'Interest Expense' section, the text states: '...partially offset by a reduction in interest expense resulting primarily from the maturities and repayments of $2.0 billion of senior notes during fiscal 2019 and $6.0 billion of senior notes during fiscal 2018.'\",\n  \"answer\": 2000,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "2000",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 41.269,
+  "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 2068,
+    "total_tokens": 2167,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

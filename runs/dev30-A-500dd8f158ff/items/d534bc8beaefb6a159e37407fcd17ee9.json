@@ -1,0 +1,24 @@
+{
+  "question_id": "d534bc8beaefb6a159e37407fcd17ee9",
+  "document_id": "1dcc49e0d122ddd39f5df46093f57e4d",
+  "page": 1,
+  "image_path": "data/pages/dev/1dcc49e0d122ddd39f5df46093f57e4d.png",
+  "question": "What was the fair value of derivatives non-current liability in 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Derivative financial instruments, non-current liability' for the period '2019'. The value is 41,837.\",\n  \"answer\": 41837,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "41837",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 38.307,
+  "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 2007,
+    "total_tokens": 2069,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,71 @@
+{
+  "variant": "A",
+  "split": "train2",
+  "dataset_revision": "bc46208b22f0bfe47152c98fd0938d238ce868c2",
+  "manifest_sha256": "3f7d195c440be7f3184103afcc0ef2123fbb0cefc206562c06feb2fbe5befb6c",
+  "model_revision": "f982a07559d4a2f6c8744d840bf6fccab30eea96",
+  "weights": "Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+  "projector": "mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf",
+  "llama_cpp": "version: 0.7.0 (build 11669, commit 620d2225c)\nbuilt with AppleClang 21.0.0.21000334 for Darwin arm64",
+  "python": "3.12.13",
+  "machine": "arm64",
+  "packages": [
+    "numpy==1.26.4",
+    "pandas==2.2.3",
+    "pillow==11.3.0",
+    "pypdfium2==4.30.0",
+    "python-dateutil==4.0.0",
+    "pytz==2026.6",
+    "scipy==1.15.3",
+    "tzdata==2026.6"
+  ],
+  "runner_sha256": "bb77597678aafece9207b27962f9bd530a25113291bcc5f789dbac0771b37b24",
+  "long_edge": 1600,
+  "images_sha256": {
+    "5234f98bb83149f43344086a551cb9b2": "265685a126218718dbf83ebe10ff686dc220f9504df3db6e4ac316ed3ddf5715",
+    "1a6355211f4927c88d1a7c1325562cdc": "d7a7e5cdd9a6779c4dbee82b3d96708ef191388955b8c91beb0297f7e61b6994"
+  },
+  "prompt": "Use the financial report page to answer the question. Read the relevant row, period and unit. Write a short calculation or the cell you read in working. Give the signed numeric result in answer and its scale in scale. For 12.5% use 12.5 and percent. For an unscaled value use an empty scale. If you cannot answer, use null. Question: ",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "working": {
+        "type": "string"
+      },
+      "answer": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "scale": {
+        "enum": [
+          "",
+          "thousand",
+          "million",
+          "billion",
+          "percent"
+        ]
+      }
+    },
+    "required": [
+      "working",
+      "answer",
+      "scale"
+    ],
+    "additionalProperties": false
+  },
+  "generation": {
+    "temperature": 0,
+    "seed": 401,
+    "max_tokens": 320
+  },
+  "server_args": [
+    "--ctx-size",
+    "4096",
+    "--image-max-tokens",
+    "2048",
+    "--parallel",
+    "1"
+  ]
+}

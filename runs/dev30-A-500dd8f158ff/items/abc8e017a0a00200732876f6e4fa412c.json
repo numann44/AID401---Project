@@ -1,0 +1,24 @@
+{
+  "question_id": "abc8e017a0a00200732876f6e4fa412c",
+  "document_id": "4b528eb35807a61dcad7b7f9c3b994a2",
+  "page": 1,
+  "image_path": "data/pages/dev/4b528eb35807a61dcad7b7f9c3b994a2.png",
+  "question": "What was the net cash provided by financing activites in 2019?",
+  "raw": "{\n  \"working\": \"The table shows 'Net cash provided by (used in) financing activities' for 2019 as $14,775 (in thousands).\",\n  \"answer\": 14775,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "14775",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 38.798,
+  "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 2057,
+    "total_tokens": 2123,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "e685771734523370230eeb258d94c3dd",
+  "document_id": "4019726b5c5f1860e8e050030da24a5a",
+  "page": 1,
+  "image_path": "data/pages/dev/4019726b5c5f1860e8e050030da24a5a.png",
+  "question": "What is the company's total other non-current assets as at December 31, 2018?",
+  "raw": "{\n  \"working\": \"Read the row 'Total other non-current assets' under the section 'Other non-current assets' for the period 'December 31, 2018'. The value is $8,620 (in thousands).\",\n  \"answer\": 8620,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "8620",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 46.545,
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 2063,
+    "total_tokens": 2142,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}
