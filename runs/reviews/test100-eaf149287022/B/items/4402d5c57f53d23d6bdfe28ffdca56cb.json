@@ -1,0 +1,37 @@
+{
+  "question_id": "4402d5c57f53d23d6bdfe28ffdca56cb",
+  "document_id": "d96d19db7d772ce4afe421dcda706842",
+  "page": 1,
+  "image_path": "data/pages/test/d96d19db7d772ce4afe421dcda706842.png",
+  "question": "What were the inventories of work in progress in 2018?",
+  "prediction": [
+    "6644",
+    ""
+  ],
+  "draft": [
+    "6644",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The cited caption or sentence does not establish the magnitude.",
+  "calls": 3,
+  "seconds": 137.318,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4402d5c57f53d23d6bdfe28ffdca56cb/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.129
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4402d5c57f53d23d6bdfe28ffdca56cb/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 53.964
+    }
+  ]
+}

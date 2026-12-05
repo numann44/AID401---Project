@@ -1,0 +1,190 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "difference",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "7,241",
+        "row_id": 8,
+        "value_id": 17,
+        "period_id": 13,
+        "column_id": 13,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 6,
+        "scale": "thousand"
+      },
+      {
+        "kind": "table",
+        "printed": "6,874",
+        "row_id": 8,
+        "value_id": 23,
+        "period_id": 15,
+        "column_id": 15,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 6,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "7,241",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Operating activities",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(In thousands)",
+        "value_text": "7,241",
+        "region_id": "c17508e79f98dcbd367f64f1c0a2bfb21c0b3e231abe77235a82604c36fbbed4"
+      },
+      {
+        "value": "6,874",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Operating activities",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(In thousands)",
+        "value_text": "6,874",
+        "region_id": "c17508e79f98dcbd367f64f1c0a2bfb21c0b3e231abe77235a82604c36fbbed4"
+      }
+    ],
+    "operation": "difference"
+  },
+  "calls": 1,
+  "tools": 2,
+  "seconds": 43.745,
+  "calculator": {
+    "ok": true,
+    "answer": "367",
+    "unit": "amount",
+    "scale": "thousand",
+    "prediction": [
+      "367",
+      "thousand"
+    ]
+  },
+  "judge": {
+    "request_sha256": "3c982dd391867b281d55e2b0b1e55cde8193ff0dcdcb10df02a204bfe07c28c9",
+    "raw": "{\"verdict\": \"insufficient_context\"}",
+    "parsed": {
+      "verdict": "insufficient_context"
+    },
+    "usage": {
+      "completion_tokens": 14,
+      "prompt_tokens": 2426,
+      "total_tokens": 2440,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 43.733,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "367",
+    "thousand"
+  ],
+  "pdf_source_check": {
+    "ok": true,
+    "witnesses": [
+      {
+        "row": {
+          "pdf_box": [
+            33.35399907264058,
+            276.5406517584523,
+            123.2041403631557,
+            290.2534562945759
+          ],
+          "text": "Operating activities",
+          "ocr": "Operating activities"
+        },
+        "value": {
+          "pdf_box": [
+            426.5284182857106,
+            277.31152634205773,
+            460.33786067286513,
+            292.1041471851136
+          ],
+          "text": "7,241",
+          "ocr": "7,241"
+        },
+        "period": {
+          "pdf_box": [
+            414.8947146478163,
+            305.0263423583766,
+            446.1750530103412,
+            316.83912720375105
+          ],
+          "text": "2019",
+          "ocr": "2019"
+        },
+        "scale": {
+          "pdf_box": [
+            32.46446526812127,
+            304.3006443780755,
+            102.74483701001826,
+            315.73981181386984
+          ],
+          "text": "(In thousands)",
+          "ocr": "(In thousands)"
+        }
+      },
+      {
+        "row": {
+          "pdf_box": [
+            33.35399907264058,
+            276.5406517584523,
+            123.2041403631557,
+            290.2534562945759
+          ],
+          "text": "Operating activities",
+          "ocr": "Operating activities"
+        },
+        "value": {
+          "pdf_box": [
+            485.2377206241217,
+            277.56044092949537,
+            519.0471630112762,
+            290.07727339382956
+          ],
+          "text": "6,874",
+          "ocr": "6,874"
+        },
+        "period": {
+          "pdf_box": [
+            473.6163239282233,
+            305.1690381084996,
+            504.87204807536926,
+            315.80745171945483
+          ],
+          "text": "2018",
+          "ocr": "2018"
+        },
+        "scale": {
+          "pdf_box": [
+            32.46446526812127,
+            304.3006443780755,
+            102.74483701001826,
+            315.73981181386984
+          ],
+          "text": "(In thousands)",
+          "ocr": "(In thousands)"
+        }
+      }
+    ]
+  },
+  "accepted": true,
+  "completion_evidence": "matching PDF text in every cited cell"
+}

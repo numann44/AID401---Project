@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "edbd038d7d4fcfeef3c77862ff0941b09d3d46f1b2437d47b6dbeb6b5e2b27d2",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"6.33\", \"row\": \"Fiscal Year 2018\", \"column\": \"paid per share\", \"scale_quote\": \"thousands)\\\"}, {\",\"period\": \"Fiscal Year 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"2.55\", \"row\": \"Fiscal Year 2019\", \"column\": \"paid per share\", \"scale_quote\": \"thousands)\\\"}, {\",\"period\": \"Fiscal Year 2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The table shows the average price paid per share for fiscal year 2018 as $6.33 and for fiscal year 2019 as $2.55. The percentage change is calculated as ((2.55 - 6.33) / 6.33) * 100, which equals -60.0 percent. The full-page draft correctly states the percentage change as -60.0 percent, and the calculation matches the data in the table. The OCR text is accurate for the values shown in the table, and the context provided by the table is sufficient to verify the calculation. The answer is correct.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "6.33",
+          "row": "Fiscal Year 2018",
+          "column": "paid per share",
+          "scale_quote": "thousands)\"}, {",
+          "period": "Fiscal Year 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "2.55",
+          "row": "Fiscal Year 2019",
+          "column": "paid per share",
+          "scale_quote": "thousands)\"}, {",
+          "period": "Fiscal Year 2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table shows the average price paid per share for fiscal year 2018 as $6.33 and for fiscal year 2019 as $2.55. The percentage change is calculated as ((2.55 - 6.33) / 6.33) * 100, which equals -60.0 percent. The full-page draft correctly states the percentage change as -60.0 percent, and the calculation matches the data in the table. The OCR text is accurate for the values shown in the table, and the context provided by the table is sufficient to verify the calculation. The answer is correct."
+    },
+    "usage": {
+      "completion_tokens": 330,
+      "prompt_tokens": 3494,
+      "total_tokens": 3824,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 77.493,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 77.493,
+  "reason": "The visual reader requests additional source context."
+}

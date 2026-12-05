@@ -1,0 +1,24 @@
+{
+  "question_id": "b610b2e2b8975ae32ecd9774c45d7979",
+  "document_id": "2eb70b081b9d6349d0c5a5c667689fbd",
+  "page": 1,
+  "image_path": "data/pages/test/2eb70b081b9d6349d0c5a5c667689fbd.png",
+  "question": "What is the proportion of investor relations and consultants over the total operating expense in 2019?",
+  "raw": "{\n  \"working\": \"Investor Relations 2019: 105,639; Consultants 2019: 245,386; Total Operating Expense 2019: 19,133,139; Proportion = (105639 + 245386) / 19133139\",\n  \"answer\": 0.0183,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "0.0183",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 42.72,
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 1861,
+    "total_tokens": 1978,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

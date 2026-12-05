@@ -1,0 +1,24 @@
+{
+  "question_id": "4c309d1eb940630e20f4996998ab95bd",
+  "document_id": "57edd1f11a1aacefc20eea07b10ff60e",
+  "page": 1,
+  "image_path": "data/pages/test/57edd1f11a1aacefc20eea07b10ff60e.png",
+  "question": "What is the total goodwill impairment and restructuring charges in 2017 and 2018?",
+  "raw": "{\n  \"working\": \"Total goodwill impairment and restructuring charges in 2017: $9,170 thousand; in 2018: $9,174 thousand. Total = 9170 + 9174 = 18344\",\n  \"answer\": 18344,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "18344",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 39.54,
+  "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 2062,
+    "total_tokens": 2148,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "98e907fc9a5e28804ac7e069698c28b670add6a5b8fdc9d607ac598560526f9c",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 0, 1000, 278], \"reason\": \"The table heading 'FY19 EAIP NEO Payout Amounts' is necessary to confirm the context of the data. The previous region includes the table but lacks the explicit heading that ties the data to the fiscal year and payout type. Including the heading ensures the context is fully established for the row and column values.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        0,
+        1000,
+        278
+      ],
+      "reason": "The table heading 'FY19 EAIP NEO Payout Amounts' is necessary to confirm the context of the data. The previous region includes the table but lacks the explicit heading that ties the data to the fiscal year and payout type. Including the heading ensures the context is fully established for the row and column values."
+    },
+    "usage": {
+      "completion_tokens": 98,
+      "prompt_tokens": 2381,
+      "total_tokens": 2479,
+      "prompt_tokens_details": {
+        "cached_tokens": 1908
+      }
+    },
+    "seconds": 12.755,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    318
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "db31762b1eb14cd40dff9303d367ae7f5a3afedb28883a67c4f2b887342d833e",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"3,711\", \"row\": \"Total stock-based compensation expense\", \"column\": \"Year Ended December 31, 2019\", \"scale_quote\": \"Stock-Based Compensation by Type of Award\", \"period\": \"Year Ended December 31, 2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"4,055\", \"row\": \"Total stock-based compensation expense\", \"column\": \"Year Ended December 31, 2018\", \"scale_quote\": \"Stock-Based Compensation by Type of Award\", \"period\": \"Year Ended December 31, 2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The total stock-based compensation expense in 2018 was $4,055, as shown in the table 'Stock-Based Compensation by Type of Award' under the column 'Year Ended December 31, 2018' for the row 'Total stock-based compensation expense'.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "3,711",
+          "row": "Total stock-based compensation expense",
+          "column": "Year Ended December 31, 2019",
+          "scale_quote": "Stock-Based Compensation by Type of Award",
+          "period": "Year Ended December 31, 2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "4,055",
+          "row": "Total stock-based compensation expense",
+          "column": "Year Ended December 31, 2018",
+          "scale_quote": "Stock-Based Compensation by Type of Award",
+          "period": "Year Ended December 31, 2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The total stock-based compensation expense in 2018 was $4,055, as shown in the table 'Stock-Based Compensation by Type of Award' under the column 'Year Ended December 31, 2018' for the row 'Total stock-based compensation expense'."
+    },
+    "usage": {
+      "completion_tokens": 273,
+      "prompt_tokens": 2645,
+      "total_tokens": 2918,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 59.779,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 59.779,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

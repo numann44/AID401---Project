@@ -1,0 +1,44 @@
+{
+  "question_id": "2d576f19aa66f83b74e574d65c35b39e",
+  "document_id": "8c093d8f9c2a2e008f44a686480c2da6",
+  "page": 1,
+  "image_path": "data/pages/test/8c093d8f9c2a2e008f44a686480c2da6.png",
+  "question": "What was the percentage increase / (decrease) in cash from Investing activities?",
+  "prediction": [
+    "-448.3",
+    "percent"
+  ],
+  "draft": [
+    "-448.3",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "no_new_region",
+  "calls": 4,
+  "seconds": 179.305,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/2d576f19aa66f83b74e574d65c35b39e/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 45.111
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/2d576f19aa66f83b74e574d65c35b39e/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 75.735
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/2d576f19aa66f83b74e574d65c35b39e/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 22.004
+    }
+  ]
+}

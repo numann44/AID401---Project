@@ -1,0 +1,24 @@
+{
+  "question_id": "e9ef8058f7facc1df8b1ae4d2c0e1330",
+  "document_id": "03a98443a7286862ffe1b6bcc2193e54",
+  "page": 1,
+  "image_path": "data/pages/test/03a98443a7286862ffe1b6bcc2193e54.png",
+  "question": "What is the increase / (decrease) in the Others from 2017 to 2018?",
+  "raw": "{\n  \"working\": \"8.9 - 9.9 = -1.0\",\n  \"answer\": -1.0,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "-1.0",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 38.567,
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 2065,
+    "total_tokens": 2108,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

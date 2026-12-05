@@ -1,0 +1,37 @@
+{
+  "question_id": "86547ff699ef3b43dc524f0aceb79496",
+  "document_id": "ab75a4355a6b842fdd1cc8a82e3c90e8",
+  "page": 1,
+  "image_path": "data/pages/test/ab75a4355a6b842fdd1cc8a82e3c90e8.png",
+  "question": "In 2019, what was the pension settlement charge recognized?",
+  "prediction": [
+    "6726",
+    "thousand"
+  ],
+  "draft": [
+    "6726",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 134.244,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/86547ff699ef3b43dc524f0aceb79496/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 34.803999999999995
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/86547ff699ef3b43dc524f0aceb79496/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 60.705
+    }
+  ]
+}

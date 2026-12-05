@@ -1,0 +1,37 @@
+{
+  "question_id": "c447c5ff9ca6cfb0b23f273af3ac9a27",
+  "document_id": "a533cbf8b477a41e6b83ce4c69b67b85",
+  "page": 1,
+  "image_path": "data/pages/test/a533cbf8b477a41e6b83ce4c69b67b85.png",
+  "question": "What was the percentage change in Cash and cash equivalents, beginning of the year from 2018 to 2019?",
+  "prediction": [
+    "-67.6",
+    "percent"
+  ],
+  "draft": [
+    "-67.6",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 141.889,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/c447c5ff9ca6cfb0b23f273af3ac9a27/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.437999999999995
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/c447c5ff9ca6cfb0b23f273af3ac9a27/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 63.369
+    }
+  ]
+}

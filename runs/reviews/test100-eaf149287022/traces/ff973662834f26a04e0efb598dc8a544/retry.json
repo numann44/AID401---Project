@@ -1,0 +1,18 @@
+{
+  "decision": {
+    "request_sha256": "f6a840a234cda6f2f7d02638ea095c377d925655bd20175d34d99a10f10bc76c",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 563, 1000, 920], \"reason\": \"The previous draft incorrectly references the amount for 'Balance as of June 30, 2017' as 9198 thousand, which is the value for Class A ordinary shares. However, the question does not specify a class, and the table for 'Movements in Class B ordinary share capital' shows a different value (13,528 thousand) for the same balance line. To resolve this ambiguity, a new region containing both tables and their respective headings is needed to verify the correct context for the question. The feedback indicates that the visual reader requires additional source context",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 155,
+      "prompt_tokens": 2700,
+      "total_tokens": 2855,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 21.716,
+    "finish_reason": "length"
+  },
+  "box": null
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "80c3a36d5e1f5e08c058ed273721c0af470b3ced42df9625621bbb4636e0e162",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"15,562\", \"row\": \"Total as of December 31,\", \"column\": \"2019\", \"scale_quote\": \"All figures in USD '000\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"8,960\", \"row\": \"Total as of December 31,\", \"column\": \"2018\", \"scale_quote\": \"All figures in USD '000\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The full-page draft correctly uses the formula ((new - old) / old) * 100, with new = 15,562 and old = 8,960. The result is 73.67 percent. The indexed OCR correctly transcribes the table values and headings. The draft is accurate and does not require correction.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "15,562",
+          "row": "Total as of December 31,",
+          "column": "2019",
+          "scale_quote": "All figures in USD '000",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "8,960",
+          "row": "Total as of December 31,",
+          "column": "2018",
+          "scale_quote": "All figures in USD '000",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The full-page draft correctly uses the formula ((new - old) / old) * 100, with new = 15,562 and old = 8,960. The result is 73.67 percent. The indexed OCR correctly transcribes the table values and headings. The draft is accurate and does not require correction."
+    },
+    "usage": {
+      "completion_tokens": 263,
+      "prompt_tokens": 2125,
+      "total_tokens": 2388,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 50.938,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 50.938,
+  "reason": "The visual reader requests additional source context."
+}

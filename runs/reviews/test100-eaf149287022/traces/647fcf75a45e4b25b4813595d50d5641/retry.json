@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "5a888e8dc28e2f5fa446b529b23a093cf955eff45efc0a40006873a3c3d3caaf",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 227, 1000, 552], \"reason\": \"The table row 'Net recognized amounts of identifiable assets acquired and liabilities assumed' and its corresponding column headings are needed to calculate the percentage change. The previous region includes the table but lacks the explicit heading for the row in question, which is necessary for accurate verification.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        227,
+        1000,
+        552
+      ],
+      "reason": "The table row 'Net recognized amounts of identifiable assets acquired and liabilities assumed' and its corresponding column headings are needed to calculate the percentage change. The previous region includes the table but lacks the explicit heading for the row in question, which is necessary for accurate verification."
+    },
+    "usage": {
+      "completion_tokens": 88,
+      "prompt_tokens": 2255,
+      "total_tokens": 2343,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 13.009,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    592
+  ]
+}

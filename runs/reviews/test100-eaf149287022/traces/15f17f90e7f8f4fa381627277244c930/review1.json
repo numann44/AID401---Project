@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "0768e62f198d8f94deda33fa7ea1eb8d1bab10b062d2760b2cfbe59b6f9f15e4",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"26\", \"row\": \"Current: Federal\", \"column\": \"April 26, 2019\", \"scale_quote\": \"The provision for income taxes consists of the following (in millions):\", \"period\": \"April 26, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"26\", \"row\": \"Current: Federal\", \"column\": \"April 26, 2019\", \"scale_quote\": \"The provision for income taxes consists of the following (in millions):\", \"period\": \"April 26, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The value in the row 'Current: Federal' under the column 'April 26, 2019' is $26 million. This matches the full-page draft's answer.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "26",
+          "row": "Current: Federal",
+          "column": "April 26, 2019",
+          "scale_quote": "The provision for income taxes consists of the following (in millions):",
+          "period": "April 26, 2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "26",
+          "row": "Current: Federal",
+          "column": "April 26, 2019",
+          "scale_quote": "The provision for income taxes consists of the following (in millions):",
+          "period": "April 26, 2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The value in the row 'Current: Federal' under the column 'April 26, 2019' is $26 million. This matches the full-page draft's answer."
+    },
+    "usage": {
+      "completion_tokens": 247,
+      "prompt_tokens": 2659,
+      "total_tokens": 2906,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 65.303,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 65.303,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

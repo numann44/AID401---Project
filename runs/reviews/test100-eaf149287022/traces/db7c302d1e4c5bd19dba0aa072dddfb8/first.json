@@ -1,0 +1,313 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        10,
+        287,
+        987,
+        377
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    10,\n    287,\n    987,\n    377\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 35.168,
+    "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 1888,
+      "total_tokens": 1941,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    137,
+    1000,
+    452
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "dba93cc78c71186db1facefa72346cd5",
+    "page": 1,
+    "box": [
+      0.0,
+      0.137,
+      1.0,
+      0.452
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/db7c302d1e4c5bd19dba0aa072dddfb8/1.png",
+    "size_px": [
+      2262,
+      1009
+    ],
+    "sha256": "0482185bf475f49da9a64b5904737ab7e437549a38d67af0f9cf453c3b132487",
+    "seconds": 0.059
+  },
+  "layout": [
+    {
+      "box": [
+        0.018849359012403793,
+        -0.0006777815153720113,
+        0.10324366387647942,
+        0.029993742305863824
+      ],
+      "text": "% of revenue"
+    },
+    {
+      "box": [
+        0.5857558132810506,
+        4.703227807212329e-10,
+        0.6177325586436739,
+        0.029315960287434883
+      ],
+      "text": "44%"
+    },
+    {
+      "box": [
+        0.7078488365448788,
+        -4.665619002253152e-10,
+        0.7398255819075021,
+        0.029315961239014143
+      ],
+      "text": "47%"
+    },
+    {
+      "box": [
+        0.020348843408935554,
+        0.08794788193363734,
+        0.9709302262076205,
+        0.12377850242549604
+      ],
+      "text": "Sales and marketing expense increased by $18.1 million in 2019 compared to 2018. The increase was primarily due to a $15.5 million increase in employee-"
+    },
+    {
+      "box": [
+        0.018895345002372124,
+        0.12673267307340452,
+        0.9360465153231613,
+        0.16633663346944405
+      ],
+      "text": "related costs, which includes stock-based compensation, associated with our increased headcount from 286 employees as of December 31, 2018 to 345"
+    },
+    {
+      "box": [
+        0.018895326175315433,
+        0.1693069316005793,
+        0.9593023481000502,
+        0.20521172718115055
+      ],
+      "text": "employees as of December 31, 2019. The remaining increase was principally the result of a $1.2 million increase in trade show and advertising costs and a"
+    },
+    {
+      "box": [
+        0.018843781672781182,
+        0.2058942343394462,
+        0.527670404268935,
+        0.24867699140925115
+      ],
+      "text": "$1.0 million increase attributed to office related expenses to support the sales team."
+    },
+    {
+      "box": [
+        0.0697674427322821,
+        0.30594059367295134,
+        0.2936046501520848,
+        0.3485342021892289
+      ],
+      "text": "Research and Development Expense"
+    },
+    {
+      "box": [
+        0.018741431449999502,
+        0.5012343622611788,
+        0.18621503307035067,
+        0.5419477008298379
+      ],
+      "text": "Research and development"
+    },
+    {
+      "box": [
+        0.018824217752026105,
+        0.5462822726236911,
+        0.10326880511551459,
+        0.5807535578488323
+      ],
+      "text": "% of revenue"
+    },
+    {
+      "box": [
+        0.5043604653279441,
+        0.5048859937885124,
+        0.5159883717360095,
+        0.5342019536056244
+      ],
+      "text": "$"
+    },
+    {
+      "box": [
+        0.5479651157333422,
+        0.40693069301177043,
+        0.6860465120234408,
+        0.4336633662790972
+      ],
+      "text": "Year Ended December 31,"
+    },
+    {
+      "box": [
+        0.6569767438411351,
+        0.43648208431668345,
+        0.6904069765561516,
+        0.4592833872359767
+      ],
+      "text": "2018"
+    },
+    {
+      "box": [
+        0.6773255816345649,
+        0.47227722742716927,
+        0.793604650774499,
+        0.501980197724199
+      ],
+      "text": "(dollars in thousands)"
+    },
+    {
+      "box": [
+        0.5595634269430242,
+        0.5045583441503321,
+        0.6381109915161688,
+        0.5410442616477215
+      ],
+      "text": "50,024 $"
+    },
+    {
+      "box": [
+        0.5854384236339921,
+        0.5472639777850706,
+        0.6180782247673141,
+        0.5792079212619836
+      ],
+      "text": "25 %"
+    },
+    {
+      "box": [
+        0.6815991095750129,
+        0.5043490229934973,
+        0.7253776344713124,
+        0.5412535827426851
+      ],
+      "text": "41,305"
+    },
+    {
+      "box": [
+        0.7078488383437779,
+        0.5472312707692695,
+        0.7398255803335477,
+        0.5798045590352909
+      ],
+      "text": "28%"
+    },
+    {
+      "box": [
+        0.8367087722897733,
+        0.4051967369559609,
+        0.8798753873652734,
+        0.4348716295703444
+      ],
+      "text": "Change"
+    },
+    {
+      "box": [
+        0.9084302324810797,
+        0.4364820847067782,
+        0.9229651161235715,
+        0.4625407160749808
+      ],
+      "text": "%"
+    },
+    {
+      "box": [
+        0.8110465108130953,
+        0.5048859926110196,
+        0.8473837216057515,
+        0.5407166131028783
+      ],
+      "text": "8,719"
+    },
+    {
+      "box": [
+        0.9360182707709539,
+        0.5046956238549396,
+        0.9796794035025055,
+        0.5376496529004222
+      ],
+      "text": "21.1%"
+    },
+    {
+      "box": [
+        0.01887315451319999,
+        0.6317032034334255,
+        0.9273481584850722,
+        0.6740259967708035
+      ],
+      "text": "Research and development expense increased by $8.7 million in 2019 compared to 2018. The increase was primarily due to a $5.4 million increase in"
+    },
+    {
+      "box": [
+        0.01889533244874783,
+        0.6742574258439795,
+        0.9723837371721675,
+        0.7133550493857832
+      ],
+      "text": "employee-related costs, which includes stock-based compensation, associated with our increased headcount from 229 employees as of December 31, 2018 to"
+    },
+    {
+      "box": [
+        0.018895368682265674,
+        0.7128712864352736,
+        0.9607557936380571,
+        0.7557003259806161
+      ],
+      "text": "252 employees as of December 31, 2019, a $1.3 million increase in hosting and software related cost to support research and development activities and an"
+    },
+    {
+      "box": [
+        0.018895323664230114,
+        0.7554455449697404,
+        0.9665697924694909,
+        0.79504950536578
+      ],
+      "text": "increase of $O.4 million in office related expenses to support research and development activities. In addition, a total of $6.5 million of internally-developed"
+    },
+    {
+      "box": [
+        0.018895368844778847,
+        0.7947882730828608,
+        0.9607557938005702,
+        0.8338762220236289
+      ],
+      "text": "software costs during 2019 and $7.7 million of internally-developed software costs during 2018 were capitalized, resulting in an increase of the expense by"
+    },
+    {
+      "box": [
+        0.018784008628099896,
+        0.833691501795639,
+        0.21379257405692395,
+        0.8778365967899102
+      ],
+      "text": "$1.2 million compared to 2018."
+    },
+    {
+      "box": [
+        0.07109037429168796,
+        0.9314897390416831,
+        0.29806959708263625,
+        0.977918657408068
+      ],
+      "text": "General and Administrative Expense"
+    }
+  ],
+  "ocr_seconds": 0.675
+}

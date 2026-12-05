@@ -1,0 +1,24 @@
+{
+  "question_id": "468c66eae0519507e989ecf48d8c818d",
+  "document_id": "bb3b12efd430ed81ccc8698c08ea8965",
+  "page": 1,
+  "image_path": "data/pages/test/bb3b12efd430ed81ccc8698c08ea8965.png",
+  "question": "What is the difference between the total charges for fiscal year 2019 to 2018?",
+  "raw": "{\n  \"working\": \"35,719 - 29,211\",\n  \"answer\": 6508,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "6508",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 39.74,
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 2013,
+    "total_tokens": 2056,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

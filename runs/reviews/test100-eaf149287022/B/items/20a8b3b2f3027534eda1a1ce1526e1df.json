@@ -1,0 +1,37 @@
+{
+  "question_id": "20a8b3b2f3027534eda1a1ce1526e1df",
+  "document_id": "4cbc46fc4b5a4a86cbe15ef28007d948",
+  "page": 1,
+  "image_path": "data/pages/test/4cbc46fc4b5a4a86cbe15ef28007d948.png",
+  "question": "What was the Intrinsic value of SARS exercised in 2017?",
+  "prediction": [
+    "5053",
+    "thousand"
+  ],
+  "draft": [
+    "5053",
+    ""
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 108.25,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/20a8b3b2f3027534eda1a1ce1526e1df/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 44.707
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/20a8b3b2f3027534eda1a1ce1526e1df/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 38.794
+    }
+  ]
+}

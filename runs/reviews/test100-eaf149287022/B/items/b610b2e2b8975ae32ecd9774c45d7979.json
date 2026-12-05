@@ -1,0 +1,37 @@
+{
+  "question_id": "b610b2e2b8975ae32ecd9774c45d7979",
+  "document_id": "2eb70b081b9d6349d0c5a5c667689fbd",
+  "page": 1,
+  "image_path": "data/pages/test/2eb70b081b9d6349d0c5a5c667689fbd.png",
+  "question": "What is the proportion of investor relations and consultants over the total operating expense in 2019?",
+  "prediction": [
+    "0.0183",
+    "percent"
+  ],
+  "draft": [
+    "0.0183",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 168.735,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b610b2e2b8975ae32ecd9774c45d7979/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 34.378
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b610b2e2b8975ae32ecd9774c45d7979/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 91.637
+    }
+  ]
+}

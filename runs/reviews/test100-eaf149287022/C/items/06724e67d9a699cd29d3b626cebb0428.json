@@ -1,0 +1,58 @@
+{
+  "question_id": "06724e67d9a699cd29d3b626cebb0428",
+  "document_id": "c1ad0221578bd6513ed502b901ed5700",
+  "page": 1,
+  "image_path": "data/pages/test/c1ad0221578bd6513ed502b901ed5700.png",
+  "question": "What is the Sitting Fees for attending board/ committee meetings for Aman Mehta?",
+  "prediction": [
+    "4.8",
+    "percent"
+  ],
+  "draft": [
+    "4.8",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 242.137,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/06724e67d9a699cd29d3b626cebb0428/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.888000000000005
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/06724e67d9a699cd29d3b626cebb0428/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 54.524
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/06724e67d9a699cd29d3b626cebb0428/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 12.788
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/06724e67d9a699cd29d3b626cebb0428/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.649
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/06724e67d9a699cd29d3b626cebb0428/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 90.529
+    }
+  ]
+}

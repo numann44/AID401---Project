@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "ebf38a673b39835758bc17663f290b5e1eb4c4d806fb95f2cf4005fbaf276562",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"624\", \"row\": \"Cost of sales\", \"column\": \"July 27, 2019\", \"scale_quote\": \"The following table presents the amortization of purchased intangible assets (in millions):\", \"period\": \"July 27, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"640\", \"row\": \"Cost of sales\", \"column\": \"July 28, 2018\", \"scale_quote\": \"The following table presents the amortization of purchased intangible assets (in millions):\", \"period\": \"July 28, 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"556\", \"row\": \"Cost of sales\", \"column\": \"July 29, 2017\", \"scale_quote\": \"The following table presents the amortization of purchased intangible assets (in millions):\", \"period\": \"July 29, 2017\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"150\", \"row\": \"Amortization of purchased intangible assets\", \"column\": \"July 27, 2019\", \"scale_quote\": \"The following table presents the amortization of purchased intangible assets (in millions):\", \"period\": \"July 27, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"221\", \"row\": \"Amortization of purchased intangible assets\", \"column\": \"July 28, 2018\", \"scale_quote\": \"The following table presents the amortization of purchased intangible assets (in millions):\", \"period\": \"July 28, 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"259\", \"row\": \"Amortization of purchased intangible assets\", \"column\": \"July 29, 2017\", \"scale_quote\": \"The following table presents the amortization of purchased intangible assets (in millions):\", \"period\": \"July 29, 2017\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"38\", \"row\": \"Restructuring and other charges\", \"column\": \"July 29, 2017\", \"scale",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2518,
+      "total_tokens": 3138,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 89.362,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 89.362,
+  "reason": "The visual reader requests additional source context."
+}

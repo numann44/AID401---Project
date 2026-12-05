@@ -1,0 +1,37 @@
+{
+  "question_id": "61c8f7e1310ea7b6474d55ad96663426",
+  "document_id": "7e62b89cf422f05ff74518a253efd066",
+  "page": 1,
+  "image_path": "data/pages/test/7e62b89cf422f05ff74518a253efd066.png",
+  "question": "What is the percentage increase / (decrease) in Tax fees from 2018 to 2019?",
+  "prediction": [
+    "-8.39",
+    "percent"
+  ],
+  "draft": [
+    "-8.3",
+    "percent"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 116.475,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/61c8f7e1310ea7b6474d55ad96663426/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.556
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/61c8f7e1310ea7b6474d55ad96663426/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 37.35
+    }
+  ]
+}

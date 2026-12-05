@@ -1,0 +1,37 @@
+{
+  "question_id": "bb741115f47e1edd1da34d48b9953377",
+  "document_id": "bed99b599572e1b35b7f4057a63dd407",
+  "page": 1,
+  "image_path": "data/pages/test/bed99b599572e1b35b7f4057a63dd407.png",
+  "question": "What is the total sum of the top 3 prepaid expenses in 2018?",
+  "prediction": [
+    "470",
+    ""
+  ],
+  "draft": [
+    "470",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 147.352,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bb741115f47e1edd1da34d48b9953377/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 42.687999999999995
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bb741115f47e1edd1da34d48b9953377/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 75.429
+    }
+  ]
+}

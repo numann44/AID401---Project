@@ -1,0 +1,37 @@
+{
+  "question_id": "cae49496d2fc55436a2bb9d00df5dcec",
+  "document_id": "f1e5a9243865198ceddc74bd6a0b10b5",
+  "page": 1,
+  "image_path": "data/pages/test/f1e5a9243865198ceddc74bd6a0b10b5.png",
+  "question": "What were the RSAs granted in 2019?",
+  "prediction": [
+    "551214",
+    ""
+  ],
+  "draft": [
+    "551214",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Another view is needed to see the source or disambiguate the question.",
+  "calls": 3,
+  "seconds": 106.803,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/cae49496d2fc55436a2bb9d00df5dcec/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.177
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/cae49496d2fc55436a2bb9d00df5dcec/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 38.521
+    }
+  ]
+}

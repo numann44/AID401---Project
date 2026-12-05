@@ -1,0 +1,349 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        57,
+        337,
+        930,
+        415
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    57,\n    337,\n    930,\n    415\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 34.947,
+    "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 2037,
+      "total_tokens": 2090,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    187,
+    1000,
+    490
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "5e06ef4f2fa578664ca61a5d2a5f676e",
+    "page": 1,
+    "box": [
+      0.0,
+      0.187,
+      1.0,
+      0.49
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/cc1a08b8d9e702e797bc5d11692a68c2/1.png",
+    "size_px": [
+      2456,
+      970
+    ],
+    "sha256": "5c7afd65956a7314aa5b140e100a1de9a545a91815ada0b64cd0ee7543d0d7ae",
+    "seconds": 0.038
+  },
+  "layout": [
+    {
+      "text": "Purchase commitments with contract manufacturers and suppliers decreased by approximately 23% compared to the end of",
+      "box": [
+        0.06666667971243904,
+        9.090017627499947e-11,
+        0.9374999865375613,
+        0.052631578831285664
+      ]
+    },
+    {
+      "text": "fiscal 2018. On a combined basis, inventories and purchase commitments with contract manufacturers and suppliers decreased",
+      "box": [
+        0.06682252820525221,
+        0.0397381405356646,
+        0.9331784987556899,
+        0.09718526922483084
+      ]
+    },
+    {
+      "text": "by 24% compared with the end of fiscal 2018.",
+      "box": [
+        0.06686046591876514,
+        0.09896907307836067,
+        0.3808139525570362,
+        0.14338235258225185
+      ]
+    },
+    {
+      "text": "Inventory and supply chain management remain areas of focus as we balance the need to maintain supply chain flexibility to",
+      "box": [
+        0.06686048468999159,
+        0.18750000034310366,
+        0.9331395151574692,
+        0.23195876322970155
+      ]
+    },
+    {
+      "text": "help ensure competitive lead times with the risk of inventory obsolescence because of rapidly changing technology and customer",
+      "box": [
+        0.06686047312768358,
+        0.23505154603827538,
+        0.9345930150848802,
+        0.2835051542856981
+      ]
+    },
+    {
+      "text": "requirements. We believe the amount of our inventory and purchase commitments is appropriate for our revenue levels.",
+      "box": [
+        0.06686047075635093,
+        0.2830882360387392,
+        0.882267444032893,
+        0.33505154667370607
+      ]
+    },
+    {
+      "text": "Financing Receivables and Guarantees The following table summarizes our financing receivables (in millions):",
+      "box": [
+        0.06686047391873641,
+        0.3749999998624092,
+        0.8313953403014471,
+        0.4227941177408019
+      ]
+    },
+    {
+      "text": "Lease receivables, net",
+      "box": [
+        0.06650124399159932,
+        0.5515874627734758,
+        0.21980751542348806,
+        0.6090197279076777
+      ]
+    },
+    {
+      "text": "Loan receivables, net.",
+      "box": [
+        0.06650395442426038,
+        0.6052914027921827,
+        0.22140612371709553,
+        0.6650617981301036
+      ]
+    },
+    {
+      "text": "Financed service contracts, net .",
+      "box": [
+        0.0665801639104738,
+        0.6592227862238794,
+        0.2881075617372246,
+        0.7156312043090366
+      ]
+    },
+    {
+      "text": "Total, net.",
+      "box": [
+        0.09149433903676504,
+        0.7198587312535758,
+        0.16286612579424353,
+        0.76911185678842
+      ]
+    },
+    {
+      "text": "July 27, 2019",
+      "box": [
+        0.642402912222861,
+        0.5105400891012841,
+        0.7209691807461363,
+        0.5519599107716591
+      ]
+    },
+    {
+      "box": [
+        0.6831395349222055,
+        0.558823529673924,
+        0.7223837207519894,
+        0.6029411760387456
+      ],
+      "text": "2,326"
+    },
+    {
+      "box": [
+        0.6831395349194104,
+        0.6139705884940597,
+        0.7223837207491942,
+        0.6580882348588813
+      ],
+      "text": "5,367"
+    },
+    {
+      "box": [
+        0.6830268841977869,
+        0.6611446363572445,
+        0.7239498598932697,
+        0.710178892653304
+      ],
+      "text": "2,360"
+    },
+    {
+      "box": [
+        0.6742539208963053,
+        0.7193019102849991,
+        0.7225484045408715,
+        0.7623157366355751
+      ],
+      "text": "10,053"
+    },
+    {
+      "box": [
+        0.7383051261006012,
+        0.510212911976755,
+        0.8140204551496775,
+        0.5522870879392228
+      ],
+      "text": "July 28, 2018"
+    },
+    {
+      "box": [
+        0.7761046859919718,
+        0.5548305955829199,
+        0.8198255464266376,
+        0.6069341101067702
+      ],
+      "text": "2,576"
+    },
+    {
+      "box": [
+        0.7776162784164609,
+        0.6102941174428843,
+        0.8183139539909468,
+        0.6580882353212771
+      ],
+      "text": "4,939"
+    },
+    {
+      "box": [
+        0.7776162790473174,
+        0.6654411763764128,
+        0.8168604648771013,
+        0.7095588227412344
+      ],
+      "text": "2,316"
+    },
+    {
+      "box": [
+        0.7776162797917614,
+        0.7205882360260151,
+        0.8154069758768432,
+        0.7610294108772654
+      ],
+      "text": "9,831"
+    },
+    {
+      "box": [
+        0.8299418606362606,
+        0.5588235303164545,
+        0.8401162787532743,
+        0.5955882336541337
+      ],
+      "text": "$"
+    },
+    {
+      "box": [
+        0.829941860648373,
+        0.720588236260082,
+        0.8401162787653869,
+        0.7573529395977612
+      ],
+      "text": "$"
+    },
+    {
+      "box": [
+        0.8544641990504681,
+        0.4723051930164066,
+        0.9027514571365328,
+        0.4984052986166654
+      ],
+      "text": "Increase"
+    },
+    {
+      "box": [
+        0.8459302333506036,
+        0.5147058825484072,
+        0.9098837199888746,
+        0.5441176467916216
+      ],
+      "text": "(Decrease)"
+    },
+    {
+      "box": [
+        0.8924148269257649,
+        0.5549812887449624,
+        0.9346200565700433,
+        0.5994304755616203
+      ],
+      "text": "(250)"
+    },
+    {
+      "box": [
+        0.898255813266752,
+        0.6139705874331607,
+        0.9258720935646433,
+        0.6507352947035174
+      ],
+      "text": "428"
+    },
+    {
+      "box": [
+        0.9069767445107062,
+        0.6691176467002271,
+        0.9258720925532471,
+        0.7022058824570127
+      ],
+      "text": "44"
+    },
+    {
+      "box": [
+        0.8982558132707895,
+        0.7205882344979916,
+        0.9258720935686808,
+        0.7573529417683484
+      ],
+      "text": "222"
+    },
+    {
+      "box": [
+        0.06686048469896506,
+        0.8051470587033278,
+        0.9331395151664427,
+        0.8529411765817206
+      ],
+      "text": "Financing Receivables Our financing arrangements include leases, loans, and financed service contracts. Lease receivables"
+    },
+    {
+      "box": [
+        0.06540697320148929,
+        0.8566176474018138,
+        0.9345930266484049,
+        0.9010309269057049
+      ],
+      "text": "include sales-type and direct-financing leases. Arrangements related to leases are generally collateralized by a security interest"
+    },
+    {
+      "box": [
+        0.06686048047847064,
+        0.9007352948622686,
+        0.9331395109459483,
+        0.9525773197539155
+      ],
+      "text": "in the underlying assets. Our loan receivables include customer financing for purchases of our hardware, software and services"
+    },
+    {
+      "box": [
+        0.0668604465350066,
+        0.9522058826942275,
+        0.9316860649185572,
+        0.996323529059049
+      ],
+      "text": "and also may include additional funds for other costs associated with network installation and integration of our products and"
+    }
+  ],
+  "ocr_seconds": 0.626
+}

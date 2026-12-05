@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "a8a95f5bfe71a7cdbd68c29ef52e0f58c9385ddaed474b68e1910cfeaf9e4fc6",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"211,185\", \"row\": \"Cash and cash equivalents, beginning of the year\", \"column\": \"2018 $\", \"scale_quote\": \"in thousands of dollars, except percentages\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"84,725\", \"row\": \"Cash and cash equivalents, beginning of the year\", \"column\": \"2019 $\", \"scale_quote\": \"in thousands of dollars, except percentages\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The percentage change is calculated as (new - old) / old * 100. Using the values from the table, (84,725 - 211,185) / 211,185 * 100 = -67.6%.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "211,185",
+          "row": "Cash and cash equivalents, beginning of the year",
+          "column": "2018 $",
+          "scale_quote": "in thousands of dollars, except percentages",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "84,725",
+          "row": "Cash and cash equivalents, beginning of the year",
+          "column": "2019 $",
+          "scale_quote": "in thousands of dollars, except percentages",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The percentage change is calculated as (new - old) / old * 100. Using the values from the table, (84,725 - 211,185) / 211,185 * 100 = -67.6%."
+    },
+    "usage": {
+      "completion_tokens": 262,
+      "prompt_tokens": 2641,
+      "total_tokens": 2903,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 63.369,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 63.369,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "7d9af82342447ff8bff52e06dc707d5c4248bfc814644a02f0e7cfd0842ab1db",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"199\", \"row\": \"Net revenues\", \"column\": \"Variance in Dollars\", \"scale_quote\": \"In millions, except for percentages\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"prose\", \"printed\": \"199\", \"row\": \"Revenue increased $199 million\", \"column\": \"unknown\", \"scale_quote\": \"Revenue increased $199 million\", \"period\": \"unknown\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The increase in revenue is explicitly stated as $199 million in both the table under 'Variance in Dollars' for 'Net revenues' and in the prose text: 'Revenue increased $199 million...'. The table confirms this with $199 million in the 'Variance in Dollars' column for fiscal year 2018.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "199",
+          "row": "Net revenues",
+          "column": "Variance in Dollars",
+          "scale_quote": "In millions, except for percentages",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "prose",
+          "printed": "199",
+          "row": "Revenue increased $199 million",
+          "column": "unknown",
+          "scale_quote": "Revenue increased $199 million",
+          "period": "unknown",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The increase in revenue is explicitly stated as $199 million in both the table under 'Variance in Dollars' for 'Net revenues' and in the prose text: 'Revenue increased $199 million...'. The table confirms this with $199 million in the 'Variance in Dollars' column for fiscal year 2018."
+    },
+    "usage": {
+      "completion_tokens": 241,
+      "prompt_tokens": 2592,
+      "total_tokens": 2833,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 58.018,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 58.018,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,18 @@
+{
+  "decision": {
+    "request_sha256": "db6ab7ae05be9d3303d683df19f445a3ae667f29d6909e18bf32a14234b8e22a",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 487, 1000, 600], \"reason\": \"The previous region is inadequate because it lacks the necessary context to calculate the proportion of net income over gross margin. The current region contains the relevant text explaining the revenue and gross margin changes, but to compute the ratio, we need the specific values for net income and gross margin for 2017, which are located in the table. The table row for 'Net income attributable to Micron' and 'Gross margin' for 2017 are visible in the table, but the previous region does not include the table or its context. Therefore, a new region containing the table and its",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 155,
+      "prompt_tokens": 2262,
+      "total_tokens": 2417,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 18.347,
+    "finish_reason": "length"
+  },
+  "box": null
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "fde75116a615025d2286f11580f96faef90bd8455d6add75852115096e347497",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"75.8\", \"row\": \"Fiscal 2018 net income includes an income tax benefit of $75.8 million from a valuation allowance release against certain U.S. deferred tax assets.\", \"column\": \"income tax benefit\", \"scale_quote\": \"million\", \"period\": \"Fiscal 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"75.8\", \"row\": \"Fiscal 2018 net income includes an income tax benefit of $75.8 million from a valuation allowance release against certain U.S. deferred tax assets.\", \"column\": \"income tax benefit\", \"scale_quote\": \"million\", \"period\": \"Fiscal 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The full-page draft correctly identifies the income tax benefit for fiscal 2018 as $75.8 million, as explicitly stated in note (1). The draft's answer format is correct, using '75800' for the value in thousands, which is equivalent to $75.8 million. The OCR image confirms the text in note (1) as printed.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "75.8",
+          "row": "Fiscal 2018 net income includes an income tax benefit of $75.8 million from a valuation allowance release against certain U.S. deferred tax assets.",
+          "column": "income tax benefit",
+          "scale_quote": "million",
+          "period": "Fiscal 2018",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "75.8",
+          "row": "Fiscal 2018 net income includes an income tax benefit of $75.8 million from a valuation allowance release against certain U.S. deferred tax assets.",
+          "column": "income tax benefit",
+          "scale_quote": "million",
+          "period": "Fiscal 2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The full-page draft correctly identifies the income tax benefit for fiscal 2018 as $75.8 million, as explicitly stated in note (1). The draft's answer format is correct, using '75800' for the value in thousands, which is equivalent to $75.8 million. The OCR image confirms the text in note (1) as printed."
+    },
+    "usage": {
+      "completion_tokens": 302,
+      "prompt_tokens": 2858,
+      "total_tokens": 3160,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 65.539,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 65.539,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

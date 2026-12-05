@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "525cd0e4d0212e71f4603ea8154d1b57d006da663d93efd4231296bf6bfe83de",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"645791\", \"row\": \"AMER\", \"column\": \"September 29, 2018\", \"scale_quote\": \"Total assets:\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"645791\", \"row\": \"AMER\", \"column\": \"September 29, 2018\", \"scale_quote\": \"Total assets:\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The value 645,791 is explicitly printed in the row labeled 'AMER' under the 'Total assets:' section, aligned with the column heading 'September 29, 2018'. This matches the full-page draft's assertion.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "645791",
+          "row": "AMER",
+          "column": "September 29, 2018",
+          "scale_quote": "Total assets:",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "645791",
+          "row": "AMER",
+          "column": "September 29, 2018",
+          "scale_quote": "Total assets:",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The value 645,791 is explicitly printed in the row labeled 'AMER' under the 'Total assets:' section, aligned with the column heading 'September 29, 2018'. This matches the full-page draft's assertion."
+    },
+    "usage": {
+      "completion_tokens": 237,
+      "prompt_tokens": 2990,
+      "total_tokens": 3227,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 61.977,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 61.977,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

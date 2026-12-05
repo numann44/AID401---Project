@@ -1,0 +1,37 @@
+{
+  "question_id": "29caae87f7472e7a795629d3752bb631",
+  "document_id": "a06963067573666d15cc4484808dd226",
+  "page": 1,
+  "image_path": "data/pages/test/a06963067573666d15cc4484808dd226.png",
+  "question": "What was the percentage change in total accrued liabilities between 2018 and 2019?",
+  "prediction": [
+    "242.9",
+    "percent"
+  ],
+  "draft": [
+    "243.6",
+    "percent"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 116.465,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/29caae87f7472e7a795629d3752bb631/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.828
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/29caae87f7472e7a795629d3752bb631/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 37.576
+    }
+  ]
+}

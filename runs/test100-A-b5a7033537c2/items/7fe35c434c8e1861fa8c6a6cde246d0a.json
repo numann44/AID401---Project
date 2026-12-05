@@ -1,0 +1,24 @@
+{
+  "question_id": "7fe35c434c8e1861fa8c6a6cde246d0a",
+  "document_id": "434b94166389d203839e681526978a7d",
+  "page": 1,
+  "image_path": "data/pages/test/434b94166389d203839e681526978a7d.png",
+  "question": "What is the company's total cost of revenues in 2018 and 2019?",
+  "raw": "{\n  \"working\": \"2018: $27,154 (thousands), 2019: $22,843 (thousands)\",\n  \"answer\": 27154000,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "27154000",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 33.775,
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 2062,
+    "total_tokens": 2130,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

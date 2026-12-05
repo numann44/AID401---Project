@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "83d8c70c61dd266ba1f108d18c32a95ed4eccacdd8cd6528d9735b65650e2a30",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 23, 1000, 295], \"reason\": \"The table heading 'Revenue' and the unit caption '(Dollars in thousands)' are necessary to confirm the context and unit of the values in the table. The previous region includes the table but not its explicit heading and unit, which are critical for verifying the data's context.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        23,
+        1000,
+        295
+      ],
+      "reason": "The table heading 'Revenue' and the unit caption '(Dollars in thousands)' are necessary to confirm the context and unit of the values in the table. The previous region includes the table but not its explicit heading and unit, which are critical for verifying the data's context."
+    },
+    "usage": {
+      "completion_tokens": 91,
+      "prompt_tokens": 2239,
+      "total_tokens": 2330,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 12.664,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    335
+  ]
+}

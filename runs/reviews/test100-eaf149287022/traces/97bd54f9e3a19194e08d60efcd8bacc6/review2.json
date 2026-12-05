@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "2e87e25054c77596b9854672f367807d789d3653a1313110ef5765f6935a1924",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2017\", \"row\": \"Cash remuneration\", \"column\": \"2017\", \"scale_quote\": \"U.S. $ in thousands\", \"period\": \"Fiscal Year Ended June 30, 2017\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"2017\", \"row\": \"Share-based payments\", \"column\": \"2017\", \"scale_quote\": \"U.S. $ in thousands\", \"period\": \"Fiscal Year Ended June 30, 2017\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table shows that in fiscal year ended June 30, 2017, cash remuneration for the Board of directors was $388 (thousands), and total compensation (cash remuneration + share-based payments) was $2,213 (thousands). The percentage constitution of cash remuneration is (388 / 2213) * 100 = 17.53%. The full-page draft correctly calculates this value.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "2017",
+          "row": "Cash remuneration",
+          "column": "2017",
+          "scale_quote": "U.S. $ in thousands",
+          "period": "Fiscal Year Ended June 30, 2017",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "2017",
+          "row": "Share-based payments",
+          "column": "2017",
+          "scale_quote": "U.S. $ in thousands",
+          "period": "Fiscal Year Ended June 30, 2017",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table shows that in fiscal year ended June 30, 2017, cash remuneration for the Board of directors was $388 (thousands), and total compensation (cash remuneration + share-based payments) was $2,213 (thousands). The percentage constitution of cash remuneration is (388 / 2213) * 100 = 17.53%. The full-page draft correctly calculates this value."
+    },
+    "usage": {
+      "completion_tokens": 301,
+      "prompt_tokens": 2716,
+      "total_tokens": 3017,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 67.592,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 67.592,
+  "reason": "The visual reader requests additional source context."
+}

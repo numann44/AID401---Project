@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "b9edde366920d527330f7b6f32af035292075bbdd7df95aa4b87dd26f1e51633",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 0, 1000, 289], \"reason\": \"The previous region is adequate except for a heading above it. The heading 'Amortization of Purchased Intangible Assets' is necessary to contextualize the table below it.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        0,
+        1000,
+        289
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The heading 'Amortization of Purchased Intangible Assets' is necessary to contextualize the table below it."
+    },
+    "usage": {
+      "completion_tokens": 69,
+      "prompt_tokens": 2229,
+      "total_tokens": 2298,
+      "prompt_tokens_details": {
+        "cached_tokens": 1908
+      }
+    },
+    "seconds": 9.582,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    329
+  ]
+}

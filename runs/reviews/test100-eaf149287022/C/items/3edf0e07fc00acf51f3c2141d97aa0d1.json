@@ -1,0 +1,44 @@
+{
+  "question_id": "3edf0e07fc00acf51f3c2141d97aa0d1",
+  "document_id": "2f35de3a90d60ef27c2036b3543fec53",
+  "page": 1,
+  "image_path": "data/pages/test/2f35de3a90d60ef27c2036b3543fec53.png",
+  "question": "What was the 2019 year-on-year percentage change in VAS revenues?",
+  "prediction": [
+    "13",
+    "percent"
+  ],
+  "draft": [
+    "13",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "no_new_region",
+  "calls": 5,
+  "seconds": 156.314,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/3edf0e07fc00acf51f3c2141d97aa0d1/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 35.173
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/3edf0e07fc00acf51f3c2141d97aa0d1/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 68.897
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/3edf0e07fc00acf51f3c2141d97aa0d1/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 12.714
+    }
+  ]
+}

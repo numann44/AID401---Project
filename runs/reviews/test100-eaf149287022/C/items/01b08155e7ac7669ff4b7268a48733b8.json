@@ -1,0 +1,58 @@
+{
+  "question_id": "01b08155e7ac7669ff4b7268a48733b8",
+  "document_id": "f24fa8c4247731d58c943302291b95c4",
+  "page": 1,
+  "image_path": "data/pages/test/f24fa8c4247731d58c943302291b95c4.png",
+  "question": "How much is the core beginning balance as at June 30, 2019?",
+  "prediction": [
+    "195956",
+    ""
+  ],
+  "draft": [
+    "195956",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 223.667,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/01b08155e7ac7669ff4b7268a48733b8/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.397
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/01b08155e7ac7669ff4b7268a48733b8/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 61.277
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/01b08155e7ac7669ff4b7268a48733b8/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 18.202
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/01b08155e7ac7669ff4b7268a48733b8/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.6970000000000001
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/01b08155e7ac7669ff4b7268a48733b8/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 62.893
+    }
+  ]
+}

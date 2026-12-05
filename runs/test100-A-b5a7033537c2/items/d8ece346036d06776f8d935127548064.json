@@ -1,0 +1,24 @@
+{
+  "question_id": "d8ece346036d06776f8d935127548064",
+  "document_id": "1a8874a4f3c3f8044c083509da0746b2",
+  "page": 1,
+  "image_path": "data/pages/test/1a8874a4f3c3f8044c083509da0746b2.png",
+  "question": "What was the percentage change in the projected benefit obligation discount rate between 2018 and 2019?",
+  "raw": "{\n  \"working\": \"2.2% - 2.1% = 0.1%\",\n  \"answer\": 0.1,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "0.1",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 36.934,
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 2015,
+    "total_tokens": 2060,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

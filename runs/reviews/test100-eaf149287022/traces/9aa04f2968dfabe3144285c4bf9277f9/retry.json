@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "8b726910e0ebdb42de8e9a2f19db34067c307b15a34980d2fbadb50674c050cc",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 23, 1000, 287], \"reason\": \"The previous region is adequate except for a heading above it. The table heading 'S. Selected Quarterly Financial Data (unaudited)' is necessary to contextualize the data below.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        23,
+        1000,
+        287
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The table heading 'S. Selected Quarterly Financial Data (unaudited)' is necessary to contextualize the data below."
+    },
+    "usage": {
+      "completion_tokens": 71,
+      "prompt_tokens": 2350,
+      "total_tokens": 2421,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 12.791,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    327
+  ]
+}

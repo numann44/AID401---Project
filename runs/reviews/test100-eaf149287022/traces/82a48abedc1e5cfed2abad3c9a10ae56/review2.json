@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "8ba940b3d8db30d21563bd94c89bbbf35047a0f709b8b90eb37c496488bc9eda",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"283.8\", \"row\": \"Group operating profit (£m)\", \"column\": \"2019 maximum\", \"scale_quote\": \"Remuneration at a glance 2019\", \"period\": \"2019\", \"unit\": \"GBP\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"283.8\", \"row\": \"Group operating profit (£m)\", \"column\": \"2019 maximum\", \"scale_quote\": \"Remuneration at a glance 2019\", \"period\": \"2019\", \"unit\": \"GBP\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The table 'How we performed' under 'Remuneration at a glance 2019' shows that for the row 'Group operating profit (£m)' and column '2019 maximum', the value is 283.8. The unit is implied by the column header as £m (million pounds).\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "283.8",
+          "row": "Group operating profit (£m)",
+          "column": "2019 maximum",
+          "scale_quote": "Remuneration at a glance 2019",
+          "period": "2019",
+          "unit": "GBP",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "283.8",
+          "row": "Group operating profit (£m)",
+          "column": "2019 maximum",
+          "scale_quote": "Remuneration at a glance 2019",
+          "period": "2019",
+          "unit": "GBP",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The table 'How we performed' under 'Remuneration at a glance 2019' shows that for the row 'Group operating profit (£m)' and column '2019 maximum', the value is 283.8. The unit is implied by the column header as £m (million pounds)."
+    },
+    "usage": {
+      "completion_tokens": 253,
+      "prompt_tokens": 2857,
+      "total_tokens": 3110,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 62.792,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 62.792,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

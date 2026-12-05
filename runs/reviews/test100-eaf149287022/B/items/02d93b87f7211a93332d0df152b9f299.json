@@ -1,0 +1,37 @@
+{
+  "question_id": "02d93b87f7211a93332d0df152b9f299",
+  "document_id": "0ad31a3d0f7aff9ffd4d3a6ebbcb40f1",
+  "page": 1,
+  "image_path": "data/pages/test/0ad31a3d0f7aff9ffd4d3a6ebbcb40f1.png",
+  "question": "What percentage of total Micron shareholders' equity contributing to total equity in 2019?",
+  "prediction": [
+    "0.9756",
+    "percent"
+  ],
+  "draft": [
+    "0.9756",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 176.454,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/02d93b87f7211a93332d0df152b9f299/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.975
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/02d93b87f7211a93332d0df152b9f299/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 98.551
+    }
+  ]
+}

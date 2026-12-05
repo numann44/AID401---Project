@@ -1,0 +1,24 @@
+{
+  "question_id": "ce93cfca1db46a3799ae96c2598be864",
+  "document_id": "3b4fdabc004dd8f9b0d4957315f16222",
+  "page": 1,
+  "image_path": "data/pages/test/3b4fdabc004dd8f9b0d4957315f16222.png",
+  "question": "What is the average share capital across the 2 years?",
+  "raw": "{\n  \"working\": \"The share capital for 2019 is 4,127 and for 2018 is 4,127. Average = (4,127 + 4,127) / 2 = 4,127.\",\n  \"answer\": 4127,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "4127",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 43.989,
+  "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 2002,
+    "total_tokens": 2088,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

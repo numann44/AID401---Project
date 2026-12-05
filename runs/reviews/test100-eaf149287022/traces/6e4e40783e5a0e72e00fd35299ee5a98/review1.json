@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "be8fc87bceb6bc1aea44d99b70e652fcfb72017ef274fd64fc00ba9a6f82e8fb",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"44,491,041\", \"row\": \"Products and Licensing revenue\", \"column\": \"2019\", \"scale_quote\": \"Years ended December 31,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"21,949,689\", \"row\": \"Products and Licensing revenue\", \"column\": \"2018\", \"scale_quote\": \"Years ended December 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The change in Products and Licensing revenue between December 31, 2018 and 2019 is 22,541,352 dollars. This is calculated as 44,491,041 minus 21,949,689, which equals 22,541,352.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "44,491,041",
+          "row": "Products and Licensing revenue",
+          "column": "2019",
+          "scale_quote": "Years ended December 31,",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "21,949,689",
+          "row": "Products and Licensing revenue",
+          "column": "2018",
+          "scale_quote": "Years ended December 31,",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The change in Products and Licensing revenue between December 31, 2018 and 2019 is 22,541,352 dollars. This is calculated as 44,491,041 minus 21,949,689, which equals 22,541,352."
+    },
+    "usage": {
+      "completion_tokens": 265,
+      "prompt_tokens": 2102,
+      "total_tokens": 2367,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 51.19,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The cited caption or sentence does not establish the magnitude."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 51.19,
+  "reason": "The cited caption or sentence does not establish the magnitude."
+}

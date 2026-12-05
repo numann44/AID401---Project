@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "738ba5e23fb75ab2d787ebdd4107ad3cde35d9eb596529f613ddaf959081d240",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"64.0\", \"row\": \"Revenue\", \"column\": \"2019\", \"scale_quote\": \"Summarised income statement\", \"period\": \"2019\", \"unit\": \"EUR\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"68.3\", \"row\": \"Revenue\", \"column\": \"2018\", \"scale_quote\": \"Summarised income statement\", \"period\": \"2018\", \"unit\": \"EUR\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The table shows revenue as 64.0 in 2019 and 68.3 in 2018. The change is 64.0 - 68.3 = -4.3 million. The full-page draft correctly states the change as -4.3 million, but the working is incorrectly shown as 64.0 - 68.3, which is correct for the difference. The draft is accurate.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "64.0",
+          "row": "Revenue",
+          "column": "2019",
+          "scale_quote": "Summarised income statement",
+          "period": "2019",
+          "unit": "EUR",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "68.3",
+          "row": "Revenue",
+          "column": "2018",
+          "scale_quote": "Summarised income statement",
+          "period": "2018",
+          "unit": "EUR",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The table shows revenue as 64.0 in 2019 and 68.3 in 2018. The change is 64.0 - 68.3 = -4.3 million. The full-page draft correctly states the change as -4.3 million, but the working is incorrectly shown as 64.0 - 68.3, which is correct for the difference. The draft is accurate."
+    },
+    "usage": {
+      "completion_tokens": 260,
+      "prompt_tokens": 2875,
+      "total_tokens": 3135,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 62.83,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 62.83,
+  "reason": "The visual reader requests additional source context."
+}

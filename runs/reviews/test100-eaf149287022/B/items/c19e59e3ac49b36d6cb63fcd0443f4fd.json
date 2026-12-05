@@ -1,0 +1,37 @@
+{
+  "question_id": "c19e59e3ac49b36d6cb63fcd0443f4fd",
+  "document_id": "ce2ea049e35bd18c190d6f5676ec7d3d",
+  "page": 1,
+  "image_path": "data/pages/test/ce2ea049e35bd18c190d6f5676ec7d3d.png",
+  "question": "What is the percentage change in the revenue from 2018 to 2019?",
+  "prediction": [
+    "23.07",
+    "percent"
+  ],
+  "draft": [
+    "23.07",
+    "percent"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 109.132,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/c19e59e3ac49b36d6cb63fcd0443f4fd/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 35.85000000000001
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/c19e59e3ac49b36d6cb63fcd0443f4fd/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 39.79
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "cc6823f9305ced1af85ac2ce5f77f3df",
+  "document_id": "b0f915f83dc1cd1850aec59abadb7dda",
+  "page": 1,
+  "image_path": "data/pages/test/b0f915f83dc1cd1850aec59abadb7dda.png",
+  "question": "What is the total operating accruals in 2018 and 2019?",
+  "raw": "{\n  \"working\": \"24020 + 23695\",\n  \"answer\": 47715,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "47715",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 30.689,
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 2061,
+    "total_tokens": 2103,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

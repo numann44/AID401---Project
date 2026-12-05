@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "3f8e1de32619d84a5a889c9bdd6d7f5c3b5a490a170323b6023dcfe235f0bfa4",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"551,214\", \"row\": \"RSAs Granted\", \"column\": \"2019\", \"scale_quote\": \"Year Ended December 31,\",\"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"9.87\", \"row\": \"RSAs Granted\", \"column\": \"2019\", \"scale_quote\": \"Grant Date Fair Value\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The table row labeled 'RSAs Granted' under the column '2019' explicitly states the value '551,214'.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "551,214",
+          "row": "RSAs Granted",
+          "column": "2019",
+          "scale_quote": "Year Ended December 31,",
+          "period": "2019",
+          "unit": "shares",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "9.87",
+          "row": "RSAs Granted",
+          "column": "2019",
+          "scale_quote": "Grant Date Fair Value",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table row labeled 'RSAs Granted' under the column '2019' explicitly states the value '551,214'."
+    },
+    "usage": {
+      "completion_tokens": 203,
+      "prompt_tokens": 980,
+      "total_tokens": 1183,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 28.922,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 28.922,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

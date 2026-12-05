@@ -1,0 +1,190 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "difference",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "(663.3)",
+        "row_id": 14,
+        "value_id": 27,
+        "period_id": 22,
+        "column_id": 22,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 9,
+        "scale": "million"
+      },
+      {
+        "kind": "table",
+        "printed": "1,294.8",
+        "row_id": 14,
+        "value_id": 33,
+        "period_id": 28,
+        "column_id": 28,
+        "period": "2017",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 9,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "(663.3)",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Net increase (decrease) in cash and cash equivalents",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(in millions)",
+        "value_text": "(663.3)",
+        "region_id": "09f0035c9570ddf9205bc525825f4f0ea0624835998f7a435b5de43332b96003"
+      },
+      {
+        "value": "1,294.8",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2017",
+        "label": "Net increase (decrease) in cash and cash equivalents",
+        "period_quote": "2017",
+        "column": "2017",
+        "scale_quote": "(in millions)",
+        "value_text": "1,294.8",
+        "region_id": "09f0035c9570ddf9205bc525825f4f0ea0624835998f7a435b5de43332b96003"
+      }
+    ],
+    "operation": "difference"
+  },
+  "calls": 1,
+  "tools": 2,
+  "seconds": 36.506,
+  "calculator": {
+    "ok": true,
+    "answer": "-1958.1",
+    "unit": "amount",
+    "scale": "million",
+    "prediction": [
+      "-1958.1",
+      "million"
+    ]
+  },
+  "judge": {
+    "request_sha256": "7bc2ac50233c47a692da96a2689bf984a3202921ada19b37653cf61659ea3000",
+    "raw": "{\"verdict\": \"insufficient_context\"}",
+    "parsed": {
+      "verdict": "insufficient_context"
+    },
+    "usage": {
+      "completion_tokens": 14,
+      "prompt_tokens": 2431,
+      "total_tokens": 2445,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 36.499,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "-1958.1",
+    "million"
+  ],
+  "pdf_source_check": {
+    "ok": true,
+    "witnesses": [
+      {
+        "row": {
+          "pdf_box": [
+            46.64573209633583,
+            428.8074619927965,
+            266.46753669304786,
+            444.5878763998451
+          ],
+          "text": "Net increase (decrease) in cash and cash equivalents",
+          "ocr": "Net increase (decrease) in cash and cash equivalents"
+        },
+        "value": {
+          "pdf_box": [
+            462.0822282233437,
+            430.71478076908323,
+            502.1735856445279,
+            442.33671595468405
+          ],
+          "text": "(663.3)",
+          "ocr": "(663.3)"
+        },
+        "period": {
+          "pdf_box": [
+            453.2144654009832,
+            502.2075148077062,
+            480.79716241704006,
+            511.3112137046763
+          ],
+          "text": "2018",
+          "ocr": "2018"
+        },
+        "scale": {
+          "pdf_box": [
+            45.71135934443578,
+            501.3764976069041,
+            97.51644672270099,
+            511.77329863731245
+          ],
+          "text": "(in millions)",
+          "ocr": "(in millions)"
+        }
+      },
+      {
+        "row": {
+          "pdf_box": [
+            46.64573209633583,
+            428.8074619927965,
+            266.46753669304786,
+            444.5878763998451
+          ],
+          "text": "Net increase (decrease) in cash and cash equivalents",
+          "ocr": "Net increase (decrease) in cash and cash equivalents"
+        },
+        "value": {
+          "pdf_box": [
+            521.671311626993,
+            429.66876196706363,
+            562.6717115422641,
+            442.49370163719055
+          ],
+          "text": "1,294.8",
+          "ocr": "1,294.8"
+        },
+        "period": {
+          "pdf_box": [
+            517.2609771445298,
+            502.08305009427426,
+            544.8436741605866,
+            512.3247116551556
+          ],
+          "text": "2017",
+          "ocr": "2017"
+        },
+        "scale": {
+          "pdf_box": [
+            45.71135934443578,
+            501.3764976069041,
+            97.51644672270099,
+            511.77329863731245
+          ],
+          "text": "(in millions)",
+          "ocr": "(in millions)"
+        }
+      }
+    ]
+  },
+  "accepted": true,
+  "completion_evidence": "matching PDF text in every cited cell"
+}

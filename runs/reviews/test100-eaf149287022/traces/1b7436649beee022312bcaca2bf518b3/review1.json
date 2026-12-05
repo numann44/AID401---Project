@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "bccc15b2c1d14f21cc1fa90d9c9de30d6aed4a6901244c618854ac9c03095717",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2,594,261\", \"row\": \"Granted during the period\", \"column\": \"2019 NUMBER\", \"scale_quote\": \"FY2019 Performance Rights Plan\", \"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2,594,261\", \"row\": \"Outstanding at the end of the period\", \"column\": \"2019 NUMBER\", \"scale_quote\": \"FY2019 Performance Rights Plan\", \"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2,594,261\", \"row\": \"Outstanding at the beginning of the period\", \"column\": \"2019 NUMBER\", \"scale_quote\": \"FY2019 Performance Rights Plan\", \"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The full-page draft incorrectly states the number of outstanding shares at the beginning of the period in 2019 as 547949. The table in the provided image clearly shows that the value for 'Outstanding at the beginning of the period' under the '2019 NUMBER' column is '-' (not a number). The table indicates that the only movement in shares for 2019 was the granting of 2,594,261 shares, which became the outstanding amount at the end of the period. Therefore, the number of outstanding shares at the beginning of the period in 2019 is not explicitly stated in the table and is effectively zero or not applicable for this specific grant, as the table does not show any prior outstanding shares for 2019. The full-page draft is therefore incorrect.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "2,594,261",
+          "row": "Granted during the period",
+          "column": "2019 NUMBER",
+          "scale_quote": "FY2019 Performance Rights Plan",
+          "period": "2019",
+          "unit": "shares",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "2,594,261",
+          "row": "Outstanding at the end of the period",
+          "column": "2019 NUMBER",
+          "scale_quote": "FY2019 Performance Rights Plan",
+          "period": "2019",
+          "unit": "shares",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "2,594,261",
+          "row": "Outstanding at the beginning of the period",
+          "column": "2019 NUMBER",
+          "scale_quote": "FY2019 Performance Rights Plan",
+          "period": "2019",
+          "unit": "shares",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The full-page draft incorrectly states the number of outstanding shares at the beginning of the period in 2019 as 547949. The table in the provided image clearly shows that the value for 'Outstanding at the beginning of the period' under the '2019 NUMBER' column is '-' (not a number). The table indicates that the only movement in shares for 2019 was the granting of 2,594,261 shares, which became the outstanding amount at the end of the period. Therefore, the number of outstanding shares at the beginning of the period in 2019 is not explicitly stated in the table and is effectively zero or not applicable for this specific grant, as the table does not show any prior outstanding shares for 2019. The full-page draft is therefore incorrect."
+    },
+    "usage": {
+      "completion_tokens": 454,
+      "prompt_tokens": 2175,
+      "total_tokens": 2629,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 68.677,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 68.677,
+  "reason": "The visual reader requests additional source context."
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "84b9171d110bc9c1c30c677869dae09363619f0e27c407c3cac71d53afb6953e",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"8,628\", \"row\": \"Costs of closed restaurants and other\", \"column\": \"2019\", \"scale_quote\": \"in each fiscal year (in thousands)\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"4,803\", \"row\": \"Costs of closed restaurants and other\", \"column\": \"2018\", \"scale_quote\": \"in each fiscal year (in thousands)\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The text explicitly states: 'Costs of closed restaurants and other increased by $3.8 million, primarily due to a $3.5 million charge recorded in 2019...'. The table confirms the 2019 value is $8,628 thousand and the 2018 value is $4,803 thousand. The difference is 8,628 - 4,803 = 3,825 thousand, which matches the $3.8 million stated in the prose.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "8,628",
+          "row": "Costs of closed restaurants and other",
+          "column": "2019",
+          "scale_quote": "in each fiscal year (in thousands)",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "4,803",
+          "row": "Costs of closed restaurants and other",
+          "column": "2018",
+          "scale_quote": "in each fiscal year (in thousands)",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The text explicitly states: 'Costs of closed restaurants and other increased by $3.8 million, primarily due to a $3.5 million charge recorded in 2019...'. The table confirms the 2019 value is $8,628 thousand and the 2018 value is $4,803 thousand. The difference is 8,628 - 4,803 = 3,825 thousand, which matches the $3.8 million stated in the prose."
+    },
+    "usage": {
+      "completion_tokens": 301,
+      "prompt_tokens": 2684,
+      "total_tokens": 2985,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 65.386,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 65.386,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

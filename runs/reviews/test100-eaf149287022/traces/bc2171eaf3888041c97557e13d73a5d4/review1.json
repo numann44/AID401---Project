@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "5f48116db14c100dfdfe5ed575fbcffee014a3205d25dc5238a8dba8f4604f49",
+    "raw": "{\"status\": \"supported\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"272098\", \"row\": \"Total revenue\", \"column\": \"2018\", \"scale_quote\": \"(dollars in thousands)\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"213159\", \"row\": \"Total revenue\", \"column\": \"2017\", \"scale_quote\": \"(dollars in thousands)\", \"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table row 'Total revenue' shows $272,098 for 2018 and $213,159 for 2017. The text confirms these figures, stating 'Total revenue for the year ended December 31, 2018 increased by $58.9 million, or 28%, compared to the year ended December 31, 2017.' This implies the 2017 figure is $272,098 - $58,939 = $213,159, which matches the table. The sum is 272098 + 213159 = 485257.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "272098",
+          "row": "Total revenue",
+          "column": "2018",
+          "scale_quote": "(dollars in thousands)",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "213159",
+          "row": "Total revenue",
+          "column": "2017",
+          "scale_quote": "(dollars in thousands)",
+          "period": "2017",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table row 'Total revenue' shows $272,098 for 2018 and $213,159 for 2017. The text confirms these figures, stating 'Total revenue for the year ended December 31, 2018 increased by $58.9 million, or 28%, compared to the year ended December 31, 2017.' This implies the 2017 figure is $272,098 - $58,939 = $213,159, which matches the table. The sum is 272098 + 213159 = 485257."
+    },
+    "usage": {
+      "completion_tokens": 334,
+      "prompt_tokens": 2794,
+      "total_tokens": 3128,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 74.298,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 74.298,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

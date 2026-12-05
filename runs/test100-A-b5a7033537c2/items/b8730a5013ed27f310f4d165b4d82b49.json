@@ -1,0 +1,24 @@
+{
+  "question_id": "b8730a5013ed27f310f4d165b4d82b49",
+  "document_id": "a916ea80f6a9a839b0e52ac9f5efe96f",
+  "page": 1,
+  "image_path": "data/pages/test/a916ea80f6a9a839b0e52ac9f5efe96f.png",
+  "question": "How much was the increase in revenue?",
+  "raw": "{\n  \"working\": \"The increase in revenue is shown in the 'Variance in Dollars' column under 'Net revenues' for the 'Enterprise Security segment' for fiscal year 2018: $199 million.\",\n  \"answer\": 199,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "199",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 45.483,
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 1998,
+    "total_tokens": 2071,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

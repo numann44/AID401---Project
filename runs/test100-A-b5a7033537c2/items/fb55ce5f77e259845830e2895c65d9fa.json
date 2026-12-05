@@ -1,0 +1,24 @@
+{
+  "question_id": "fb55ce5f77e259845830e2895c65d9fa",
+  "document_id": "b4481676821e1a19d0ead33ac671bd2c",
+  "page": 1,
+  "image_path": "data/pages/test/b4481676821e1a19d0ead33ac671bd2c.png",
+  "question": "What was the fair value of the company's equity interest in LNTL?",
+  "raw": "{\n  \"working\": \"The text states: 'The fair value of our equity interest in LNTL was determined using discounted cash flow techniques to be $80 million.'\",\n  \"answer\": 80,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "80",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 42.653,
+  "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 2056,
+    "total_tokens": 2117,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

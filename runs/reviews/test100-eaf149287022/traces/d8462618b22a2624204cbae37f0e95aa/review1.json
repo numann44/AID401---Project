@@ -1,0 +1,90 @@
+{
+  "reading": {
+    "request_sha256": "683a2c8fb01fe7227c39cb97669cca0a67766e7914f0f70ab019a23bd31366cc",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"341250\", \"row\": \"Debt obligations(1)\", \"column\": \"Total\", \"scale_quote\": \"in thousands\", \"period\": \"December 31, 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"341250\", \"row\": \"Debt obligations(1)\", \"column\": \"Total\", \"scale_quote\": \"in thousands\", \"period\": \"December 31, 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table row 'Debt obligations(1)' under the 'Total' column shows the value 341,250. The caption specifies the amounts are 'in thousands', so the total debt obligations are $341,250 thousand, or $341,250,000.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "341250",
+          "row": "Debt obligations(1)",
+          "column": "Total",
+          "scale_quote": "in thousands",
+          "period": "December 31, 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "341250",
+          "row": "Debt obligations(1)",
+          "column": "Total",
+          "scale_quote": "in thousands",
+          "period": "December 31, 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table row 'Debt obligations(1)' under the 'Total' column shows the value 341,250. The caption specifies the amounts are 'in thousands', so the total debt obligations are $341,250 thousand, or $341,250,000."
+    },
+    "usage": {
+      "completion_tokens": 250,
+      "prompt_tokens": 2835,
+      "total_tokens": 3085,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 63.327,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "341250",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "December 31, 2019",
+        "label": "Debt obligations(1)",
+        "period_quote": "The following table sets forth our future payments due under contractual obligations as of December 31, 2019",
+        "column": "Total",
+        "scale_quote": "(in thousands):",
+        "value_text": "$ 341,250",
+        "region_id": "9bf7fe8101551a7a5ea1c7defd66e4c70b2ed1ae84a377d47172872076791892"
+      }
+    ],
+    "prediction": [
+      "341250",
+      "thousand"
+    ]
+  },
+  "calls": 2,
+  "tools": 0,
+  "seconds": 67.46,
+  "judge": {
+    "request_sha256": "464ff8966825440567fb204df8d112b18723d2b89fd34f61b8f4af823ad60214",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2276,
+      "total_tokens": 2284,
+      "prompt_tokens_details": {
+        "cached_tokens": 1977
+      }
+    },
+    "seconds": 4.133,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "341250",
+    "thousand"
+  ],
+  "accepted": true
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "eaa072997ece2f2ead3b10656816135a",
+  "document_id": "ee44ebe80ff15b86e094557050dc6306",
+  "page": 1,
+  "image_path": "data/pages/test/ee44ebe80ff15b86e094557050dc6306.png",
+  "question": "What was the amount of Repurchases in 2018?",
+  "raw": "{\n  \"working\": \"From the 'Roll forward of common shares outstanding' table, the row 'Repurchases' for the year 2018 shows a value of (342,100).\",\n  \"answer\": -342100,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "-342100",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 40.392,
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 2054,
+    "total_tokens": 2124,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

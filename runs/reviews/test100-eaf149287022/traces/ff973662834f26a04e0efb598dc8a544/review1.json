@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "5f20bd051ad8564a4f09723d3efe332027faf3786adba3c7b8c83c4b91308181",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"13,528\", \"row\": \"Balance as of June 30, 2017\", \"column\": \"Amount (U.S. $ in thousands)\", \"scale_quote\": \"Movements in Class B ordinary share capital\", \"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"911,367\", \"row\": \"Class A shares as of June 30, 2019\", \"column\": \"unknown\", \"scale_quote\": \"Class A shares as of June 30, 2019 and June 30, 2018 does not include 911,367 and 827,871 shares of restricted stock outstanding, respectively, that are subject to forfeiture or repurchase.\", \"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"827,871\", \"row\": \"Class A shares as of June 30, 2018\", \"column\": \"unknown\", \"scale_quote\": \"Class A shares as of June 30, 2019 and June 30, 2018 does not include 911,367 and 827,871 shares of restricted stock outstanding, respectively, that are subject to forfeiture or repurchase.\", \"period\": \"2018\", \"unit\": \"shares\", \"scale\": \"unknown\"}], \"output_scale\": \"thousand\", \"observation\": \"The full-page draft incorrectly states the amount for Balance as of June 30, 2017 as 9198 thousand, but the table clearly shows 13,528 thousand for Class B ordinary share capital. The question does not specify Class A or Class B, but the context of the table and the question's phrasing suggest it is referring to the Class B data presented. The value 9198 is not present in the table. The correct value is 13,528 thousand for Class B as of June 30, 2017. The draft's answer is therefore incorrect and requires correction based on the literal evidence in the table.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "13,528",
+          "row": "Balance as of June 30, 2017",
+          "column": "Amount (U.S. $ in thousands)",
+          "scale_quote": "Movements in Class B ordinary share capital",
+          "period": "2017",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "911,367",
+          "row": "Class A shares as of June 30, 2019",
+          "column": "unknown",
+          "scale_quote": "Class A shares as of June 30, 2019 and June 30, 2018 does not include 911,367 and 827,871 shares of restricted stock outstanding, respectively, that are subject to forfeiture or repurchase.",
+          "period": "2019",
+          "unit": "shares",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "827,871",
+          "row": "Class A shares as of June 30, 2018",
+          "column": "unknown",
+          "scale_quote": "Class A shares as of June 30, 2019 and June 30, 2018 does not include 911,367 and 827,871 shares of restricted stock outstanding, respectively, that are subject to forfeiture or repurchase.",
+          "period": "2018",
+          "unit": "shares",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The full-page draft incorrectly states the amount for Balance as of June 30, 2017 as 9198 thousand, but the table clearly shows 13,528 thousand for Class B ordinary share capital. The question does not specify Class A or Class B, but the context of the table and the question's phrasing suggest it is referring to the Class B data presented. The value 9198 is not present in the table. The correct value is 13,528 thousand for Class B as of June 30, 2017. The draft's answer is therefore incorrect and requires correction based on the literal evidence in the table."
+    },
+    "usage": {
+      "completion_tokens": 544,
+      "prompt_tokens": 2692,
+      "total_tokens": 3236,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 86.562,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 86.562,
+  "reason": "The visual reader requests additional source context."
+}

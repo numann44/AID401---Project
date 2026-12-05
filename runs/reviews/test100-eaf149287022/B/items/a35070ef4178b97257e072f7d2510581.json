@@ -1,0 +1,37 @@
+{
+  "question_id": "a35070ef4178b97257e072f7d2510581",
+  "document_id": "09b859c31ad70ef8eaf63b92734256e1",
+  "page": 1,
+  "image_path": "data/pages/test/09b859c31ad70ef8eaf63b92734256e1.png",
+  "question": "How many devices were sold in 2019?",
+  "prediction": [
+    "15988",
+    "thousand"
+  ],
+  "draft": [
+    "15988",
+    "thousand"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 143.814,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/a35070ef4178b97257e072f7d2510581/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.007
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/a35070ef4178b97257e072f7d2510581/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 59.6
+    }
+  ]
+}

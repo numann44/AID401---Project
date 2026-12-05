@@ -1,0 +1,75 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "ab75a4355a6b842fdd1cc8a82e3c90e8",
+    "page": 1,
+    "box": [
+      0.0,
+      0.677,
+      1.0,
+      0.792
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/86547ff699ef3b43dc524f0aceb79496/2.png",
+    "size_px": [
+      2262,
+      369
+    ],
+    "sha256": "35c8cec89d2bee7b6fce12c56c92e63e17743cbb591c577909ebfc8259c9c7c0",
+    "seconds": 0.029
+  },
+  "layout": [
+    {
+      "text": "annuity provider and other lump sum payments made during the year.",
+      "box": [
+        0.11773255399758623,
+        -1.4834493633486545e-09,
+        0.5436046551784411,
+        0.09734513417955737
+      ]
+    },
+    {
+      "text": "In 2018 and 2017, the Retirement Plan was amended to freeze benefit accruals under the cash balance benefit plan for certain",
+      "box": [
+        0.11666667725146436,
+        0.19999999996603257,
+        0.8833333223318689,
+        0.3249999999660327
+      ]
+    },
+    {
+      "text": "participants under collective bargaining agreements. As a result of these amendments, we recognized a pre-tax curtailment",
+      "box": [
+        0.11773257482097244,
+        0.31858407115694565,
+        0.8837209255787366,
+        0.42477875804659415
+      ]
+    },
+    {
+      "text": "gain of $1.2 million and $1.3 million as a component of net periodic pension cost during the years ended December 31, 2018",
+      "box": [
+        0.11773255304806954,
+        0.4324324332888916,
+        0.8822674468091217,
+        0.5405405413969997
+      ]
+    },
+    {
+      "text": "and 2017, respectively.",
+      "box": [
+        0.1177325596374694,
+        0.548648648809534,
+        0.26162790533714064,
+        0.6548672548820371
+      ]
+    }
+  ],
+  "ocr_seconds": 0.648,
+  "box": [
+    0,
+    677,
+    1000,
+    792
+  ],
+  "reinspection": true
+}

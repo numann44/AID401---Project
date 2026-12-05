@@ -1,0 +1,37 @@
+{
+  "question_id": "eaa072997ece2f2ead3b10656816135a",
+  "document_id": "ee44ebe80ff15b86e094557050dc6306",
+  "page": 1,
+  "image_path": "data/pages/test/ee44ebe80ff15b86e094557050dc6306.png",
+  "question": "What was the amount of Repurchases in 2018?",
+  "prediction": [
+    "-342100",
+    ""
+  ],
+  "draft": [
+    "-342100",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 148.362,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/eaa072997ece2f2ead3b10656816135a/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.736
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/eaa072997ece2f2ead3b10656816135a/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 67.234
+    }
+  ]
+}

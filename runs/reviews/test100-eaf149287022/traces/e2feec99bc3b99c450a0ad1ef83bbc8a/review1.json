@@ -1,0 +1,109 @@
+{
+  "reading": {
+    "request_sha256": "60e1621f60d094c4f5fdb2e263ab27a8e746c1c89b2303d333eb88fc32ff5939",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"10,354\", \"row\": \"Warranty reserve, end of period\", \"column\": \"2019\", \"scale_quote\": \"in thousands\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"8,220\", \"row\": \"Warranty reserve, beginning of period\", \"column\": \"2019\", \"scale_quote\": \"in thousands\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table row 'Warranty reserve, end of period' for 2019 shows $10,354, and the row 'Warranty reserve, beginning of period' for 2019 shows $8,220. The difference is 10,354 - 8,220 = 2,134 (in thousands).\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "10,354",
+          "row": "Warranty reserve, end of period",
+          "column": "2019",
+          "scale_quote": "in thousands",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "8,220",
+          "row": "Warranty reserve, beginning of period",
+          "column": "2019",
+          "scale_quote": "in thousands",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table row 'Warranty reserve, end of period' for 2019 shows $10,354, and the row 'Warranty reserve, beginning of period' for 2019 shows $8,220. The difference is 10,354 - 8,220 = 2,134 (in thousands)."
+    },
+    "usage": {
+      "completion_tokens": 258,
+      "prompt_tokens": 2777,
+      "total_tokens": 3035,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 70.634,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "10,354",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Warranty reserve, end of period",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "table below (in thousands):",
+        "value_text": "10,354",
+        "region_id": "cf641dadf023fc2237eabea04f74bd922f3926100742e400673d77c507295097"
+      },
+      {
+        "value": "8,220",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Warranty reserve, beginning of period",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "table below (in thousands):",
+        "value_text": "8,220",
+        "region_id": "cf641dadf023fc2237eabea04f74bd922f3926100742e400673d77c507295097"
+      }
+    ],
+    "operation": "difference"
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 76.433,
+  "calculator": {
+    "ok": true,
+    "answer": "2134",
+    "unit": "dollar",
+    "scale": "thousand",
+    "prediction": [
+      "2134",
+      "thousand"
+    ]
+  },
+  "judge": {
+    "request_sha256": "bd5daf06944122095ca1ff7b7dd03c8b5f39185d738d4ce232f63c32b7d24aa5",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2432,
+      "total_tokens": 2440,
+      "prompt_tokens_details": {
+        "cached_tokens": 1993
+      }
+    },
+    "seconds": 5.799,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "2134",
+    "thousand"
+  ],
+  "accepted": true
+}

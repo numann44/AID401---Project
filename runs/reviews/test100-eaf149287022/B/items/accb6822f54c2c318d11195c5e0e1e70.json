@@ -1,0 +1,37 @@
+{
+  "question_id": "accb6822f54c2c318d11195c5e0e1e70",
+  "document_id": "db8d48c3fd57f4b9d317ed95b3a5b496",
+  "page": 1,
+  "image_path": "data/pages/test/db8d48c3fd57f4b9d317ed95b3a5b496.png",
+  "question": "What is the percentage change of the ending balance from 2017 to 2018?",
+  "prediction": [
+    "-13.17",
+    "percent"
+  ],
+  "draft": [
+    "-13.17",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 196.101,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/accb6822f54c2c318d11195c5e0e1e70/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 57.542
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/accb6822f54c2c318d11195c5e0e1e70/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 105.582
+    }
+  ]
+}

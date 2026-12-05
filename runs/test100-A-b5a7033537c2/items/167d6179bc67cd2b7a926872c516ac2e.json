@@ -1,0 +1,24 @@
+{
+  "question_id": "167d6179bc67cd2b7a926872c516ac2e",
+  "document_id": "78442b3ac80feaa89e377fd7f73c1c2b",
+  "page": 1,
+  "image_path": "data/pages/test/78442b3ac80feaa89e377fd7f73c1c2b.png",
+  "question": "What was the percentage change in Other in 2019 from 2018?",
+  "raw": "{\n  \"working\": \"((1472 - 685) / 685) * 100\",\n  \"answer\": 114.76,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "114.76",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 42.265,
+  "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 2010,
+    "total_tokens": 2065,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "c40c6d81f4904e7bbcfe3aea623edd3c379e023f6353ee94fbc61eca02883b6f",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"141770\", \"row\": \"Voyage Expenses\", \"column\": \"2019\", \"scale_quote\": \"All figures in thousands of USD except share data\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"317220\", \"row\": \"Voyage Revenues\", \"column\": \"2019\", \"scale_quote\": \"All figures in thousands of USD except share data\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The value of the voyage expenses in 2019 as a percentage of the voyage revenue in 2019 is 44.67 percent. This is calculated as (141,770 / 317,220) * 100, which equals 44.67 percent when rounded to two decimal places.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "141770",
+          "row": "Voyage Expenses",
+          "column": "2019",
+          "scale_quote": "All figures in thousands of USD except share data",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "317220",
+          "row": "Voyage Revenues",
+          "column": "2019",
+          "scale_quote": "All figures in thousands of USD except share data",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The value of the voyage expenses in 2019 as a percentage of the voyage revenue in 2019 is 44.67 percent. This is calculated as (141,770 / 317,220) * 100, which equals 44.67 percent when rounded to two decimal places."
+    },
+    "usage": {
+      "completion_tokens": 267,
+      "prompt_tokens": 3195,
+      "total_tokens": 3462,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 79.667,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 79.667,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

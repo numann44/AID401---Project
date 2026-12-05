@@ -1,0 +1,109 @@
+{
+  "reading": {
+    "request_sha256": "5cd6b6cae5f2c25a5a36ec665ca1102640c0805aaa1fdb5e5701919ad376aa86",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"1,141.9\", \"row\": \"Property and equipment, net\", \"column\": \"2019\", \"scale_quote\": \"In millions\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"1,036.2\", \"row\": \"Property and equipment, net\", \"column\": \"2018\", \"scale_quote\": \"In millions\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"percent\", \"observation\": \"The percentage difference from 2018 to 2019 for Property and equipment, net values expressed as a percentage to Accumulated depreciation and amortization is calculated as ((1141.9 - 1036.2) / 2378.2) * 100 = 4.43 percent.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "1,141.9",
+          "row": "Property and equipment, net",
+          "column": "2019",
+          "scale_quote": "In millions",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "1,036.2",
+          "row": "Property and equipment, net",
+          "column": "2018",
+          "scale_quote": "In millions",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The percentage difference from 2018 to 2019 for Property and equipment, net values expressed as a percentage to Accumulated depreciation and amortization is calculated as ((1141.9 - 1036.2) / 2378.2) * 100 = 4.43 percent."
+    },
+    "usage": {
+      "completion_tokens": 256,
+      "prompt_tokens": 2577,
+      "total_tokens": 2833,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 60.879,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "1,141.9",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Property and equipment, net",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(In millions)",
+        "value_text": "1,141.9",
+        "region_id": "d2e68b6f43134a8c551221cde40965c2d5fff3a7a61f8083b856734acf1e7cd6"
+      },
+      {
+        "value": "1,036.2",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "Property and equipment, net",
+        "period_quote": "2018(1)",
+        "column": "2018(1)",
+        "scale_quote": "(In millions)",
+        "value_text": "1,036.2",
+        "region_id": "d2e68b6f43134a8c551221cde40965c2d5fff3a7a61f8083b856734acf1e7cd6"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 66.462,
+  "calculator": {
+    "ok": true,
+    "answer": "-9.26",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "-9.26",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "aa5cc69795ee0fd55b90a753a6b72f087cd190fd1b57d7baa968901a579fbdf0",
+    "raw": "{\"verdict\": \"insufficient_context\"}",
+    "parsed": {
+      "verdict": "insufficient_context"
+    },
+    "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 2385,
+      "total_tokens": 2396,
+      "prompt_tokens_details": {
+        "cached_tokens": 1930
+      }
+    },
+    "seconds": 5.583,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "-9.26",
+    "percent"
+  ],
+  "reason": "Another view is needed to see the source or disambiguate the question."
+}

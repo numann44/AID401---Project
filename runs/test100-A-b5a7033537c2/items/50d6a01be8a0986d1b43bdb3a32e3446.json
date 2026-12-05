@@ -1,0 +1,24 @@
+{
+  "question_id": "50d6a01be8a0986d1b43bdb3a32e3446",
+  "document_id": "a7dd7ece6cae1b2aefaa138af72df8ff",
+  "page": 1,
+  "image_path": "data/pages/test/a7dd7ece6cae1b2aefaa138af72df8ff.png",
+  "question": "What was the change in the Loss from discontinued operations from 2017 to 2018?",
+  "raw": "{\n  \"working\": \"(-72,836) - (-11,915) = -60,921\",\n  \"answer\": -60921,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "-60921",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 39.098,
+  "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 1863,
+    "total_tokens": 1921,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "3fb65c4d7ae290f8087d11b8844e70cde96b483573955927a184352f79e6c8b8",
+    "raw": "{\"status\": \"supported\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"106,000\", \"row\": \"Richard S. Hill\", \"column\": \"Fees Earned or Paid in Cash ($)\",\"scale_quote\": \"2019 Director Compensation Table\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"55,333\", \"row\": \"Darcy Antonellis\", \"column\": \"Fees Earned or Paid in Cash ($)\", \"scale_quote\": \"2019 Director Compensation Table\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"70,000\", \"row\": \"David C. Habiger\", \"column\": \"Fees Earned or Paid in Cash ($)\", \"scale_quote\": \"2019 Director Compensation Table\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"81,000\", \"row\": \"V. Sue Molina\", \"column\": \"Fees Earned or Paid in Cash ($)\", \"scale_quote\": \"2019 Director Compensation Table\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"68,333\", \"row\": \"George A. Riedel\", \"column\": \"Fees Earned or Paid in Cash ($)\", \"scale_quote\": \"2019 Director Compensation Table\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"82,000\", \"row\": \"Christopher A. Seams\", \"column\": \"Fees Earned or Paid in Cash ($)\", \"scale_quote\": \"2019 Director Compensation Table\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The average fee earned or paid in cash compensation for all non-employee directors is 73,333.33333333333 percent of the total compensation shown in the table. This is calculated by summing the cash fees for all directors and dividing by the number of directors (6). The sum is 422,666, and 422,666 divided by 6 equals 70,444.33333333333",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2981,
+      "total_tokens": 3601,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 93.642,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 93.642,
+  "reason": "The visual reader requests additional source context."
+}

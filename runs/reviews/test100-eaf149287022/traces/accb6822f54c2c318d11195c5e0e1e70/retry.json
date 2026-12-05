@@ -1,0 +1,18 @@
+{
+  "decision": {
+    "request_sha256": "a2d2821fa2fcdd84ad46943f444a628558c3b86f16286c730bbf9549a9cfd38c",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 207, 1000, 522], \"reason\": \"The previous region contains the table for 'Deferred Revenue' with the necessary data for calculating percentage change from 2017 to 2018. The heading 'Changes in the total short-term and long-term deferred revenue balance were as follows (in thousands)' is visible above the table, providing context for the data. The draft calculation is incorrect because it uses the 2018 ending balance as the base for percentage change, but the question asks for the percentage change from 2017 to 2018. The correct formula should be ((2018 ending",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 155,
+      "prompt_tokens": 2437,
+      "total_tokens": 2592,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 28.59,
+    "finish_reason": "length"
+  },
+  "box": null
+}

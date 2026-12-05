@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "dbb2e4cb647d0686cf140fac183d8a190bafb6e02ce05465c553fdbda9a478bf",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 187, 1000, 490], \"reason\": \"The previous region is adequate except for a heading above it. The heading 'Financing Receivables and Guarantees' is necessary to contextualize the table below it.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        187,
+        1000,
+        490
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The heading 'Financing Receivables and Guarantees' is necessary to contextualize the table below it."
+    },
+    "usage": {
+      "completion_tokens": 71,
+      "prompt_tokens": 2243,
+      "total_tokens": 2314,
+      "prompt_tokens_details": {
+        "cached_tokens": 1908
+      }
+    },
+    "seconds": 9.681,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    530
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "average",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "65,646",
+        "row_id": 3,
+        "value_id": 22,
+        "period_id": 14,
+        "column_id": 14,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 2,
+        "scale": "thousand"
+      },
+      {
+        "kind": "table",
+        "printed": "72,831",
+        "row_id": 3,
+        "value_id": 20,
+        "period_id": 13,
+        "column_id": 13,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 2,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "65,646",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Software-as-a-service related",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(Dollars in thousands)",
+        "value_text": "65,646",
+        "region_id": "db98c7dfe828b1c05b85576dbdcdd79f480deb9976a2a3bfb40c473020db84c6",
+        "section_heading": "revenue"
+      },
+      {
+        "value": "72,831",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Software-as-a-service related",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(Dollars in thousands)",
+        "value_text": "$ 72,831",
+        "region_id": "db98c7dfe828b1c05b85576dbdcdd79f480deb9976a2a3bfb40c473020db84c6",
+        "section_heading": "revenue"
+      }
+    ],
+    "operation": "average"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 38.146,
+  "calculator": {
+    "ok": true,
+    "answer": "69238.5",
+    "unit": "amount",
+    "scale": "thousand",
+    "prediction": [
+      "69238.5",
+      "thousand"
+    ]
+  },
+  "judge": {
+    "request_sha256": "1716edd5a112f871ed1353564ee014539a877dbe9b8f83881ef44148b3db1902",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2473,
+      "total_tokens": 2481,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 38.146,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "69238.5",
+    "thousand"
+  ],
+  "accepted": true
+}

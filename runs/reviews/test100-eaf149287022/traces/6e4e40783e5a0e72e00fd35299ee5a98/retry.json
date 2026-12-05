@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "f14bc07cb42a9863dddf7bd810b12c2475a9fc4371424966640cddeffd9370ce",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 0, 1000, 202], \"reason\": \"The heading 'Years ended December 31,' is necessary to correctly interpret the time periods for the revenue figures.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        0,
+        1000,
+        202
+      ],
+      "reason": "The heading 'Years ended December 31,' is necessary to correctly interpret the time periods for the revenue figures."
+    },
+    "usage": {
+      "completion_tokens": 57,
+      "prompt_tokens": 2260,
+      "total_tokens": 2317,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 10.327,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    242
+  ]
+}

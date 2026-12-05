@@ -1,0 +1,37 @@
+{
+  "question_id": "4c309d1eb940630e20f4996998ab95bd",
+  "document_id": "57edd1f11a1aacefc20eea07b10ff60e",
+  "page": 1,
+  "image_path": "data/pages/test/57edd1f11a1aacefc20eea07b10ff60e.png",
+  "question": "What is the total goodwill impairment and restructuring charges in 2017 and 2018?",
+  "prediction": [
+    "18344",
+    ""
+  ],
+  "draft": [
+    "18344",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Another view is needed to see the source or disambiguate the question.",
+  "calls": 4,
+  "seconds": 162.56,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4c309d1eb940630e20f4996998ab95bd/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 41.522
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4c309d1eb940630e20f4996998ab95bd/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 81.498
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "4d01ba962642e28c284761f7f8edde1e",
+  "document_id": "58eaf446298eec4e8099090d51e77cec",
+  "page": 1,
+  "image_path": "data/pages/test/58eaf446298eec4e8099090d51e77cec.png",
+  "question": "What is the average software-as-a-service related revenue in 2018 and 2019?",
+  "raw": "{\n  \"working\": \"($65,646 + $72,831) / 2\",\n  \"answer\": 69238.5,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "69238.5",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 39.968,
+  "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 1863,
+    "total_tokens": 1917,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

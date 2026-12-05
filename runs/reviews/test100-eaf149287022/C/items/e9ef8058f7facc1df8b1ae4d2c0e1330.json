@@ -1,0 +1,37 @@
+{
+  "question_id": "e9ef8058f7facc1df8b1ae4d2c0e1330",
+  "document_id": "03a98443a7286862ffe1b6bcc2193e54",
+  "page": 1,
+  "image_path": "data/pages/test/03a98443a7286862ffe1b6bcc2193e54.png",
+  "question": "What is the increase / (decrease) in the Others from 2017 to 2018?",
+  "prediction": [
+    "1",
+    "percent"
+  ],
+  "draft": [
+    "-1.0",
+    "percent"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 116.541,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/e9ef8058f7facc1df8b1ae4d2c0e1330/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.575
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/e9ef8058f7facc1df8b1ae4d2c0e1330/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.399
+    }
+  ]
+}

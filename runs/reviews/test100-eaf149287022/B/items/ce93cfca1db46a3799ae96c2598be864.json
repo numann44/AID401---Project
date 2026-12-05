@@ -1,0 +1,37 @@
+{
+  "question_id": "ce93cfca1db46a3799ae96c2598be864",
+  "document_id": "3b4fdabc004dd8f9b0d4957315f16222",
+  "page": 1,
+  "image_path": "data/pages/test/3b4fdabc004dd8f9b0d4957315f16222.png",
+  "question": "What is the average share capital across the 2 years?",
+  "prediction": [
+    "4127",
+    ""
+  ],
+  "draft": [
+    "4127",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 133.05,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ce93cfca1db46a3799ae96c2598be864/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.24699999999999
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ce93cfca1db46a3799ae96c2598be864/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 52.814
+    }
+  ]
+}

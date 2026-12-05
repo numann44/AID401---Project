@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "23a71f95e545f8b40cbba36f4b7779c9e3aeed1059f5fa919a464d709c77efde",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 0, 1000, 275], \"reason\": \"The table heading 'Goodwill Impairment and Restructuring Charges' and the column headings 'For the Year Ended December 31, 2018', 'For the Year Ended December 31, 2017', and 'Change Amount' are necessary to correctly interpret the data in the table. The unit caption '(dollars in thousands)' is also required to understand the scale of the figures.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        0,
+        1000,
+        275
+      ],
+      "reason": "The table heading 'Goodwill Impairment and Restructuring Charges' and the column headings 'For the Year Ended December 31, 2018', 'For the Year Ended December 31, 2017', and 'Change Amount' are necessary to correctly interpret the data in the table. The unit caption '(dollars in thousands)' is also required to understand the scale of the figures."
+    },
+    "usage": {
+      "completion_tokens": 121,
+      "prompt_tokens": 2487,
+      "total_tokens": 2608,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 17.807,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    315
+  ]
+}

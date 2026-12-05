@@ -1,0 +1,102 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "percent_change",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "102.6",
+        "row_id": 3,
+        "value_id": 15,
+        "period_id": 14,
+        "column_id": 14,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": -1,
+        "scale": "unknown"
+      },
+      {
+        "kind": "table",
+        "printed": "11.1",
+        "row_id": 3,
+        "value_id": 10,
+        "period_id": 9,
+        "column_id": 9,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": -1,
+        "scale": "unknown"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "102.6",
+        "scale": "",
+        "unit": "amount",
+        "period": "2018",
+        "label": "operating activities",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "",
+        "value_text": "102.6",
+        "region_id": "32492998234d4b3ae1728dcd40a43793518edc9f74fd8ea02e55f70b3e6f3aca",
+        "section_heading": "cash flows from"
+      },
+      {
+        "value": "11.1",
+        "scale": "",
+        "unit": "amount",
+        "period": "2019",
+        "label": "operating activities",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "",
+        "value_text": "11.1",
+        "region_id": "32492998234d4b3ae1728dcd40a43793518edc9f74fd8ea02e55f70b3e6f3aca",
+        "section_heading": "cash flows from"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 16.715,
+  "calculator": {
+    "ok": true,
+    "answer": "-89.18",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "-89.18",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "a5eb83b0eda2c4a98016c2b1c080797dc1c26cfaca026f38a41cfdc3172014d5",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 1276,
+      "total_tokens": 1284,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 16.715,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "-89.18",
+    "percent"
+  ],
+  "accepted": true
+}

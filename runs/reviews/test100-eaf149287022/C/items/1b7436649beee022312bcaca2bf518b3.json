@@ -1,0 +1,58 @@
+{
+  "question_id": "1b7436649beee022312bcaca2bf518b3",
+  "document_id": "dc105a860fbe0bfd73a477bda3945171",
+  "page": 1,
+  "image_path": "data/pages/test/dc105a860fbe0bfd73a477bda3945171.png",
+  "question": "What is the number of outstanding shares at the beginning of the period in 2019?",
+  "prediction": [
+    "547949",
+    ""
+  ],
+  "draft": [
+    "547949",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 250.862,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/1b7436649beee022312bcaca2bf518b3/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 34.352999999999994
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/1b7436649beee022312bcaca2bf518b3/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 68.677
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/1b7436649beee022312bcaca2bf518b3/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 11.662
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/1b7436649beee022312bcaca2bf518b3/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.754
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/1b7436649beee022312bcaca2bf518b3/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 94.006
+    }
+  ]
+}

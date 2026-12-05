@@ -1,0 +1,58 @@
+{
+  "question_id": "bf0f732e7286dad472c3a7a3848415a2",
+  "document_id": "9246b58ea8656eecf7739094d072f0b8",
+  "page": 1,
+  "image_path": "data/pages/test/9246b58ea8656eecf7739094d072f0b8.png",
+  "question": "What is the average fee earned or paid in cash compensation for all non-employee directors?",
+  "prediction": [
+    "73333.33333333333",
+    "percent"
+  ],
+  "draft": [
+    "73333.33333333333",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 284.968,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bf0f732e7286dad472c3a7a3848415a2/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.185
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bf0f732e7286dad472c3a7a3848415a2/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 93.642
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bf0f732e7286dad472c3a7a3848415a2/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 12.649
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bf0f732e7286dad472c3a7a3848415a2/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.854
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bf0f732e7286dad472c3a7a3848415a2/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 97.221
+    }
+  ]
+}

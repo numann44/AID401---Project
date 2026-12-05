@@ -1,0 +1,24 @@
+{
+  "question_id": "77ccdc4a2f152ed1708466fec79576fb",
+  "document_id": "33295076b558d53b86fd6e5537022af6",
+  "page": 1,
+  "image_path": "data/pages/test/33295076b558d53b86fd6e5537022af6.png",
+  "question": "What was the sales and marketing expense in 2017?",
+  "raw": "{\n  \"working\": \"Read the row 'Sales and marketing' under 'Years Ended' for the period 'July 29, 2017'. The value is $9,184.\",\n  \"answer\": 9184,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "9184",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 35.352,
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 2004,
+    "total_tokens": 2074,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

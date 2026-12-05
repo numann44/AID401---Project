@@ -1,0 +1,58 @@
+{
+  "question_id": "8f9d48bbbe6dcd36ee8023c9173097f3",
+  "document_id": "bf16cbd8b1756a7bc0eee67b70efc4f3",
+  "page": 1,
+  "image_path": "data/pages/test/bf16cbd8b1756a7bc0eee67b70efc4f3.png",
+  "question": "What is the percentage change in exercise price between 2018 and 2019?",
+  "prediction": [
+    "0",
+    "percent"
+  ],
+  "draft": [
+    "0",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "No calculator call remains.",
+  "calls": 4,
+  "seconds": 118.75,
+  "tools_used": 5,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/8f9d48bbbe6dcd36ee8023c9173097f3/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 34.443
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/8f9d48bbbe6dcd36ee8023c9173097f3/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 31.851
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/8f9d48bbbe6dcd36ee8023c9173097f3/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 12.846
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/8f9d48bbbe6dcd36ee8023c9173097f3/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.693
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/8f9d48bbbe6dcd36ee8023c9173097f3/review2.json",
+      "kind": "review",
+      "calls": 0,
+      "tools": 0,
+      "seconds": 0.0
+    }
+  ]
+}

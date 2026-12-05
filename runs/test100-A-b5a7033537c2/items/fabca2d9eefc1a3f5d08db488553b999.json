@@ -1,0 +1,24 @@
+{
+  "question_id": "fabca2d9eefc1a3f5d08db488553b999",
+  "document_id": "e174d89f439baf00c66ab742d7c35752",
+  "page": 1,
+  "image_path": "data/pages/test/e174d89f439baf00c66ab742d7c35752.png",
+  "question": "What is the percentage change in the cash flows from operating activities from 2018 to 2019?",
+  "raw": "{\n  \"working\": \"11.1 - 102.6 = -91.5; (-91.5 / 102.6) * 100\",\n  \"answer\": -89.18128653996102,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "-89.18128653996102",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 37.145,
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 1865,
+    "total_tokens": 1945,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

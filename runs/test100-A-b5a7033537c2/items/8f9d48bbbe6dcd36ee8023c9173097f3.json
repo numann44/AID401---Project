@@ -1,0 +1,24 @@
+{
+  "question_id": "8f9d48bbbe6dcd36ee8023c9173097f3",
+  "document_id": "bf16cbd8b1756a7bc0eee67b70efc4f3",
+  "page": 1,
+  "image_path": "data/pages/test/bf16cbd8b1756a7bc0eee67b70efc4f3.png",
+  "question": "What is the percentage change in exercise price between 2018 and 2019?",
+  "raw": "{\n  \"working\": \"1.25 - 1.25 = 0; (0 / 1.25) * 100 = 0\",\n  \"answer\": 0,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "0",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 38.917,
+  "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 1861,
+    "total_tokens": 1920,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

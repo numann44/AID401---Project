@@ -1,0 +1,37 @@
+{
+  "question_id": "7e10a1d1085d4dc82fcb0feb81580db7",
+  "document_id": "307a601bbf297e774a53d9029e8c78a5",
+  "page": 1,
+  "image_path": "data/pages/test/307a601bbf297e774a53d9029e8c78a5.png",
+  "question": "What is the expected volatility as at December 31, 2019?",
+  "prediction": [
+    "50.7",
+    "percent"
+  ],
+  "draft": [
+    "50.7",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The operation and number of selected source values disagree.",
+  "calls": 3,
+  "seconds": 159.219,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/7e10a1d1085d4dc82fcb0feb81580db7/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.617999999999995
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/7e10a1d1085d4dc82fcb0feb81580db7/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 76.949
+    }
+  ]
+}

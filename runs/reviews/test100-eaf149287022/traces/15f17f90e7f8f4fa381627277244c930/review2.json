@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "52fe2d71597c10a82c03fb82635f5cb1044d93298c80605ddcbdf97743495d7a",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"26\", \"row\": \"Current: Federal\", \"column\": \"April 26, 2019\", \"scale_quote\": \"The provision for income taxes consists of the following (in millions):\", \"period\": \"April 26, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"26\", \"row\": \"Current: Federal\", \"column\": \"April 26, 2019\", \"scale_quote\": \"The provision for income taxes consists of the following (in millions):\", \"period\": \"April 26, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The table under 'The provision for income taxes consists of the following (in millions):' shows that for the period 'April 26, 2019', the value in the row 'Current: Federal' is $26 million. This matches the full-page draft's answer.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "26",
+          "row": "Current: Federal",
+          "column": "April 26, 2019",
+          "scale_quote": "The provision for income taxes consists of the following (in millions):",
+          "period": "April 26, 2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "26",
+          "row": "Current: Federal",
+          "column": "April 26, 2019",
+          "scale_quote": "The provision for income taxes consists of the following (in millions):",
+          "period": "April 26, 2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The table under 'The provision for income taxes consists of the following (in millions):' shows that for the period 'April 26, 2019', the value in the row 'Current: Federal' is $26 million. This matches the full-page draft's answer."
+    },
+    "usage": {
+      "completion_tokens": 266,
+      "prompt_tokens": 2912,
+      "total_tokens": 3178,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 71.189,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 71.189,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "9e70eb5ab7704f143fba861ee4ae93f741c1334fedde4fb20876a9c8f1a4b3bc",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 217, 1000, 492], \"reason\": \"The previous region is adequate except for a heading above it. The table row 'Total Micron shareholders' equity' and its corresponding column headings and unit caption are needed to verify the percentage calculation.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        217,
+        1000,
+        492
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The table row 'Total Micron shareholders' equity' and its corresponding column headings and unit caption are needed to verify the percentage calculation."
+    },
+    "usage": {
+      "completion_tokens": 75,
+      "prompt_tokens": 2246,
+      "total_tokens": 2321,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 9.685,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    532
+  ]
+}

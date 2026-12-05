@@ -1,0 +1,37 @@
+{
+  "question_id": "d3916f1eb990b4f3086630052d8d8216",
+  "document_id": "36d1468e2be20ccc765f76c712ed5e1e",
+  "page": 1,
+  "image_path": "data/pages/test/36d1468e2be20ccc765f76c712ed5e1e.png",
+  "question": "What was the total stock-based compensation expense amount in 2018?",
+  "prediction": [
+    "4055",
+    ""
+  ],
+  "draft": [
+    "4055",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 135.129,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/d3916f1eb990b4f3086630052d8d8216/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 33.777
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/d3916f1eb990b4f3086630052d8d8216/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 59.779
+    }
+  ]
+}

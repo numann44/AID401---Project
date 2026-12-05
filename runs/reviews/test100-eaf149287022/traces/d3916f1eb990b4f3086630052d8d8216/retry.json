@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "6a67079128cabbc18bfd018d2a634aeb4661f9f653a4b8dbf973f881b9ed3e26",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 0, 1000, 272], \"reason\": \"The table 'Stock-Based Compensation by Type of Award' contains the required data, but the previous region does not include the table heading, which is necessary to uniquely bind the value to its context. The heading is visible at the top of the table and is required to confirm the table's identity and structure.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        0,
+        1000,
+        272
+      ],
+      "reason": "The table 'Stock-Based Compensation by Type of Award' contains the required data, but the previous region does not include the table heading, which is necessary to uniquely bind the value to its context. The heading is visible at the top of the table and is required to confirm the table's identity and structure."
+    },
+    "usage": {
+      "completion_tokens": 95,
+      "prompt_tokens": 2274,
+      "total_tokens": 2369,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 13.035,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    312
+  ]
+}

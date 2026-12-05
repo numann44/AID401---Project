@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "e904394ac1939a1e91b70476ab5f4db1b5817efe9318b0b2b27c6677e70b78cf",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"44,491,041\", \"row\": \"Products and Licensing revenue\", \"column\": \"2019\", \"scale_quote\": \"Years ended December 31,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"21,949,689\", \"row\": \"Products and Licensing revenue\", \"column\": \"2018\", \"scale_quote\": \"Years ended December 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"million\", \"observation\": \"The change in Products and Licensing revenue between December 31, 2018 and 2019 is $22,541,352, calculated as 44,491,041 - 21,949,689.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "44,491,041",
+          "row": "Products and Licensing revenue",
+          "column": "2019",
+          "scale_quote": "Years ended December 31,",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "21,949,689",
+          "row": "Products and Licensing revenue",
+          "column": "2018",
+          "scale_quote": "Years ended December 31,",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The change in Products and Licensing revenue between December 31, 2018 and 2019 is $22,541,352, calculated as 44,491,041 - 21,949,689."
+    },
+    "usage": {
+      "completion_tokens": 248,
+      "prompt_tokens": 2391,
+      "total_tokens": 2639,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 55.05,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 55.05,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

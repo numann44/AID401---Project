@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "3e41d7ee88da4f4f3d386fe9227e9e696a7b2689c16e13cd4666bef4be5f07b5",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"178,934\", \"row\": \"General and administrative\", \"column\": \"2019\", \"scale_quote\": \"(in thousands, except percentages) \",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"prose\", \"printed\": \"178,934\", \"row\": \"General and administrative expenses increased $71.5 million, or 66.5%, for the year ended December 31, 2019 compared to the same period in 2018\", \"column\": \"unknown\", \"scale_quote\": \"General and administrative expenses increased $71.5 million, or 66.5%, for the year ended December 31, 2019 compared to the same period in 2018\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"thousand\", \"observation\": \"The table row 'General and administrative' under column '2019' explicitly states the value as $178,934 (in thousands). The prose section confirms the 2019 value is $178,934 thousand, which is consistent with the table. The prose also states the increase was $71.5 million, which is a different magnitude and not the base value requested. The requested value is explicitly stated in the table.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "178,934",
+          "row": "General and administrative",
+          "column": "2019",
+          "scale_quote": "(in thousands, except percentages) ",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "prose",
+          "printed": "178,934",
+          "row": "General and administrative expenses increased $71.5 million, or 66.5%, for the year ended December 31, 2019 compared to the same period in 2018",
+          "column": "unknown",
+          "scale_quote": "General and administrative expenses increased $71.5 million, or 66.5%, for the year ended December 31, 2019 compared to the same period in 2018",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table row 'General and administrative' under column '2019' explicitly states the value as $178,934 (in thousands). The prose section confirms the 2019 value is $178,934 thousand, which is consistent with the table. The prose also states the increase was $71.5 million, which is a different magnitude and not the base value requested. The requested value is explicitly stated in the table."
+    },
+    "usage": {
+      "completion_tokens": 349,
+      "prompt_tokens": 2722,
+      "total_tokens": 3071,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 70.259,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 70.259,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

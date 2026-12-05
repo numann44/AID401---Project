@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "50e1495eaba71fabcbb3f79755d00295db0d55dd6b8b8cd7fcc4ebcc483cd781",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"4,127\", \"row\": \"Share capital\", \"column\": \"2019\", \"scale_quote\": \"Share capital\", \"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"4,127\", \"row\": \"Share capital\", \"column\": \"2018\", \"scale_quote\": \"Share capital\", \"period\": \"2018\", \"unit\": \"amount\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The full-page draft correctly identifies the share capital for both years as 4,127. The average is (4,127 + 4,127) / 2 = 4,127. The draft's answer is correct and complete.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "4,127",
+          "row": "Share capital",
+          "column": "2019",
+          "scale_quote": "Share capital",
+          "period": "2019",
+          "unit": "amount",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "4,127",
+          "row": "Share capital",
+          "column": "2018",
+          "scale_quote": "Share capital",
+          "period": "2018",
+          "unit": "amount",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The full-page draft correctly identifies the share capital for both years as 4,127. The average is (4,127 + 4,127) / 2 = 4,127. The draft's answer is correct and complete."
+    },
+    "usage": {
+      "completion_tokens": 217,
+      "prompt_tokens": 2464,
+      "total_tokens": 2681,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 52.814,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 52.814,
+  "reason": "The visual reader requests additional source context."
+}

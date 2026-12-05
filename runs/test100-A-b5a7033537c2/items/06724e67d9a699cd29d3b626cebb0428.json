@@ -1,0 +1,24 @@
+{
+  "question_id": "06724e67d9a699cd29d3b626cebb0428",
+  "document_id": "c1ad0221578bd6513ed502b901ed5700",
+  "page": 1,
+  "image_path": "data/pages/test/c1ad0221578bd6513ed502b901ed5700.png",
+  "question": "What is the Sitting Fees for attending board/ committee meetings for Aman Mehta?",
+  "raw": "{\n  \"working\": \"Read the value in the row for Aman Mehta under the column 'Sitting Fees for attending board/ committee meetings'.\",\n  \"answer\": 4.8,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "4.8",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 45.759,
+  "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 2057,
+    "total_tokens": 2114,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

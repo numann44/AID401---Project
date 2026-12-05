@@ -1,0 +1,24 @@
+{
+  "question_id": "c66f4f0f271745770edfb7f393accfd6",
+  "document_id": "1614d46700363e699110c89aaf7e5ba5",
+  "page": 1,
+  "image_path": "data/pages/test/1614d46700363e699110c89aaf7e5ba5.png",
+  "question": "What is the change in revenue between 2018 and 2019?",
+  "raw": "{\n  \"working\": \"64.0 - 68.3\",\n  \"answer\": -4.3,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "-4.3",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 37.313,
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1859,
+    "total_tokens": 1900,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

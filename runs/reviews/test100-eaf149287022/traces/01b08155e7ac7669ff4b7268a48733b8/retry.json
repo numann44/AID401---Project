@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "8d91a645ded89679ac0734ddb0157232494f9b68aeb5b0db2a1b815e858192d5",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 3, 1000, 295], \"reason\": \"The table heading 'The carrying amount of goodwill for the fiscal years ended June 30, 2019 and 2018, by reportable segments, is as follows:' is necessary to correctly interpret the table structure and the context of the data. Without this heading, the relationship between the rows (like 'Beginning balance') and the columns (like '2019' and '2018') is ambiguous, making it impossible to uniquely bind the value to its specific row, period, column, and unit.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        3,
+        1000,
+        295
+      ],
+      "reason": "The table heading 'The carrying amount of goodwill for the fiscal years ended June 30, 2019 and 2018, by reportable segments, is as follows:' is necessary to correctly interpret the table structure and the context of the data. Without this heading, the relationship between the rows (like 'Beginning balance') and the columns (like '2019' and '2018') is ambiguous, making it impossible to uniquely bind the value to its specific row, period, column, and unit."
+    },
+    "usage": {
+      "completion_tokens": 145,
+      "prompt_tokens": 2489,
+      "total_tokens": 2634,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 18.202,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    335
+  ]
+}

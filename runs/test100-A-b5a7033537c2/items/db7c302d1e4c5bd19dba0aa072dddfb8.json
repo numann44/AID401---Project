@@ -1,0 +1,24 @@
+{
+  "question_id": "db7c302d1e4c5bd19dba0aa072dddfb8",
+  "document_id": "dba93cc78c71186db1facefa72346cd5",
+  "page": 1,
+  "image_path": "data/pages/test/dba93cc78c71186db1facefa72346cd5.png",
+  "question": "What was the cost of internally-developed software in 2019?",
+  "raw": "{\n  \"working\": \"The text under 'Research and Development Expense' states: 'In addition, a total of $6.5 million of internally-developed software costs during 2019 and $7.7 million of internally-developed software costs during 2018 were capitalized, resulting in an increase of the expense by $1.2 million compared to 2018.' This implies the cost of internally-developed software in 2019 was $6.5 million.\",\n  \"answer\": 6500,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "6500",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 43.736,
+  "usage": {
+    "completion_tokens": 130,
+    "prompt_tokens": 1856,
+    "total_tokens": 1986,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

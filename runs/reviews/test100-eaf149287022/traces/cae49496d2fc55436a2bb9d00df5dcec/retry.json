@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "ff24f987cdc395fd067c52aa309b7d398e44b81145b27760d166d219e49c8f47",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 517, 1000, 583], \"reason\": \"The table row for 'RSAs Granted' under the 'Year Ended December 31,' section clearly shows the value '551,214' for the year 2019. The column headers '2019' and 'Grant Date Fair Value' are visible, confirming the context. This is a complete and relevant data row with its associated headings.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        517,
+        1000,
+        583
+      ],
+      "reason": "The table row for 'RSAs Granted' under the 'Year Ended December 31,' section clearly shows the value '551,214' for the year 2019. The column headers '2019' and 'Grant Date Fair Value' are visible, confirming the context. This is a complete and relevant data row with its associated headings."
+    },
+    "usage": {
+      "completion_tokens": 114,
+      "prompt_tokens": 2097,
+      "total_tokens": 2211,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 13.717,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    517,
+    1000,
+    583
+  ]
+}

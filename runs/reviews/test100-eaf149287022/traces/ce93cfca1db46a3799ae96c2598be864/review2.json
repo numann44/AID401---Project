@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "b3ec8a3a8ded1da742d1a7d8874d3d2ee54110f66af0b6bcd9e67c67bd1217b2",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"4,127\", \"row\": \"Share capital\", \"column\": \"2019 (S$ million)\", \"scale_quote\": \"As at 31 March 2019 (S$ million)\",\"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"4,127\", \"row\": \"Share capital\", \"column\": \"2018 (S$ million)\", \"scale_quote\": \"As at 31 March 2018 (S$ million)\", \"period\": \"2018\", \"unit\": \"shares\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The full-page draft correctly identifies the share capital for both years as 4,127 million S$. The average is therefore (4,127 + 4,127) / 2 = 4,127 million S$. The draft is accurate and requires no correction.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "4,127",
+          "row": "Share capital",
+          "column": "2019 (S$ million)",
+          "scale_quote": "As at 31 March 2019 (S$ million)",
+          "period": "2019",
+          "unit": "shares",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "4,127",
+          "row": "Share capital",
+          "column": "2018 (S$ million)",
+          "scale_quote": "As at 31 March 2018 (S$ million)",
+          "period": "2018",
+          "unit": "shares",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The full-page draft correctly identifies the share capital for both years as 4,127 million S$. The average is therefore (4,127 + 4,127) / 2 = 4,127 million S$. The draft is accurate and requires no correction."
+    },
+    "usage": {
+      "completion_tokens": 257,
+      "prompt_tokens": 2686,
+      "total_tokens": 2943,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 61.815,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 61.815,
+  "reason": "The visual reader requests additional source context."
+}

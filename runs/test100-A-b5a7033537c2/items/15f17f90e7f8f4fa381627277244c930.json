@@ -1,0 +1,24 @@
+{
+  "question_id": "15f17f90e7f8f4fa381627277244c930",
+  "document_id": "4db053bfdeacfc66ec24c351511a110a",
+  "page": 1,
+  "image_path": "data/pages/test/4db053bfdeacfc66ec24c351511a110a.png",
+  "question": "What was the Current Federal provision for income tax in 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Current: Federal' under 'Provision for income taxes' for the period 'April 26, 2019'. The value is $26 million.\",\n  \"answer\": 26,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "26",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 36.474,
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 2056,
+    "total_tokens": 2125,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

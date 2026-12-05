@@ -1,0 +1,58 @@
+{
+  "question_id": "6e4e40783e5a0e72e00fd35299ee5a98",
+  "document_id": "d24c48b0becd146a74838fea128d3f82",
+  "page": 1,
+  "image_path": "data/pages/test/d24c48b0becd146a74838fea128d3f82.png",
+  "question": "What is the change in Products and Licensing revenue between December 31, 2018 and 2019?",
+  "prediction": [
+    "22541352",
+    ""
+  ],
+  "draft": [
+    "22541352",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 187.398,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/6e4e40783e5a0e72e00fd35299ee5a98/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 34.543
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/6e4e40783e5a0e72e00fd35299ee5a98/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 51.19
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/6e4e40783e5a0e72e00fd35299ee5a98/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 10.327
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/6e4e40783e5a0e72e00fd35299ee5a98/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.659
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/6e4e40783e5a0e72e00fd35299ee5a98/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 55.05
+    }
+  ]
+}

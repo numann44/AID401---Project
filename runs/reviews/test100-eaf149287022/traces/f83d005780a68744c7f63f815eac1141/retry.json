@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "7a9a5064d4f83365f9c4b0dbaac1a7c1a3ecf86c71506d0067097e7c47a86bd3",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 267, 1000, 562], \"reason\": \"The previous region contains the table with the total income for 2017, but the feedback indicates that the value cannot be uniquely bound to its row, period, column, and unit. The table heading 'Income before income taxes is as follows (in thousands):' is necessary to confirm the context and unit for the value $2,596. This heading is visible above the table and is required to uniquely identify the data cell.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        267,
+        1000,
+        562
+      ],
+      "reason": "The previous region contains the table with the total income for 2017, but the feedback indicates that the value cannot be uniquely bound to its row, period, column, and unit. The table heading 'Income before income taxes is as follows (in thousands):' is necessary to confirm the context and unit for the value $2,596. This heading is visible above the table and is required to uniquely identify the data cell."
+    },
+    "usage": {
+      "completion_tokens": 126,
+      "prompt_tokens": 2524,
+      "total_tokens": 2650,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 16.498,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    602
+  ]
+}

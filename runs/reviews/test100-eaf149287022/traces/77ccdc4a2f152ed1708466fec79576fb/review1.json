@@ -1,0 +1,68 @@
+{
+  "draft_row_unit": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "9,184",
+        "row_id": 5,
+        "value_id": 36,
+        "period_id": 33,
+        "column_id": 33,
+        "period": "2017",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 45,
+        "scale": ""
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "9,184",
+        "scale": "",
+        "unit": "amount",
+        "period": "2017",
+        "label": "Sales and marketing",
+        "period_quote": "2017",
+        "column": "2017",
+        "scale_quote": "in Dollars",
+        "value_text": "9,184",
+        "region_id": "ac9e2b36df784032fa44836bb8800d66980d73e6123135eb0bba9d06f86479ec"
+      }
+    ],
+    "prediction": [
+      "9184",
+      ""
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 38.926,
+  "judge": {
+    "request_sha256": "d0a72f360ecab1a81f564059e878d37a3f4fcd73bef67746c50194a7c4ed712e",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2275,
+      "total_tokens": 2283,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 38.926,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "9184",
+    ""
+  ],
+  "accepted": true
+}

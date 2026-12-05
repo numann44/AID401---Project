@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "8f451b4e692784c58210da095a4217a4b254b7ecd1297ff32b6817ff81f2288f",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2,326\", \"row\": \"Lease receivables, net\", \"column\": \"July 27, 2019\", \"scale_quote\": \"The following table summarizes our financing receivables (in millions):\", \"period\": \"July 27, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"2,576\", \"row\": \"Lease receivables, net\", \"column\": \"July 28, 2018\", \"scale_quote\": \"The following table summarizes our financing receivables (in millions):\", \"period\": \"July 28, 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"(250)\", \"row\": \"Lease receivables, net\", \"column\": \"Increase (Decrease)\", \"scale_quote\": \"The following table summarizes our financing receivables (in millions):\", \"period\": \"Increase (Decrease)\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"5,367\", \"row\": \"Loan receivables, net.\", \"column\": \"July 27, 2019\", \"scale_quote\": \"The following table summarizes our financing receivables (in millions):\", \"period\": \"July 27, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"4,939\", \"row\": \"Loan receivables, net.\", \"column\": \"July 28, 2018\", \"scale_quote\": \"The following table summarizes our financing receivables (in millions):\", \"period\": \"July 28, 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"428\", \"row\": \"Loan receivables, net.\", \"column\": \"Increase (Decrease)\", \"scale_quote\": \"The following table summarizes our financing receivables (in millions):\", \"period\": \"Increase (Decrease)\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"2,360\", \"row\": \"Financed service contracts, net .\", \"column\": \"July 27, 2019\", \"scale_quote\": \"The following table summarizes our financing receivables (in millions):\", \"period\": \"July 27, ",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2744,
+      "total_tokens": 3364,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 93.096,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 93.096,
+  "reason": "The visual reader requests additional source context."
+}

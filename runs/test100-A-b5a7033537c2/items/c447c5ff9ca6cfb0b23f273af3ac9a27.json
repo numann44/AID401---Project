@@ -1,0 +1,24 @@
+{
+  "question_id": "c447c5ff9ca6cfb0b23f273af3ac9a27",
+  "document_id": "a533cbf8b477a41e6b83ce4c69b67b85",
+  "page": 1,
+  "image_path": "data/pages/test/a533cbf8b477a41e6b83ce4c69b67b85.png",
+  "question": "What was the percentage change in Cash and cash equivalents, beginning of the year from 2018 to 2019?",
+  "raw": "{\n  \"working\": \"(-142,793) / 211,185 * 100\",\n  \"answer\": -67.6,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "-67.6",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 38.082,
+  "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 2068,
+    "total_tokens": 2122,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

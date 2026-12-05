@@ -1,0 +1,24 @@
+{
+  "question_id": "4402d5c57f53d23d6bdfe28ffdca56cb",
+  "document_id": "d96d19db7d772ce4afe421dcda706842",
+  "page": 1,
+  "image_path": "data/pages/test/d96d19db7d772ce4afe421dcda706842.png",
+  "question": "What were the inventories of work in progress in 2018?",
+  "raw": "{\n  \"working\": \"From the table under NOTE 10, INVENTORIES, locate the row 'Work in process' and the column for '2018'. The value is 6,644.\",\n  \"answer\": 6644,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "6644",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 46.225,
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 2006,
+    "total_tokens": 2075,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

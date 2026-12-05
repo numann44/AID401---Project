@@ -1,0 +1,58 @@
+{
+  "question_id": "b6b9d21c799743ac0c5566a4601a093d",
+  "document_id": "6ad2ec5c0b711b3fb827cb77b1ebecbe",
+  "page": 1,
+  "image_path": "data/pages/test/6ad2ec5c0b711b3fb827cb77b1ebecbe.png",
+  "question": "How much did sales and marketing expenses increase by for year ended 2019 compared to year ended 2018?",
+  "prediction": [
+    "122772",
+    "thousand"
+  ],
+  "draft": [
+    "122772",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 222.745,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b6b9d21c799743ac0c5566a4601a093d/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.696
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b6b9d21c799743ac0c5566a4601a093d/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 63.558
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b6b9d21c799743ac0c5566a4601a093d/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 15.8
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b6b9d21c799743ac0c5566a4601a093d/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.726
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b6b9d21c799743ac0c5566a4601a093d/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 60.36
+    }
+  ]
+}

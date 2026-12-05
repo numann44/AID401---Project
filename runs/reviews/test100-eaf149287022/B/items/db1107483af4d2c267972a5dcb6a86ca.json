@@ -1,0 +1,37 @@
+{
+  "question_id": "db1107483af4d2c267972a5dcb6a86ca",
+  "document_id": "2c24a027853e17b103ac055951cf35f2",
+  "page": 1,
+  "image_path": "data/pages/test/2c24a027853e17b103ac055951cf35f2.png",
+  "question": "What was the increase / (decrease) in operating activities from 2018 to 2019?",
+  "prediction": [
+    "367",
+    "thousand"
+  ],
+  "draft": [
+    "367",
+    "thousand"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 121.861,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/db1107483af4d2c267972a5dcb6a86ca/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 45.774
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/db1107483af4d2c267972a5dcb6a86ca/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 43.745
+    }
+  ]
+}

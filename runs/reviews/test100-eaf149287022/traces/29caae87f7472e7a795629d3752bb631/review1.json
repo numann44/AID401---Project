@@ -1,0 +1,100 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "percent_change",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "229.6",
+        "row_id": 8,
+        "value_id": 22,
+        "period_id": 11,
+        "column_id": 11,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 3,
+        "scale": "million"
+      },
+      {
+        "kind": "table",
+        "printed": "787.3",
+        "row_id": 8,
+        "value_id": 18,
+        "period_id": 10,
+        "column_id": 10,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 3,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "229.6",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Total accrued liabilities",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "Accrued liabilities consists of the following (in millions):",
+        "value_text": "229.6",
+        "region_id": "96ef1dc772c2fcf8d3fe71408b8be4c349b465a909c585b2132e7569dcd09a95"
+      },
+      {
+        "value": "787.3",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Total accrued liabilities",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "Accrued liabilities consists of the following (in millions):",
+        "value_text": "787.3 $",
+        "region_id": "96ef1dc772c2fcf8d3fe71408b8be4c349b465a909c585b2132e7569dcd09a95"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 37.576,
+  "calculator": {
+    "ok": true,
+    "answer": "242.9",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "242.9",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "9821443482e3f9ed1137438dfd2fa9f930cf1dc877c124072f8665b2024b0f3d",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2421,
+      "total_tokens": 2429,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 37.576,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "242.9",
+    "percent"
+  ],
+  "accepted": true
+}

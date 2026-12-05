@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "b24dcbc962e256ff3318bcd871f1dacbc99203b6de13b7a6c83f414c62c82ae7",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 175, 1000, 482], \"reason\": \"The table heading 'Enterprise Security segment' and the unit caption '(In millions, except for percentages)' are necessary to bind the value '199' to its correct unit and context. The previous region failed to uniquely bind the value because it lacked the explicit table heading and unit context for the row 'Net revenues'.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        175,
+        1000,
+        482
+      ],
+      "reason": "The table heading 'Enterprise Security segment' and the unit caption '(In millions, except for percentages)' are necessary to bind the value '199' to its correct unit and context. The previous region failed to uniquely bind the value because it lacked the explicit table heading and unit context for the row 'Net revenues'."
+    },
+    "usage": {
+      "completion_tokens": 101,
+      "prompt_tokens": 2371,
+      "total_tokens": 2472,
+      "prompt_tokens_details": {
+        "cached_tokens": 1908
+      }
+    },
+    "seconds": 13.133,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    522
+  ]
+}

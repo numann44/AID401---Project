@@ -1,0 +1,196 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        137,
+        317,
+        857,
+        420
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    137,\n    317,\n    857,\n    420\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 41.94,
+    "usage": {
+      "completion_tokens": 54,
+      "prompt_tokens": 2091,
+      "total_tokens": 2145,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    167,
+    1000,
+    495
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "bed99b599572e1b35b7f4057a63dd407",
+    "page": 1,
+    "box": [
+      0.0,
+      0.167,
+      1.0,
+      0.495
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/bb741115f47e1edd1da34d48b9953377/1.png",
+    "size_px": [
+      2473,
+      1050
+    ],
+    "sha256": "b5259d94e735b996f7942f9328c347a84f07e0b30fdf1de1ec2020762a6e8140",
+    "seconds": 0.055
+  },
+  "layout": [
+    {
+      "box": [
+        0.1424418631171233,
+        8.493428182987373e-11,
+        0.3313953460387267,
+        0.03809523818017235
+      ],
+      "text": "Inventory reserves at end of year"
+    },
+    {
+      "box": [
+        0.7180232561667359,
+        3.9391123696219665e-10,
+        0.7412790692596207,
+        0.027397259697412912
+      ],
+      "text": "550"
+    },
+    {
+      "box": [
+        0.8299418608178987,
+        3.9391123696219665e-10,
+        0.8531976739107835,
+        0.027397259697412912
+      ],
+      "text": "982"
+    },
+    {
+      "box": [
+        0.14098837230790237,
+        0.14000000000549906,
+        0.3023255810364922,
+        0.18190476191026095
+      ],
+      "text": "4. PREPAID EXPENSES"
+    },
+    {
+      "box": [
+        0.1416666631642158,
+        0.22549019584629448,
+        0.7083333364097191,
+        0.2745098041168488
+      ],
+      "text": "Prepaid expenses consisted of the following at December 31, 2019 and 2018 (in thousands):"
+    },
+    {
+      "box": [
+        0.14240985703844772,
+        0.4619034958244801,
+        0.23985758464579854,
+        0.5038499287555626
+      ],
+      "text": "Prepaid services"
+    },
+    {
+      "box": [
+        0.14244185780876756,
+        0.5102739726902011,
+        0.37790697925145905,
+        0.5479452053678424
+      ],
+      "text": "Prepaid bonds for German statutory costs"
+    },
+    {
+      "box": [
+        0.14244185917644875,
+        0.5547945205936646,
+        0.24709302426208943,
+        0.592465753271306
+      ],
+      "text": "Prepaid insurance"
+    },
+    {
+      "box": [
+        0.14166666320641505,
+        0.5882352938549189,
+        0.3958333364519183,
+        0.6372549021254732
+      ],
+      "text": "Prepaid licenses, software tools and support"
+    },
+    {
+      "box": [
+        0.14213083550403882,
+        0.6365001206436225,
+        0.2822193848350501,
+        0.6864627620417345
+      ],
+      "text": "Other prepaid expenses"
+    },
+    {
+      "box": [
+        0.7238372095523775,
+        0.6027397263756464,
+        0.7412790693720411,
+        0.6301369856791481
+      ],
+      "text": "17"
+    },
+    {
+      "box": [
+        0.8357558141969336,
+        0.6472602743333052,
+        0.8531976740165972,
+        0.6746575336368069
+      ],
+      "text": "17"
+    },
+    {
+      "box": [
+        0.8299418608178987,
+        0.6883561640319833,
+        0.8531976739107835,
+        0.7191780823378798
+      ],
+      "text": "538"
+    },
+    {
+      "box": [
+        0.1409883829197651,
+        0.8321917809174025,
+        0.8343023146061787,
+        0.8698630135950439
+      ],
+      "text": "In 2018, we recorded impairment charges of approximately$0.4 million related to prepaid licenses and production"
+    },
+    {
+      "box": [
+        0.14389536048149779,
+        0.87328767114237,
+        0.8473837096250912,
+        0.907619047354354
+      ],
+      "text": "tooling as a result of the restructuring of our operations. These charges are included in \"Restructuring expenses' in"
+    },
+    {
+      "box": [
+        0.14244185578646767,
+        0.9178082192632393,
+        0.5610465161290303,
+        0.9554794519408807
+      ],
+      "text": "the accompanying statements of comprehensive loss (see Note 15)."
+    }
+  ],
+  "ocr_seconds": 0.693
+}

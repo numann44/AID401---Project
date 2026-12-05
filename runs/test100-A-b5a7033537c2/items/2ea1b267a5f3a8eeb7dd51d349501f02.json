@@ -1,0 +1,24 @@
+{
+  "question_id": "2ea1b267a5f3a8eeb7dd51d349501f02",
+  "document_id": "a70e7b04b9667116a9dd83ba84596055",
+  "page": 1,
+  "image_path": "data/pages/test/a70e7b04b9667116a9dd83ba84596055.png",
+  "question": "How much income tax benefit are included in net income of fiscal 2018?",
+  "raw": "{\n  \"working\": \"From note (1): Fiscal 2018 net income includes an income tax benefit of $75.8 million from a valuation allowance release against certain U.S. deferred tax assets.\",\n  \"answer\": 75800,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "75800",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 46.263,
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 2058,
+    "total_tokens": 2129,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

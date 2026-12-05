@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "02f795ebf66ce4f159c12736aca4bd796c22172693c9eb143ed6ee495bdb4c3c",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"472,841\", \"row\": \"Sales and marketing\", \"column\": \"2019\", \"scale_quote\": \"in thousands, except percentages\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"350,069\", \"row\": \"Sales and marketing\", \"column\": \"2018\", \"scale_quote\": \"in thousands, except percentages\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The text explicitly states: 'Sales and marketing expenses increased $122.8 million, or 35.1%, for the year ended December 31, 2019 compared to the same period in 2018'.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "472,841",
+          "row": "Sales and marketing",
+          "column": "2019",
+          "scale_quote": "in thousands, except percentages",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "350,069",
+          "row": "Sales and marketing",
+          "column": "2018",
+          "scale_quote": "in thousands, except percentages",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The text explicitly states: 'Sales and marketing expenses increased $122.8 million, or 35.1%, for the year ended December 31, 2019 compared to the same period in 2018'."
+    },
+    "usage": {
+      "completion_tokens": 226,
+      "prompt_tokens": 2904,
+      "total_tokens": 3130,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 60.36,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 60.36,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

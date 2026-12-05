@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "c79c784cbe83d4f93be247d77a6d314c53807f7976a4851adc82116f624659ce",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"12.72\", \"row\": \"Net income per weighted-average share attributable to VMware, Inc. common stockholders, basic for Classes A and B\", \"column\": \"Q2 2020\", \"scale_quote\": \"Fiscal 2020\", \"period\": \"Q2 2020\", \"unit\": \"dollar\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"12.72\", \"row\": \"Net income per weighted-average share attributable to VMware, Inc. common stockholders, basic for Classes A and B\", \"column\": \"Q2 2020\", \"scale_quote\": \"Fiscal 2020\", \"period\": \"Q2 2020\", \"unit\": \"dollar\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The value 12.72 is explicitly stated in the table under the row 'Net income per weighted-average share attributable to VMware, Inc. common stockholders, basic for Classes A and B' and the column 'Q2 2020' in the Fiscal 2020 section. The unit is implied to be dollars per share, as per the note 'tables in millions, except per share amounts'.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "12.72",
+          "row": "Net income per weighted-average share attributable to VMware, Inc. common stockholders, basic for Classes A and B",
+          "column": "Q2 2020",
+          "scale_quote": "Fiscal 2020",
+          "period": "Q2 2020",
+          "unit": "dollar",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "12.72",
+          "row": "Net income per weighted-average share attributable to VMware, Inc. common stockholders, basic for Classes A and B",
+          "column": "Q2 2020",
+          "scale_quote": "Fiscal 2020",
+          "period": "Q2 2020",
+          "unit": "dollar",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The value 12.72 is explicitly stated in the table under the row 'Net income per weighted-average share attributable to VMware, Inc. common stockholders, basic for Classes A and B' and the column 'Q2 2020' in the Fiscal 2020 section. The unit is implied to be dollars per share, as per the note 'tables in millions, except per share amounts'."
+    },
+    "usage": {
+      "completion_tokens": 318,
+      "prompt_tokens": 2680,
+      "total_tokens": 2998,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 68.052,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 68.052,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

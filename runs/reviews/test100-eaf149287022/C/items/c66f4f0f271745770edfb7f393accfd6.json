@@ -1,0 +1,58 @@
+{
+  "question_id": "c66f4f0f271745770edfb7f393accfd6",
+  "document_id": "1614d46700363e699110c89aaf7e5ba5",
+  "page": 1,
+  "image_path": "data/pages/test/1614d46700363e699110c89aaf7e5ba5.png",
+  "question": "What is the change in revenue between 2018 and 2019?",
+  "prediction": [
+    "-4.3",
+    "million"
+  ],
+  "draft": [
+    "-4.3",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 230.395,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/c66f4f0f271745770edfb7f393accfd6/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 32.56
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/c66f4f0f271745770edfb7f393accfd6/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 85.089
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/c66f4f0f271745770edfb7f393accfd6/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 11.833
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/c66f4f0f271745770edfb7f393accfd6/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.7699999999999999
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/c66f4f0f271745770edfb7f393accfd6/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 62.83
+    }
+  ]
+}

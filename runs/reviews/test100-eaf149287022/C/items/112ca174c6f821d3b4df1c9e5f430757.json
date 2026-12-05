@@ -1,0 +1,58 @@
+{
+  "question_id": "112ca174c6f821d3b4df1c9e5f430757",
+  "document_id": "7cacb4529b5137a61f1e8fc7a7f6c6a1",
+  "page": 1,
+  "image_path": "data/pages/test/7cacb4529b5137a61f1e8fc7a7f6c6a1.png",
+  "question": "What is the total amount of deferred income in 2019?",
+  "prediction": [
+    "66.8",
+    "million"
+  ],
+  "draft": [
+    "66.8",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 195.86,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/112ca174c6f821d3b4df1c9e5f430757/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 34.238
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/112ca174c6f821d3b4df1c9e5f430757/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 52.458
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/112ca174c6f821d3b4df1c9e5f430757/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 14.626
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/112ca174c6f821d3b4df1c9e5f430757/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.724
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/112ca174c6f821d3b4df1c9e5f430757/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 53.454
+    }
+  ]
+}

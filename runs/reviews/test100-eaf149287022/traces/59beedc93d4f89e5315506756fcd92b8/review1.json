@@ -1,0 +1,190 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "difference",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "169.8",
+        "row_id": 5,
+        "value_id": 13,
+        "period_id": 10,
+        "column_id": 10,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 4,
+        "scale": "million"
+      },
+      {
+        "kind": "table",
+        "printed": "157.5",
+        "row_id": 5,
+        "value_id": 18,
+        "period_id": 11,
+        "column_id": 11,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 4,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "169.8",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Raw materials and supplies",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(S in millions)",
+        "value_text": "169.8",
+        "region_id": "ae53777b863f7c13d1521459690b1914126b76f7fa8ffb4bc3f70da206fe6716"
+      },
+      {
+        "value": "157.5",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Raw materials and supplies",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(S in millions)",
+        "value_text": "157.5",
+        "region_id": "ae53777b863f7c13d1521459690b1914126b76f7fa8ffb4bc3f70da206fe6716"
+      }
+    ],
+    "operation": "difference"
+  },
+  "calls": 1,
+  "tools": 2,
+  "seconds": 37.165,
+  "calculator": {
+    "ok": true,
+    "answer": "12.3",
+    "unit": "amount",
+    "scale": "million",
+    "prediction": [
+      "12.3",
+      "million"
+    ]
+  },
+  "judge": {
+    "request_sha256": "77d2cdd69103622ddcf6ae132e6019df04bae788faf51d79b8d23f02ab7470ef",
+    "raw": "{\"verdict\": \"insufficient_context\"}",
+    "parsed": {
+      "verdict": "insufficient_context"
+    },
+    "usage": {
+      "completion_tokens": 14,
+      "prompt_tokens": 2416,
+      "total_tokens": 2430,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 37.153,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "12.3",
+    "million"
+  ],
+  "pdf_source_check": {
+    "ok": true,
+    "witnesses": [
+      {
+        "row": {
+          "pdf_box": [
+            55.55323242832309,
+            642.2473832411538,
+            178.1589769535236,
+            656.6650042582942
+          ],
+          "text": "Raw materials and supplies",
+          "ocr": "Raw materials and supplies"
+        },
+        "value": {
+          "pdf_box": [
+            466.51834916575194,
+            642.4181076041625,
+            500.19676704970095,
+            655.6749693734245
+          ],
+          "text": "169.8",
+          "ocr": "169.8"
+        },
+        "period": {
+          "pdf_box": [
+            449.1913055385656,
+            657.2722596721799,
+            476.94532228272345,
+            667.576201908508
+          ],
+          "text": "2019",
+          "ocr": "2019"
+        },
+        "scale": {
+          "pdf_box": [
+            54.5694951553831,
+            656.1435817861811,
+            115.25766765909923,
+            669.4288953873396
+          ],
+          "text": "($ in millions)",
+          "ocr": "(S in millions)"
+        }
+      },
+      {
+        "row": {
+          "pdf_box": [
+            55.55323242832309,
+            642.2473832411538,
+            178.1589769535236,
+            656.6650042582942
+          ],
+          "text": "Raw materials and supplies",
+          "ocr": "Raw materials and supplies"
+        },
+        "value": {
+          "pdf_box": [
+            538.1782329752197,
+            642.4181076027999,
+            570.9932785965684,
+            655.6749693720617
+          ],
+          "text": "157.5",
+          "ocr": "157.5"
+        },
+        "period": {
+          "pdf_box": [
+            521.7741627899233,
+            657.4529079179048,
+            549.4089766586231,
+            667.3955536614393
+          ],
+          "text": "2018",
+          "ocr": "2018"
+        },
+        "scale": {
+          "pdf_box": [
+            54.5694951553831,
+            656.1435817861811,
+            115.25766765909923,
+            669.4288953873396
+          ],
+          "text": "($ in millions)",
+          "ocr": "(S in millions)"
+        }
+      }
+    ]
+  },
+  "accepted": true,
+  "completion_evidence": "matching PDF text in every cited cell"
+}

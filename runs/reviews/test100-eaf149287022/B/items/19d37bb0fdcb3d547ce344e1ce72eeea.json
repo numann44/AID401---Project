@@ -1,0 +1,37 @@
+{
+  "question_id": "19d37bb0fdcb3d547ce344e1ce72eeea",
+  "document_id": "ed58fcb0ac048aac66d434a4391170a0",
+  "page": 1,
+  "image_path": "data/pages/test/ed58fcb0ac048aac66d434a4391170a0.png",
+  "question": "What was the cash and cash equivalents in 2019?",
+  "prediction": [
+    "121398",
+    "thousand"
+  ],
+  "draft": [
+    "121398",
+    "thousand"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 2,
+  "seconds": 70.131,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/19d37bb0fdcb3d547ce344e1ce72eeea/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 43.608000000000004
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/19d37bb0fdcb3d547ce344e1ce72eeea/review1.json",
+      "kind": "review",
+      "calls": 0,
+      "tools": 0,
+      "seconds": 0.0
+    }
+  ]
+}

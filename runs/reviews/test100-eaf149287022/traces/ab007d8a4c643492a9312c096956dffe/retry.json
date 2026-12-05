@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "3963a8c27cdbe636d9cd8b7da2b8da4b56bdde1a76e1c9bd464a82c764736a1d",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 87, 1000, 395], \"reason\": \"The previous region is adequate except for a heading above it. The table row for 'Performance Share Plan ('PSP')' needs to be verified with its context to confirm the correct values for 2019 and 2018.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        87,
+        1000,
+        395
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The table row for 'Performance Share Plan ('PSP')' needs to be verified with its context to confirm the correct values for 2019 and 2018."
+    },
+    "usage": {
+      "completion_tokens": 85,
+      "prompt_tokens": 2053,
+      "total_tokens": 2138,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 10.855,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    435
+  ]
+}

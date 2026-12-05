@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "62ec068e1c693f98afba5fae8a8d5c4e913774fbe17b92810773a243de863c1f",
+    "raw": "{\"status\": \"supported\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"20\", \"row\": \"Barry Litwin\", \"column\": \"Net Sales (%)\", \"scale_quote\": \"Net Sales (%)\",\"period\": \"2019\", \"unit\": \"ratio\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"0\", \"row\": \"Thomas Clark\", \"column\": \"Net Sales (%)\", \"scale_quote\": \"Net Sales (%)\", \"period\": \"2019\", \"unit\": \"ratio\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The table shows Barry Litwin's net sales weight as 20% and Thomas Clark's as 0%. Summing these gives 20%.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "20",
+          "row": "Barry Litwin",
+          "column": "Net Sales (%)",
+          "scale_quote": "Net Sales (%)",
+          "period": "2019",
+          "unit": "ratio",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "0",
+          "row": "Thomas Clark",
+          "column": "Net Sales (%)",
+          "scale_quote": "Net Sales (%)",
+          "period": "2019",
+          "unit": "ratio",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table shows Barry Litwin's net sales weight as 20% and Thomas Clark's as 0%. Summing these gives 20%."
+    },
+    "usage": {
+      "completion_tokens": 187,
+      "prompt_tokens": 2744,
+      "total_tokens": 2931,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 69.965,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 69.965,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

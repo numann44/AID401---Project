@@ -1,0 +1,24 @@
+{
+  "question_id": "4cac8704d20d5c746d09258b90c49b09",
+  "document_id": "e451667af82b3c2c9542984300486ebd",
+  "page": 1,
+  "image_path": "data/pages/test/e451667af82b3c2c9542984300486ebd.png",
+  "question": "What was the Issued and paid up capital in 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Issued and paid up capital' under the '2019' column in the 'CONTRIBUTED EQUITY' table.\",\n  \"answer\": 83692,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "83692",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 39.393,
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 1856,
+    "total_tokens": 1921,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

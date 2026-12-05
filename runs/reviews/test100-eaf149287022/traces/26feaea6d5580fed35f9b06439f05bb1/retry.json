@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "83d28e586fcc7de95be208817737b205cfc5b2aa2599b6d383749eb711a94f1c",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 700, 1000, 750], \"reason\": \"The table under NOTE 5. INCOME TAXES has a clear heading 'The geographic distribution of pretax income from continuing operations is as follows:', which establishes the context for the data. The table itself is also visible and contains the required data for the question.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        700,
+        1000,
+        750
+      ],
+      "reason": "The table under NOTE 5. INCOME TAXES has a clear heading 'The geographic distribution of pretax income from continuing operations is as follows:', which establishes the context for the data. The table itself is also visible and contains the required data for the question."
+    },
+    "usage": {
+      "completion_tokens": 89,
+      "prompt_tokens": 2371,
+      "total_tokens": 2460,
+      "prompt_tokens_details": {
+        "cached_tokens": 1908
+      }
+    },
+    "seconds": 12.678,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    292,
+    1000,
+    922
+  ]
+}

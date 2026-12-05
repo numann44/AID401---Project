@@ -1,0 +1,24 @@
+{
+  "question_id": "a35070ef4178b97257e072f7d2510581",
+  "document_id": "09b859c31ad70ef8eaf63b92734256e1",
+  "page": 1,
+  "image_path": "data/pages/test/09b859c31ad70ef8eaf63b92734256e1.png",
+  "question": "How many devices were sold in 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Devices sold' for the period '2019' in the table under 'Key Business Metrics'. The value is 15,988 (in thousands).\",\n  \"answer\": 15988,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "15988",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 46.207,
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 2052,
+    "total_tokens": 2124,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

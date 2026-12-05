@@ -1,0 +1,37 @@
+{
+  "question_id": "7676ec4c855457713914ceea0c6da8f8",
+  "document_id": "16d66c36e9b7633ddba1a029d6d2413e",
+  "page": 1,
+  "image_path": "data/pages/test/16d66c36e9b7633ddba1a029d6d2413e.png",
+  "question": "What was the average balance at the end of the period over the 3 year period from 2017 to 2019?",
+  "prediction": [
+    "397.33",
+    "million"
+  ],
+  "draft": [
+    "397.3333333333333",
+    ""
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 4,
+  "seconds": 152.605,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/7676ec4c855457713914ceea0c6da8f8/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.483999999999995
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/7676ec4c855457713914ceea0c6da8f8/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 72.412
+    }
+  ]
+}

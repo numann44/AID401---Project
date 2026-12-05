@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "c52b00d53b14cc97e189c4f3a93ea46bb80ce4ecbd5682b1d20d11a03e2a4fd0",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"1.8\", \"row\": \"Income tax benefits related to share-based compensation of approximately $1.8 million, $1.3 million and $1.1 million were recorded for the years ended December 31, 2019, 2018 and 2017, respectively.\", \"column\": \"2019\", \"scale_quote\": \"million\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"prose\", \"printed\": \"1.8\", \"row\": \"Income tax benefits related to share-based compensation of approximately $1.8 million, $1.3 million and $1.1 million were recorded for the years ended December 31, 2019, 2018 and 2017, respectively.\", \"column\": \"2019\", \"scale_quote\": \"million\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The text explicitly states that income tax benefits related to share-based compensation for the year ended December 31, 2019, were approximately $1.8 million.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "1.8",
+          "row": "Income tax benefits related to share-based compensation of approximately $1.8 million, $1.3 million and $1.1 million were recorded for the years ended December 31, 2019, 2018 and 2017, respectively.",
+          "column": "2019",
+          "scale_quote": "million",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "prose",
+          "printed": "1.8",
+          "row": "Income tax benefits related to share-based compensation of approximately $1.8 million, $1.3 million and $1.1 million were recorded for the years ended December 31, 2019, 2018 and 2017, respectively.",
+          "column": "2019",
+          "scale_quote": "million",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The text explicitly states that income tax benefits related to share-based compensation for the year ended December 31, 2019, were approximately $1.8 million."
+    },
+    "usage": {
+      "completion_tokens": 301,
+      "prompt_tokens": 2514,
+      "total_tokens": 2815,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 60.561,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 60.561,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

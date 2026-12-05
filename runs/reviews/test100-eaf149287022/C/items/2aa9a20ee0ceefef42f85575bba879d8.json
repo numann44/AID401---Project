@@ -1,0 +1,37 @@
+{
+  "question_id": "2aa9a20ee0ceefef42f85575bba879d8",
+  "document_id": "4b4d7f4fdc70ff44fecb6b6844cdb1bd",
+  "page": 1,
+  "image_path": "data/pages/test/4b4d7f4fdc70ff44fecb6b6844cdb1bd.png",
+  "question": "What was the service revenue from EMEA in 2018?",
+  "prediction": [
+    "2754",
+    "million"
+  ],
+  "draft": [
+    "2754",
+    "million"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 2,
+  "seconds": 80.172,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/2aa9a20ee0ceefef42f85575bba879d8/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.812
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/2aa9a20ee0ceefef42f85575bba879d8/review1.json",
+      "kind": "review",
+      "calls": 0,
+      "tools": 0,
+      "seconds": 0.0
+    }
+  ]
+}

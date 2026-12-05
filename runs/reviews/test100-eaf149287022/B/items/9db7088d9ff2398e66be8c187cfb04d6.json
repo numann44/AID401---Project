@@ -1,0 +1,37 @@
+{
+  "question_id": "9db7088d9ff2398e66be8c187cfb04d6",
+  "document_id": "8b1c7617ae16b63840f3cfc52ea82824",
+  "page": 1,
+  "image_path": "data/pages/test/8b1c7617ae16b63840f3cfc52ea82824.png",
+  "question": "What is the percentage change in Net earnings from operations from 2018 to 2019?",
+  "prediction": [
+    "109.39",
+    "percent"
+  ],
+  "draft": [
+    "106.27",
+    "percent"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 92.751,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/9db7088d9ff2398e66be8c187cfb04d6/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 33.472
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/9db7088d9ff2398e66be8c187cfb04d6/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 20.622
+    }
+  ]
+}

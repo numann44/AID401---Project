@@ -1,0 +1,24 @@
+{
+  "question_id": "d3916f1eb990b4f3086630052d8d8216",
+  "document_id": "36d1468e2be20ccc765f76c712ed5e1e",
+  "page": 1,
+  "image_path": "data/pages/test/36d1468e2be20ccc765f76c712ed5e1e.png",
+  "question": "What was the total stock-based compensation expense amount in 2018?",
+  "raw": "{\n  \"working\": \"From the table 'Stock-Based Compensation by Type of Award', the row 'Total stock-based compensation expense' under 'Year Ended December 31, 2018' shows $4,055.\",\n  \"answer\": 4055,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "4055",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 41.573,
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 1856,
+    "total_tokens": 1928,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

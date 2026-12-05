@@ -1,0 +1,58 @@
+{
+  "question_id": "ce93cfca1db46a3799ae96c2598be864",
+  "document_id": "3b4fdabc004dd8f9b0d4957315f16222",
+  "page": 1,
+  "image_path": "data/pages/test/3b4fdabc004dd8f9b0d4957315f16222.png",
+  "question": "What is the average share capital across the 2 years?",
+  "prediction": [
+    "4127",
+    ""
+  ],
+  "draft": [
+    "4127",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 206.098,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ce93cfca1db46a3799ae96c2598be864/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.24699999999999
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ce93cfca1db46a3799ae96c2598be864/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 52.814
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ce93cfca1db46a3799ae96c2598be864/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 10.351
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ce93cfca1db46a3799ae96c2598be864/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.882
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ce93cfca1db46a3799ae96c2598be864/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 61.815
+    }
+  ]
+}

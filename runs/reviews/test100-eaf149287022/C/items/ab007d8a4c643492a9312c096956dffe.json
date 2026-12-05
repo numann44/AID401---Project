@@ -1,0 +1,58 @@
+{
+  "question_id": "ab007d8a4c643492a9312c096956dffe",
+  "document_id": "718c2f0e3e14824e3366330fd18eb128",
+  "page": 1,
+  "image_path": "data/pages/test/718c2f0e3e14824e3366330fd18eb128.png",
+  "question": "What was the change in PSP payments for the Group in 2019 from 2018?",
+  "prediction": [
+    "0.3",
+    "million"
+  ],
+  "draft": [
+    "0.3",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 270.784,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ab007d8a4c643492a9312c096956dffe/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 35.20099999999999
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ab007d8a4c643492a9312c096956dffe/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 93.297
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ab007d8a4c643492a9312c096956dffe/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 10.855
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ab007d8a4c643492a9312c096956dffe/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.738
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ab007d8a4c643492a9312c096956dffe/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 95.94
+    }
+  ]
+}

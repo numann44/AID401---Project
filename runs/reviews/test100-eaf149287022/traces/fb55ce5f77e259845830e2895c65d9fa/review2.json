@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "23cc18cbd181ec0ff3505ca62d249cbae620fbb38f74628d08471ba5e91f89d9",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"150\", \"row\": \"Depreciation and amortization expense\", \"column\": \"April 26, 2019\", \"scale_quote\": \"Depreciation and amortization expense related to property and equipment, net is summarized below (in millions):\", \"period\": \"Year Ended April 26, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"145\", \"row\": \"Depreciation and amortization expense\", \"column\": \"April 27, 2018\", \"scale_quote\": \"Depreciation and amortization expense related to property and equipment, net is summarized below (in millions):\", \"period\": \"Year Ended April 27, 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"178\", \"row\": \"Depreciation and amortization expense\", \"column\": \"April 28, 2017\", \"scale_quote\": \"Depreciation and amortization expense related to property and equipment, net is summarized below (in millions):\", \"period\": \"Year Ended April 28, 2017\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"201\", \"row\": \"Deferred tax assets\", \"column\": \"April 26, 2019\", \"scale_quote\": \"Other non-current assets (in millions):\", \"period\": \"April 26, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"229\", \"row\": \"Deferred tax assets\", \"column\": \"April 27, 2018\", \"scale_quote\": \"Other non-current assets (in millions):\", \"period\": \"April 27, 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"389\", \"row\": \"Other assets\", \"column\": \"April 26, 2019\", \"scale_quote\": \"Other non-current assets (in millions):\", \"period\": \"April 26, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"221\", \"row\": \"Other assets\", \"column\": \"April 27, 2018\", \"scale_quote\": \"Other non-current assets (in millions",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2840,
+      "total_tokens": 3460,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 93.378,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 93.378,
+  "reason": "The visual reader requests additional source context."
+}

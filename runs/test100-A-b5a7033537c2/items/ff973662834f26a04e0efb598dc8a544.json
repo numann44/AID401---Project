@@ -1,0 +1,24 @@
+{
+  "question_id": "ff973662834f26a04e0efb598dc8a544",
+  "document_id": "18fcffb6cdd39b9830c130a53cbcc4f2",
+  "page": 1,
+  "image_path": "data/pages/test/18fcffb6cdd39b9830c130a53cbcc4f2.png",
+  "question": "What is the amount for  Balance as of June 30, 2017?",
+  "raw": "{\n  \"working\": \"Read the row 'Balance as of June 30, 2017' under 'Movements in Class A ordinary share capital' and 'Movements in Class B ordinary share capital'. The amount is $9,198 (in thousands) for Class A and $13,528 (in thousands) for Class B. Since the question does not specify which class, we take the first one mentioned in the context of the question, which is Class A. The value is 9198.\",\n  \"answer\": 9198,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "9198",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 54.361,
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 2060,
+    "total_tokens": 2199,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "bb6b3c241b6359e3b01d24144e5ef860",
+  "document_id": "d9929fa56778e739f071d0d586171994",
+  "page": 1,
+  "image_path": "data/pages/test/d9929fa56778e739f071d0d586171994.png",
+  "question": "What was the revenue from Applications in 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Applications' under 'Revenue' for the period 'July 27, 2019'. The value is $5,803 million.\",\n  \"answer\": 5803,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "5803",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 40.23,
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 2003,
+    "total_tokens": 2071,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

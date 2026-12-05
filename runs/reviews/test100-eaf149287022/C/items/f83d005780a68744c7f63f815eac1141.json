@@ -1,0 +1,58 @@
+{
+  "question_id": "f83d005780a68744c7f63f815eac1141",
+  "document_id": "6406863d7dd28b35452d7fda63aee1dc",
+  "page": 1,
+  "image_path": "data/pages/test/6406863d7dd28b35452d7fda63aee1dc.png",
+  "question": "What was the total income in 2017?",
+  "prediction": [
+    "2596",
+    "thousand"
+  ],
+  "draft": [
+    "2596",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 232.77,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/f83d005780a68744c7f63f815eac1141/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.42999999999999
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/f83d005780a68744c7f63f815eac1141/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 65.186
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/f83d005780a68744c7f63f815eac1141/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 16.498
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/f83d005780a68744c7f63f815eac1141/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.714
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/f83d005780a68744c7f63f815eac1141/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 69.828
+    }
+  ]
+}

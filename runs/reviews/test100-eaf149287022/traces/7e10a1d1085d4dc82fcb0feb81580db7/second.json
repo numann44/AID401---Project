@@ -1,0 +1,327 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "307a601bbf297e774a53d9029e8c78a5",
+    "page": 1,
+    "box": [
+      0.0,
+      0.222,
+      1.0,
+      0.752
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/7e10a1d1085d4dc82fcb0feb81580db7/2.png",
+    "size_px": [
+      2473,
+      1697
+    ],
+    "sha256": "1d33db55eeb1237e057140011a7306d861fd0b1e949147657d2e3b07b73c0e7c",
+    "seconds": 0.075
+  },
+  "layout": [
+    {
+      "text": "the award).",
+      "box": [
+        0.08131463769455197,
+        0.005736248751023187,
+        0.14833652494105623,
+        0.02604341221869999
+      ]
+    },
+    {
+      "text": "The Company estimates the fair value of stock options granted using the Black-Scholes option valuation model, which requires assumptions, including",
+      "box": [
+        0.07994187530848296,
+        0.05296610197855889,
+        0.9694767291951544,
+        0.07656065944527934
+      ]
+    },
+    {
+      "text": "the fair value of the Company's underlying common stock, expected term, expected volatility, risk-free interest rate and dividend yield of the Company's",
+      "box": [
+        0.07990896161149576,
+        0.07356876138440804,
+        0.9709590860304529,
+        0.10282953043204968
+      ]
+    },
+    {
+      "text": "common stock. These estimates involve inherent uncertainties and the application of management's judgment. If factors change and different assumptions",
+      "box": [
+        0.07994187201725553,
+        0.09952885726165195,
+        0.9709302211608488,
+        0.12499999978226439
+      ]
+    },
+    {
+      "text": "are used, share-based compensation expense could be materially different in the future.",
+      "box": [
+        0.08139534188143033,
+        0.12485276824394109,
+        0.5843023323952743,
+        0.1484098942745654
+      ]
+    },
+    {
+      "text": "These assumptions are estimated as follows:",
+      "box": [
+        0.07994186095639454,
+        0.17372881391426942,
+        0.3401162784135742,
+        0.1949352181250913
+      ]
+    },
+    {
+      "text": "• Fair Value of Common Stock. The Company uses the five-day volume weighted average price for its common stock as reported on the New York",
+      "box": [
+        0.07848838364935713,
+        0.22025912847501217,
+        0.9694767327929505,
+        0.24576271164846064
+      ]
+    },
+    {
+      "text": "Stock Exchange.",
+      "box": [
+        0.09846441804662814,
+        0.24318261161690002,
+        0.20104577835398085,
+        0.2701619456989024
+      ]
+    },
+    {
+      "text": "• Expected Term. The Company determines the expected term based on the average period the stock options are expected to remain outstanding. The",
+      "box": [
+        0.07848838711916444,
+        0.29210836329517287,
+        0.9680232410058359,
+        0.3180212019288595
+      ]
+    },
+    {
+      "text": "Company bases the expected term assumptions on its historical behavior combined with estimates of the post-vesting holding period.",
+      "box": [
+        0.10029070563248633,
+        0.3177966103764408,
+        0.8677325500330016,
+        0.34334511172252125
+      ]
+    },
+    {
+      "text": "• Expected Volatility. The Company determines the price volatility factor based on the Company's historical volatility over the expected life of the stock",
+      "box": [
+        0.07848838349530173,
+        0.3663133095458342,
+        0.969476732638895,
+        0.3898704355764584
+      ]
+    },
+    {
+      "text": "options.",
+      "box": [
+        0.10020986430253927,
+        0.38946170952385006,
+        0.1497901353519216,
+        0.4135043916997727
+      ]
+    },
+    {
+      "text": "• Risk-Free Interest Rate. The Company bases the risk-free interest rate used in the Black-Scholes valuation model on the yield available on U.S.",
+      "box": [
+        0.0784883869389514,
+        0.4385593223175126,
+        0.9680232408256229,
+        0.46186440649211025
+      ]
+    },
+    {
+      "text": "Treasury zero-coupon issues with an equivalent remaining term of the stock options for each stock option group.",
+      "box": [
+        0.10029070966155025,
+        0.46171966977740864,
+        0.7514534762623233,
+        0.48728813537982063
+      ]
+    },
+    {
+      "text": "• Expected Dividend. The Company has not paid and does not anticipate paying any cash dividends in the foresceable future and, therefore, uses an",
+      "box": [
+        0.07845992225819333,
+        0.5047076635162219,
+        0.9695069875181468,
+        0.5363457505518514
+      ]
+    },
+    {
+      "text": "expected dividend yield of zero in the option pricing model.",
+      "box": [
+        0.09883720813570512,
+        0.5317796608059414,
+        0.447674416864295,
+        0.5594817429782408
+      ]
+    },
+    {
+      "text": "The grant weighted average assumptions used to estimate the fair value of stock options granted to employees were as follows:",
+      "box": [
+        0.0799418523706233,
+        0.5824499409898961,
+        0.8125000079701079,
+        0.6080508472451441
+      ]
+    },
+    {
+      "text": "Years ended",
+      "box": [
+        0.7238209607174017,
+        0.6460855794013923,
+        0.7979813646605984,
+        0.671711029571615
+      ]
+    },
+    {
+      "text": "December 31, 2019",
+      "box": [
+        0.6293604624807524,
+        0.6990577153476921,
+        0.7398255839234439,
+        0.7267373384336756
+      ]
+    },
+    {
+      "text": "December 31, 2018",
+      "box": [
+        0.7776162818566876,
+        0.699057715356112,
+        0.890988369142586,
+        0.7267373384420955
+      ]
+    },
+    {
+      "text": "Expected volatility",
+      "box": [
+        0.08284883448214266,
+        0.7584745765252755,
+        0.19331395592483416,
+        0.7817796606998731
+      ]
+    },
+    {
+      "text": "Risk-free interest rate",
+      "box": [
+        0.08284883634332312,
+        0.790254237703329,
+        0.21075581452184855,
+        0.8093220334377121
+      ]
+    },
+    {
+      "text": "Dividend yield",
+      "box": [
+        0.08284883724202326,
+        0.8220338984835074,
+        0.17005813942417072,
+        0.8474676084447325
+      ]
+    },
+    {
+      "text": "Average expected life",
+      "box": [
+        0.08284883641768566,
+        0.8538135595159587,
+        0.21075581459621107,
+        0.8792697285634997
+      ]
+    },
+    {
+      "text": "50.7%",
+      "box": [
+        0.7020109010829572,
+        0.754152713438798,
+        0.7442100289710006,
+        0.7797455915311021
+      ]
+    },
+    {
+      "text": "2.25%",
+      "box": [
+        0.7019801954335618,
+        0.7858234106996032,
+        0.7442407347050715,
+        0.8116342162910561
+      ]
+    },
+    {
+      "text": "Nil",
+      "box": [
+        0.707848837324624,
+        0.8177966101246815,
+        0.7325581395067714,
+        0.8432203385193864
+      ]
+    },
+    {
+      "text": "4.77",
+      "box": [
+        0.7020348838566179,
+        0.8495762711416306,
+        0.7325581393119867,
+        0.8749999995363356
+      ]
+    },
+    {
+      "text": "54.2%",
+      "box": [
+        0.8531008613384533,
+        0.7539050187183541,
+        0.8939921617464859,
+        0.7799932862480248
+      ]
+    },
+    {
+      "text": "2.72%",
+      "box": [
+        0.8517441859964822,
+        0.7860169493041883,
+        0.895348837087556,
+        0.8114406776988933
+      ]
+    },
+    {
+      "text": "Nil",
+      "box": [
+        0.8575581395391173,
+        0.8199152544396382,
+        0.8822674417212648,
+        0.8432203386142358
+      ]
+    },
+    {
+      "text": "5.31",
+      "box": [
+        0.8517441865197892,
+        0.851694915393043,
+        0.8808139528858951,
+        0.877118643787748
+      ]
+    },
+    {
+      "text": "32",
+      "box": [
+        0.48982558164540085,
+        0.968220339325605,
+        0.5072674414650644,
+        0.987288135059988
+      ]
+    }
+  ],
+  "ocr_seconds": 0.706,
+  "box": [
+    0,
+    222,
+    1000,
+    752
+  ],
+  "reinspection": true
+}

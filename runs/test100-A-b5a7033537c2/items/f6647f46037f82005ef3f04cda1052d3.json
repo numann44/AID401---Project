@@ -1,0 +1,24 @@
+{
+  "question_id": "f6647f46037f82005ef3f04cda1052d3",
+  "document_id": "1cc3d0517b2508eb255a753e58210447",
+  "page": 1,
+  "image_path": "data/pages/test/1cc3d0517b2508eb255a753e58210447.png",
+  "question": "How much was the difference in net increase(decrease) in cash and cash equivalents from 2017 to 2018? ",
+  "raw": "{\n  \"working\": \"1294.8 - (-663.3)\",\n  \"answer\": 1958.1,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "1958.1",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 42.058,
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 2070,
+    "total_tokens": 2114,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

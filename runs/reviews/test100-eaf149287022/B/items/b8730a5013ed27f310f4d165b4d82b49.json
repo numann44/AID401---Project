@@ -1,0 +1,37 @@
+{
+  "question_id": "b8730a5013ed27f310f4d165b4d82b49",
+  "document_id": "a916ea80f6a9a839b0e52ac9f5efe96f",
+  "page": 1,
+  "image_path": "data/pages/test/a916ea80f6a9a839b0e52ac9f5efe96f.png",
+  "question": "How much was the increase in revenue?",
+  "prediction": [
+    "199",
+    "million"
+  ],
+  "draft": [
+    "199",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 139.889,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b8730a5013ed27f310f4d165b4d82b49/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.388
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b8730a5013ed27f310f4d165b4d82b49/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 58.018
+    }
+  ]
+}

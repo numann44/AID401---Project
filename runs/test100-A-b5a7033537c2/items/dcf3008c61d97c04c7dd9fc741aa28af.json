@@ -1,0 +1,24 @@
+{
+  "question_id": "dcf3008c61d97c04c7dd9fc741aa28af",
+  "document_id": "39b64d6ba35c2776887244237e544c22",
+  "page": 1,
+  "image_path": "data/pages/test/39b64d6ba35c2776887244237e544c22.png",
+  "question": "What was the revenue from AMER for Aerospace/Defense?",
+  "raw": "{\n  \"working\": \"Read the value in the row 'Aerospace/Defense' and column 'AMER' in the Disaggregated Revenue table. The value is 317,558 (in thousands).\",\n  \"answer\": 317558,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "317558",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 38.839,
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 2052,
+    "total_tokens": 2128,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

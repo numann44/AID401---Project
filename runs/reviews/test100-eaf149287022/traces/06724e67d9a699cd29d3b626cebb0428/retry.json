@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "7dbcab21624369d0ce4cfc34f337de6aa1a657b7ee21b1cc49051c5c5e148ace",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [106, 127, 927, 164], \"reason\": \"The table heading 'Sitting Fees for attending board/ committee meetings' is needed to correctly interpret the unit of the value 4.80 for Aman Mehta. The previous draft incorrectly assumed a 'percent' unit, which is not supported by the table structure or the unit caption visible in the table header.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        106,
+        127,
+        927,
+        164
+      ],
+      "reason": "The table heading 'Sitting Fees for attending board/ committee meetings' is needed to correctly interpret the unit of the value 4.80 for Aman Mehta. The previous draft incorrectly assumed a 'percent' unit, which is not supported by the table structure or the unit caption visible in the table header."
+    },
+    "usage": {
+      "completion_tokens": 101,
+      "prompt_tokens": 2345,
+      "total_tokens": 2446,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 12.788,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    322
+  ]
+}

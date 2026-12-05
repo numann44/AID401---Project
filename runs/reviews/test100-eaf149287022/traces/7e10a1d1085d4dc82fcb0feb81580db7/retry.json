@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "342fc7f77561daf6fdee14ccbe85950b8fb4d8f4e564f67c7eaef3e48f7c9034",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 557, 1000, 600], \"reason\": \"The table heading 'Years ended' is missing from the previous region. Including it ensures the context for the data is complete.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        557,
+        1000,
+        600
+      ],
+      "reason": "The table heading 'Years ended' is missing from the previous region. Including it ensures the context for the data is complete."
+    },
+    "usage": {
+      "completion_tokens": 61,
+      "prompt_tokens": 2533,
+      "total_tokens": 2594,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 11.129,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    222,
+    1000,
+    752
+  ]
+}

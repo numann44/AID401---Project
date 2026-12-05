@@ -1,0 +1,44 @@
+{
+  "question_id": "4b1be2c26a3f6df52ebb093c1394c219",
+  "document_id": "0e833c1fe5fb6e786cd372c7255eaf6e",
+  "page": 1,
+  "image_path": "data/pages/test/0e833c1fe5fb6e786cd372c7255eaf6e.png",
+  "question": "What is the increase/ (decrease) in media revenue from 2017 to 2018?",
+  "prediction": [
+    "15",
+    "million"
+  ],
+  "draft": [
+    "15",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "no_new_region",
+  "calls": 4,
+  "seconds": 130.524,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4b1be2c26a3f6df52ebb093c1394c219/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.379000000000005
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4b1be2c26a3f6df52ebb093c1394c219/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 45.751
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4b1be2c26a3f6df52ebb093c1394c219/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 22.797
+    }
+  ]
+}

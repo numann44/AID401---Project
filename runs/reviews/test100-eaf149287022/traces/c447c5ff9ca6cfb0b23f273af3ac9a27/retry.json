@@ -1,0 +1,18 @@
+{
+  "decision": {
+    "request_sha256": "16a4b711d3c54643e0a9250bd7a62c0cf62c16c669be2424bee2bf351c17140e",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 677, 1000, 922], \"reason\": \"The previous region is inadequate because the percentage change calculation requires the correct values from the row 'Cash and cash equivalents, beginning of the year' for both 2018 and 2019, and the unit '%'. The draft calculation uses incorrect values. The correct values are 211,185 (2018) and 84,725 (2019). The percentage change is ((84,725 - 211,185) / 211,185) * 10",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 155,
+      "prompt_tokens": 2474,
+      "total_tokens": 2629,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 20.623,
+    "finish_reason": "length"
+  },
+  "box": null
+}

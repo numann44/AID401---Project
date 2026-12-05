@@ -1,0 +1,100 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "difference",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "460",
+        "row_id": 16,
+        "value_id": 24,
+        "period_id": 18,
+        "column_id": 18,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 13,
+        "scale": "million"
+      },
+      {
+        "kind": "table",
+        "printed": "466",
+        "row_id": 16,
+        "value_id": 25,
+        "period_id": 19,
+        "column_id": 19,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 13,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "460",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Total inventories",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(In millions of dollars)",
+        "value_text": "460",
+        "region_id": "4019abe1856bf8d4a0e6265ba856e0652a3d57817d955daa19f13e88111df0d2"
+      },
+      {
+        "value": "466",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Total inventories",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(In millions of dollars)",
+        "value_text": "466",
+        "region_id": "4019abe1856bf8d4a0e6265ba856e0652a3d57817d955daa19f13e88111df0d2"
+      }
+    ],
+    "operation": "difference"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 27.818,
+  "calculator": {
+    "ok": true,
+    "answer": "-6",
+    "unit": "amount",
+    "scale": "million",
+    "prediction": [
+      "-6",
+      "million"
+    ]
+  },
+  "judge": {
+    "request_sha256": "a52dc7b9a7d328b6bc29b159e01017a8511308b0b3f058e37f6ca8d0f34bedff",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 1896,
+      "total_tokens": 1904,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 27.818,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "-6",
+    "million"
+  ],
+  "accepted": true
+}

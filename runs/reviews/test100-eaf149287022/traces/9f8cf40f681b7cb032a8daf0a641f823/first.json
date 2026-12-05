@@ -1,0 +1,286 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        57,
+        147,
+        933,
+        247
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    57,\n    147,\n    933,\n    247\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 38.563,
+    "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 2097,
+      "total_tokens": 2150,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    322
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "6bcecf51179c59479764f84878ff238a",
+    "page": 1,
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      0.322
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/9f8cf40f681b7cb032a8daf0a641f823/1.png",
+    "size_px": [
+      2473,
+      1031
+    ],
+    "sha256": "9215bb08720647bc3e0e8a60711b8b83fafd8f1b5b8bb792f97bdea7c2a2930b",
+    "seconds": 0.061
+  },
+  "layout": [
+    {
+      "text": "Impairment and Other Charges, Net",
+      "box": [
+        0.05813953796231817,
+        0.28875969049696826,
+        0.2703488339768063,
+        0.3207364346830147
+      ]
+    },
+    {
+      "text": "The following table presents the components of impairment and other charges, net, in each fiscal year (n thousands):",
+      "box": [
+        0.08430231862320955,
+        0.3449477350913609,
+        0.7122093091370535,
+        0.3763066203019747
+      ]
+    },
+    {
+      "text": "2019",
+      "box": [
+        0.7703488364911751,
+        0.41463414648165053,
+        0.797965116851848,
+        0.4425087104972386
+      ]
+    },
+    {
+      "text": "Restructuring costs",
+      "box": [
+        0.06071137585656144,
+        0.455207614461726,
+        0.15863575867616658,
+        0.49077432145181277
+      ]
+    },
+    {
+      "text": "Costs of closed restaurants and other",
+      "box": [
+        0.061046512267433045,
+        0.5048449608145236,
+        0.24563953408890762,
+        0.530038759264136
+      ]
+    },
+    {
+      "text": "(Gains) losses on disposition of property and equipment, net",
+      "box": [
+        0.05959302258827154,
+        0.5503875977123918,
+        0.36191860513109186,
+        0.5823643418984382
+      ]
+    },
+    {
+      "text": "Accelerated depreciation",
+      "box": [
+        0.06104651154651163,
+        0.598837208894138,
+        0.18604651154651164,
+        0.6271777001076778
+      ]
+    },
+    {
+      "text": "Operating restaurant impairment charges",
+      "box": [
+        0.061046510781838245,
+        0.6443798451275533,
+        0.2645348845960687,
+        0.6763565893135999
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.7383720930850507,
+        0.4599303138858861,
+        0.7456395346765772,
+        0.48432055670644836
+      ]
+    },
+    {
+      "text": "8,455",
+      "box": [
+        0.7950581396451354,
+        0.4599303140104818,
+        0.825581395100504,
+        0.4947735185679154
+      ]
+    },
+    {
+      "text": "8,628",
+      "box": [
+        0.7950581392794562,
+        0.5087108012224681,
+        0.8270348838240875,
+        0.540069686433082
+      ]
+    },
+    {
+      "text": "(6,244)",
+      "box": [
+        0.7906793401963526,
+        0.5538696874254895,
+        0.8314136829271592,
+        0.5855031347325143
+      ]
+    },
+    {
+      "text": "1,616",
+      "box": [
+        0.7948762488440053,
+        0.6018059929207492,
+        0.8272167742683797,
+        0.6386121253630166
+      ]
+    },
+    {
+      "text": "12,455",
+      "box": [
+        0.7848264194594785,
+        0.6929470702848086,
+        0.8256386967329665,
+        0.7251713964555008
+      ]
+    },
+    {
+      "text": "2018",
+      "box": [
+        0.8749999996447327,
+        0.41463414648165053,
+        0.9011627909161429,
+        0.4425087104972386
+      ]
+    },
+    {
+      "text": "10,647",
+      "box": [
+        0.8923873632446989,
+        0.4596010856916172,
+        0.9288335668481119,
+        0.4951027469183481
+      ]
+    },
+    {
+      "text": "4,803",
+      "box": [
+        0.8982558140637402,
+        0.5087108012187349,
+        0.9287790695191088,
+        0.5400696864293488
+      ]
+    },
+    {
+      "text": "1,627",
+      "box": [
+        0.8996096688813479,
+        0.5535242324284515,
+        0.928878703067351,
+        0.5893329102496478
+      ]
+    },
+    {
+      "text": "1,130",
+      "box": [
+        0.8992782601098437,
+        0.5990664444143076,
+        0.9306397713896537,
+        0.6337547027702097
+      ]
+    },
+    {
+      "text": "211",
+      "box": [
+        0.9084302327311654,
+        0.6480836236368053,
+        0.9287790691874396,
+        0.6759581876523933
+      ]
+    },
+    {
+      "text": "18,418",
+      "box": [
+        0.8924418606823379,
+        0.6933797907788395,
+        0.9287790694109277,
+        0.7247386759894533
+      ]
+    },
+    {
+      "text": "Restructuring costs decreased by $2.2 million as a result of lower severance expenses, as our general and administrative cost reduction initiative came to its",
+      "box": [
+        0.08430232780303745,
+        0.7625968987259423,
+        0.9374999976317562,
+        0.7979094071537618
+      ]
+    },
+    {
+      "text": "conclusion as planned. Costs of closed restaurants and other increased by $3.8 million, primarily due to a $3.5 million charge recorded in 2019 related to the write-",
+      "box": [
+        0.05813952109177613,
+        0.7974806206708507,
+        0.938953502119464,
+        0.8327526127258713
+      ]
+    },
+    {
+      "text": "off of software development costs associated with a discontinued technology project. Gains on disposition of property and equipment, net, increased by $7.9",
+      "box": [
+        0.05813952448428832,
+        0.8362369336986957,
+        0.9375000102550543,
+        0.8675958189093096
+      ]
+    },
+    {
+      "text": "million, primarily due to a$5.7 million gain related to a sale of property and a$0.8 million gain related to an eminent domain transaction in 2019.",
+      "box": [
+        0.058139526206707606,
+        0.871080139877863,
+        0.8430232643490125,
+        0.9060077520051227
+      ]
+    },
+    {
+      "text": "Refer to Note 9, Impairment and Other Charges, Net, of the notes to the consolidated financial statements for additional information regarding these charges.",
+      "box": [
+        0.08430234845514448,
+        0.9302325584583886,
+        0.9287790467423312,
+        0.9651567939132141
+      ]
+    }
+  ],
+  "ocr_seconds": 0.754
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "0dbe4d05378cd2a3e3be41e7374e565d",
+  "document_id": "771fd661a72d5018797f3ea240571013",
+  "page": 1,
+  "image_path": "data/pages/test/771fd661a72d5018797f3ea240571013.png",
+  "question": "What is the total percentage net sales allocated under the 2019 Plan for Barry Litwin and Thomas Clark?",
+  "raw": "{\n  \"working\": \"From the first table, Barry Litwin's net sales weight is 20% and Thomas Clark's net sales weight is 0%. Total = 20 + 0 = 20.\",\n  \"answer\": 20,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "20",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 34.063,
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 2064,
+    "total_tokens": 2133,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

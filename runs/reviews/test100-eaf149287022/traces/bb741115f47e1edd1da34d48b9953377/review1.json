@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "f1657945be297ea55714732816537b16e3aa9d9ebe603291a64b648017f43f80",
+    "raw": "{\"status\": \"supported\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"252\", \"row\": \"Prepaid services\", \"column\": \"2018\", \"scale_quote\": \"in thousands\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"199\", \"row\": \"Prepaid bonds for German statutory costs\", \"column\": \"2018\", \"scale_quote\": \"in thousands\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"19\", \"row\": \"Prepaid insurance\", \"column\": \"2018\", \"scale_quote\": \"in thousands\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The top 3 prepaid expenses in 2018 are Prepaid services ($252), Prepaid bonds for German statutory costs ($199), and Prepaid insurance ($19). Their sum is $252 + $199 + $19 = $470 (in thousands).\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "252",
+          "row": "Prepaid services",
+          "column": "2018",
+          "scale_quote": "in thousands",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "199",
+          "row": "Prepaid bonds for German statutory costs",
+          "column": "2018",
+          "scale_quote": "in thousands",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "19",
+          "row": "Prepaid insurance",
+          "column": "2018",
+          "scale_quote": "in thousands",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The top 3 prepaid expenses in 2018 are Prepaid services ($252), Prepaid bonds for German statutory costs ($199), and Prepaid insurance ($19). Their sum is $252 + $199 + $19 = $470 (in thousands)."
+    },
+    "usage": {
+      "completion_tokens": 300,
+      "prompt_tokens": 2465,
+      "total_tokens": 2765,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 75.429,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 75.429,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

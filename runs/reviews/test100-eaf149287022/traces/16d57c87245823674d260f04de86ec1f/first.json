@@ -1,0 +1,61 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect",
+      "action": "inspect",
+      "box": [
+        77,
+        773,
+        477,
+        800
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect\",\n  \"action\": \"inspect\",\n  \"box\": [\n    77,\n    773,\n    477,\n    800\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 35.073,
+    "usage": {
+      "completion_tokens": 51,
+      "prompt_tokens": 2040,
+      "total_tokens": 2091,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    77,
+    773,
+    477,
+    800
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "d80ea6ee60a1b1f11e971791784d7d6c",
+    "page": 1,
+    "box": [
+      0.077,
+      0.773,
+      0.477,
+      0.8
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/16d57c87245823674d260f04de86ec1f/1.png",
+    "size_px": [
+      983,
+      87
+    ],
+    "sha256": "895a4fa652a444114c3ce3791ba240e02a965ea1ac48baab0648ed2ddec70f66",
+    "seconds": 0.006
+  },
+  "layout": [
+    {
+      "box": [
+        0.10365853647279544,
+        0.24999999994172495,
+        0.9979674795622263,
+        0.7045454544871794
+      ],
+      "text": "Our research and development labour resources increas"
+    }
+  ],
+  "ocr_seconds": 0.42
+}

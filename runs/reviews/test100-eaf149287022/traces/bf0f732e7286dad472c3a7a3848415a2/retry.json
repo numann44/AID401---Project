@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "28ea1825042a393371e0f7531c16bc20da1eb4978b009b0c4938cb6bb1153155",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 257, 1000, 587], \"reason\": \"The table heading '2019 Director Compensation Table' and the column headers 'Fees Earned or Paid in Cash ($)' are visible, but the unit '$' is not explicitly stated in the column header. The unit is implied by the context and the dollar amounts in the table. To verify the unit, I need to inspect the table heading and column headers more closely.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        257,
+        1000,
+        587
+      ],
+      "reason": "The table heading '2019 Director Compensation Table' and the column headers 'Fees Earned or Paid in Cash ($)' are visible, but the unit '$' is not explicitly stated in the column header. The unit is implied by the context and the dollar amounts in the table. To verify the unit, I need to inspect the table heading and column headers more closely."
+    },
+    "usage": {
+      "completion_tokens": 113,
+      "prompt_tokens": 2254,
+      "total_tokens": 2367,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 12.649,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    627
+  ]
+}

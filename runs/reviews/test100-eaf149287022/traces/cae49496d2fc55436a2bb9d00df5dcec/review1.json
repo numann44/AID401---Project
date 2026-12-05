@@ -1,0 +1,68 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "551,214",
+        "row_id": 11,
+        "value_id": 15,
+        "period_id": 14,
+        "column_id": 14,
+        "period": "2019",
+        "unit": "rate",
+        "scale_quote": "",
+        "scale_id": 4,
+        "scale": "percent"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "551,214",
+        "scale": "percent",
+        "unit": "rate",
+        "period": "2019",
+        "label": "RSAs Granted",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "number of shares, with a payout opportunity ranging from 0% to 120% of the target, depending on performance relative to",
+        "value_text": "551,214",
+        "region_id": "c68c48c1c5ac4c3bea669926f376a5facafd827d7d5fc63aab1149a4a6b0e83c"
+      }
+    ],
+    "prediction": [
+      "551214",
+      "percent"
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 38.521,
+  "judge": {
+    "request_sha256": "ea053bac7fb1d483e04da1b6bdc61d7c19771c128222acfcfda2c3d36c3b2f4b",
+    "raw": "{\"verdict\": \"insufficient_context\"}",
+    "parsed": {
+      "verdict": "insufficient_context"
+    },
+    "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 2293,
+      "total_tokens": 2304,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 38.521,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "551214",
+    "percent"
+  ],
+  "reason": "Another view is needed to see the source or disambiguate the question."
+}

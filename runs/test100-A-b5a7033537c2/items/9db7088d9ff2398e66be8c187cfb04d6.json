@@ -1,0 +1,24 @@
+{
+  "question_id": "9db7088d9ff2398e66be8c187cfb04d6",
+  "document_id": "8b1c7617ae16b63840f3cfc52ea82824",
+  "page": 1,
+  "image_path": "data/pages/test/8b1c7617ae16b63840f3cfc52ea82824.png",
+  "question": "What is the percentage change in Net earnings from operations from 2018 to 2019?",
+  "raw": "{\n  \"working\": \"((329013 - 157133) / 157133) * 100\",\n  \"answer\": 106.27,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "106.27",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 38.657,
+  "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 1863,
+    "total_tokens": 1926,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

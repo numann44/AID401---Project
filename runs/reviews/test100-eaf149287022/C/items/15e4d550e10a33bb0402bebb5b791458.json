@@ -1,0 +1,58 @@
+{
+  "question_id": "15e4d550e10a33bb0402bebb5b791458",
+  "document_id": "637fab7088ea6c78a5dba55f17e833bd",
+  "page": 1,
+  "image_path": "data/pages/test/637fab7088ea6c78a5dba55f17e833bd.png",
+  "question": "What was the total assets from AMER in 2018?",
+  "prediction": [
+    "645791",
+    ""
+  ],
+  "draft": [
+    "645791",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 210.446,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/15e4d550e10a33bb0402bebb5b791458/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.474999999999994
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/15e4d550e10a33bb0402bebb5b791458/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 57.356
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/15e4d550e10a33bb0402bebb5b791458/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 10.634
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/15e4d550e10a33bb0402bebb5b791458/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.742
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/15e4d550e10a33bb0402bebb5b791458/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 61.977
+    }
+  ]
+}

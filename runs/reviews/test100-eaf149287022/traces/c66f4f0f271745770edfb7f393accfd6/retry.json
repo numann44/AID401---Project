@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "cfcceebbd5abac0f99e7231e21e9c702bc378c09cc68e1447ba94535c0febcf2",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 263, 1000, 512], \"reason\": \"The table row 'Revenue' with column headings '2019' and '2018' is visible, but the unit '£m' is not explicitly shown in the table heading. The unit is stated in the table caption above the table, but the visual reader needs to inspect the table heading to verify the unit for the revenue data.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        263,
+        1000,
+        512
+      ],
+      "reason": "The table row 'Revenue' with column headings '2019' and '2018' is visible, but the unit '£m' is not explicitly shown in the table heading. The unit is stated in the table caption above the table, but the visual reader needs to inspect the table heading to verify the unit for the revenue data."
+    },
+    "usage": {
+      "completion_tokens": 108,
+      "prompt_tokens": 2039,
+      "total_tokens": 2147,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 11.833,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    14,
+    1000,
+    552
+  ]
+}

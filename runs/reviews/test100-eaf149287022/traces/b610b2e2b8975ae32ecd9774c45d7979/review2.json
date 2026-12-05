@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "17cad15f51ec2f7bb80588041004da3892a15bd5de810702fa29a44fd2891e54",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"105,639\", \"row\": \"Investor Relations\", \"column\": \"2019\", \"scale_quote\": \"Total Operating Expense 2019: 19,133,139\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"percent\"}, {\"kind\": \"prose\", \"printed\": \"245,386\", \"row\": \"Consultants\", \"column\": \"2019\", \"scale_quote\": \"Total Operating Expense 2019: 19,133,139\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"percent\"}, {\"kind\": \"prose\", \"printed\": \"19,133,139\", \"row\": \"Total Operating Expense\", \"column\": \"2019\", \"scale_quote\": \"Total Operating Expense 2019: 19,133,139\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The full-page draft is correct. The proportion of investor relations and consultants over the total operating expense in 2019 is 0.0183 percent, as calculated from the provided figures: (105,639 + 245,386) / 19,133,139 = 0.0183.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "105,639",
+          "row": "Investor Relations",
+          "column": "2019",
+          "scale_quote": "Total Operating Expense 2019: 19,133,139",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "percent"
+        },
+        {
+          "kind": "prose",
+          "printed": "245,386",
+          "row": "Consultants",
+          "column": "2019",
+          "scale_quote": "Total Operating Expense 2019: 19,133,139",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "percent"
+        },
+        {
+          "kind": "prose",
+          "printed": "19,133,139",
+          "row": "Total Operating Expense",
+          "column": "2019",
+          "scale_quote": "Total Operating Expense 2019: 19,133,139",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The full-page draft is correct. The proportion of investor relations and consultants over the total operating expense in 2019 is 0.0183 percent, as calculated from the provided figures: (105,639 + 245,386) / 19,133,139 = 0.0183."
+    },
+    "usage": {
+      "completion_tokens": 381,
+      "prompt_tokens": 3197,
+      "total_tokens": 3578,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 79.459,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 79.459,
+  "reason": "The visual reader requests additional source context."
+}

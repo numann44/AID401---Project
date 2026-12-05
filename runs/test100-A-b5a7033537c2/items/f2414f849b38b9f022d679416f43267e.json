@@ -1,0 +1,24 @@
+{
+  "question_id": "f2414f849b38b9f022d679416f43267e",
+  "document_id": "3b4fab3751ab73cfc1ab93765c36c584",
+  "page": 1,
+  "image_path": "data/pages/test/3b4fab3751ab73cfc1ab93765c36c584.png",
+  "question": "What was the change in the lease liability from 2018 to 2019?",
+  "raw": "{\n  \"working\": \"4295 - 278\",\n  \"answer\": 4017,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "4017",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 33.351,
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 1861,
+    "total_tokens": 1900,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

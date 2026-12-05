@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "2ea66437a2f25ce93d14469b330751520afbe5e270ab2dbe4a079760de0a8620",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"199\", \"row\": \"Net revenues\", \"column\": \"Variance in Dollars\", \"scale_quote\": \"In millions, except for percentages\", \"period\": \"Fiscal Year 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"prose\", \"printed\": \"199\", \"row\": \"Revenue increased $199 million\", \"column\": \"unknown\", \"scale_quote\": \"Revenue increased $199 million primarily due to...\", \"period\": \"Fiscal 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The increase in revenue is explicitly stated as $199 million in both the table under 'Variance in Dollars' for 'Net revenues' and in the prose text. The table shows the variance between fiscal years 2018 and 2017, and the prose confirms this figure as the net increase for fiscal 2018.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "199",
+          "row": "Net revenues",
+          "column": "Variance in Dollars",
+          "scale_quote": "In millions, except for percentages",
+          "period": "Fiscal Year 2018",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "prose",
+          "printed": "199",
+          "row": "Revenue increased $199 million",
+          "column": "unknown",
+          "scale_quote": "Revenue increased $199 million primarily due to...",
+          "period": "Fiscal 2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The increase in revenue is explicitly stated as $199 million in both the table under 'Variance in Dollars' for 'Net revenues' and in the prose text. The table shows the variance between fiscal years 2018 and 2017, and the prose confirms this figure as the net increase for fiscal 2018."
+    },
+    "usage": {
+      "completion_tokens": 254,
+      "prompt_tokens": 2770,
+      "total_tokens": 3024,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 60.898,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 60.898,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "e63c3ca35a5adac56ec87df2533752081d17986b80de592d9c5fdb58531fbb64",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"3,343\", \"row\": \"Dividend shares awarded\", \"column\": \"2019 Number\", \"scale_quote\": \"The number of options outstanding and exercisable as at 31 March was as follows:\",\"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"1,306\", \"row\": \"Dividend shares awarded\", \"column\": \"2018 Number\", \"scale_quote\": \"The number of options outstanding and exercisable as at 31 March was as follows:\", \"period\": \"2018\", \"unit\": \"shares\", \"scale\": \"unknown\"}], \"output_scale\": \"million\", \"observation\": \"The change in Dividend shares awarded in 2019 from 2018 is 2037 million, calculated as 3,343 minus 1,306.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "3,343",
+          "row": "Dividend shares awarded",
+          "column": "2019 Number",
+          "scale_quote": "The number of options outstanding and exercisable as at 31 March was as follows:",
+          "period": "2019",
+          "unit": "shares",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "1,306",
+          "row": "Dividend shares awarded",
+          "column": "2018 Number",
+          "scale_quote": "The number of options outstanding and exercisable as at 31 March was as follows:",
+          "period": "2018",
+          "unit": "shares",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The change in Dividend shares awarded in 2019 from 2018 is 2037 million, calculated as 3,343 minus 1,306."
+    },
+    "usage": {
+      "completion_tokens": 240,
+      "prompt_tokens": 2662,
+      "total_tokens": 2902,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 74.762,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 74.762,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

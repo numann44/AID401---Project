@@ -1,0 +1,92 @@
+{
+  "reading": {
+    "request_sha256": "2f20573409afb05e331556bc7a83e80199d9e63e4415b5dec5014b57971bfd50",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"50.7\", \"row\": \"Expected volatility\", \"column\": \"December 31, 2019\", \"scale_quote\": \"percent\", \"period\": \"December 31, 2019\", \"unit\": \"ratio\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"54.2\", \"row\": \"Expected volatility\", \"column\": \"December 31, 2018\", \"scale_quote\": \"percent\", \"period\": \"December 31, 2018\", \"unit\": \"ratio\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"2.25\", \"row\": \"Risk-free interest rate\", \"column\": \"December 31, 2019\", \"scale_quote\": \"percent\", \"period\": \"December 31, 2019\", \"unit\": \"ratio\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"2.72\", \"row\": \"Risk-free interest rate\", \"column\": \"December 31, 2018\", \"scale_quote\": \"percent\", \"period\": \"December 31, 2018\", \"unit\": \"ratio\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"4.77\", \"row\": \"Average expected life\", \"column\": \"December 31, 2019\", \"scale_quote\": \"year\", \"period\": \"December 31, 2019\", \"unit\": \"ratio\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"5.31\", \"row\": \"Average expected life\", \"column\": \"December 31, 2018\", \"scale_quote\": \"year\", \"period\": \"December 31, 2018\", \"unit\": \"ratio\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The table shows that the expected volatility as at December 31, 2019, is 50.7%.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "50.7",
+          "row": "Expected volatility",
+          "column": "December 31, 2019",
+          "scale_quote": "percent",
+          "period": "December 31, 2019",
+          "unit": "ratio",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "54.2",
+          "row": "Expected volatility",
+          "column": "December 31, 2018",
+          "scale_quote": "percent",
+          "period": "December 31, 2018",
+          "unit": "ratio",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "2.25",
+          "row": "Risk-free interest rate",
+          "column": "December 31, 2019",
+          "scale_quote": "percent",
+          "period": "December 31, 2019",
+          "unit": "ratio",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "2.72",
+          "row": "Risk-free interest rate",
+          "column": "December 31, 2018",
+          "scale_quote": "percent",
+          "period": "December 31, 2018",
+          "unit": "ratio",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "4.77",
+          "row": "Average expected life",
+          "column": "December 31, 2019",
+          "scale_quote": "year",
+          "period": "December 31, 2019",
+          "unit": "ratio",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "5.31",
+          "row": "Average expected life",
+          "column": "December 31, 2018",
+          "scale_quote": "year",
+          "period": "December 31, 2018",
+          "unit": "ratio",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table shows that the expected volatility as at December 31, 2019, is 50.7%."
+    },
+    "usage": {
+      "completion_tokens": 498,
+      "prompt_tokens": 2417,
+      "total_tokens": 2915,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 76.949,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The operation and number of selected source values disagree."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 76.949,
+  "reason": "The operation and number of selected source values disagree."
+}

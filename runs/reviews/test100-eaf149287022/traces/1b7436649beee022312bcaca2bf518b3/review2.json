@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "816c6fd281dce38cf4c0fe7f76cb7664b4c65a9f53644c9a853727a7714e5906",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2,594,261\", \"row\": \"Outstanding at the end of the period\", \"column\": \"2019 NUMBER\", \"scale_quote\": \"Outstanding at the end of the period\", \"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2,594,261\", \"row\": \"Outstanding at the end of the period\", \"column\": \"2019 NUMBER\", \"scale_quote\": \"Outstanding at the end of the period\", \"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2,594,261\", \"row\": \"Outstanding at the end of the period\", \"column\": \"2019 NUMBER\", \"scale_quote\": \"Outstanding at the end of the period\", \"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2,594,261\", \"row\": \"Outstanding at the end of the period\", \"column\": \"2019 NUMBER\", \"scale_quote\": \"Outstanding at the end of the period\", \"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2,594,261\", \"row\": \"Outstanding at the end of the period\", \"column\": \"2019 NUMBER\", \"scale_quote\": \"Outstanding at the end of the period\", \"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2,594,261\", \"row\": \"Outstanding at the end of the period\", \"column\": \"2019 NUMBER\", \"scale_quote\": \"Outstanding at the end of the period\", \"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2,594,261\", \"row\": \"Outstanding at the end of the period\", \"column\": \"2019 NUMBER\", \"scale_quote\": \"Outstanding at the end of the period\", \"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2,594,261\", \"row\": \"Outstanding at the",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2851,
+      "total_tokens": 3471,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 94.006,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 94.006,
+  "reason": "The visual reader requests additional source context."
+}

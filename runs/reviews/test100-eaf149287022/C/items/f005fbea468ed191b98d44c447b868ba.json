@@ -1,0 +1,58 @@
+{
+  "question_id": "f005fbea468ed191b98d44c447b868ba",
+  "document_id": "f5850c2764209f26fccf7923dd714ea4",
+  "page": 1,
+  "image_path": "data/pages/test/f5850c2764209f26fccf7923dd714ea4.png",
+  "question": "What was the increase in the research and development in 2018?",
+  "prediction": [
+    "19100000",
+    "thousand"
+  ],
+  "draft": [
+    "19100000",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 206.067,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/f005fbea468ed191b98d44c447b868ba/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 34.06400000000001
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/f005fbea468ed191b98d44c447b868ba/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 34.242
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/f005fbea468ed191b98d44c447b868ba/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 14.167
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/f005fbea468ed191b98d44c447b868ba/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.68
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/f005fbea468ed191b98d44c447b868ba/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 82.83
+    }
+  ]
+}

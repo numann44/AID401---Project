@@ -1,0 +1,37 @@
+{
+  "question_id": "9aa04f2968dfabe3144285c4bf9277f9",
+  "document_id": "24e23b5428ac97c8ae3cca76f5382437",
+  "page": 1,
+  "image_path": "data/pages/test/24e23b5428ac97c8ae3cca76f5382437.png",
+  "question": "What was the common stockholders, basic for Classes A and B Net income per weighted-average share attributable to VMware, Inc. common stockholders, basic for Classes A and B in Q2 2020?",
+  "prediction": [
+    "12.72",
+    ""
+  ],
+  "draft": [
+    "12.72",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 143.221,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/9aa04f2968dfabe3144285c4bf9277f9/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.652
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/9aa04f2968dfabe3144285c4bf9277f9/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 68.052
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "01b08155e7ac7669ff4b7268a48733b8",
+  "document_id": "f24fa8c4247731d58c943302291b95c4",
+  "page": 1,
+  "image_path": "data/pages/test/f24fa8c4247731d58c943302291b95c4.png",
+  "question": "How much is the core beginning balance as at June 30, 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Beginning balance' under 'Core' for the period '2019'.\",\n  \"answer\": 195956,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "195956",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 43.201,
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 2060,
+    "total_tokens": 2111,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

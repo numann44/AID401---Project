@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "e92aecfe0433759e31f5a1deb0a01938d932cbb613f46ad3a3064a16d0cd2ba2",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"20.84\", \"row\": \"Nonvested shares of RSUs at December 31, 2019\", \"column\": \"Weighted-Average Grant Date Fair Value\", \"scale_quote\": \"Weighted-Average Grant Date Fair Value\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"16.59\", \"row\": \"Nonvested shares of RSUs at December 31, 2018\", \"column\": \"Weighted-Average Grant Date Fair Value\", \"scale_quote\": \"Weighted-Average Grant Date Fair Value\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The change in Weighted-Average Grant Date Fair Value of Nonvested shares of RSUs from year ended December 31, 2018 to 2019 is 4.25, calculated as 20.84 - 16.59.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "20.84",
+          "row": "Nonvested shares of RSUs at December 31, 2019",
+          "column": "Weighted-Average Grant Date Fair Value",
+          "scale_quote": "Weighted-Average Grant Date Fair Value",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "16.59",
+          "row": "Nonvested shares of RSUs at December 31, 2018",
+          "column": "Weighted-Average Grant Date Fair Value",
+          "scale_quote": "Weighted-Average Grant Date Fair Value",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The change in Weighted-Average Grant Date Fair Value of Nonvested shares of RSUs from year ended December 31, 2018 to 2019 is 4.25, calculated as 20.84 - 16.59."
+    },
+    "usage": {
+      "completion_tokens": 276,
+      "prompt_tokens": 3387,
+      "total_tokens": 3663,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 67.448,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 67.448,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "4ffdfdab2107180788728fdb7a2bae64813675909175daf7069a1e568bb1a6ef",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 357, 1000, 762], \"reason\": \"The previous region is adequate except for a heading above it. The heading 'The provision for income taxes consists of the following (in millions):' is necessary to confirm the unit 'in millions' for the table below.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        357,
+        1000,
+        762
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The heading 'The provision for income taxes consists of the following (in millions):' is necessary to confirm the unit 'in millions' for the table below."
+    },
+    "usage": {
+      "completion_tokens": 80,
+      "prompt_tokens": 2464,
+      "total_tokens": 2544,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 12.992,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    802
+  ]
+}

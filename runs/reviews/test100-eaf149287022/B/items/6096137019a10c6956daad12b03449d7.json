@@ -1,0 +1,37 @@
+{
+  "question_id": "6096137019a10c6956daad12b03449d7",
+  "document_id": "fc2f2ae5ca42d41eacf2f01cd6a89fa4",
+  "page": 1,
+  "image_path": "data/pages/test/fc2f2ae5ca42d41eacf2f01cd6a89fa4.png",
+  "question": "What is the change in Depreciation and amortization between 2018 and 2019?",
+  "prediction": [
+    "8751",
+    "thousand"
+  ],
+  "draft": [
+    "8751",
+    "thousand"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 115.594,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/6096137019a10c6956daad12b03449d7/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 41.416
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/6096137019a10c6956daad12b03449d7/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 41.812
+    }
+  ]
+}

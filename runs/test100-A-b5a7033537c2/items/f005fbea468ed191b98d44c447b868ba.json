@@ -1,0 +1,24 @@
+{
+  "question_id": "f005fbea468ed191b98d44c447b868ba",
+  "document_id": "f5850c2764209f26fccf7923dd714ea4",
+  "page": 1,
+  "image_path": "data/pages/test/f5850c2764209f26fccf7923dd714ea4.png",
+  "question": "What was the increase in the research and development in 2018?",
+  "raw": "{\n  \"working\": \"The increase in research and development in 2018 is given directly in the text: 'Research and development expense increased by $19.1 million in 2018 compared to 2017.'\",\n  \"answer\": 19100000,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "19100000",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 40.084,
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 1856,
+    "total_tokens": 1938,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

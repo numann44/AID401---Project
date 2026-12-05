@@ -1,0 +1,37 @@
+{
+  "question_id": "9f8cf40f681b7cb032a8daf0a641f823",
+  "document_id": "6bcecf51179c59479764f84878ff238a",
+  "page": 1,
+  "image_path": "data/pages/test/6bcecf51179c59479764f84878ff238a.png",
+  "question": "How much did the costs of closed restaurants and other increased by from 2018 to 2019?",
+  "prediction": [
+    "3825",
+    "thousand"
+  ],
+  "draft": [
+    "3825",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 148.261,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/9f8cf40f681b7cb032a8daf0a641f823/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.378
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/9f8cf40f681b7cb032a8daf0a641f823/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 65.386
+    }
+  ]
+}

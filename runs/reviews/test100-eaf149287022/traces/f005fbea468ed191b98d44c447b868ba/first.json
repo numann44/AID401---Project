@@ -1,0 +1,79 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect",
+      "action": "inspect",
+      "box": [
+        24,
+        337,
+        974,
+        387
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect\",\n  \"action\": \"inspect\",\n  \"box\": [\n    24,\n    337,\n    974,\n    387\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 33.435,
+    "usage": {
+      "completion_tokens": 51,
+      "prompt_tokens": 1888,
+      "total_tokens": 1939,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    24,
+    337,
+    974,
+    387
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "f5850c2764209f26fccf7923dd714ea4",
+    "page": 1,
+    "box": [
+      0.024,
+      0.337,
+      0.974,
+      0.387
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/f005fbea468ed191b98d44c447b868ba/1.png",
+    "size_px": [
+      2150,
+      161
+    ],
+    "sha256": "0d81764dc37343c4794f9efb17a417143135c5e3a16ad932a717dd8fe109914a",
+    "seconds": 0.023
+  },
+  "layout": [
+    {
+      "box": [
+        -6.966084308873559e-11,
+        0.24999999545322926,
+        0.9665697673721995,
+        0.4814814769347108
+      ],
+      "text": "Research and development expense increased by $19.1 million in 2018 compared to 2017. The increase was primarily due to a $18.1 million increase in"
+    },
+    {
+      "box": [
+        -5.2611624617616886e-11,
+        0.499999995449357,
+        0.9985465115752955,
+        0.7307692352753239
+      ],
+      "text": "employee-related costs, which includes stock-based compensation, associated with our increased headcount from 159 employees as of December 31, 2017 to"
+    },
+    {
+      "box": [
+        -7.625224730703806e-11,
+        0.7499999954538805,
+        0.9912790696911896,
+        0.981481476935362
+      ],
+      "text": "229 employees as of December 31, 2018. The remaining increase was principally the result of a $2.9 million increase in hosting and software related cost to"
+    }
+  ],
+  "ocr_seconds": 0.606
+}

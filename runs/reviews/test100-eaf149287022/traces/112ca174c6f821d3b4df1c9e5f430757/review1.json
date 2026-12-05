@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "67dc51b13a76758c10a475583681ef00d4d0c2986c880cec307dd7604a614b62",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"66.8\", \"row\": \"Total\", \"column\": \"2019 $ million\", \"scale_quote\": \"Deferred income\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"69.6\", \"row\": \"Total\", \"column\": \"2018 $ million\", \"scale_quote\": \"Deferred income\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The total amount of deferred income in 2019 is explicitly stated in the table as 66.8 $ million, which matches the full-page draft.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "66.8",
+          "row": "Total",
+          "column": "2019 $ million",
+          "scale_quote": "Deferred income",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "69.6",
+          "row": "Total",
+          "column": "2018 $ million",
+          "scale_quote": "Deferred income",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The total amount of deferred income in 2019 is explicitly stated in the table as 66.8 $ million, which matches the full-page draft."
+    },
+    "usage": {
+      "completion_tokens": 192,
+      "prompt_tokens": 2436,
+      "total_tokens": 2628,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 52.458,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 52.458,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

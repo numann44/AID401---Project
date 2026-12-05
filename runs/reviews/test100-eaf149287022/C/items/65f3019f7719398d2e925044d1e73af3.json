@@ -1,0 +1,44 @@
+{
+  "question_id": "65f3019f7719398d2e925044d1e73af3",
+  "document_id": "c49bcea15896dba87eb972b0350e50d2",
+  "page": 1,
+  "image_path": "data/pages/test/c49bcea15896dba87eb972b0350e50d2.png",
+  "question": "What is the proportion of net income over gross margin of the company in 2017?",
+  "prediction": [
+    "0.603",
+    "percent"
+  ],
+  "draft": [
+    "0.603",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "no_new_region",
+  "calls": 4,
+  "seconds": 202.7,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/65f3019f7719398d2e925044d1e73af3/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 41.364999999999995
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/65f3019f7719398d2e925044d1e73af3/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 104.849
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/65f3019f7719398d2e925044d1e73af3/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 18.347
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "reading": {
+    "request_sha256": "66b24f45ad2fce8f95140b541552e501d878e11ce953e359ed6726858ccf5f24",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"5,803\", \"row\": \"Applications\", \"column\": \"July 27, 2019\", \"scale_quote\": \"in millions\", \"period\": \"July 27, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"5,803\", \"row\": \"Applications\", \"column\": \"July 27, 2019\", \"scale_quote\": \"in millions\", \"period\": \"July 27, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The table row labeled 'Applications' under 'Revenue' for the column 'July 27, 2019' explicitly states the value 5,803. The caption specifies the unit is 'in millions', so the revenue from Applications in 2019 was $5,803 million.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "5,803",
+          "row": "Applications",
+          "column": "July 27, 2019",
+          "scale_quote": "in millions",
+          "period": "July 27, 2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "5,803",
+          "row": "Applications",
+          "column": "July 27, 2019",
+          "scale_quote": "in millions",
+          "period": "July 27, 2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The table row labeled 'Applications' under 'Revenue' for the column 'July 27, 2019' explicitly states the value 5,803. The caption specifies the unit is 'in millions', so the revenue from Applications in 2019 was $5,803 million."
+    },
+    "usage": {
+      "completion_tokens": 252,
+      "prompt_tokens": 2821,
+      "total_tokens": 3073,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 62.888,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "5,803",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "July 27, 2019",
+        "label": "Applications",
+        "period_quote": "July 27, 2019",
+        "column": "July 27, 2019",
+        "scale_quote": "The following table presents revenue for groups of similar products and services (in millions):",
+        "value_text": "5,803",
+        "region_id": "36fbe4c8b8c5ac0d70a5fe4b2b4f38b2eb1002caba199f791700cbbc47fb49b3"
+      }
+    ],
+    "prediction": [
+      "5803",
+      "million"
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 62.888,
+  "candidate": [
+    "5803",
+    "million"
+  ],
+  "accepted": true,
+  "corroborated_draft": true
+}

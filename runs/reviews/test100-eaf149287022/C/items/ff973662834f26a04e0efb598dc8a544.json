@@ -1,0 +1,44 @@
+{
+  "question_id": "ff973662834f26a04e0efb598dc8a544",
+  "document_id": "18fcffb6cdd39b9830c130a53cbcc4f2",
+  "page": 1,
+  "image_path": "data/pages/test/18fcffb6cdd39b9830c130a53cbcc4f2.png",
+  "question": "What is the amount for  Balance as of June 30, 2017?",
+  "prediction": [
+    "9198",
+    "thousand"
+  ],
+  "draft": [
+    "9198",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "no_new_region",
+  "calls": 4,
+  "seconds": 199.42,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ff973662834f26a04e0efb598dc8a544/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.781
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ff973662834f26a04e0efb598dc8a544/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 86.562
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ff973662834f26a04e0efb598dc8a544/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 21.716
+    }
+  ]
+}

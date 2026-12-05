@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "c124143377c3f39eeba21e161671a3563a05923ef40677266d92d11defa02445",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 137, 1000, 240], \"reason\": \"The table heading '25. Deferred income' and its column headers '2019 $ million' and '2018 $ million' are needed to uniquely bind the value 66.8 to the correct row and period. The draft's value is correct but the previous region does not contain the table heading, which is necessary for unique identification.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        137,
+        1000,
+        240
+      ],
+      "reason": "The table heading '25. Deferred income' and its column headers '2019 $ million' and '2018 $ million' are needed to uniquely bind the value 66.8 to the correct row and period. The draft's value is correct but the previous region does not contain the table heading, which is necessary for unique identification."
+    },
+    "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 2199,
+      "total_tokens": 2309,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 14.626,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    355
+  ]
+}

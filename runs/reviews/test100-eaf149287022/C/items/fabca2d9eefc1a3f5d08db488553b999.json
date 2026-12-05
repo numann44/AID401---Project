@@ -1,0 +1,37 @@
+{
+  "question_id": "fabca2d9eefc1a3f5d08db488553b999",
+  "document_id": "e174d89f439baf00c66ab742d7c35752",
+  "page": 1,
+  "image_path": "data/pages/test/e174d89f439baf00c66ab742d7c35752.png",
+  "question": "What is the percentage change in the cash flows from operating activities from 2018 to 2019?",
+  "prediction": [
+    "-89.18",
+    "percent"
+  ],
+  "draft": [
+    "-89.18128653996102",
+    "percent"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 89.905,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/fabca2d9eefc1a3f5d08db488553b999/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.044999999999995
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/fabca2d9eefc1a3f5d08db488553b999/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 16.715
+    }
+  ]
+}

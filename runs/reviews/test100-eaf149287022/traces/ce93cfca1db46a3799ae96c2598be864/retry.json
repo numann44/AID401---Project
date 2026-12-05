@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "405d0f2e9a9cee132e47dec6db819295c9f40e4e6f644223198e91ffaa48cafe",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 283, 1000, 531], \"reason\": \"The previous region is adequate except for a heading above it. The table heading 'SUMMARY STATEMENTS OF FINANCIAL POSITION' is necessary to contextualize the data.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        283,
+        1000,
+        531
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The table heading 'SUMMARY STATEMENTS OF FINANCIAL POSITION' is necessary to contextualize the data."
+    },
+    "usage": {
+      "completion_tokens": 70,
+      "prompt_tokens": 2384,
+      "total_tokens": 2454,
+      "prompt_tokens_details": {
+        "cached_tokens": 1908
+      }
+    },
+    "seconds": 10.351,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    35,
+    1000,
+    571
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "97bd54f9e3a19194e08d60efcd8bacc6",
+  "document_id": "4bbe0a4d66c239a61db4574c14b7374c",
+  "page": 1,
+  "image_path": "data/pages/test/4bbe0a4d66c239a61db4574c14b7374c.png",
+  "question": "In fiscal year ended June 30, 2017, what is the percentage constitution of cash remuneration among the total compensation to the Board of directors?",
+  "prediction": [
+    "17.53",
+    "percent"
+  ],
+  "draft": [
+    "17.53",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 178.817,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/97bd54f9e3a19194e08d60efcd8bacc6/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.998000000000005
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/97bd54f9e3a19194e08d60efcd8bacc6/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 96.255
+    }
+  ]
+}

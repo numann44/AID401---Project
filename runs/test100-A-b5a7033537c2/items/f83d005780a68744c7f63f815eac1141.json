@@ -1,0 +1,24 @@
+{
+  "question_id": "f83d005780a68744c7f63f815eac1141",
+  "document_id": "6406863d7dd28b35452d7fda63aee1dc",
+  "page": 1,
+  "image_path": "data/pages/test/6406863d7dd28b35452d7fda63aee1dc.png",
+  "question": "What was the total income in 2017?",
+  "raw": "{\n  \"working\": \"From the 'Income before income taxes' table, the 'Total' row for 'Year Ended June 30, 2017' shows $2,596 (in thousands).\",\n  \"answer\": 2596,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "2596",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 41.114,
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 2052,
+    "total_tokens": 2125,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

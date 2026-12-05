@@ -1,0 +1,110 @@
+{
+  "reading": {
+    "request_sha256": "a8c3e098b91ffef8fc962f564b7c46e3a39619f7de5b5a0c5d3edba45c54793e",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"15,562\", \"row\": \"Total as of December 31,\", \"column\": \"2019\", \"scale_quote\": \"All figures in USD '000\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"8,960\", \"row\": \"Total as of December 31,\", \"column\": \"2018\", \"scale_quote\": \"All figures in USD '000\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The percentage change in total accrued liabilities from 2018 to 2019 is calculated as ((15562 - 8960) / 8960) * 100, which equals 73.67 percent.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "15,562",
+          "row": "Total as of December 31,",
+          "column": "2019",
+          "scale_quote": "All figures in USD '000",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "8,960",
+          "row": "Total as of December 31,",
+          "column": "2018",
+          "scale_quote": "All figures in USD '000",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The percentage change in total accrued liabilities from 2018 to 2019 is calculated as ((15562 - 8960) / 8960) * 100, which equals 73.67 percent."
+    },
+    "usage": {
+      "completion_tokens": 249,
+      "prompt_tokens": 2501,
+      "total_tokens": 2750,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 57.281,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "8,960",
+        "scale": "",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "Total as of December 31,",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "",
+        "value_text": "8,960",
+        "region_id": "594b1460f7f37893b69d689b1b774ec01917518d6a339728b558024fdac9a914"
+      },
+      {
+        "value": "15,562",
+        "scale": "",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Total as of December 31,",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "",
+        "value_text": "15,562",
+        "region_id": "594b1460f7f37893b69d689b1b774ec01917518d6a339728b558024fdac9a914"
+      }
+    ],
+    "operation": "percent_change",
+    "ordering": "Reordered the two verified annual values to match the direction in the question."
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 62.22,
+  "calculator": {
+    "ok": true,
+    "answer": "73.68",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "73.68",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "a73ba81acee2fde7986ed1b87dc7d093a5a3531698368a98a979b3e540f5b693",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2361,
+      "total_tokens": 2369,
+      "prompt_tokens_details": {
+        "cached_tokens": 1930
+      }
+    },
+    "seconds": 4.939,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "73.68",
+    "percent"
+  ],
+  "accepted": true
+}

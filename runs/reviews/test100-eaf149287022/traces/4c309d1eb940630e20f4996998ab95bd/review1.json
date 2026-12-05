@@ -1,0 +1,109 @@
+{
+  "reading": {
+    "request_sha256": "709f6132e88405f0969b54bb72661c499edd0b8f3e9b5bb8d4b2b70283ed0d37",
+    "raw": "{\"status\": \"supported\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"9,174\", \"row\": \"Total goodwill impairment and restructuring charges\", \"column\": \"2018\", \"scale_quote\": \"For the Year Ended December 31, (dollars in thousands)\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"9,170\", \"row\": \"Total goodwill impairment and restructuring charges\", \"column\": \"2017\", \"scale_quote\": \"For the Year Ended December 31, (dollars in thousands)\", \"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table row 'Total goodwill impairment and restructuring charges' shows $9,174 for 2018 and $9,170 for 2017. The text confirms these figures: 'A goodwill impairment charge of $9.2 million was recorded in 2018... a $8.4 million goodwill impairment charge was recorded in 2017... There were no restructuring charges incurred in the year ended December 31, 2018, compared to $0.8 million incurred in the year ended December 31, 2017.' The total for 2017 is $9,170 thousand and for 2018 is $9,174 thousand. Summing these gives 9170 + 9174 = 18344.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "9,174",
+          "row": "Total goodwill impairment and restructuring charges",
+          "column": "2018",
+          "scale_quote": "For the Year Ended December 31, (dollars in thousands)",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "9,170",
+          "row": "Total goodwill impairment and restructuring charges",
+          "column": "2017",
+          "scale_quote": "For the Year Ended December 31, (dollars in thousands)",
+          "period": "2017",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table row 'Total goodwill impairment and restructuring charges' shows $9,174 for 2018 and $9,170 for 2017. The text confirms these figures: 'A goodwill impairment charge of $9.2 million was recorded in 2018... a $8.4 million goodwill impairment charge was recorded in 2017... There were no restructuring charges incurred in the year ended December 31, 2018, compared to $0.8 million incurred in the year ended December 31, 2017.' The total for 2017 is $9,170 thousand and for 2018 is $9,174 thousand. Summing these gives 9170 + 9174 = 18344."
+    },
+    "usage": {
+      "completion_tokens": 377,
+      "prompt_tokens": 2653,
+      "total_tokens": 3030,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 75.559,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "9,174",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "Total goodwill impairment and restructuring charges",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(dollars in thousands)",
+        "value_text": "9,174",
+        "region_id": "ababa15aa202d0fb726536cc7c4972922a37f2b978e763ad6fd3619241b259be"
+      },
+      {
+        "value": "9,170",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2017",
+        "label": "Total goodwill impairment and restructuring charges",
+        "period_quote": "2017",
+        "column": "2017",
+        "scale_quote": "(dollars in thousands)",
+        "value_text": "9,170",
+        "region_id": "ababa15aa202d0fb726536cc7c4972922a37f2b978e763ad6fd3619241b259be"
+      }
+    ],
+    "operation": "sum"
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 81.498,
+  "calculator": {
+    "ok": true,
+    "answer": "18344",
+    "unit": "dollar",
+    "scale": "thousand",
+    "prediction": [
+      "18344",
+      "thousand"
+    ]
+  },
+  "judge": {
+    "request_sha256": "d396b4ad5c858d5a0f0ac3288dca78ea4fd6c7ef9e31e92556566c45da8a4ecc",
+    "raw": "{\"verdict\": \"insufficient_context\"}",
+    "parsed": {
+      "verdict": "insufficient_context"
+    },
+    "usage": {
+      "completion_tokens": 14,
+      "prompt_tokens": 2461,
+      "total_tokens": 2475,
+      "prompt_tokens_details": {
+        "cached_tokens": 2030
+      }
+    },
+    "seconds": 5.939,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "18344",
+    "thousand"
+  ],
+  "reason": "Another view is needed to see the source or disambiguate the question."
+}

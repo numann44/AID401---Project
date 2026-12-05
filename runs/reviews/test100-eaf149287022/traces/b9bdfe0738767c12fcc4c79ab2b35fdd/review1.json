@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "cbae86c786e0ab1334c08643b82b44ab71d566df024e88806c55e81a14b094c6",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"19,536,441\", \"row\": \"Total\", \"column\": \"Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights\", \"scale_quote\": \"Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights\", \"period\": \"August 31, 2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"19,536,441\", \"row\": \"Total\", \"column\": \"Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights\", \"scale_quote\": \"Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights\", \"period\": \"August 31, 2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The table row labeled 'Total' under the column 'Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights' explicitly states the value 19,536,441. This is the sum of all outstanding options, warrants, and rights across all plans as of August 31, 2019.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "19,536,441",
+          "row": "Total",
+          "column": "Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights",
+          "scale_quote": "Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights",
+          "period": "August 31, 2019",
+          "unit": "shares",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "19,536,441",
+          "row": "Total",
+          "column": "Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights",
+          "scale_quote": "Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights",
+          "period": "August 31, 2019",
+          "unit": "shares",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table row labeled 'Total' under the column 'Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights' explicitly states the value 19,536,441. This is the sum of all outstanding options, warrants, and rights across all plans as of August 31, 2019."
+    },
+    "usage": {
+      "completion_tokens": 315,
+      "prompt_tokens": 2740,
+      "total_tokens": 3055,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 65.71,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 65.71,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

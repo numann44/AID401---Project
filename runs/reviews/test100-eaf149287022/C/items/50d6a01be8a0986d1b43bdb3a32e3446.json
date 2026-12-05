@@ -1,0 +1,44 @@
+{
+  "question_id": "50d6a01be8a0986d1b43bdb3a32e3446",
+  "document_id": "a7dd7ece6cae1b2aefaa138af72df8ff",
+  "page": 1,
+  "image_path": "data/pages/test/a7dd7ece6cae1b2aefaa138af72df8ff.png",
+  "question": "What was the change in the Loss from discontinued operations from 2017 to 2018?",
+  "prediction": [
+    "-60921",
+    "thousand"
+  ],
+  "draft": [
+    "-60921",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "no_new_region",
+  "calls": 5,
+  "seconds": 153.631,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/50d6a01be8a0986d1b43bdb3a32e3446/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 33.595
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/50d6a01be8a0986d1b43bdb3a32e3446/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 69.115
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/50d6a01be8a0986d1b43bdb3a32e3446/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 11.823
+    }
+  ]
+}

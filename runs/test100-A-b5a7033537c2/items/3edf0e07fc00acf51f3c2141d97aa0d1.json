@@ -1,0 +1,24 @@
+{
+  "question_id": "3edf0e07fc00acf51f3c2141d97aa0d1",
+  "document_id": "2f35de3a90d60ef27c2036b3543fec53",
+  "page": 1,
+  "image_path": "data/pages/test/2f35de3a90d60ef27c2036b3543fec53.png",
+  "question": "What was the 2019 year-on-year percentage change in VAS revenues?",
+  "raw": "{\n  \"working\": \"The text states: 'Revenues from our VAS business increased by 13% year-on-year to RMB200 billion.'\",\n  \"answer\": 13,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "13",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 39.53,
+  "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 1958,
+    "total_tokens": 2011,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

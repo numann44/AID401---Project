@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "fa1223d22b2a9b5db842416e8c3cad3c277b18384d88798a711e036e23ad9dd3",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"4,055\", \"row\": \"Total stock-based compensation expense\", \"column\": \"Year Ended December 31, 2018\", \"scale_quote\": \"Stock-Based Compensation by Type of Award\", \"period\": \"Year Ended December 31, 2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"4,055\", \"row\": \"Total stock-based compensation expense\", \"column\": \"Year Ended December 31, 2018\", \"scale_quote\": \"Stock-Based Compensation by Type of Award\", \"period\": \"Year Ended December 31, 2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The table 'Stock-Based Compensation by Type of Award' explicitly states that the total stock-based compensation expense for the year ended December 31, 2018, was $4,055.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "4,055",
+          "row": "Total stock-based compensation expense",
+          "column": "Year Ended December 31, 2018",
+          "scale_quote": "Stock-Based Compensation by Type of Award",
+          "period": "Year Ended December 31, 2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "4,055",
+          "row": "Total stock-based compensation expense",
+          "column": "Year Ended December 31, 2018",
+          "scale_quote": "Stock-Based Compensation by Type of Award",
+          "period": "Year Ended December 31, 2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table 'Stock-Based Compensation by Type of Award' explicitly states that the total stock-based compensation expense for the year ended December 31, 2018, was $4,055."
+    },
+    "usage": {
+      "completion_tokens": 252,
+      "prompt_tokens": 2832,
+      "total_tokens": 3084,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 62.737,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 62.737,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

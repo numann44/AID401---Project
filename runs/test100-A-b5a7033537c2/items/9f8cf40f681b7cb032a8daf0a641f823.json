@@ -1,0 +1,24 @@
+{
+  "question_id": "9f8cf40f681b7cb032a8daf0a641f823",
+  "document_id": "6bcecf51179c59479764f84878ff238a",
+  "page": 1,
+  "image_path": "data/pages/test/6bcecf51179c59479764f84878ff238a.png",
+  "question": "How much did the costs of closed restaurants and other increased by from 2018 to 2019?",
+  "raw": "{\n  \"working\": \"8628 - 4803\",\n  \"answer\": 3825,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "3825",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 43.497,
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 2065,
+    "total_tokens": 2107,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

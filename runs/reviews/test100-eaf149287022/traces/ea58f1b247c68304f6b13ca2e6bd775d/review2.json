@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "985750de5cbb13159a6638de2f748f89adaeaddb8b1e8e10a8d6c977578a4f8b",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"3,343\", \"row\": \"Dividend shares awarded\", \"column\": \"2019 Number\", \"scale_quote\": \"The number of options outstanding and exercisable as at 31 March was as follows:\",\"period\": \"2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"1,306\", \"row\": \"Dividend shares awarded\", \"column\": \"2018 Number\", \"scale_quote\": \"The number of options outstanding and exercisable as at 31 March was as follows:\", \"period\": \"2018\", \"unit\": \"shares\", \"scale\": \"unknown\"}], \"output_scale\": \"million\", \"observation\": \"The full-page draft incorrectly states the change as 2037 million, which is not supported by the table. The table shows 3,343 shares in 2019 and 1,306 shares in 2018. The difference is 3,343 - 1,306 = 2,037 shares, not million. The unit is shares, not million shares. The draft's 'million' unit is incorrect. The correct answer is 2,037 shares, not 2037 million.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "3,343",
+          "row": "Dividend shares awarded",
+          "column": "2019 Number",
+          "scale_quote": "The number of options outstanding and exercisable as at 31 March was as follows:",
+          "period": "2019",
+          "unit": "shares",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "1,306",
+          "row": "Dividend shares awarded",
+          "column": "2018 Number",
+          "scale_quote": "The number of options outstanding and exercisable as at 31 March was as follows:",
+          "period": "2018",
+          "unit": "shares",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The full-page draft incorrectly states the change as 2037 million, which is not supported by the table. The table shows 3,343 shares in 2019 and 1,306 shares in 2018. The difference is 3,343 - 1,306 = 2,037 shares, not million. The unit is shares, not million shares. The draft's 'million' unit is incorrect. The correct answer is 2,037 shares, not 2037 million."
+    },
+    "usage": {
+      "completion_tokens": 318,
+      "prompt_tokens": 2731,
+      "total_tokens": 3049,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 81.395,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 81.395,
+  "reason": "The visual reader requests additional source context."
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "09f8e7f8b90ce69a0bd3f5acc3b75c2dbb9dbbf80bc3f97a47a13074b5b21380",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"42,432\", \"row\": \"Ending balances\", \"column\": \"2017\", \"scale_quote\": \"in thousands\", \"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"36,836\", \"row\": \"Ending balances\", \"column\": \"2018\", \"scale_quote\": \"in thousands\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The full-page draft's calculation is incorrect because it uses the 2018 ending balance as the base for percentage change, but the question asks for the percentage change from 2017 to 2018. The correct formula is ((new - old) / old) * 100, where new is the 2018 ending balance and old is the 2017 ending balance. The correct calculation is ((36,836 - 42,432) / 42,432) * 100 = -13.17%. The full-page draft's formula uses the 2018 ending balance as the old value, which is incorrect. The correct answer is -13.17 percent.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "42,432",
+          "row": "Ending balances",
+          "column": "2017",
+          "scale_quote": "in thousands",
+          "period": "2017",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "36,836",
+          "row": "Ending balances",
+          "column": "2018",
+          "scale_quote": "in thousands",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The full-page draft's calculation is incorrect because it uses the 2018 ending balance as the base for percentage change, but the question asks for the percentage change from 2017 to 2018. The correct formula is ((new - old) / old) * 100, where new is the 2018 ending balance and old is the 2017 ending balance. The correct calculation is ((36,836 - 42,432) / 42,432) * 100 = -13.17%. The full-page draft's formula uses the 2018 ending balance as the old value, which is incorrect. The correct answer is -13.17 percent."
+    },
+    "usage": {
+      "completion_tokens": 333,
+      "prompt_tokens": 2584,
+      "total_tokens": 2917,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 105.582,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 105.582,
+  "reason": "The visual reader requests additional source context."
+}

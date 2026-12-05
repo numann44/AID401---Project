@@ -1,0 +1,58 @@
+{
+  "question_id": "02d93b87f7211a93332d0df152b9f299",
+  "document_id": "0ad31a3d0f7aff9ffd4d3a6ebbcb40f1",
+  "page": 1,
+  "image_path": "data/pages/test/0ad31a3d0f7aff9ffd4d3a6ebbcb40f1.png",
+  "question": "What percentage of total Micron shareholders' equity contributing to total equity in 2019?",
+  "prediction": [
+    "0.9756",
+    "percent"
+  ],
+  "draft": [
+    "0.9756",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Another view is needed to see the source or disambiguate the question.",
+  "calls": 6,
+  "seconds": 265.49,
+  "tools_used": 5,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/02d93b87f7211a93332d0df152b9f299/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.975
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/02d93b87f7211a93332d0df152b9f299/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 98.551
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/02d93b87f7211a93332d0df152b9f299/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 9.685
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/02d93b87f7211a93332d0df152b9f299/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.7819999999999999
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/02d93b87f7211a93332d0df152b9f299/review2.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 78.569
+    }
+  ]
+}

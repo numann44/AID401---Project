@@ -1,0 +1,24 @@
+{
+  "question_id": "96befaa0c44ad3b87b7ae3ecbebecc15",
+  "document_id": "054153aec5a8b7066b1083f3ec3515ed",
+  "page": 1,
+  "image_path": "data/pages/test/054153aec5a8b7066b1083f3ec3515ed.png",
+  "question": "What was the target allocation for Equity Securities in 2020?",
+  "raw": "{\n  \"working\": \"Read the row 'Equity securities' under the column 'Target Allocations' for the year '2020'.\",\n  \"answer\": 13,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "13",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 39.219,
+  "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 2055,
+    "total_tokens": 2109,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

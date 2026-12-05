@@ -1,0 +1,37 @@
+{
+  "question_id": "db7c302d1e4c5bd19dba0aa072dddfb8",
+  "document_id": "dba93cc78c71186db1facefa72346cd5",
+  "page": 1,
+  "image_path": "data/pages/test/dba93cc78c71186db1facefa72346cd5.png",
+  "question": "What was the cost of internally-developed software in 2019?",
+  "prediction": [
+    "6500",
+    "thousand"
+  ],
+  "draft": [
+    "6500",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 155.655,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/db7c302d1e4c5bd19dba0aa072dddfb8/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 35.901999999999994
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/db7c302d1e4c5bd19dba0aa072dddfb8/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 76.017
+    }
+  ]
+}

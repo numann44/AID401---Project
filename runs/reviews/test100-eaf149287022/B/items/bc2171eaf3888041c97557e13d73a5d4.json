@@ -1,0 +1,37 @@
+{
+  "question_id": "bc2171eaf3888041c97557e13d73a5d4",
+  "document_id": "0e9c79da0db8e0e9f5e58f9c2bdf6bb8",
+  "page": 1,
+  "image_path": "data/pages/test/0e9c79da0db8e0e9f5e58f9c2bdf6bb8.png",
+  "question": "What is the total revenue earned in both 2017 and 2018?",
+  "prediction": [
+    "485257",
+    "thousand"
+  ],
+  "draft": [
+    "485257",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 152.445,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bc2171eaf3888041c97557e13d73a5d4/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 41.928999999999995
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bc2171eaf3888041c97557e13d73a5d4/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 74.298
+    }
+  ]
+}

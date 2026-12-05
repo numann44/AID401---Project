@@ -1,0 +1,37 @@
+{
+  "question_id": "167d6179bc67cd2b7a926872c516ac2e",
+  "document_id": "78442b3ac80feaa89e377fd7f73c1c2b",
+  "page": 1,
+  "image_path": "data/pages/test/78442b3ac80feaa89e377fd7f73c1c2b.png",
+  "question": "What was the percentage change in Other in 2019 from 2018?",
+  "prediction": [
+    "114.89",
+    "percent"
+  ],
+  "draft": [
+    "114.76",
+    "percent"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 4,
+  "seconds": 141.581,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/167d6179bc67cd2b7a926872c516ac2e/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.038999999999994
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/167d6179bc67cd2b7a926872c516ac2e/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 62.277
+    }
+  ]
+}

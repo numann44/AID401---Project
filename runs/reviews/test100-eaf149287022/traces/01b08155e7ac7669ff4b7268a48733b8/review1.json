@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "a9fdec1493cc00244f6fa3709a4407350df42e05cbfefa70726673bfecc93288",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"195,956\", \"row\": \"Beginning balance\", \"column\": \"2019\", \"scale_quote\": \"The carrying amount of goodwill for the fiscal years ended June 30, 2019 and 2018, by reportable segments, is as follows:\",\"period\": \"June 30, 2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"195,956\", \"row\": \"Beginning balance\", \"column\": \"2018\", \"scale_quote\": \"The carrying amount of goodwill for the fiscal years ended June 30, 2019 and 2018, by reportable segments, is as follows:\", \"period\": \"June 30, 2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The table shows the beginning balance for Core goodwill as $195,956 for both 2019 and 2018. The requested value is explicitly stated in the table for the 2019 period.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "195,956",
+          "row": "Beginning balance",
+          "column": "2019",
+          "scale_quote": "The carrying amount of goodwill for the fiscal years ended June 30, 2019 and 2018, by reportable segments, is as follows:",
+          "period": "June 30, 2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "195,956",
+          "row": "Beginning balance",
+          "column": "2018",
+          "scale_quote": "The carrying amount of goodwill for the fiscal years ended June 30, 2019 and 2018, by reportable segments, is as follows:",
+          "period": "June 30, 2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table shows the beginning balance for Core goodwill as $195,956 for both 2019 and 2018. The requested value is explicitly stated in the table for the 2019 period."
+    },
+    "usage": {
+      "completion_tokens": 295,
+      "prompt_tokens": 2460,
+      "total_tokens": 2755,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 61.277,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 61.277,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

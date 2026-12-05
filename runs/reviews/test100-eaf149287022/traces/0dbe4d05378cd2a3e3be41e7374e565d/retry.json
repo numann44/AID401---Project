@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "59ac1d03c059662fdbb7f50326eefc204e15647372fbeea5a25c15b836cdbcc4",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 153, 1000, 248], \"reason\": \"The table heading 'Net Sales (%)' is needed to confirm the column context for the percentage weights shown in the table.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        153,
+        1000,
+        248
+      ],
+      "reason": "The table heading 'Net Sales (%)' is needed to confirm the column context for the percentage weights shown in the table."
+    },
+    "usage": {
+      "completion_tokens": 60,
+      "prompt_tokens": 2421,
+      "total_tokens": 2481,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 12.573,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    462
+  ]
+}

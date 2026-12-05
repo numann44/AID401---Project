@@ -1,0 +1,24 @@
+{
+  "question_id": "82a48abedc1e5cfed2abad3c9a10ae56",
+  "document_id": "5e5f8b76df669b1a32df3074c2c551be",
+  "page": 1,
+  "image_path": "data/pages/test/5e5f8b76df669b1a32df3074c2c551be.png",
+  "question": "What was the maximum group operating profit in 2019? ",
+  "raw": "{\n  \"working\": \"Read the row 'Group operating profit (£m)' and column '2019 maximum' in the table 'How we performed'. The value is 283.8.\",\n  \"answer\": 283.8,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "283.8",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 41.788,
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 1855,
+    "total_tokens": 1924,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

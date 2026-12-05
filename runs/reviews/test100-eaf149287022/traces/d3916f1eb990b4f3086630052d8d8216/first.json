@@ -1,0 +1,304 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        87,
+        137,
+        912,
+        197
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    87,\n    137,\n    912,\n    197\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 33.048,
+    "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 1888,
+      "total_tokens": 1941,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    272
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "36d1468e2be20ccc765f76c712ed5e1e",
+    "page": 1,
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      0.272
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/d3916f1eb990b4f3086630052d8d8216/1.png",
+    "size_px": [
+      2262,
+      871
+    ],
+    "sha256": "5782073d923c8e7184f3c0331b83ab20e8bc96df8d2fde2f9c7c18f50baadf3d",
+    "seconds": 0.06
+  },
+  "layout": [
+    {
+      "text": "TABLE OF CONTENTS",
+      "box": [
+        0.09593022993909743,
+        0.06766055026120021,
+        0.22819767681962355,
+        0.10206421998597082
+      ]
+    },
+    {
+      "text": "otrinsic value is calculated as the difference between the per-share market price of our common stock on the last trading day of",
+      "box": [
+        0.10416666106068276,
+        0.1290322574390046,
+        0.9083333385204806,
+        0.18279569952224084
+      ]
+    },
+    {
+      "text": "2019, which was $3.80 and the exercise price of the options. For options exercised, the intrinsic value is the difference between",
+      "box": [
+        0.09593023500317122,
+        0.1811320748558095,
+        0.9011627881226452,
+        0.22641509494533518
+      ]
+    },
+    {
+      "text": "market price and the exercise price on the date of exercise. We received cash proceeds of $816 and $135 from stock options",
+      "box": [
+        0.0959302237006363,
+        0.23018867831685974,
+        0.9026162877824776,
+        0.2717889909785469
+      ]
+    },
+    {
+      "text": "exercised in 2019 and 2018, respectively. The total intrinsic value of options exercised was $2,473 and $46 during the years ended",
+      "box": [
+        0.09593023499851228,
+        0.2752293570427735,
+        0.9011627881179862,
+        0.321100916675801
+      ]
+    },
+    {
+      "text": "December 31, 2019 and 2018, respectively.",
+      "box": [
+        0.09583333042671723,
+        0.3118279563343791,
+        0.3625000024899494,
+        0.36582568732444765
+      ]
+    },
+    {
+      "text": "Stock-based compensation expense is included in general and administrative expense for each period as follows:",
+      "box": [
+        0.09738372775691201,
+        0.3962264141652725,
+        0.7805232488354654,
+        0.4380733938139676
+      ]
+    },
+    {
+      "text": "Stock-Based Compensation by Type of Award",
+      "box": [
+        0.09738371678617434,
+        0.4905660380474892,
+        0.33575581796702925,
+        0.5207547166489553
+      ]
+    },
+    {
+      "text": "Stock options",
+      "box": [
+        0.09722210874825761,
+        0.5360719681967052,
+        0.18186485125264393,
+        0.5788760912614989
+      ]
+    },
+    {
+      "text": "RSUs",
+      "box": [
+        0.09732739056698438,
+        0.5920705694861089,
+        0.13523074876337446,
+        0.630570939721727
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.6540697676680604,
+        0.5358490571756322,
+        0.6656976740761258,
+        0.5735849043338017
+      ]
+    },
+    {
+      "text": "Total stock-based compensation expense",
+      "box": [
+        0.09712231271592722,
+        0.6398851385246481,
+        0.35046273281912677,
+        0.6964773098699302
+      ]
+    },
+    {
+      "text": "Year Ended",
+      "box": [
+        0.6802325568919737,
+        0.45642201798335824,
+        0.7441860476172203,
+        0.48679245247317715
+      ]
+    },
+    {
+      "text": "December 31, 2019",
+      "box": [
+        0.6627906973499742,
+        0.49056603802927756,
+        0.7630813954950235,
+        0.5207547166307438
+      ]
+    },
+    {
+      "text": "2,756",
+      "box": [
+        0.7325581392300538,
+        0.5358490555890808,
+        0.7703488373751031,
+        0.5773584914002547
+      ]
+    },
+    {
+      "text": "955",
+      "box": [
+        0.7441860467139095,
+        0.5886792460607094,
+        0.7688953485688602,
+        0.626415093218879
+      ]
+    },
+    {
+      "text": "3,711",
+      "box": [
+        0.7325581403567514,
+        0.6452830196823707,
+        0.7688953477765541,
+        0.6830188668405403
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.7834302326815612,
+        0.5358490571756322,
+        0.7936046508940201,
+        0.5735849043338017
+      ]
+    },
+    {
+      "text": "Year Ended",
+      "box": [
+        0.8081395336344698,
+        0.45642201798252247,
+        0.8720930243597164,
+        0.4867924524723414
+      ]
+    },
+    {
+      "text": "December 31, 2018",
+      "box": [
+        0.7906976741106148,
+        0.4905660380352286,
+        0.8909883722556641,
+        0.5207547166366948
+      ]
+    },
+    {
+      "text": "2,926",
+      "box": [
+        0.860465116007417,
+        0.5358490574350663,
+        0.8982558141524664,
+        0.5735849045932357
+      ]
+    },
+    {
+      "text": "1,129",
+      "box": [
+        0.8616737527254862,
+        0.5890722646114704,
+        0.8972537646616099,
+        0.6297573277198623
+      ]
+    },
+    {
+      "text": "4,055",
+      "box": [
+        0.8604651159742398,
+        0.6452830197351072,
+        0.8982558141192891,
+        0.6830188668932767
+      ]
+    },
+    {
+      "text": "As of December 31, 2019, there was $4,801 of unrecognized stock-based compensation expense related to unvested employee stock",
+      "box": [
+        0.097383723218087,
+        0.728211009298794,
+        0.9026162763375609,
+        0.7740825689318216
+      ]
+    },
+    {
+      "text": "options and $1,882 of unrecognized stock-based compensation expense related to unvested RSUS. These costs are expected to be",
+      "box": [
+        0.09593023499366826,
+        0.7773584899508578,
+        0.9011627881131422,
+        0.8226415100403834
+      ]
+    },
+    {
+      "text": "recognized over a weighted-average period of 2.13 and 2.33 years, respectively.",
+      "box": [
+        0.09593022620271212,
+        0.8222477069343336,
+        0.5828488434040273,
+        0.8681192665673612
+      ]
+    },
+    {
+      "text": "The fair value of each option grant was estimated on the date of grant using the Black-Scholes option pricing model using the",
+      "box": [
+        0.09593022368110127,
+        0.8943396220254918,
+        0.9026162877629426,
+        0.9396226421150176
+      ]
+    },
+    {
+      "text": "following weighted average assumptions:",
+      "box": [
+        0.09593022777077245,
+        0.9433962254773351,
+        0.3517441906717589,
+        0.9850917437085083
+      ]
+    }
+  ],
+  "ocr_seconds": 0.669
+}

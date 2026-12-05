@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "9f3cadddbdd13a8696931d80ab703666ae1f63d8b94cc5584892e81e91150c02",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 27, 1000, 475], \"reason\": \"The previous region is adequate except for a heading above it. The table heading 'Years Ended December 31' and the column labels '2019' and '2018' are necessary to contextualize the data. The unit caption is not visible in the provided region, but the table structure and values are sufficient to verify the calculation.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        27,
+        1000,
+        475
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The table heading 'Years Ended December 31' and the column labels '2019' and '2018' are necessary to contextualize the data. The unit caption is not visible in the provided region, but the table structure and values are sufficient to verify the calculation."
+    },
+    "usage": {
+      "completion_tokens": 107,
+      "prompt_tokens": 2571,
+      "total_tokens": 2678,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 17.833,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    515
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "970e2a116a1849c1728cb2441c777d6eac6368e2c2d46a3e243521fa6f5496ad",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"20.84\", \"row\": \"Nonvested shares of RSUs at December 31, 2019\", \"column\": \"Weighted-Average Grant Date Fair Value\", \"scale_quote\": \"A summary of the RSU transactions for the year ended December 31, 2019 are as follows (number of shares in millions):\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"16.59\", \"row\": \"Nonvested shares of RSUs at December 31, 2018\", \"column\": \"Weighted-Average Grant Date Fair Value\", \"scale_quote\": \"A summary of the RSU transactions for the year ended December 31, 2019 are as follows (number of shares in millions):\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The change in Weighted-Average Grant Date Fair Value of Nonvested shares of RSUs from year ended December 31, 2018 to 2019 is 20.84 - 16.59 = 4.25.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "20.84",
+          "row": "Nonvested shares of RSUs at December 31, 2019",
+          "column": "Weighted-Average Grant Date Fair Value",
+          "scale_quote": "A summary of the RSU transactions for the year ended December 31, 2019 are as follows (number of shares in millions):",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "16.59",
+          "row": "Nonvested shares of RSUs at December 31, 2018",
+          "column": "Weighted-Average Grant Date Fair Value",
+          "scale_quote": "A summary of the RSU transactions for the year ended December 31, 2019 are as follows (number of shares in millions):",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The change in Weighted-Average Grant Date Fair Value of Nonvested shares of RSUs from year ended December 31, 2018 to 2019 is 20.84 - 16.59 = 4.25."
+    },
+    "usage": {
+      "completion_tokens": 328,
+      "prompt_tokens": 2777,
+      "total_tokens": 3105,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 64.156,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 64.156,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,58 @@
+{
+  "question_id": "d9b81db920283c307bd37d6000baafcb",
+  "document_id": "1424e718ab72e7d0bc792bbed0f42df6",
+  "page": 1,
+  "image_path": "data/pages/test/1424e718ab72e7d0bc792bbed0f42df6.png",
+  "question": "What was the average cable expenditure?",
+  "prediction": [
+    "1291",
+    "million"
+  ],
+  "draft": [
+    "1291",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 226.864,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/d9b81db920283c307bd37d6000baafcb/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.979000000000006
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/d9b81db920283c307bd37d6000baafcb/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 62.672
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/d9b81db920283c307bd37d6000baafcb/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 12.742
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/d9b81db920283c307bd37d6000baafcb/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.624
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/d9b81db920283c307bd37d6000baafcb/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 64.506
+    }
+  ]
+}

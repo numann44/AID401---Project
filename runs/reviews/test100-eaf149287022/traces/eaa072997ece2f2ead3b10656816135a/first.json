@@ -1,0 +1,277 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        77,
+        487,
+        917,
+        563
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    77,\n    487,\n    917,\n    563\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 40.046,
+    "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 2086,
+      "total_tokens": 2139,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    337,
+    1000,
+    638
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "ee44ebe80ff15b86e094557050dc6306",
+    "page": 1,
+    "box": [
+      0.0,
+      0.337,
+      1.0,
+      0.638
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/eaa072997ece2f2ead3b10656816135a/1.png",
+    "size_px": [
+      2473,
+      964
+    ],
+    "sha256": "2c95a706a27b661fae1c8cee4ed789a3e9ae214ed57efd8f7a7252ad8ce954ea",
+    "seconds": 0.037
+  },
+  "layout": [
+    {
+      "text": "On February 1, 2019, the Board of Directors authorized a stock repurchase program with a maxımum dollar limit of 923,000 in",
+      "box": [
+        0.07499997676573861,
+        -1.8155588143997647e-10,
+        0.916666689484261,
+        0.05319148951692543
+      ]
+    },
+    {
+      "text": "stock repurchases, which replaced the previous authorized plan that was approved by our Board of Directors in April 2015. During",
+      "box": [
+        0.07988281350024058,
+        0.03592401215077301,
+        0.9201052084388521,
+        0.09826851179418583
+      ]
+    },
+    {
+      "text": "the year ended December 31, 2019 we purchased 420,770 shares for approximately $11,746, of which $566 was repurchased under",
+      "box": [
+        0.07994184089074755,
+        0.09701492451242144,
+        0.9215116473466388,
+        0.14211618327704456
+      ]
+    },
+    {
+      "text": "the previous plan and $11,180 was repurchased under the most recent board-authorized share repurchase program. During the year",
+      "box": [
+        0.07990351232607232,
+        0.14142439886205493,
+        0.9200891973566402,
+        0.1983019862081754
+      ]
+    },
+    {
+      "text": "ended December 31, 2018 we purchased 342,100 shares for $9,440 under the previous authorized plan. Approximately $13,820",
+      "box": [
+        0.07994184448922097,
+        0.19398340229323507,
+        0.9200581556881902,
+        0.24626865604753034
+      ]
+    },
+    {
+      "text": "was available for future purchases.",
+      "box": [
+        0.0798071551342312,
+        0.24393291060985067,
+        0.3112166458691241,
+        0.2932917019453404
+      ]
+    },
+    {
+      "text": "A roll forward of common shares outstanding is as follows:",
+      "box": [
+        0.07988001611001713,
+        0.3277628559678568,
+        0.4709978120866113,
+        0.378056707163386
+      ]
+    },
+    {
+      "text": "Balance at beginning of the year",
+      "box": [
+        0.08430232290296054,
+        0.5298507458635529,
+        0.257267444345652,
+        0.5674273856641984
+      ]
+    },
+    {
+      "text": "Repurchases",
+      "box": [
+        0.0958953933485486,
+        0.5890895324436727,
+        0.16282553666324015,
+        0.6235970346077615
+      ]
+    },
+    {
+      "text": "Restricted stock unit issuances",
+      "box": [
+        0.09447674652955455,
+        0.6452282166425852,
+        0.2572674381797478,
+        0.6794605817878134
+      ]
+    },
+    {
+      "text": "Balance at end of period",
+      "box": [
+        0.08430232416569045,
+        0.7052238801652742,
+        0.21511628052274126,
+        0.7427385885140985
+      ]
+    },
+    {
+      "text": "NOTE 16 - Stock-Based Compensation",
+      "box": [
+        0.07985828980243248,
+        0.797264333532963,
+        0.36346613660448635,
+        0.8445539483884642
+      ]
+    },
+    {
+      "text": "As of December 31,",
+      "box": [
+        0.7572674419281966,
+        0.41390041550246726,
+        0.8691860462924914,
+        0.45149253767142383
+      ]
+    },
+    {
+      "text": "2019",
+      "box": [
+        0.7456229736381007,
+        0.4737741238377047,
+        0.774725863418378,
+        0.5038378163025728
+      ]
+    },
+    {
+      "text": "32,750,727",
+      "box": [
+        0.7484906082481809,
+        0.5292964708785409,
+        0.8096489264863738,
+        0.5714497976807749
+      ]
+    },
+    {
+      "text": "(420,770)",
+      "box": [
+        0.7601744176104227,
+        0.5895522381098103,
+        0.8139534892425058,
+        0.6305970154695155
+      ]
+    },
+    {
+      "text": "142,449",
+      "box": [
+        0.7645348833279519,
+        0.6492537308971915,
+        0.8095930235082884,
+        0.6865671645008186
+      ]
+    },
+    {
+      "text": "32,472,406",
+      "box": [
+        0.7485206139106586,
+        0.7049688591051996,
+        0.8096189208240422,
+        0.7465236781093691
+      ]
+    },
+    {
+      "text": "2018",
+      "box": [
+        0.8517441865078893,
+        0.47388059702496377,
+        0.8808139528739953,
+        0.5037313431164344
+      ]
+    },
+    {
+      "text": "32,938,466",
+      "box": [
+        0.8546160413409188,
+        0.5294688151021012,
+        0.9157327957232135,
+        0.5675461101759309
+      ]
+    },
+    {
+      "text": "(342,100)",
+      "box": [
+        0.8662567017459852,
+        0.5893584938360393,
+        0.9200805074108372,
+        0.6307907597548186
+      ]
+    },
+    {
+      "text": "154,361",
+      "box": [
+        0.8705745612485906,
+        0.6450480966100999,
+        0.9157626478423295,
+        0.6870414554279325
+      ]
+    },
+    {
+      "text": "32,750,727",
+      "box": [
+        0.854651163076608,
+        0.7052238799255578,
+        0.9156976739873454,
+        0.746268657285263
+      ]
+    },
+    {
+      "text": "At December 31, 2019, we had five stock-based compensation plans: the Non-Employee Directors' Stock Retirement Plan",
+      "box": [
+        0.07989006773045425,
+        0.8749375288486512,
+        0.9201120679388718,
+        0.9359462315185467
+      ]
+    },
+    {
+      "text": "(\"Directors' Plan\"), the 2004 Omnibus Long-Term Incentive Plan (\"2004 Plan'), the 2009 Omnibus Equity and Performance",
+      "box": [
+        0.07990574858009007,
+        0.9284183147188462,
+        0.9200910388804641,
+        0.9855806332057365
+      ]
+    }
+  ],
+  "ocr_seconds": 0.653
+}

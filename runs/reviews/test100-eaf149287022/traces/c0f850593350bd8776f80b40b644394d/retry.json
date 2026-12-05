@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "52a6f39fd255c4d26bc0a4cdc0980501273e08a24dab72c487e3c9594e3b011d",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 177, 1000, 452], \"reason\": \"The previous region contains the table data but lacks the explicit unit caption for the percentages. The heading 'All figures in thousands of USD except share data' is visible above the table, which confirms the scale for the values. However, to verify the percentage calculation, we need to ensure the unit is correctly interpreted for the ratio. The heading is sufficient to bind the values to their scale, but the unit for the percentage (percent) is not explicitly stated in the table or its heading. Therefore, inspecting the table heading is necessary to confirm the context and unit for the calculation.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        177,
+        1000,
+        452
+      ],
+      "reason": "The previous region contains the table data but lacks the explicit unit caption for the percentages. The heading 'All figures in thousands of USD except share data' is visible above the table, which confirms the scale for the values. However, to verify the percentage calculation, we need to ensure the unit is correctly interpreted for the ratio. The heading is sufficient to bind the values to their scale, but the unit for the percentage (percent) is not explicitly stated in the table or its heading. Therefore, inspecting the table heading is necessary to confirm the context and unit for the calculation."
+    },
+    "usage": {
+      "completion_tokens": 152,
+      "prompt_tokens": 2470,
+      "total_tokens": 2622,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 22.363,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    492
+  ]
+}

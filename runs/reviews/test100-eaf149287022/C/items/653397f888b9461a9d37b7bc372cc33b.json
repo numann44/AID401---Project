@@ -1,0 +1,58 @@
+{
+  "question_id": "653397f888b9461a9d37b7bc372cc33b",
+  "document_id": "42e150a81c12286dac3083899a6488b1",
+  "page": 1,
+  "image_path": "data/pages/test/42e150a81c12286dac3083899a6488b1.png",
+  "question": "What is the percentage difference from 2018 to 2019 for Property and equipment, net values expressed as a percentage to Accumulated depreciation and amortization?",
+  "prediction": [
+    "4.43",
+    "percent"
+  ],
+  "draft": [
+    "4.43",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "No calculator call remains.",
+  "calls": 6,
+  "seconds": 231.426,
+  "tools_used": 5,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/653397f888b9461a9d37b7bc372cc33b/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.038
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/653397f888b9461a9d37b7bc372cc33b/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 66.462
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/653397f888b9461a9d37b7bc372cc33b/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 16.837
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/653397f888b9461a9d37b7bc372cc33b/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.871
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/653397f888b9461a9d37b7bc372cc33b/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 67.07
+    }
+  ]
+}

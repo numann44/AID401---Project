@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "7b43e0d1954c1949856abc8ac15ba0a2791a05bec172ba208bd08b926c8f9bf6",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [73, 97, 1000, 365], \"reason\": \"The table heading and unit caption are necessary to correctly interpret the table values. The text confirms the increase is $122.8 million, which corresponds to 122,800 (in thousands). The table values are in thousands, so the difference is 122,800, not 122,800,000. The heading and unit are required to bind the values correctly.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        73,
+        97,
+        1000,
+        365
+      ],
+      "reason": "The table heading and unit caption are necessary to correctly interpret the table values. The text confirms the increase is $122.8 million, which corresponds to 122,800 (in thousands). The table values are in thousands, so the difference is 122,800, not 122,800,000. The heading and unit are required to bind the values correctly."
+    },
+    "usage": {
+      "completion_tokens": 126,
+      "prompt_tokens": 2455,
+      "total_tokens": 2581,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 15.8,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    405
+  ]
+}

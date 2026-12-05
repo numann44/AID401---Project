@@ -1,0 +1,58 @@
+{
+  "question_id": "16dc9955cb35073dea8cd55be34d3991",
+  "document_id": "7618a93f40fbba431a7543cb1587330e",
+  "page": 1,
+  "image_path": "data/pages/test/7618a93f40fbba431a7543cb1587330e.png",
+  "question": "What is the percentage change in total accrued liabilities in 2018 and 2019?",
+  "prediction": [
+    "73.68",
+    "percent"
+  ],
+  "draft": [
+    "73.67",
+    "percent"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 6,
+  "seconds": 204.935,
+  "tools_used": 5,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/16dc9955cb35073dea8cd55be34d3991/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.92999999999999
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/16dc9955cb35073dea8cd55be34d3991/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 50.938
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/16dc9955cb35073dea8cd55be34d3991/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 10.776
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/16dc9955cb35073dea8cd55be34d3991/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.519
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/16dc9955cb35073dea8cd55be34d3991/review2.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 62.22
+    }
+  ]
+}

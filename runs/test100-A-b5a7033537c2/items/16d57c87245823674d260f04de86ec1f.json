@@ -1,0 +1,24 @@
+{
+  "question_id": "16d57c87245823674d260f04de86ec1f",
+  "document_id": "d80ea6ee60a1b1f11e971791784d7d6c",
+  "page": 1,
+  "image_path": "data/pages/test/d80ea6ee60a1b1f11e971791784d7d6c.png",
+  "question": "What is the research and development labour resources as of fiscal year 2019?",
+  "raw": "{\n  \"working\": \"The text states: 'Our research and development labour resources increased by 336 employees, from 3,331 employees at June 30, 2018 to 3,667 employees at June 30, 2019.'\",\n  \"answer\": 3667,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "3667",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 46.685,
+  "usage": {
+    "completion_tokens": 87,
+    "prompt_tokens": 2008,
+    "total_tokens": 2095,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

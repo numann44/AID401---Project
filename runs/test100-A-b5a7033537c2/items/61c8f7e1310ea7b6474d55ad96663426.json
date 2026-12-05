@@ -1,0 +1,24 @@
+{
+  "question_id": "61c8f7e1310ea7b6474d55ad96663426",
+  "document_id": "7e62b89cf422f05ff74518a253efd066",
+  "page": 1,
+  "image_path": "data/pages/test/7e62b89cf422f05ff74518a253efd066.png",
+  "question": "What is the percentage increase / (decrease) in Tax fees from 2018 to 2019?",
+  "raw": "{\n  \"working\": \"((3943 - 4304) / 4304) * 100\",\n  \"answer\": -8.3,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "-8.3",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 39.569,
+  "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 2066,
+    "total_tokens": 2120,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

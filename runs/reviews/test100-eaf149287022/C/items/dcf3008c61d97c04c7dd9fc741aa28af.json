@@ -1,0 +1,58 @@
+{
+  "question_id": "dcf3008c61d97c04c7dd9fc741aa28af",
+  "document_id": "39b64d6ba35c2776887244237e544c22",
+  "page": 1,
+  "image_path": "data/pages/test/39b64d6ba35c2776887244237e544c22.png",
+  "question": "What was the revenue from AMER for Aerospace/Defense?",
+  "prediction": [
+    "317558",
+    "thousand"
+  ],
+  "draft": [
+    "317558",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 225.841,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/dcf3008c61d97c04c7dd9fc741aa28af/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.303
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/dcf3008c61d97c04c7dd9fc741aa28af/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 63.375
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/dcf3008c61d97c04c7dd9fc741aa28af/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 13.908
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/dcf3008c61d97c04c7dd9fc741aa28af/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.7709999999999999
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/dcf3008c61d97c04c7dd9fc741aa28af/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 68.645
+    }
+  ]
+}

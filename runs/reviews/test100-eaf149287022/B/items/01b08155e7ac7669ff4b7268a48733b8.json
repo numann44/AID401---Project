@@ -1,0 +1,37 @@
+{
+  "question_id": "01b08155e7ac7669ff4b7268a48733b8",
+  "document_id": "f24fa8c4247731d58c943302291b95c4",
+  "page": 1,
+  "image_path": "data/pages/test/f24fa8c4247731d58c943302291b95c4.png",
+  "question": "How much is the core beginning balance as at June 30, 2019?",
+  "prediction": [
+    "195956",
+    ""
+  ],
+  "draft": [
+    "195956",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 141.875,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/01b08155e7ac7669ff4b7268a48733b8/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.397
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/01b08155e7ac7669ff4b7268a48733b8/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 61.277
+    }
+  ]
+}

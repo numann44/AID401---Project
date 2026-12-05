@@ -1,0 +1,37 @@
+{
+  "question_id": "9123da58f13c1c8bef77a49ea2a56b65",
+  "document_id": "8c030fa477c7b599077d076bcb5b0e13",
+  "page": 1,
+  "image_path": "data/pages/test/8c030fa477c7b599077d076bcb5b0e13.png",
+  "question": "What is the value of trade payables in 2019?",
+  "prediction": [
+    "3486",
+    "thousand"
+  ],
+  "draft": [
+    "3486",
+    "thousand"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 2,
+  "seconds": 75.414,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/9123da58f13c1c8bef77a49ea2a56b65/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 33.385000000000005
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/9123da58f13c1c8bef77a49ea2a56b65/review1.json",
+      "kind": "review",
+      "calls": 0,
+      "tools": 0,
+      "seconds": 0.0
+    }
+  ]
+}

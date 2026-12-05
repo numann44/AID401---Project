@@ -1,0 +1,8 @@
+{
+  "split": "test100",
+  "policy_sha256": "8d10986153085f8b879c141c21a7340af9eebaaada39614a1f33f251b989bb7a",
+  "manifest_sha256": "c19caa58f8a73fd9635d2c72c2423ea211ad5bbe68c95143198ba3881b79b5b7",
+  "questions": 100,
+  "comparison_sha256": "df22924438a41db0b08af9fd48d534e7ad869c50623a93d172a709b3c52be1a6",
+  "results": "runs/reviews/test100-eaf149287022/results.md"
+}

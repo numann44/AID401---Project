@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "e7032df66db76d0b6c5d7a7edeb35fef0d6e48f335a5738f7c4251a17ea840fe",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 287, 1000, 575], \"reason\": \"The table heading and unit caption are visible and correctly bound to the data. The previous region is adequate except for the heading above it, which is part of the table structure.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        287,
+        1000,
+        575
+      ],
+      "reason": "The table heading and unit caption are visible and correctly bound to the data. The previous region is adequate except for the heading above it, which is part of the table structure."
+    },
+    "usage": {
+      "completion_tokens": 71,
+      "prompt_tokens": 2433,
+      "total_tokens": 2504,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 11.729,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    615
+  ]
+}

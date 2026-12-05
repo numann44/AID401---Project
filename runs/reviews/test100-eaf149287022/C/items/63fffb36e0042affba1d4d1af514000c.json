@@ -1,0 +1,44 @@
+{
+  "question_id": "63fffb36e0042affba1d4d1af514000c",
+  "document_id": "1c66f3ce250aa12c64b054c72423134d",
+  "page": 1,
+  "image_path": "data/pages/test/1c66f3ce250aa12c64b054c72423134d.png",
+  "question": "What was the accrued running costs in 2018?",
+  "prediction": [
+    "42212",
+    ""
+  ],
+  "draft": [
+    "42212",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "no_new_region",
+  "calls": 4,
+  "seconds": 156.24,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/63fffb36e0042affba1d4d1af514000c/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 33.556999999999995
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/63fffb36e0042affba1d4d1af514000c/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 62.0
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/63fffb36e0042affba1d4d1af514000c/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 18.061
+    }
+  ]
+}

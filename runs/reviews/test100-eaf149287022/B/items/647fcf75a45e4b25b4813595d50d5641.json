@@ -1,0 +1,37 @@
+{
+  "question_id": "647fcf75a45e4b25b4813595d50d5641",
+  "document_id": "1bcc157b8f0fb5225f4f574489e4c8a1",
+  "page": 1,
+  "image_path": "data/pages/test/1bcc157b8f0fb5225f4f574489e4c8a1.png",
+  "question": "What is the percentage change in Net recognized amounts of identifiable assets acquired and liabilities assumed between 2018 and 2019?",
+  "prediction": [
+    "-584",
+    "thousand"
+  ],
+  "draft": [
+    "-584",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 183.493,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/647fcf75a45e4b25b4813595d50d5641/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 44.538
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/647fcf75a45e4b25b4813595d50d5641/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 112.846
+    }
+  ]
+}

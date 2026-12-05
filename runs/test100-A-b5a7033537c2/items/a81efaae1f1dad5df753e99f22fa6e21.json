@@ -1,0 +1,24 @@
+{
+  "question_id": "a81efaae1f1dad5df753e99f22fa6e21",
+  "document_id": "dbab56c6c9ced463d8eb498d67c8bc9c",
+  "page": 1,
+  "image_path": "data/pages/test/dbab56c6c9ced463d8eb498d67c8bc9c.png",
+  "question": "What is Gregory S. Clark's base salary?",
+  "raw": "{\n  \"working\": \"Read the row for Gregory S. Clark and the column for Base Salary. The value is 1,000,000.\",\n  \"answer\": 1000000,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "1000000",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 44.097,
+  "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 2000,
+    "total_tokens": 2060,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

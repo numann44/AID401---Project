@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "1cfc11114e99f959e5ee10e0d00f9db7840f54425fb0aae9e8091acb60ab0d3b",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"472,841\", \"row\": \"Sales and marketing\", \"column\": \"2019\", \"scale_quote\": \"in thousands, except percentages\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"350,069\", \"row\": \"Sales and marketing\", \"column\": \"2018\", \"scale_quote\": \"in thousands, except percentages\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table row 'Sales and marketing' shows $472,841 in 2019 and $350,069 in 2018. The text confirms the increase was $122.8 million, which is $122,800,000. The table figures are in thousands, so 472,841 - 350,069 = 122,772, which is $122.772 million. The text says $122.8 million, which is a rounding difference. The table is the primary source for the exact value.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "472,841",
+          "row": "Sales and marketing",
+          "column": "2019",
+          "scale_quote": "in thousands, except percentages",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "350,069",
+          "row": "Sales and marketing",
+          "column": "2018",
+          "scale_quote": "in thousands, except percentages",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table row 'Sales and marketing' shows $472,841 in 2019 and $350,069 in 2018. The text confirms the increase was $122.8 million, which is $122,800,000. The table figures are in thousands, so 472,841 - 350,069 = 122,772, which is $122.772 million. The text says $122.8 million, which is a rounding difference. The table is the primary source for the exact value."
+    },
+    "usage": {
+      "completion_tokens": 316,
+      "prompt_tokens": 2652,
+      "total_tokens": 2968,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 63.558,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 63.558,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

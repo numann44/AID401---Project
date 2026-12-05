@@ -1,0 +1,110 @@
+{
+  "reading": {
+    "request_sha256": "370d094eb45246c2a199d8d818054fd2606abc8792253b1c62252f315cd81b83",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"1,472\", \"row\": \"Other\", \"column\": \"2019\", \"scale_quote\": \"in thousands\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"685\", \"row\": \"Other\", \"column\": \"2018\", \"scale_quote\": \"in thousands\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The percentage change in Other from 2018 to 2019 is calculated as ((1472 - 685) / 685) * 100 = 114.76%.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "1,472",
+          "row": "Other",
+          "column": "2019",
+          "scale_quote": "in thousands",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "685",
+          "row": "Other",
+          "column": "2018",
+          "scale_quote": "in thousands",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The percentage change in Other from 2018 to 2019 is calculated as ((1472 - 685) / 685) * 100 = 114.76%."
+    },
+    "usage": {
+      "completion_tokens": 214,
+      "prompt_tokens": 2769,
+      "total_tokens": 2983,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 57.475,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "685",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "Other",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(in thousands)",
+        "value_text": "685",
+        "region_id": "8cdc7b6e317a5f1f142a4d89393943aae02b18ce944daabb70990ea1056f3df3"
+      },
+      {
+        "value": "1,472",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Other",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(in thousands)",
+        "value_text": "1,472",
+        "region_id": "8cdc7b6e317a5f1f142a4d89393943aae02b18ce944daabb70990ea1056f3df3"
+      }
+    ],
+    "operation": "percent_change",
+    "ordering": "Reordered the two verified annual values to match the direction in the question."
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 62.277,
+  "calculator": {
+    "ok": true,
+    "answer": "114.89",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "114.89",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "7e87992cbcf297aaa22442fc9495b43f1ff9483851ff7b3efe0f3b94253fa2cc",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2423,
+      "total_tokens": 2431,
+      "prompt_tokens_details": {
+        "cached_tokens": 2011
+      }
+    },
+    "seconds": 4.802,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "114.89",
+    "percent"
+  ],
+  "accepted": true
+}

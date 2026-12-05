@@ -1,0 +1,27 @@
+{
+  "decision": {
+    "request_sha256": "cb96ef0f0ed1e107fe1ef1209000cf8745b6c7b6a1fe7d149a0272e20c293c75",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 237, 1000, 522], \"reason\": \"The previous region is adequate, but to verify the change calculation and ensure the unit is correctly captured, a new region encompassing the entire table and its headings is needed. This will allow for a complete verification of the values and their context.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        237,
+        1000,
+        522
+      ],
+      "reason": "The previous region is adequate, but to verify the change calculation and ensure the unit is correctly captured, a new region encompassing the entire table and its headings is needed. This will allow for a complete verification of the values and their context."
+    },
+    "usage": {
+      "completion_tokens": 84,
+      "prompt_tokens": 2250,
+      "total_tokens": 2334,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 11.823,
+    "finish_reason": "stop"
+  },
+  "box": null
+}

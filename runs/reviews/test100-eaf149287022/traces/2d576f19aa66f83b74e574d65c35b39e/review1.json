@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "58ceb661bb79529c8527f2ac4d68f29c3b70248ce5bab69b2e452f80c2430ecb",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"26,936\", \"row\": \"Investing activities\", \"column\": \"2019\", \"scale_quote\": \"($ in millions)\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"4,913\", \"row\": \"Investing activities\", \"column\": \"2018\", \"scale_quote\": \"($ in millions)\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"percent\", \"observation\": \"The table shows that cash used in investing activities was $26,936 million in 2019 and $4,913 million in 2018. The percentage change is calculated as (26,936 - 4,913) / 4,913 * 100% = 448.3% increase.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "26,936",
+          "row": "Investing activities",
+          "column": "2019",
+          "scale_quote": "($ in millions)",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "4,913",
+          "row": "Investing activities",
+          "column": "2018",
+          "scale_quote": "($ in millions)",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table shows that cash used in investing activities was $26,936 million in 2019 and $4,913 million in 2018. The percentage change is calculated as (26,936 - 4,913) / 4,913 * 100% = 448.3% increase."
+    },
+    "usage": {
+      "completion_tokens": 252,
+      "prompt_tokens": 2990,
+      "total_tokens": 3242,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 75.735,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 75.735,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

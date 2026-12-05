@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "cc09b918a2a7e8a41d255198250c312c9657fc776584804678e78fdd82bb4c13",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"99,700\", \"row\": \"Balance outstanding\", \"column\": \"2019\", \"scale_quote\": \"Balance outstanding\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"50,000\", \"row\": \"Balance outstanding\", \"column\": \"2018\", \"scale_quote\": \"Balance outstanding\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The full-page draft incorrectly states the change as 49700 percent. The correct change is 49,700 dollars, which is a 99.4% increase from 50,000 to 99,700. The draft's calculation '99,700 - 50,000' is correct for the absolute change, but the draft's answer format is wrong. The requested output is a percentage change, not an absolute change. The correct percentage change is (99,700 - 50,000) / 50,000 * 100% = 99.4%. The draft's answer '49700 percent' is incorrect. The correct answer is 99.4 percent.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "99,700",
+          "row": "Balance outstanding",
+          "column": "2019",
+          "scale_quote": "Balance outstanding",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "50,000",
+          "row": "Balance outstanding",
+          "column": "2018",
+          "scale_quote": "Balance outstanding",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The full-page draft incorrectly states the change as 49700 percent. The correct change is 49,700 dollars, which is a 99.4% increase from 50,000 to 99,700. The draft's calculation '99,700 - 50,000' is correct for the absolute change, but the draft's answer format is wrong. The requested output is a percentage change, not an absolute change. The correct percentage change is (99,700 - 50,000) / 50,000 * 100% = 99.4%. The draft's answer '49700 percent' is incorrect. The correct answer is 99.4 percent."
+    },
+    "usage": {
+      "completion_tokens": 338,
+      "prompt_tokens": 1236,
+      "total_tokens": 1574,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 49.012,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 49.012,
+  "reason": "The visual reader requests additional source context."
+}

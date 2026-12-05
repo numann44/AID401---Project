@@ -1,0 +1,24 @@
+{
+  "question_id": "ea58f1b247c68304f6b13ca2e6bd775d",
+  "document_id": "790963ba224a130ff826ff5bdf30e860",
+  "page": 1,
+  "image_path": "data/pages/test/790963ba224a130ff826ff5bdf30e860.png",
+  "question": "What was the change in Dividend shares awarded in 2019 from 2018?",
+  "raw": "{\n  \"working\": \"3,343 - 1,306\",\n  \"answer\": 2037,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "2037",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 21.444,
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 1862,
+    "total_tokens": 1907,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "e198d6dc9f95e12d962246c0c5fe5c3f",
+  "document_id": "20bc91c9ad7a9d9909a1c533b1bd59d2",
+  "page": 1,
+  "image_path": "data/pages/test/20bc91c9ad7a9d9909a1c533b1bd59d2.png",
+  "question": "What is the general and administrative expenses for year ended 2019 ?",
+  "raw": "{\n  \"working\": \"Read the row 'General and administrative' under 'Years ended December 31,' for the column '2019'. The value is $178,934 (in thousands).\",\n  \"answer\": 178934,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "178934",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 43.647,
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 2056,
+    "total_tokens": 2131,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

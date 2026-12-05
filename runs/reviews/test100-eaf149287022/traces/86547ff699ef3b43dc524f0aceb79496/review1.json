@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "c2d29b07bdac13deff693fac5f21b43f675d8bd3d0db8d21e70285220a745db7",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"6,726\", \"row\": \"Plan settlement\", \"column\": \"Net periodic pension cost\", \"scale_quote\": \"thousand\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"prose\", \"printed\": \"6.7\", \"row\": \"pension settlement charge\", \"column\": \"unknown\", \"scale_quote\": \"million\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"thousand\", \"observation\": \"The table row 'Plan settlement' under 'Net periodic pension cost' shows the value 6,726, which is explicitly labeled as 'thousand' in the context of the table. The prose text confirms the value is $6.7 million, which is equivalent to 6,700 thousand. The table value of 6,726 thousand is a more precise figure than the prose value of $6.7 million, suggesting the table is the authoritative source. The table value is therefore the correct answer.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "6,726",
+          "row": "Plan settlement",
+          "column": "Net periodic pension cost",
+          "scale_quote": "thousand",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "prose",
+          "printed": "6.7",
+          "row": "pension settlement charge",
+          "column": "unknown",
+          "scale_quote": "million",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table row 'Plan settlement' under 'Net periodic pension cost' shows the value 6,726, which is explicitly labeled as 'thousand' in the context of the table. The prose text confirms the value is $6.7 million, which is equivalent to 6,700 thousand. The table value of 6,726 thousand is a more precise figure than the prose value of $6.7 million, suggesting the table is the authoritative source. The table value is therefore the correct answer."
+    },
+    "usage": {
+      "completion_tokens": 274,
+      "prompt_tokens": 2583,
+      "total_tokens": 2857,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 60.705,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 60.705,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

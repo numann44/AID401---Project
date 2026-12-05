@@ -1,0 +1,90 @@
+{
+  "reading": {
+    "request_sha256": "f3bb51c14f0724ecaf5deed881db20f937d89749d2deac24126e35dfb42845d9",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"12\", \"row\": \"unrecognized compensation cost\", \"column\": \"net of estimated forfeitures\", \"scale_quote\": \"million\", \"period\": \"January 3, 2020\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"prose\", \"printed\": \"12\", \"row\": \"unrecognized compensation cost\", \"column\": \"net of estimated forfeitures\", \"scale_quote\": \"million\", \"period\": \"January 3, 2020\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The text explicitly states: 'As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures.' This is a direct read of the value as stated in the sentence.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "12",
+          "row": "unrecognized compensation cost",
+          "column": "net of estimated forfeitures",
+          "scale_quote": "million",
+          "period": "January 3, 2020",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "prose",
+          "printed": "12",
+          "row": "unrecognized compensation cost",
+          "column": "net of estimated forfeitures",
+          "scale_quote": "million",
+          "period": "January 3, 2020",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The text explicitly states: 'As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures.' This is a direct read of the value as stated in the sentence."
+    },
+    "usage": {
+      "completion_tokens": 216,
+      "prompt_tokens": 615,
+      "total_tokens": 831,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 24.167,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "12",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "January 3, 2020",
+        "label": "As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures, which",
+        "period_quote": "As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures, which",
+        "column": "",
+        "scale_quote": "As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures, which",
+        "value_text": "As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures, which",
+        "region_id": "52227c02a35ea57588161edb30a87f896287f5f40b06dddafccfbbe4e1e1a63a"
+      }
+    ],
+    "prediction": [
+      "12",
+      "million"
+    ]
+  },
+  "calls": 2,
+  "tools": 0,
+  "seconds": 28.718,
+  "judge": {
+    "request_sha256": "62d7480aa580e9461c51bdc09be1a1c7816c5c298b78aa9946ddff056df0cfd7",
+    "raw": "{\"verdict\": \"insufficient_context\"}",
+    "parsed": {
+      "verdict": "insufficient_context"
+    },
+    "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 647,
+      "total_tokens": 658,
+      "prompt_tokens_details": {
+        "cached_tokens": 277
+      }
+    },
+    "seconds": 4.551,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "12",
+    "million"
+  ],
+  "reason": "Another view is needed to see the source or disambiguate the question."
+}

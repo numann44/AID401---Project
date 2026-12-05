@@ -1,0 +1,37 @@
+{
+  "question_id": "82a48abedc1e5cfed2abad3c9a10ae56",
+  "document_id": "5e5f8b76df669b1a32df3074c2c551be",
+  "page": 1,
+  "image_path": "data/pages/test/5e5f8b76df669b1a32df3074c2c551be.png",
+  "question": "What was the maximum group operating profit in 2019? ",
+  "prediction": [
+    "283.8",
+    "million"
+  ],
+  "draft": [
+    "283.8",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 139.311,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/82a48abedc1e5cfed2abad3c9a10ae56/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 35.232000000000006
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/82a48abedc1e5cfed2abad3c9a10ae56/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 62.291
+    }
+  ]
+}

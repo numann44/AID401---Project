@@ -1,0 +1,358 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        55,
+        553,
+        935,
+        667
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    55,\n    553,\n    935,\n    667\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 35.929,
+    "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 2113,
+      "total_tokens": 2166,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    403,
+    1000,
+    742
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "8bf3df18a086f04608ee6da57046af30",
+    "page": 1,
+    "box": [
+      0.0,
+      0.403,
+      1.0,
+      0.742
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/4bdef511635af0081cac39f9fdbded24/1.png",
+    "size_px": [
+      2473,
+      1086
+    ],
+    "sha256": "c8816a8e6345bc9345fdda73a787a098e5f10b57502ace64052d281a6c39133b",
+    "seconds": 0.038
+  },
+  "layout": [
+    {
+      "box": [
+        0.05813953359185805,
+        1.7385282102821975e-10,
+        0.13808139649535126,
+        0.020257827061514022
+      ],
+      "text": "Stock Opuons"
+    },
+    {
+      "box": [
+        0.05813952448653816,
+        0.059602649794278095,
+        0.937500010257304,
+        0.09602648927204194
+      ],
+      "text": "The number of options outstanding at December 31, 2018 was0.3 million at a weighted average exercise price of $6.41 per option, of which 0.3 million options"
+    },
+    {
+      "box": [
+        0.059593012857116434,
+        0.09576427297548584,
+        0.9389534986278825,
+        0.12913907340288933
+      ],
+      "text": "were exercised at a weighted average exercise price of $6.37 per option during the year ended December 31, 2019. There were an insignificant number of options"
+    },
+    {
+      "box": [
+        0.058104344107069224,
+        0.1247569285037119,
+        0.9360873201832617,
+        0.16721295298274375
+      ],
+      "text": "outstanding as of December 31, 2019, at a weighted average exercise price of $8.19 per option and had an aggregate intrinsic value of $0.2 million. All"
+    },
+    {
+      "box": [
+        0.056686032639082416,
+        0.1620626159778168,
+        0.9375000136667703,
+        0.20198675457561788
+      ],
+      "text": "outstanding options had exercise prices below $24.38 per share, the closing price of the Company's common stock at December 31, 2019, and will expire at"
+    },
+    {
+      "box": [
+        0.055232557783719494,
+        0.20165745885038056,
+        0.2688953490551297,
+        0.23848987137340072
+      ],
+      "text": "varying times between 2020 and 2021."
+    },
+    {
+      "box": [
+        0.05813953480644689,
+        0.2715231786378802,
+        0.1831395348064469,
+        0.30132450344360184
+      ],
+      "text": "Restricted Stock Units"
+    },
+    {
+      "box": [
+        0.0581395398719217,
+        0.34069981665004856,
+        0.7122092969865388,
+        0.38121547042537074
+      ],
+      "text": "A summary of the RSU transactions for the year ended December 31, 2019 are as follows (number of shares in millions):"
+    },
+    {
+      "box": [
+        0.6148255795888472,
+        0.4205298010242915,
+        0.7223837228530132,
+        0.4503311258300131
+      ],
+      "text": "Number of Shares"
+    },
+    {
+      "box": [
+        0.059593027773025484,
+        0.4701986762776562,
+        0.32848836743046284,
+        0.5066225157554202
+      ],
+      "text": "Nonvested shares of RSUs at December 31, 2018"
+    },
+    {
+      "box": [
+        0.07404282798901124,
+        0.5125405644054466,
+        0.12072461372669882,
+        0.5437508262192899
+      ],
+      "text": "Granted"
+    },
+    {
+      "box": [
+        0.07399086977376702,
+        0.5550961901263547,
+        0.12804401368134333,
+        0.5905991736270795
+      ],
+      "text": "Achieved"
+    },
+    {
+      "box": [
+        0.07412790668891886,
+        0.6026490064261578,
+        0.1250000001424765,
+        0.6324503312318794
+      ],
+      "text": "Released"
+    },
+    {
+      "box": [
+        0.07407056868807091,
+        0.6484058878255784,
+        0.1265108265199127,
+        0.676097423353772
+      ],
+      "text": "Canceled"
+    },
+    {
+      "box": [
+        0.05959301888092007,
+        0.6986754974696546,
+        0.32703488795207253,
+        0.7350993369474185
+      ],
+      "text": "Nonvested shares of RSUs at December 31, 2019"
+    },
+    {
+      "box": [
+        0.7252906979782583,
+        0.4701986752213114,
+        0.7456395344345325,
+        0.5000000000270329
+      ],
+      "text": "8.6"
+    },
+    {
+      "box": [
+        0.7252906979782583,
+        0.5165562911153512,
+        0.7456395344345325,
+        0.5463576159210728
+      ],
+      "text": "5.4"
+    },
+    {
+      "box": [
+        0.725290697571942,
+        0.5596026487312452,
+        0.7441860464808682,
+        0.5894039735369668
+      ],
+      "text": "0.2"
+    },
+    {
+      "box": [
+        0.7194767442890307,
+        0.602649005981439,
+        0.7499999997443993,
+        0.635761589879488
+      ],
+      "text": "(4.8)"
+    },
+    {
+      "box": [
+        0.7194767446720135,
+        0.6490066222589178,
+        0.7485465110381194,
+        0.6788079470646394
+      ],
+      "text": "(0.5)"
+    },
+    {
+      "box": [
+        0.725290697571942,
+        0.6953642381352186,
+        0.7441860464808682,
+        0.7251655629409403
+      ],
+      "text": "8.9"
+    },
+    {
+      "box": [
+        0.7805232561708614,
+        0.38741721796835793,
+        0.9287790692637462,
+        0.4208103138384023
+      ],
+      "text": "Weighted-Average Grant"
+    },
+    {
+      "box": [
+        0.8066860477399129,
+        0.42052980112814464,
+        0.9011627892007146,
+        0.45033112593386626
+      ],
+      "text": "Date Fair Value"
+    },
+    {
+      "box": [
+        0.7718023257090904,
+        0.4701986750971392,
+        0.7819767439372275,
+        0.4999999999028608
+      ],
+      "text": "$"
+    },
+    {
+      "box": [
+        0.8909249186040925,
+        0.4698253214377166,
+        0.9244820579953633,
+        0.5003733539138151
+      ],
+      "text": "16.59"
+    },
+    {
+      "box": [
+        0.8909883715793708,
+        0.5132450323703279,
+        0.9244186052132648,
+        0.546357616268377
+      ],
+      "text": "21.64"
+    },
+    {
+      "box": [
+        0.8906581877387614,
+        0.5568252681261289,
+        0.9248845243297372,
+        0.5905063999843223
+      ],
+      "text": "24.46"
+    },
+    {
+      "box": [
+        0.8909883715793708,
+        0.6026490063057485,
+        0.9244186052132648,
+        0.6324503311114701
+      ],
+      "text": "14.41"
+    },
+    {
+      "box": [
+        0.890988371485775,
+        0.6490066222976208,
+        0.924418605119669,
+        0.6788079471033425
+      ],
+      "text": "19.74"
+    },
+    {
+      "box": [
+        0.8909883715051823,
+        0.6986754960269689,
+        0.9244186051390764,
+        0.7317880799250179
+      ],
+      "text": "20.84"
+    },
+    {
+      "box": [
+        0.058139524479998185,
+        0.7980132458208536,
+        0.937500010250764,
+        0.8344370852986175
+      ],
+      "text": "During 2019, the Company awarded 2.6 million RSUs to certain officers and employees of the Company that vest upon the achievement of certain performance"
+    },
+    {
+      "box": [
+        0.05668603269082086,
+        0.8311258281925717,
+        0.9375000137185089,
+        0.8710865559193484
+      ],
+      "text": "criteria and market conditions. The number of units expected to vest is evaluated each reporting period and compensation expense is recognized for those units for"
+    },
+    {
+      "box": [
+        0.058139521035838984,
+        0.8674033149021847,
+        0.938953502063527,
+        0.904235727425205
+      ],
+      "text": "which achievement of the performance criteria is considered probable. Compensation expense for RSUs with market conditions are recognized based on the grant"
+    },
+    {
+      "box": [
+        0.056686047853376866,
+        0.9039735097177841,
+        0.1380813936784735,
+        0.9337748345235057
+      ],
+      "text": "date fair value"
+    }
+  ],
+  "ocr_seconds": 0.738
+}

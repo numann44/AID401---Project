@@ -1,0 +1,37 @@
+{
+  "question_id": "b9052616463aee5ec89dd6da25bc73a2",
+  "document_id": "1748650ac0e54c64ee35cdf6e48b953e",
+  "page": 1,
+  "image_path": "data/pages/test/1748650ac0e54c64ee35cdf6e48b953e.png",
+  "question": "What is the increase/ (decrease) in Total inventories from 2018 to 2019?",
+  "prediction": [
+    "-6",
+    "million"
+  ],
+  "draft": [
+    "-6",
+    "million"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 105.38,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b9052616463aee5ec89dd6da25bc73a2/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.294
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b9052616463aee5ec89dd6da25bc73a2/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 27.818
+    }
+  ]
+}

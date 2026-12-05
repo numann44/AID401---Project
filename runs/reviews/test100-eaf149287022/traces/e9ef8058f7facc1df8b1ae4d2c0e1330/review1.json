@@ -1,0 +1,190 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "difference",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "9.9",
+        "row_id": 12,
+        "value_id": 32,
+        "period_id": 22,
+        "column_id": 22,
+        "period": "2018",
+        "unit": "rate",
+        "scale_quote": "",
+        "scale_id": 24,
+        "scale": "percent"
+      },
+      {
+        "kind": "table",
+        "printed": "8.9",
+        "row_id": 12,
+        "value_id": 20,
+        "period_id": 15,
+        "column_id": 15,
+        "period": "2017",
+        "unit": "rate",
+        "scale_quote": "",
+        "scale_id": 24,
+        "scale": "percent"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "9.9",
+        "scale": "percent",
+        "unit": "rate",
+        "period": "2018",
+        "label": "Others",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "%",
+        "value_text": "9.9",
+        "region_id": "ab19906b0ef23e7336cf6d55340aef5a35d5c9e38b6985dbc590570a50d323da"
+      },
+      {
+        "value": "8.9",
+        "scale": "percent",
+        "unit": "rate",
+        "period": "2017",
+        "label": "Others",
+        "period_quote": "2017",
+        "column": "2017",
+        "scale_quote": "%",
+        "value_text": "8.9",
+        "region_id": "ab19906b0ef23e7336cf6d55340aef5a35d5c9e38b6985dbc590570a50d323da"
+      }
+    ],
+    "operation": "difference"
+  },
+  "calls": 1,
+  "tools": 2,
+  "seconds": 38.399,
+  "calculator": {
+    "ok": true,
+    "answer": "1",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "1",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "a002a3d87def5896debc7738342274583ffe4b7739cc2e0d7d7cb075c4a3194e",
+    "raw": "{\"verdict\": \"insufficient_context\"}",
+    "parsed": {
+      "verdict": "insufficient_context"
+    },
+    "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 2396,
+      "total_tokens": 2407,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 38.386,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "1",
+    "percent"
+  ],
+  "pdf_source_check": {
+    "ok": true,
+    "witnesses": [
+      {
+        "row": {
+          "pdf_box": [
+            70.66880005572817,
+            288.9414794103335,
+            106.34864160342974,
+            299.55994001954474
+          ],
+          "text": "Others",
+          "ocr": "Others"
+        },
+        "value": {
+          "pdf_box": [
+            484.34818601671407,
+            288.11994841112886,
+            507.4832092505826,
+            299.4929548887206
+          ],
+          "text": "9.9",
+          "ocr": "9.9"
+        },
+        "period": {
+          "pdf_box": [
+            477.2319065372504,
+            339.1385444026025,
+            503.92507011798216,
+            347.09964917851937
+          ],
+          "text": "2018",
+          "ocr": "2018"
+        },
+        "scale": {
+          "pdf_box": [
+            489.685395464009,
+            330.2533834324693,
+            508.3727439720374,
+            338.2144876043795
+          ],
+          "text": "%",
+          "ocr": "%"
+        }
+      },
+      {
+        "row": {
+          "pdf_box": [
+            70.66880005572817,
+            288.9414794103335,
+            106.34864160342974,
+            299.55994001954474
+          ],
+          "text": "Others",
+          "ocr": "Others"
+        },
+        "value": {
+          "pdf_box": [
+            450.54586065106616,
+            288.11994841112886,
+            472.791348562306,
+            299.4929548887206
+          ],
+          "text": "8.9",
+          "ocr": "8.9"
+        },
+        "period": {
+          "pdf_box": [
+            443.41608884094677,
+            340.09934638884806,
+            469.2467017679264,
+            347.0273633186408
+          ],
+          "text": "2017",
+          "ocr": "2017"
+        },
+        "scale": {
+          "pdf_box": [
+            489.685395464009,
+            330.2533834324693,
+            508.3727439720374,
+            338.2144876043795
+          ],
+          "text": "%",
+          "ocr": "%"
+        }
+      }
+    ]
+  },
+  "accepted": true,
+  "completion_evidence": "matching PDF text in every cited cell"
+}

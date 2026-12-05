@@ -1,0 +1,49 @@
+question_id,answer,scale,reference,reference_scale,group,matching_scales_with_same_number
+ea58f1b247c68304f6b13ca2e6bd775d,2037,million,2037,,arithmetic,"[""""]"
+20a8b3b2f3027534eda1a1ce1526e1df,5053,,"['$5,053']",thousand,direct,"[""thousand""]"
+647fcf75a45e4b25b4813595d50d5641,-584,thousand,13.92,percent,arithmetic,[]
+3d0d640a8a63cef330ccffb57cf87ceb,2475500,,2475500,thousand,arithmetic,"[""thousand""]"
+d936b3cdf8b18f9559a9568e7fbdc76c,51932,,"['51,932']",thousand,direct,"[""thousand""]"
+bb741115f47e1edd1da34d48b9953377,470,,502,thousand,arithmetic,[]
+cc6823f9305ced1af85ac2ce5f77f3df,47715,,47715,thousand,arithmetic,"[""thousand""]"
+accb6822f54c2c318d11195c5e0e1e70,-13.17,percent,13.19,percent,arithmetic,[]
+7fe35c434c8e1861fa8c6a6cde246d0a,27154000,thousand,49997,thousand,arithmetic,[]
+2d576f19aa66f83b74e574d65c35b39e,-448.3,percent,448.26,percent,arithmetic,[]
+c0f850593350bd8776f80b40b644394d,44.67,percent,44.69,percent,arithmetic,[]
+ecd9a0d6cbb8ebf2c523a0254c461cbc,49700,percent,49700,thousand,arithmetic,"[""thousand""]"
+65f3019f7719398d2e925044d1e73af3,0.603,percent,0.6,,arithmetic,"[""""]"
+e2feec99bc3b99c450a0ad1ef83bbc8a,2134,,2134,thousand,arithmetic,"[""thousand""]"
+4c309d1eb940630e20f4996998ab95bd,18344,,18344,thousand,arithmetic,"[""thousand""]"
+c447c5ff9ca6cfb0b23f273af3ac9a27,-67.6,percent,['(59.9)'],percent,direct,[]
+f2414f849b38b9f022d679416f43267e,4017,,4017,thousand,arithmetic,"[""thousand""]"
+d8ece346036d06776f8d935127548064,0.1,percent,-0.5,percent,arithmetic,[]
+eaa072997ece2f2ead3b10656816135a,-342100,,"['(342,100)']",,direct,[]
+02d93b87f7211a93332d0df152b9f299,0.9756,percent,97.58,percent,arithmetic,[]
+61c8f7e1310ea7b6474d55ad96663426,-8.3,percent,-8.39,percent,arithmetic,[]
+d8462618b22a2624204cbae37f0e95aa,341250,,"['$341,250']",thousand,direct,"[""thousand""]"
+5c555d5a100b743cec1990d4c2cce66f,-60.0,percent,-59.72,percent,arithmetic,[]
+e9ef8058f7facc1df8b1ae4d2c0e1330,-1.0,percent,1,percent,arithmetic,[]
+29caae87f7472e7a795629d3752bb631,243.6,percent,242.9,percent,arithmetic,[]
+034331bcf19c8055b79280249f2ff6f0,39.4,,['$39.4 million'],,direct,"[""million""]"
+653397f888b9461a9d37b7bc372cc33b,4.43,percent,3.92,percent,arithmetic,[]
+b610b2e2b8975ae32ecd9774c45d7979,0.0183,percent,0.02,,arithmetic,"[""""]"
+86547ff699ef3b43dc524f0aceb79496,6726,thousand,['$6.7 million'],,direct,[]
+26feaea6d5580fed35f9b06439f05bb1,150051,,"['150,051']",thousand,direct,"[""thousand""]"
+a826e6d3ba7cb22927eb1c5c8cd21d52,1800000,thousand,['$1.8 million'],,direct,"[""""]"
+7676ec4c855457713914ceea0c6da8f8,397.3333333333333,,397.33,million,arithmetic,"[""million""]"
+15e4d550e10a33bb0402bebb5b791458,645791,,"['645,791']",thousand,direct,"[""thousand""]"
+167d6179bc67cd2b7a926872c516ac2e,114.76,percent,114.89,percent,arithmetic,[]
+9db7088d9ff2398e66be8c187cfb04d6,106.27,percent,109.39,percent,arithmetic,[]
+59beedc93d4f89e5315506756fcd92b8,12.3,,12.3,million,arithmetic,"[""million""]"
+f6647f46037f82005ef3f04cda1052d3,1958.1,,1958.1,million,arithmetic,"[""million""]"
+bf0f732e7286dad472c3a7a3848415a2,73333.33333333333,percent,77111,,arithmetic,[]
+ce93cfca1db46a3799ae96c2598be864,4127,,4127,million,arithmetic,"[""million""]"
+16dc9955cb35073dea8cd55be34d3991,73.67,percent,73.68,percent,arithmetic,[]
+ca377d98215cea2372b367c005c102a8,-97.05882352941175,percent,-94.12,percent,arithmetic,[]
+63fffb36e0042affba1d4d1af514000c,42212,,"['42,212']",thousand,direct,"[""thousand""]"
+87357c3dea83f72328308430fae24267,12,,['$12 million'],,direct,"[""million""]"
+06724e67d9a699cd29d3b626cebb0428,4.8,percent,['4.80'],,direct,"[""""]"
+4402d5c57f53d23d6bdfe28ffdca56cb,6644,,"['6,644']",thousand,direct,"[""thousand""]"
+4cac8704d20d5c746d09258b90c49b09,83692,thousand,"['66,128']",thousand,direct,[]
+b6b9d21c799743ac0c5566a4601a093d,122772,thousand,['$122.8 million'],,direct,[]
+9f8cf40f681b7cb032a8daf0a641f823,3825,thousand,['$3.8 million'],,direct,[]

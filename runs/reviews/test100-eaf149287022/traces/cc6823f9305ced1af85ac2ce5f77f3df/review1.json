@@ -1,0 +1,100 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "sum",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "24,020",
+        "row_id": 9,
+        "value_id": 19,
+        "period_id": 17,
+        "column_id": 17,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 8,
+        "scale": "thousand"
+      },
+      {
+        "kind": "table",
+        "printed": "23,695",
+        "row_id": 9,
+        "value_id": 18,
+        "period_id": 16,
+        "column_id": 16,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 8,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "24,020",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Operating accruals",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "Accrued and other current liabilities consist of the following (in thousands):",
+        "value_text": "$ 24,020",
+        "region_id": "7abaab616b0e6c71ee4c1b9e58f70924d36bc62af4fac94c4b11276c615f6dd0"
+      },
+      {
+        "value": "23,695",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Operating accruals",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "Accrued and other current liabilities consist of the following (in thousands):",
+        "value_text": "$ 23,695",
+        "region_id": "7abaab616b0e6c71ee4c1b9e58f70924d36bc62af4fac94c4b11276c615f6dd0"
+      }
+    ],
+    "operation": "sum"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 55.927,
+  "calculator": {
+    "ok": true,
+    "answer": "47715",
+    "unit": "amount",
+    "scale": "thousand",
+    "prediction": [
+      "47715",
+      "thousand"
+    ]
+  },
+  "judge": {
+    "request_sha256": "0370847e067fed94686e3fdec3be86ff02d6e0bfbcf9c4fadf9bade319a3b794",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2441,
+      "total_tokens": 2449,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 55.927,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "47715",
+    "thousand"
+  ],
+  "accepted": true
+}

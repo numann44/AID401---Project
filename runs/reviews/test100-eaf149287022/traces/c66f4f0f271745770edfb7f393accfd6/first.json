@@ -1,0 +1,313 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        87,
+        413,
+        945,
+        437
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    87,\n    413,\n    945,\n    437\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 31.889,
+    "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 1891,
+      "total_tokens": 1944,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    263,
+    1000,
+    512
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "1614d46700363e699110c89aaf7e5ba5",
+    "page": 1,
+    "box": [
+      0.0,
+      0.263,
+      1.0,
+      0.512
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/c66f4f0f271745770edfb7f393accfd6/1.png",
+    "size_px": [
+      2263,
+      798
+    ],
+    "sha256": "15f70a5776ed5dd56407928030ae4d0e99f708535d1010f75bf5e5d4ea1b679c",
+    "seconds": 0.058
+  },
+  "layout": [
+    {
+      "text": "loan agreement between these companies and other Group companies, and securıty over investment property via a deed of charge",
+      "box": [
+        0.09302326200807985,
+        -1.1841942981760667e-09,
+        0.895348830864363,
+        0.0413533822744524
+      ]
+    },
+    {
+      "text": "between the security trustees and other Group companies, mean that the Group is deemed to have control of these companies.",
+      "box": [
+        0.09447673661358967,
+        0.04511278271566943,
+        0.8691860539860499,
+        0.09523809599887745
+      ]
+    },
+    {
+      "text": "Non-controlling interests",
+      "box": [
+        0.09447674313947371,
+        0.11904761804406849,
+        0.26162790781103124,
+        0.16460905237635914
+      ]
+    },
+    {
+      "text": "By virtue of their 40 per cent interest in The Metrocentre Partnership, GIC Real Estate is entitled to appoint 40 per cent of the directors",
+      "box": [
+        0.09444216260607495,
+        0.16490308908694984,
+        0.9142842821262827,
+        0.22769933761614025
+      ]
+    },
+    {
+      "text": "of Metrocentre (GP) Limited. GIC Real Estate through an intermediate entity also owns a 40 per cent interest in the capital of Metrocentre",
+      "box": [
+        0.09445015940303525,
+        0.22203385029116374,
+        0.9317117233005894,
+        0.282774787258827
+      ]
+    },
+    {
+      "text": "Lancaster LLP. £58.2 million of the non-controlling interest losses shown in the balance sheet at 31 December 2019 (2018: £12.7 million",
+      "box": [
+        0.09300349500757556,
+        0.27844216880958017,
+        0.9171768460662659,
+        0.32570254883985617
+      ]
+    },
+    {
+      "text": "earnings) and £70.9 million of the non-controlling interest share of loss shown in the income statement for the year ended 31 December",
+      "box": [
+        0.09447674807455983,
+        0.32921810807163454,
+        0.9258720893883298,
+        0.37468671571363377
+      ]
+    },
+    {
+      "text": "2019 (2018: share ofloss £41.5 million) relates to GIC Real Estate's interest in these entities. Set out below is the summarised financial",
+      "box": [
+        0.09444061738429214,
+        0.36994115895304813,
+        0.9026558092287875,
+        0.4328735582343324
+      ]
+    },
+    {
+      "text": "information of The Metrocentre Partnership and Metrocentre LLP at 100 per cent, as consolidated:",
+      "box": [
+        0.09298845702593478,
+        0.43173668370881635,
+        0.7006233080570192,
+        0.4894155206364932
+      ]
+    },
+    {
+      "text": "Em",
+      "box": [
+        0.09593023222698262,
+        0.5226337450959381,
+        0.11337209300557553,
+        0.5473251021468601
+      ]
+    },
+    {
+      "text": "2019",
+      "box": [
+        0.8168604653570813,
+        0.5185185185423729,
+        0.8444767437998955,
+        0.5555555553138364
+      ]
+    },
+    {
+      "text": "2018",
+      "box": [
+        0.9113372095431278,
+        0.5185185186725091,
+        0.9389534879859419,
+        0.5514403288704588
+      ]
+    },
+    {
+      "text": "Summarised income statement",
+      "box": [
+        0.0943415551674136,
+        0.5777595053580021,
+        0.28645667836353356,
+        0.6235989560698955
+      ]
+    },
+    {
+      "text": "Revenue",
+      "box": [
+        0.09443082363389771,
+        0.6414481978006892,
+        0.14684824514333378,
+        0.679539455799507
+      ]
+    },
+    {
+      "text": "Loss for the year",
+      "box": [
+        0.09400773101917688,
+        0.6969718005484318,
+        0.19220642288265136,
+        0.7520677599751969
+      ]
+    },
+    {
+      "text": "64.0",
+      "box": [
+        0.8154069763548262,
+        0.6337448567350864,
+        0.8459302327173638,
+        0.6831275708369303
+      ]
+    },
+    {
+      "text": "(177.2)",
+      "box": [
+        0.8022325628184314,
+        0.6947168567213372,
+        0.8518372044935381,
+        0.7456123612067329
+      ]
+    },
+    {
+      "text": "68.3",
+      "box": [
+        0.909883720583266,
+        0.633744856810893,
+        0.9404069769458037,
+        0.6831275709127369
+      ]
+    },
+    {
+      "text": "(103.7)",
+      "box": [
+        0.8997093029824541,
+        0.6954732517571672,
+        0.946220929478786,
+        0.7489711924325251
+      ]
+    },
+    {
+      "text": "Summarised balance sheet",
+      "box": [
+        0.09447674210521168,
+        0.765432099949221,
+        0.25872093222691966,
+        0.8070175441581932
+      ]
+    },
+    {
+      "text": "Investment and development property",
+      "box": [
+        0.09302325650341474,
+        0.8308270665894416,
+        0.31831395261045015,
+        0.8724279823118225
+      ]
+    },
+    {
+      "text": "Borrowings - 4.125% bonds 2023",
+      "box": [
+        0.09447674632570416,
+        0.8884711782183878,
+        0.28779069542540325,
+        0.934156377487465
+      ]
+    },
+    {
+      "text": "Borrowings - compound financial instrument",
+      "box": [
+        0.09447674063977748,
+        0.9506172850248737,
+        0.3531976777688218,
+        0.996240600630477
+      ]
+    },
+    {
+      "text": "676.8",
+      "box": [
+        0.8066860460730786,
+        0.818930041901566,
+        0.8459302328249128,
+        0.86831275600341
+      ]
+    },
+    {
+      "text": "(480.5)",
+      "box": [
+        0.8021826830928299,
+        0.8796140344782641,
+        0.8504335958703566,
+        0.9352007800439606
+      ]
+    },
+    {
+      "text": "(488.5)",
+      "box": [
+        0.802325580891644,
+        0.942386832015157,
+        0.8502906980327746,
+        0.9958847726905149
+      ]
+    },
+    {
+      "text": "841.8",
+      "box": [
+        0.9026162797807845,
+        0.8230452684872067,
+        0.9404069758878199,
+        0.8683127560155368
+      ]
+    },
+    {
+      "text": "(479.5)",
+      "box": [
+        0.8982558134530868,
+        0.8806584369481423,
+        0.9462209305942174,
+        0.9341563776235001
+      ]
+    },
+    {
+      "text": "(473.8)",
+      "box": [
+        0.8995157086633865,
+        0.9368923508703872,
+        0.9464145235623054,
+        0.9931488004813531
+      ]
+    }
+  ],
+  "ocr_seconds": 0.613
+}

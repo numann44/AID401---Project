@@ -1,0 +1,37 @@
+{
+  "question_id": "0dbe4d05378cd2a3e3be41e7374e565d",
+  "document_id": "771fd661a72d5018797f3ea240571013",
+  "page": 1,
+  "image_path": "data/pages/test/771fd661a72d5018797f3ea240571013.png",
+  "question": "What is the total percentage net sales allocated under the 2019 Plan for Barry Litwin and Thomas Clark?",
+  "prediction": [
+    "20",
+    "percent"
+  ],
+  "draft": [
+    "20",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 166.961,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/0dbe4d05378cd2a3e3be41e7374e565d/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 59.02
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/0dbe4d05378cd2a3e3be41e7374e565d/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 73.878
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "d936b3cdf8b18f9559a9568e7fbdc76c",
+  "document_id": "5208576a85192612b24f629769981aa8",
+  "page": 1,
+  "image_path": "data/pages/test/5208576a85192612b24f629769981aa8.png",
+  "question": "What was the net accounts receivable in 2019?",
+  "raw": "{\n  \"working\": \"From NOTE 5: ACCOUNTS RECEIVABLE, NET, the row 'Accounts receivable, net' for December 31, 2019 shows $51,932.\",\n  \"answer\": 51932,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "51932",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 25.705,
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 1854,
+    "total_tokens": 1925,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

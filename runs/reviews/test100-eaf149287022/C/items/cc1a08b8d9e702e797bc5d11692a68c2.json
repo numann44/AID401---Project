@@ -1,0 +1,58 @@
+{
+  "question_id": "cc1a08b8d9e702e797bc5d11692a68c2",
+  "document_id": "5e06ef4f2fa578664ca61a5d2a5f676e",
+  "page": 1,
+  "image_path": "data/pages/test/5e06ef4f2fa578664ca61a5d2a5f676e.png",
+  "question": "What was the net lease receivables in 2019?",
+  "prediction": [
+    "2326",
+    "million"
+  ],
+  "draft": [
+    "2326",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 279.367,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/cc1a08b8d9e702e797bc5d11692a68c2/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 35.611
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/cc1a08b8d9e702e797bc5d11692a68c2/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 93.096
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/cc1a08b8d9e702e797bc5d11692a68c2/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 9.681
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/cc1a08b8d9e702e797bc5d11692a68c2/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.827
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/cc1a08b8d9e702e797bc5d11692a68c2/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 95.713
+    }
+  ]
+}

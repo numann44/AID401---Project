@@ -1,0 +1,367 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        56,
+        637,
+        937,
+        717
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    56,\n    637,\n    937,\n    717\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 42.974,
+    "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 2091,
+      "total_tokens": 2144,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    487,
+    1000,
+    792
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "5e5bec4bc6101631dc4209ce562b9418",
+    "page": 1,
+    "box": [
+      0.0,
+      0.487,
+      1.0,
+      0.792
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/e2feec99bc3b99c450a0ad1ef83bbc8a/1.png",
+    "size_px": [
+      2473,
+      977
+    ],
+    "sha256": "cf641dadf023fc2237eabea04f74bd922f3926100742e400673d77c507295097",
+    "seconds": 0.038
+  },
+  "layout": [
+    {
+      "box": [
+        0.05813953940093248,
+        -4.0748471263896135e-10,
+        0.3270348790583698,
+        0.022494887118077567
+      ],
+      "text": "IS. COMMIIMENIS AND CONTINGENCIES"
+    },
+    {
+      "box": [
+        0.09583348658873841,
+        0.05022949281784572,
+        0.1599804674849812,
+        0.08579991830777456
+      ],
+      "text": "Warranties"
+    },
+    {
+      "box": [
+        0.09447674124324627,
+        0.11029411706898107,
+        0.9186046539573479,
+        0.1507352946867777
+      ],
+      "text": "The Company's standard warranty obligation to its customers provides for repair or replacement of a defective product at the Company's discretion for a"
+    },
+    {
+      "box": [
+        0.05813952332303554,
+        0.15030674880659844,
+        0.9171511741794421,
+        0.18750000034034076
+      ],
+      "text": "period of time following purchase, generally between 12 and 24 months. Factors that affect the warranty obligation include product failure rates, material usage"
+    },
+    {
+      "box": [
+        0.05813951301021005,
+        0.19117647047067665,
+        0.9215116496373826,
+        0.22426470599423598
+      ],
+      "text": "and service delivery costs incurred in correcting product failures. In addition, from time to time, specific warranty accruals may be made if unforeseen technical"
+    },
+    {
+      "box": [
+        0.05668605103649905,
+        0.22392638027551093,
+        0.8154069732367567,
+        0.26838235124249754
+      ],
+      "text": "problems arise. The estimated cost associated with fulfilling the Company's warranty obligation to customers is recorded in cost of revenue."
+    },
+    {
+      "box": [
+        0.09447672588072065,
+        0.304703476156162,
+        0.933139541822768,
+        0.3496932512072868
+      ],
+      "text": "Changes in the Company's warranty liability, which is included as a component of accrued liabilities on the consolidated balance sheets, are set forth in the"
+    },
+    {
+      "box": [
+        0.05657596997975001,
+        0.34558953467419395,
+        0.2065356359551125,
+        0.38634863493486027
+      ],
+      "text": "table below (in thousands):"
+    },
+    {
+      "box": [
+        0.6220930228962716,
+        0.474264705905162,
+        0.6482558141676817,
+        0.5036764703816027
+      ],
+      "text": "2019"
+    },
+    {
+      "box": [
+        0.6947674437932704,
+        0.4222903882989202,
+        0.8241279048933992,
+        0.45603271958726377
+      ],
+      "text": "Year Ended December 31,"
+    },
+    {
+      "box": [
+        0.7455130419949547,
+        0.4735299320333375,
+        0.7719288183147747,
+        0.5044112442729708
+      ],
+      "text": "2018"
+    },
+    {
+      "box": [
+        0.8677325577757178,
+        0.4742647059105686,
+        0.893895349047128,
+        0.5036764703870092
+      ],
+      "text": "2017"
+    },
+    {
+      "box": [
+        0.061046510078085384,
+        0.5220588229169218,
+        0.2674418620708413,
+        0.5625000005347185
+      ],
+      "text": "Warranty reserve, beginning of period"
+    },
+    {
+      "box": [
+        0.059593027486157656,
+        0.5735294111810417,
+        0.35465115841500516,
+        0.6139705887988383
+      ],
+      "text": "Provisions made to warranty reserve during the period"
+    },
+    {
+      "box": [
+        0.05959301947591011,
+        0.6213235288242153,
+        0.33720930600424226,
+        0.6617647064420119
+      ],
+      "text": "Charges against warranty reserve during the period"
+    },
+    {
+      "box": [
+        0.060930911973456216,
+        0.6751765836576927,
+        0.23415048636746644,
+        0.719709109904058
+      ],
+      "text": "Warranty reserve, end of period"
+    },
+    {
+      "box": [
+        0.5770348838634067,
+        0.5220588227256904,
+        0.5886627904098491,
+        0.5588235292963684
+      ],
+      "text": "$"
+    },
+    {
+      "box": [
+        0.648255813823632,
+        0.5220588228176023,
+        0.6860465116414844,
+        0.5588235293882802
+      ],
+      "text": "8,220"
+    },
+    {
+      "box": [
+        0.646786596002602,
+        0.573431555156921,
+        0.6860622410558828,
+        0.614068444686783
+      ],
+      "text": "13,708"
+    },
+    {
+      "box": [
+        0.6424418605313336,
+        0.6249999995983925,
+        0.6918604648956286,
+        0.6617647061690705
+      ],
+      "text": "(11,574)"
+    },
+    {
+      "box": [
+        0.6468023250784191,
+        0.6764705880592989,
+        0.6860465119855343,
+        0.7095588235828583
+      ],
+      "text": "10,354"
+    },
+    {
+      "box": [
+        0.7020348838365129,
+        0.5220588230838086,
+        0.71220930206465,
+        0.5551470586073679
+      ],
+      "text": "$"
+    },
+    {
+      "box": [
+        0.7761627903730332,
+        0.5220588227256904,
+        0.8081395349176645,
+        0.5588235292963684
+      ],
+      "text": "8,306"
+    },
+    {
+      "box": [
+        0.768762785349456,
+        0.5726038284339885,
+        0.8082720983422766,
+        0.6112197007137428
+      ],
+      "text": "11,775"
+    },
+    {
+      "box": [
+        0.7630539489672808,
+        0.6247555157219115,
+        0.813980934588444,
+        0.6620091900320769
+      ],
+      "text": "(11,861)"
+    },
+    {
+      "box": [
+        0.7761627904457076,
+        0.6764705880453727,
+        0.808139534990339,
+        0.7095588235689321
+      ],
+      "text": "8,220"
+    },
+    {
+      "box": [
+        0.8226744187616627,
+        0.5220588230838086,
+        0.8343023253081051,
+        0.5551470586073679
+      ],
+      "text": "$"
+    },
+    {
+      "box": [
+        0.8966882710773398,
+        0.5249834767713312,
+        0.9303466125059315,
+        0.5595753466014413
+      ],
+      "text": "2,158"
+    },
+    {
+      "box": [
+        0.8909883716038898,
+        0.5735294110948131,
+        0.9302325585110051,
+        0.6139705887126098
+      ],
+      "text": "16,597"
+    },
+    {
+      "box": [
+        0.88517441832685,
+        0.6249999995924501,
+        0.9360465117804075,
+        0.6617647061631281
+      ],
+      "text": "(10,449)"
+    },
+    {
+      "box": [
+        0.8982558137015216,
+        0.6764705880453727,
+        0.9302325582461529,
+        0.7095588235689321
+      ],
+      "text": "8,306"
+    },
+    {
+      "box": [
+        0.09447674285029943,
+        0.8271983637396269,
+        0.21220930357164516,
+        0.8640081796905471
+      ],
+      "text": "Legal Contingencies"
+    },
+    {
+      "box": [
+        0.09447674870274454,
+        0.8895705519145497,
+        0.9258720883601818,
+        0.9264705885762088
+      ],
+      "text": "On January 21, 2016, ViaSat, Inc. filed a lawsuit in California state court, 37-2016-00002323-CU-BC-NC, later removed to the U.S. District Court for the"
+    },
+    {
+      "box": [
+        0.05813952104558637,
+        0.9263803688975555,
+        0.9389535020732743,
+        0.967280164398578
+      ],
+      "text": "Southern District of California, against the Company alleging, among other things, breach of contract, breach of the implied covenant of good faith and fair dealing"
+    },
+    {
+      "box": [
+        0.056686048733639256,
+        0.9669117648180003,
+        0.9098837185623578,
+        0.996323529294441
+      ],
+      "text": "and misappropriation of trade secrets. On Februarv 19. 2016. the Companv responded to ViaSat's lawsuit and alleged counterclaims against ViaSat including."
+    }
+  ],
+  "ocr_seconds": 0.889
+}

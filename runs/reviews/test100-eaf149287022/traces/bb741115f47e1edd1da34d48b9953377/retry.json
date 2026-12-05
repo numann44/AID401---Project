@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "ba21692c8935a5b1571a994147b0f10ee238c13f7dfdb5a8abc7811b1fca9848",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 167, 1000, 495], \"reason\": \"The previous region is adequate except for a heading above it. The heading '4. PREPAID EXPENSES' is necessary to properly contextualize the table below it.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        167,
+        1000,
+        495
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The heading '4. PREPAID EXPENSES' is necessary to properly contextualize the table below it."
+    },
+    "usage": {
+      "completion_tokens": 71,
+      "prompt_tokens": 2493,
+      "total_tokens": 2564,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 14.469,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    535
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "6d4d77b5ad00b3cffcf6e1fb9cecbd9f90e4bc8ac38b472aa780560ee2ec88d7",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"4,195\", \"row\": \"Net recognized amounts of identifiable assets acquired and liabilities assumed\", \"column\": \"Estimated at Acquisition and as of December 31, 2018\", \"scale_quote\": \"in thousands\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"4,779\", \"row\": \"Net recognized amounts of identifiable assets acquired and liabilities assumed\", \"column\": \"Final as of December 31, 2019\", \"scale_quote\": \"in thousands\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The table shows the 'Net recognized amounts of identifiable assets acquired and liabilities assumed' as $4,195 thousand in 2018 and $4,779 thousand in 2019. The percentage change is calculated as (4,779 - 4,195) / 4,195 * 100 = 13.5%. The text confirms the adjustment was $584 thousand, which is the difference (4,779 - 4,195 = 584), and the percentage change is derived from the 2018 value as base. The text does not explicitly state the percentage, but the calculation is consistent with the table values.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "4,195",
+          "row": "Net recognized amounts of identifiable assets acquired and liabilities assumed",
+          "column": "Estimated at Acquisition and as of December 31, 2018",
+          "scale_quote": "in thousands",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "4,779",
+          "row": "Net recognized amounts of identifiable assets acquired and liabilities assumed",
+          "column": "Final as of December 31, 2019",
+          "scale_quote": "in thousands",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table shows the 'Net recognized amounts of identifiable assets acquired and liabilities assumed' as $4,195 thousand in 2018 and $4,779 thousand in 2019. The percentage change is calculated as (4,779 - 4,195) / 4,195 * 100 = 13.5%. The text confirms the adjustment was $584 thousand, which is the difference (4,779 - 4,195 = 584), and the percentage change is derived from the 2018 value as base. The text does not explicitly state the percentage, but the calculation is consistent with the table values."
+    },
+    "usage": {
+      "completion_tokens": 361,
+      "prompt_tokens": 3147,
+      "total_tokens": 3508,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 89.221,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 89.221,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

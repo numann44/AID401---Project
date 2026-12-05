@@ -1,0 +1,74 @@
+{
+  "reading": {
+    "request_sha256": "e06f6d301c481cb28ab53047bbf5f97eef2aca5b53627373fa6ea397e8ed4cc7",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"15,988\", \"row\": \"Devices sold\", \"column\": \"2019\", \"scale_quote\": \"(in thousands) - Key Business Metrics\", \"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"15,988\", \"row\": \"Devices sold\", \"column\": \"2019\", \"scale_quote\": \"(in thousands) - Key Business Metrics\", \"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table under 'Key Business Metrics' explicitly states that for the year ended December 31, 2019, the number of devices sold was 15,988 (in thousands). This is directly read from the row labeled 'Devices sold' under the column for '2019'.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "15,988",
+          "row": "Devices sold",
+          "column": "2019",
+          "scale_quote": "(in thousands) - Key Business Metrics",
+          "period": "2019",
+          "unit": "amount",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "15,988",
+          "row": "Devices sold",
+          "column": "2019",
+          "scale_quote": "(in thousands) - Key Business Metrics",
+          "period": "2019",
+          "unit": "amount",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table under 'Key Business Metrics' explicitly states that for the year ended December 31, 2019, the number of devices sold was 15,988 (in thousands). This is directly read from the row labeled 'Devices sold' under the column for '2019'."
+    },
+    "usage": {
+      "completion_tokens": 246,
+      "prompt_tokens": 2742,
+      "total_tokens": 2988,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 59.6,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "15,988",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Devices sold",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(in thousands)",
+        "value_text": "15,988",
+        "region_id": "b60577a2d13f6ab6b842d823e6576f1dbb1704feaf3990258d48cb7e410608aa"
+      }
+    ],
+    "prediction": [
+      "15988",
+      "thousand"
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 59.6,
+  "candidate": [
+    "15988",
+    "thousand"
+  ],
+  "accepted": true,
+  "corroborated_draft": true
+}

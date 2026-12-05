@@ -1,0 +1,24 @@
+{
+  "question_id": "9123da58f13c1c8bef77a49ea2a56b65",
+  "document_id": "8c030fa477c7b599077d076bcb5b0e13",
+  "page": 1,
+  "image_path": "data/pages/test/8c030fa477c7b599077d076bcb5b0e13.png",
+  "question": "What is the value of trade payables in 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Trade payables' under 'Current' in section 9.4 'Trade and other payables' for the year 2019. The value is 3,486 $'000.\",\n  \"answer\": 3486,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "3486",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 42.029,
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 1855,
+    "total_tokens": 1935,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

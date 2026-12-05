@@ -1,0 +1,24 @@
+{
+  "question_id": "63fffb36e0042affba1d4d1af514000c",
+  "document_id": "1c66f3ce250aa12c64b054c72423134d",
+  "page": 1,
+  "image_path": "data/pages/test/1c66f3ce250aa12c64b054c72423134d.png",
+  "question": "What was the accrued running costs in 2018?",
+  "raw": "{\n  \"working\": \"Read the row 'Accrued running costs' under 'December 31, 2018' in NOTE 10: ACCRUED EXPENSES AND OTHER LIABILITIES. The value is 42,212.\",\n  \"answer\": 42212,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "42212",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 42.622,
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 1853,
+    "total_tokens": 1934,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

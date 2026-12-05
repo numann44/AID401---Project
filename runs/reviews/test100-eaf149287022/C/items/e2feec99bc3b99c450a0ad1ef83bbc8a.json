@@ -1,0 +1,37 @@
+{
+  "question_id": "e2feec99bc3b99c450a0ad1ef83bbc8a",
+  "document_id": "5e5bec4bc6101631dc4209ce562b9418",
+  "page": 1,
+  "image_path": "data/pages/test/5e5bec4bc6101631dc4209ce562b9418.png",
+  "question": "What is the difference in warranty reserve from beginning to end of period 2019?",
+  "prediction": [
+    "2134",
+    "thousand"
+  ],
+  "draft": [
+    "2134",
+    ""
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 4,
+  "seconds": 155.858,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/e2feec99bc3b99c450a0ad1ef83bbc8a/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 43.900999999999996
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/e2feec99bc3b99c450a0ad1ef83bbc8a/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 76.433
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "90fefd691a42ded15984b700880fc471a15a42bfbf81dd115d142fabf283abfd",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"12\", \"row\": \"As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures.\", \"column\": \"unrecognized compensation cost\", \"scale_quote\": \"As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures.\",\"period\": \"2020\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"12\", \"row\": \"As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures.\", \"column\": \"unrecognized compensation cost\", \"scale_quote\": \"As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures.\", \"period\": \"2020\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The text explicitly states: 'As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures.' This directly matches the full-page draft's answer of 12, with the unit being 'million' as implied by the dollar amount and context.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "12",
+          "row": "As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures.",
+          "column": "unrecognized compensation cost",
+          "scale_quote": "As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures.",
+          "period": "2020",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "12",
+          "row": "As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures.",
+          "column": "unrecognized compensation cost",
+          "scale_quote": "As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures.",
+          "period": "2020",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The text explicitly states: 'As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures.' This directly matches the full-page draft's answer of 12, with the unit being 'million' as implied by the dollar amount and context."
+    },
+    "usage": {
+      "completion_tokens": 327,
+      "prompt_tokens": 2080,
+      "total_tokens": 2407,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 54.668,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 54.668,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

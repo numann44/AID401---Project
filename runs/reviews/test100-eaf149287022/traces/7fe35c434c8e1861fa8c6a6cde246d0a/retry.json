@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "f78ec6768bee8739e00715966b1f013c8b7d844f171aebf61ad367b53611d082",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 0, 1000, 222], \"reason\": \"The table heading and unit caption '(dollars in thousands)' are visible and confirm the scale of the data. The previous region is adequate for the values, but the heading is necessary to verify the unit context.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        0,
+        1000,
+        222
+      ],
+      "reason": "The table heading and unit caption '(dollars in thousands)' are visible and confirm the scale of the data. The previous region is adequate for the values, but the heading is necessary to verify the unit context."
+    },
+    "usage": {
+      "completion_tokens": 76,
+      "prompt_tokens": 2449,
+      "total_tokens": 2525,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 15.149,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    262
+  ]
+}

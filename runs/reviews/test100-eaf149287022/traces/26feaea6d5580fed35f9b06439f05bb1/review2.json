@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "5e44887fb0e5b14969ec38ca358b77cf3d5d4b18b2daa775983226fc4d0df242",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"150051\", \"row\": \"Foreign\", \"column\": \"2018\", \"scale_quote\": \"Years Ended December 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"150051\", \"row\": \"Foreign\", \"column\": \"2018\", \"scale_quote\": \"Years Ended December 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The value for Foreign pretax income in 2018 is explicitly stated as $150,051 in the table under NOTE 5. INCOME TAXES.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "150051",
+          "row": "Foreign",
+          "column": "2018",
+          "scale_quote": "Years Ended December 31,",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "150051",
+          "row": "Foreign",
+          "column": "2018",
+          "scale_quote": "Years Ended December 31,",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The value for Foreign pretax income in 2018 is explicitly stated as $150,051 in the table under NOTE 5. INCOME TAXES."
+    },
+    "usage": {
+      "completion_tokens": 204,
+      "prompt_tokens": 2898,
+      "total_tokens": 3102,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 60.047,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The cited caption or sentence does not establish the magnitude."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 60.047,
+  "reason": "The cited caption or sentence does not establish the magnitude."
+}

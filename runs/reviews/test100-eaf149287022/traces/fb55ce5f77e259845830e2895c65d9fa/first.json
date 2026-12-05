@@ -1,0 +1,304 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        57,
+        277,
+        937,
+        397
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    57,\n    277,\n    937,\n    397\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 37.702,
+    "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 2088,
+      "total_tokens": 2141,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    127,
+    1000,
+    472
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "b4481676821e1a19d0ead33ac671bd2c",
+    "page": 1,
+    "box": [
+      0.0,
+      0.127,
+      1.0,
+      0.472
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/fb55ce5f77e259845830e2895c65d9fa/1.png",
+    "size_px": [
+      2473,
+      1105
+    ],
+    "sha256": "ea61a91f19877a787453ea3aa74e799c9800a6965cb60b82827eacfecd792bd8",
+    "seconds": 0.042
+  },
+  "layout": [
+    {
+      "text": "Other non-current assets (in millions):",
+      "box": [
+        0.06831395053287427,
+        0.08766233765035303,
+        0.32994186324697594,
+        0.12337662336463873
+      ]
+    },
+    {
+      "text": "April 26,",
+      "box": [
+        0.6989320708089609,
+        0.16717797129091927,
+        0.7516493243867954,
+        0.20295189872773411
+      ]
+    },
+    {
+      "text": "2019",
+      "box": [
+        0.7093023256880134,
+        0.2012987015439025,
+        0.739825581143382,
+        0.22727272689082068
+      ]
+    },
+    {
+      "text": "April 27,",
+      "box": [
+        0.8444767431742383,
+        0.16883116831010736,
+        0.8982558148063213,
+        0.20162748654365947
+      ]
+    },
+    {
+      "text": "2018",
+      "box": [
+        0.8546343251873884,
+        0.20119964703192317,
+        0.8851912560624342,
+        0.22737178140374448
+      ]
+    },
+    {
+      "text": "Deferred tax assets",
+      "box": [
+        0.058139536402570385,
+        0.240259739464734,
+        0.18459301932417382,
+        0.2730560576982861
+      ]
+    },
+    {
+      "text": "Other assets",
+      "box": [
+        0.057857543241480236,
+        0.2858769031258328,
+        0.1397965065556507,
+        0.3192930820723019
+      ]
+    },
+    {
+      "text": "Other non-current assets",
+      "box": [
+        0.07981404163333422,
+        0.33090681644576136,
+        0.2428345772743129,
+        0.3663574569120478
+      ]
+    },
+    {
+      "text": "$",
+      "box": [
+        0.6627906977900012,
+        0.240259739464734,
+        0.6729651160181382,
+        0.2727272728729283
+      ]
+    },
+    {
+      "text": "201",
+      "box": [
+        0.7587209310200087,
+        0.2402597396270717,
+        0.7863372082968519,
+        0.272727273035266
+      ]
+    },
+    {
+      "text": "389",
+      "box": [
+        0.760174418240834,
+        0.285714285148462,
+        0.7863372095122442,
+        0.3181818185566563
+      ]
+    },
+    {
+      "text": "590",
+      "box": [
+        0.7601744182451089,
+        0.33116883059703917,
+        0.786337209516519,
+        0.36363636400523347
+      ]
+    },
+    {
+      "text": "229",
+      "box": [
+        0.9055232554544111,
+        0.24025973968794834,
+        0.9316860467258213,
+        0.27272727309614264
+      ]
+    },
+    {
+      "text": "221",
+      "box": [
+        0.9055232554544111,
+        0.28571428514249375,
+        0.9316860467258213,
+        0.31818181855068806
+      ]
+    },
+    {
+      "text": "450",
+      "box": [
+        0.9055232554544111,
+        0.33116883059703917,
+        0.9316860467258213,
+        0.36363636400523347
+      ]
+    },
+    {
+      "text": "During fiscal 2019, we formed a joint venture with Lenovo (Beijing) Information Technology Ltd. (tLenovo) in China and, in",
+      "box": [
+        0.079941858096858,
+        0.42495479203967756,
+        0.9142441882681394,
+        0.4675324683126303
+      ]
+    },
+    {
+      "text": "February 2019, contributed assets to the newly formed entity, Lenovo NetApp Technology Limited ('LNTL'), in exchange for a non-",
+      "box": [
+        0.05813952448362504,
+        0.4642857139665899,
+        0.937500010254391,
+        0.5099457501329552
+      ]
+    },
+    {
+      "text": "controlling 49% equity interest. The group of assets we contributed and derecognized met the definition of a business and included",
+      "box": [
+        0.058139526787378985,
+        0.5097402589518168,
+        0.9156976823868637,
+        0.5519480527273788
+      ]
+    },
+    {
+      "text": "ash, fixed assets, customer relationships and an allocation of goodwill, with an aggregate book value of $7 million. The fair value of",
+      "box": [
+        0.06250000639058363,
+        0.5461121154601469,
+        0.9291666598995771,
+        0.6021699816445953
+      ]
+    },
+    {
+      "text": "our equity interest in LNTL was determined using discounted cash flow techniques to be $80 million, resulting in a non-cash gain of",
+      "box": [
+        0.05813955256924916,
+        0.5940325502580092,
+        0.9287790667984832,
+        0.639610387631215
+      ]
+    },
+    {
+      "text": "$73 million. We accounted for our ownership interest as an equity method investment and have presented it in Other non-current",
+      "box": [
+        0.05668605957840914,
+        0.6392405058015166,
+        0.9040697483794399,
+        0.6818181803499226
+      ]
+    },
+    {
+      "text": "assets on our consolidated balance sheet as of April 26, 2019. LNTL will be integral to our sales channels strategy in China, acting as",
+      "box": [
+        0.05668604654775972,
+        0.6850649342691271,
+        0.9316860465477598,
+        0.727272728044689
+      ]
+    },
+    {
+      "text": "a distributor of our offerings to customers headquartered there, and involved in certain OEM sales to Lenovo. It will also endeavor to",
+      "box": [
+        0.05668604987770152,
+        0.7305194797317932,
+        0.9302325546207795,
+        0.7730560583327128
+      ]
+    },
+    {
+      "text": "localize our products and services, and to develop new joint offerings for the China market by leveraging NetApp and Lenovo",
+      "box": [
+        0.0566860579200744,
+        0.7727272719369733,
+        0.8851744070636678,
+        0.8149350657125353
+      ]
+    },
+    {
+      "text": "technologies.",
+      "box": [
+        0.05644005041057782,
+        0.8165153101605637,
+        0.14829631996945894,
+        0.8607462213878537
+      ]
+    },
+    {
+      "text": "Accrued expenses (in millions):",
+      "box": [
+        0.06686046132401223,
+        0.8928571433058289,
+        0.2819767478523444,
+        0.9321880655481435
+      ]
+    },
+    {
+      "text": "April 26.",
+      "box": [
+        0.6991095483564982,
+        0.9738131621547621,
+        0.7514718469750215,
+        0.9969660584909088
+      ]
+    },
+    {
+      "text": "April 27.",
+      "box": [
+        0.8444583913697914,
+        0.9738072478177718,
+        0.8982741667422589,
+        0.9969719719573527
+      ]
+    }
+  ],
+  "ocr_seconds": 0.757
+}

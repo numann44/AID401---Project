@@ -1,0 +1,58 @@
+{
+  "question_id": "4bdef511635af0081cac39f9fdbded24",
+  "document_id": "8bf3df18a086f04608ee6da57046af30",
+  "page": 1,
+  "image_path": "data/pages/test/8bf3df18a086f04608ee6da57046af30.png",
+  "question": "What is the change in Weighted-Average Grant Date Fair Value of Nonvested shares of RSUs from year ended December 31, 2018 to 2019?",
+  "prediction": [
+    "4.25",
+    ""
+  ],
+  "draft": [
+    "4.25",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 224.739,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4bdef511635af0081cac39f9fdbded24/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.705
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4bdef511635af0081cac39f9fdbded24/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 64.156
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4bdef511635af0081cac39f9fdbded24/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 15.497
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4bdef511635af0081cac39f9fdbded24/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.742
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4bdef511635af0081cac39f9fdbded24/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 67.448
+    }
+  ]
+}

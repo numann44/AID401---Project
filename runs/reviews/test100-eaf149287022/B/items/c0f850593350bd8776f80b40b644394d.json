@@ -1,0 +1,37 @@
+{
+  "question_id": "c0f850593350bd8776f80b40b644394d",
+  "document_id": "097f22c33fd3ff811a21c799dd76e595",
+  "page": 1,
+  "image_path": "data/pages/test/097f22c33fd3ff811a21c799dd76e595.png",
+  "question": "What is the value of the voyage expenses in 2019 as a percentage of the voyage revenue in 2019?",
+  "prediction": [
+    "44.67",
+    "percent"
+  ],
+  "draft": [
+    "44.67",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 160.553,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/c0f850593350bd8776f80b40b644394d/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 45.621
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/c0f850593350bd8776f80b40b644394d/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 81.134
+    }
+  ]
+}

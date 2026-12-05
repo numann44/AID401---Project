@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "6a616c0df9a5a5133e620aada3fb8375ece3f6cacb8ec386289a428cb3572c00",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 73, 1000, 320], \"reason\": \"The previous region contains the footnote (1) which explicitly states the amount capitalized for the U.S. build-to-suit facility as of March 31, 2018. To verify the value and ensure the source context is complete, the heading for the 'Property and equipment, net by geographic location' table should be inspected to confirm the table's scope and the footnote's relevance.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        73,
+        1000,
+        320
+      ],
+      "reason": "The previous region contains the footnote (1) which explicitly states the amount capitalized for the U.S. build-to-suit facility as of March 31, 2018. To verify the value and ensure the source context is complete, the heading for the 'Property and equipment, net by geographic location' table should be inspected to confirm the table's scope and the footnote's relevance."
+    },
+    "usage": {
+      "completion_tokens": 115,
+      "prompt_tokens": 2317,
+      "total_tokens": 2432,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 14.375,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    360
+  ]
+}

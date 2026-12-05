@@ -1,0 +1,42 @@
+{
+  "reading": {
+    "request_sha256": "48a7403378b2687207d2eeb13f6a6f93f8bcbb36c3e1e7e242436d2d9675cc4c",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"19,536,441\", \"row\": \"Total\", \"column\": \"Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights\", \"scale_quote\": \"Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights\", \"period\": \"as of August 31, 2019\", \"unit\": \"shares\", \"scale\": \"unknown\"}], \"output_scale\": \"auto\", \"observation\": \"The table in the document explicitly states that the 'Total' for 'Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights' is 19,536,441. This matches the full-page draft's value.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "19,536,441",
+          "row": "Total",
+          "column": "Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights",
+          "scale_quote": "Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights",
+          "period": "as of August 31, 2019",
+          "unit": "shares",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "auto",
+      "observation": "The table in the document explicitly states that the 'Total' for 'Number of Shares to be Issued Upon Exercise of Outstanding Options, Warrants and Rights' is 19,536,441. This matches the full-page draft's value."
+    },
+    "usage": {
+      "completion_tokens": 196,
+      "prompt_tokens": 3229,
+      "total_tokens": 3425,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 62.02,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 62.02,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

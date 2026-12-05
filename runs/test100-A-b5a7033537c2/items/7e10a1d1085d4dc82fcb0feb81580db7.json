@@ -1,0 +1,24 @@
+{
+  "question_id": "7e10a1d1085d4dc82fcb0feb81580db7",
+  "document_id": "307a601bbf297e774a53d9029e8c78a5",
+  "page": 1,
+  "image_path": "data/pages/test/307a601bbf297e774a53d9029e8c78a5.png",
+  "question": "What is the expected volatility as at December 31, 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Expected volatility' and column 'December 31, 2019' from the table. The value is 50.7%.\",\n  \"answer\": 50.7,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "50.7",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 44.652,
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 2058,
+    "total_tokens": 2123,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

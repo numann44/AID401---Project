@@ -1,0 +1,24 @@
+{
+  "question_id": "112ca174c6f821d3b4df1c9e5f430757",
+  "document_id": "7cacb4529b5137a61f1e8fc7a7f6c6a1",
+  "page": 1,
+  "image_path": "data/pages/test/7cacb4529b5137a61f1e8fc7a7f6c6a1.png",
+  "question": "What is the total amount of deferred income in 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Total' under 'Deferred income' for 2019, which is 66.8 $ million.\",\n  \"answer\": 66.8,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "66.8",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 40.36,
+  "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 1855,
+    "total_tokens": 1913,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

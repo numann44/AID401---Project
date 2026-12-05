@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "9469b75b20d5e5a647b25dedf3a22640113b0d2dd0f2f9395b705114ea6cdcd7",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"317,558\", \"row\": \"Aerospace/Defense\", \"column\": \"AMER\", \"scale_quote\": \"in thousands\", \"period\": \"Fiscal Year Ended September 28, 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"317,558\", \"row\": \"Aerospace/Defense\", \"column\": \"AMER\", \"scale_quote\": \"in thousands\", \"period\": \"Fiscal Year Ended September 28, 2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The value in the row 'Aerospace/Defense' and column 'AMER' in the Disaggregated Revenue table is 317,558 (in thousands).\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "317,558",
+          "row": "Aerospace/Defense",
+          "column": "AMER",
+          "scale_quote": "in thousands",
+          "period": "Fiscal Year Ended September 28, 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "317,558",
+          "row": "Aerospace/Defense",
+          "column": "AMER",
+          "scale_quote": "in thousands",
+          "period": "Fiscal Year Ended September 28, 2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The value in the row 'Aerospace/Defense' and column 'AMER' in the Disaggregated Revenue table is 317,558 (in thousands)."
+    },
+    "usage": {
+      "completion_tokens": 229,
+      "prompt_tokens": 2771,
+      "total_tokens": 3000,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 63.375,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 63.375,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

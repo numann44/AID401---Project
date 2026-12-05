@@ -1,0 +1,58 @@
+{
+  "question_id": "b9bdfe0738767c12fcc4c79ab2b35fdd",
+  "document_id": "515407a98017262d3f4fcc3842da58c3",
+  "page": 1,
+  "image_path": "data/pages/test/515407a98017262d3f4fcc3842da58c3.png",
+  "question": "What is the company's Number of Shares to be Issued Upon Exercise of Outstanding Options?",
+  "prediction": [
+    "19536441",
+    ""
+  ],
+  "draft": [
+    "19536441",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 219.63,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b9bdfe0738767c12fcc4c79ab2b35fdd/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.836000000000006
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b9bdfe0738767c12fcc4c79ab2b35fdd/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 65.71
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b9bdfe0738767c12fcc4c79ab2b35fdd/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 12.196
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b9bdfe0738767c12fcc4c79ab2b35fdd/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.863
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/b9bdfe0738767c12fcc4c79ab2b35fdd/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 62.02
+    }
+  ]
+}

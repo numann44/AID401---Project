@@ -1,0 +1,37 @@
+{
+  "question_id": "ea58f1b247c68304f6b13ca2e6bd775d",
+  "document_id": "790963ba224a130ff826ff5bdf30e860",
+  "page": 1,
+  "image_path": "data/pages/test/790963ba224a130ff826ff5bdf30e860.png",
+  "question": "What was the change in Dividend shares awarded in 2019 from 2018?",
+  "prediction": [
+    "2037",
+    "million"
+  ],
+  "draft": [
+    "2037",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 140.034,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ea58f1b247c68304f6b13ca2e6bd775d/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 43.827999999999996
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ea58f1b247c68304f6b13ca2e6bd775d/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 74.762
+    }
+  ]
+}

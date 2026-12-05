@@ -1,0 +1,24 @@
+{
+  "question_id": "451727e561f0530ffca89ac9a5bd7ec4",
+  "document_id": "06f4135ecdf57596ac473ab26bbe4b21",
+  "page": 1,
+  "image_path": "data/pages/test/06f4135ecdf57596ac473ab26bbe4b21.png",
+  "question": "What is the Net income (loss) for 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Net income (loss)' and column '2019' in the table. The value is $ (20.0) .\",\n  \"answer\": -20.0,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "-20.0",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 40.385,
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 1855,
+    "total_tokens": 1920,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

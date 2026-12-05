@@ -1,0 +1,37 @@
+{
+  "question_id": "2ea1b267a5f3a8eeb7dd51d349501f02",
+  "document_id": "a70e7b04b9667116a9dd83ba84596055",
+  "page": 1,
+  "image_path": "data/pages/test/a70e7b04b9667116a9dd83ba84596055.png",
+  "question": "How much income tax benefit are included in net income of fiscal 2018?",
+  "prediction": [
+    "75800",
+    "thousand"
+  ],
+  "draft": [
+    "75800",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 150.409,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/2ea1b267a5f3a8eeb7dd51d349501f02/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.607
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/2ea1b267a5f3a8eeb7dd51d349501f02/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 65.539
+    }
+  ]
+}

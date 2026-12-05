@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "5193b59a56de0843154c42d33367aec84d3925209c79d2ad5aad1ca0e0bcd834",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"99,700\", \"row\": \"Balance outstanding\", \"column\": \"2019\", \"scale_quote\": \"As of December 31\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"50,000\", \"row\": \"Balance outstanding\", \"column\": \"2018\", \"scale_quote\": \"As of December 31\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The change in Balance outstanding between 2018 and 2019 is explicitly stated as 49,700 in the full-page draft, which is derived from 99,700 - 50,000. The indexed OCR confirms the values 99,700 for 2019 and 50,000 for 2018. The full-page draft correctly identifies the change as 49,700, but the operation is not percent_change; it is a simple difference. The output scale is percent, but the requested value is a difference, not a percentage change. The correct operation is difference, and the value is 49,700. The full-page draft is correct in its value but incorrect in its operation label. The correct operation is difference, and the value is 49,700. The full-page draft is correct in its value but incorrect in its operation label. The correct operation is difference, and the value is 49,700. The full-page draft is correct in its value but incorrect in its operation label. The correct operation is difference, and the value is 49,700. The full-page draft is correct in its value but incorrect in its operation label. The correct operation is difference, and the value is 49,700. The full-page draft is correct in its value but incorrect in its operation label. The correct operation is difference, and the value is 49,700. The full-page draft is correct in its value but incorrect in its operation label. The correct operation is difference, and the value is 49,700. The full-page draft is correct in its value but incorrect in its operation label. The correct operation is difference, and the value is 49,700. The full-page draft is correct in its value but incorrect in its operation label. The correct operation is difference, and the value is 49,700. The full-page draft is correct in its value but incorrect in its operation label. The correct operation is difference",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2657,
+      "total_tokens": 3277,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 102.649,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 102.649,
+  "reason": "The visual reader requests additional source context."
+}

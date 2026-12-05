@@ -1,0 +1,24 @@
+{
+  "question_id": "ab007d8a4c643492a9312c096956dffe",
+  "document_id": "718c2f0e3e14824e3366330fd18eb128",
+  "page": 1,
+  "image_path": "data/pages/test/718c2f0e3e14824e3366330fd18eb128.png",
+  "question": "What was the change in PSP payments for the Group in 2019 from 2018?",
+  "raw": "{\n  \"working\": \"2.1 - 1.8\",\n  \"answer\": 0.3,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "0.3",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 34.753,
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 1863,
+    "total_tokens": 1902,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

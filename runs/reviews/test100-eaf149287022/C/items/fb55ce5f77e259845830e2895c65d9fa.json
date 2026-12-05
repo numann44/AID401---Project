@@ -1,0 +1,58 @@
+{
+  "question_id": "fb55ce5f77e259845830e2895c65d9fa",
+  "document_id": "b4481676821e1a19d0ead33ac671bd2c",
+  "page": 1,
+  "image_path": "data/pages/test/b4481676821e1a19d0ead33ac671bd2c.png",
+  "question": "What was the fair value of the company's equity interest in LNTL?",
+  "prediction": [
+    "80",
+    "million"
+  ],
+  "draft": [
+    "80",
+    "million"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 260.642,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/fb55ce5f77e259845830e2895c65d9fa/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.501
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/fb55ce5f77e259845830e2895c65d9fa/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 67.801
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/fb55ce5f77e259845830e2895c65d9fa/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 17.563
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/fb55ce5f77e259845830e2895c65d9fa/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.746
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/fb55ce5f77e259845830e2895c65d9fa/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 93.378
+    }
+  ]
+}

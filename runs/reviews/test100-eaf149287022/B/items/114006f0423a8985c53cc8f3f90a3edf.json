@@ -1,0 +1,37 @@
+{
+  "question_id": "114006f0423a8985c53cc8f3f90a3edf",
+  "document_id": "3221ab99f4eec6b8d95137c48051aa5a",
+  "page": 1,
+  "image_path": "data/pages/test/3221ab99f4eec6b8d95137c48051aa5a.png",
+  "question": "What was the increase in operating income from AMER between 2018 and 2019?",
+  "prediction": [
+    "19.2",
+    "million"
+  ],
+  "draft": [
+    "19.2",
+    "million"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 4,
+  "seconds": 148.741,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/114006f0423a8985c53cc8f3f90a3edf/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.091
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/114006f0423a8985c53cc8f3f90a3edf/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 68.12
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "880f3d970b2e7e51e2d2200733264b72",
+  "document_id": "7b7a7da25f8e700f45fe0bee80fab798",
+  "page": 1,
+  "image_path": "data/pages/test/7b7a7da25f8e700f45fe0bee80fab798.png",
+  "question": "What was the cost of sales in 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Cost of sales' under 'Amortization of purchased intangible assets' for the period 'July 27, 2019'. The value is $624 million.\",\n  \"answer\": 624,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "624",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 46.991,
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 2003,
+    "total_tokens": 2077,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

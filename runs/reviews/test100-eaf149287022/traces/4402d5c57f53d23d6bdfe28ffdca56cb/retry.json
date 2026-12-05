@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "854a720750a886bd158c3ded6137437bf0a09ab1dbcbf1dc9bd62ceb08d169e7",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 597, 1000, 620], \"reason\": \"The table heading 'December 31,' is missing from the draft answer. The draft answer needs to include the unit caption to properly qualify the value 6,644.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        597,
+        1000,
+        620
+      ],
+      "reason": "The table heading 'December 31,' is missing from the draft answer. The draft answer needs to include the unit caption to properly qualify the value 6,644."
+    },
+    "usage": {
+      "completion_tokens": 73,
+      "prompt_tokens": 2345,
+      "total_tokens": 2418,
+      "prompt_tokens_details": {
+        "cached_tokens": 1908
+      }
+    },
+    "seconds": 10.875,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    184,
+    1000,
+    782
+  ]
+}

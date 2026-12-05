@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "ad414d63fd11516106c1cfcdc5e83aa36007e05097eee78097725fda6c52a066",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2,168\", \"row\": \"Media\", \"column\": \"2018 ¹\", \"scale_quote\": \"(In millions of dollars, except margins)\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"2,153\", \"row\": \"Media\", \"column\": \"2017 ¹\", \"scale_quote\": \"(In millions of dollars, except margins)\", \"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The increase in media revenue from 2017 to 2018 is explicitly stated as 1 in the % Chg column for the Media row. The absolute increase is 2,168 - 2,153 = 15 million dollars, which matches the literal evidence in the table.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "2,168",
+          "row": "Media",
+          "column": "2018 ¹",
+          "scale_quote": "(In millions of dollars, except margins)",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "2,153",
+          "row": "Media",
+          "column": "2017 ¹",
+          "scale_quote": "(In millions of dollars, except margins)",
+          "period": "2017",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The increase in media revenue from 2017 to 2018 is explicitly stated as 1 in the % Chg column for the Media row. The absolute increase is 2,168 - 2,153 = 15 million dollars, which matches the literal evidence in the table."
+    },
+    "usage": {
+      "completion_tokens": 242,
+      "prompt_tokens": 1923,
+      "total_tokens": 2165,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 45.751,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 45.751,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

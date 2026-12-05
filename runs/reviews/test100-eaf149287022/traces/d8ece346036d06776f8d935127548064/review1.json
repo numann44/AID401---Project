@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "009fbb9791e8ec5fddb0e1cf4f0e03fecb6dbb6f2219c785d973f22b48bb9037",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"1.7\", \"row\": \"Discount rate(2)\", \"column\": \"2018\", \"scale_quote\": \"Projected benefit obligation:\",\"period\": \"2018\", \"unit\": \"amount\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"2.2\", \"row\": \"Discount rate(2)\", \"column\": \"2019\", \"scale_quote\": \"Projected benefit obligation:\", \"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The table shows the discount rate for projected benefit obligation in 2018 as 2.2% and in 2019 as 1.7%. The percentage change is calculated as (new - old) / old * 100, which is (1.7 - 2.2) / 2.2 * 100 = -22.73%. The full-page draft incorrectly states 0.1%.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "1.7",
+          "row": "Discount rate(2)",
+          "column": "2018",
+          "scale_quote": "Projected benefit obligation:",
+          "period": "2018",
+          "unit": "amount",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "2.2",
+          "row": "Discount rate(2)",
+          "column": "2019",
+          "scale_quote": "Projected benefit obligation:",
+          "period": "2019",
+          "unit": "amount",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table shows the discount rate for projected benefit obligation in 2018 as 2.2% and in 2019 as 1.7%. The percentage change is calculated as (new - old) / old * 100, which is (1.7 - 2.2) / 2.2 * 100 = -22.73%. The full-page draft incorrectly states 0.1%."
+    },
+    "usage": {
+      "completion_tokens": 260,
+      "prompt_tokens": 2611,
+      "total_tokens": 2871,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 63.149,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 63.149,
+  "reason": "The visual reader requests additional source context."
+}

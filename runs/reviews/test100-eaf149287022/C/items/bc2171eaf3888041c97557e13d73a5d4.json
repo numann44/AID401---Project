@@ -1,0 +1,58 @@
+{
+  "question_id": "bc2171eaf3888041c97557e13d73a5d4",
+  "document_id": "0e9c79da0db8e0e9f5e58f9c2bdf6bb8",
+  "page": 1,
+  "image_path": "data/pages/test/0e9c79da0db8e0e9f5e58f9c2bdf6bb8.png",
+  "question": "What is the total revenue earned in both 2017 and 2018?",
+  "prediction": [
+    "485257",
+    "thousand"
+  ],
+  "draft": [
+    "485257",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 273.96,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bc2171eaf3888041c97557e13d73a5d4/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 41.928999999999995
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bc2171eaf3888041c97557e13d73a5d4/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 74.298
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bc2171eaf3888041c97557e13d73a5d4/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 11.729
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bc2171eaf3888041c97557e13d73a5d4/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.9289999999999999
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/bc2171eaf3888041c97557e13d73a5d4/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 108.857
+    }
+  ]
+}

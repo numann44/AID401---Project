@@ -1,0 +1,131 @@
+{
+  "reading": {
+    "request_sha256": "cfe832f01b8b50a5708aa251d488094cc47667e615f8e1443766b4ae82b0d58a",
+    "raw": "{\"status\": \"supported\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"434\", \"row\": \"Balance, end of period\", \"column\": \"2019\", \"scale_quote\": \"In millions\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"397\", \"row\": \"Balance, end of period\", \"column\": \"2018\", \"scale_quote\": \"In millions\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"361\", \"row\": \"Balance, end of period\", \"column\": \"2017\", \"scale_quote\": \"In millions\", \"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The average balance at the end of the period over the 3 year period from 2017 to 2019 is ($361 + $397 + $434) / 3 = $397.3333333333333 million.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "434",
+          "row": "Balance, end of period",
+          "column": "2019",
+          "scale_quote": "In millions",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "397",
+          "row": "Balance, end of period",
+          "column": "2018",
+          "scale_quote": "In millions",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "361",
+          "row": "Balance, end of period",
+          "column": "2017",
+          "scale_quote": "In millions",
+          "period": "2017",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The average balance at the end of the period over the 3 year period from 2017 to 2019 is ($361 + $397 + $434) / 3 = $397.3333333333333 million."
+    },
+    "usage": {
+      "completion_tokens": 300,
+      "prompt_tokens": 2595,
+      "total_tokens": 2895,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 65.949,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "434",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Balance, end of period",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(In millions)",
+        "value_text": "$ 434",
+        "region_id": "b2153fefd47d788703ae2deac12c6b983bf579be3ee74374896200e03ef86730"
+      },
+      {
+        "value": "397",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "Balance, end of period",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(In millions)",
+        "value_text": "$ 397",
+        "region_id": "b2153fefd47d788703ae2deac12c6b983bf579be3ee74374896200e03ef86730"
+      },
+      {
+        "value": "361",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2017",
+        "label": "Balance, end of period",
+        "period_quote": "2017",
+        "column": "2017",
+        "scale_quote": "(In millions)",
+        "value_text": "$ 361",
+        "region_id": "b2153fefd47d788703ae2deac12c6b983bf579be3ee74374896200e03ef86730"
+      }
+    ],
+    "operation": "average"
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 72.412,
+  "calculator": {
+    "ok": true,
+    "answer": "397.33",
+    "unit": "dollar",
+    "scale": "million",
+    "prediction": [
+      "397.33",
+      "million"
+    ]
+  },
+  "judge": {
+    "request_sha256": "84e7385e7245bac8859fe3702d230a5fa55c2ca9e1165cf681ce82dc9f844ae7",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2569,
+      "total_tokens": 2577,
+      "prompt_tokens_details": {
+        "cached_tokens": 2006
+      }
+    },
+    "seconds": 6.463,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "397.33",
+    "million"
+  ],
+  "accepted": true
+}

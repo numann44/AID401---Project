@@ -1,0 +1,37 @@
+{
+  "question_id": "ecd9a0d6cbb8ebf2c523a0254c461cbc",
+  "document_id": "0dfb4455ae2e1b2066e99d9a3a05baf0",
+  "page": 1,
+  "image_path": "data/pages/test/0dfb4455ae2e1b2066e99d9a3a05baf0.png",
+  "question": "What was the change in Balance outstanding between 2018 and 2019?",
+  "prediction": [
+    "49700",
+    "percent"
+  ],
+  "draft": [
+    "49700",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 180.236,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ecd9a0d6cbb8ebf2c523a0254c461cbc/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 43.626999999999995
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ecd9a0d6cbb8ebf2c523a0254c461cbc/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 102.649
+    }
+  ]
+}

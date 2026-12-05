@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "d9f98d4ed7423d2f20b6303841633bfb38f674b89432258d675d7086ee5cbfc4",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"6,644\", \"row\": \"Work in process\", \"column\": \"2018\", \"scale_quote\": \"December 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"6,644\", \"row\": \"Work in process\", \"column\": \"2018\", \"scale_quote\": \"December 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The inventories of work in progress in 2018 were $6,644.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "6,644",
+          "row": "Work in process",
+          "column": "2018",
+          "scale_quote": "December 31,",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "6,644",
+          "row": "Work in process",
+          "column": "2018",
+          "scale_quote": "December 31,",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The inventories of work in progress in 2018 were $6,644."
+    },
+    "usage": {
+      "completion_tokens": 190,
+      "prompt_tokens": 2549,
+      "total_tokens": 2739,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 53.964,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The cited caption or sentence does not establish the magnitude."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 53.964,
+  "reason": "The cited caption or sentence does not establish the magnitude."
+}

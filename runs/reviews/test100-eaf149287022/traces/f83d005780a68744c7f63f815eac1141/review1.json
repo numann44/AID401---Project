@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "c80a9749fde3f90584e77ce969dc7b6940edf3c24948652a0118825d7fee7161",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2,596\", \"row\": \"Total\", \"column\": \"Year Ended June 30, 2017\", \"scale_quote\": \"Income before income taxes is as follows (in thousands):\", \"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"2,596\", \"row\": \"Total\", \"column\": \"Year Ended June 30, 2017\", \"scale_quote\": \"The provision for income taxes for the years ended 2019, 2018 and 2017 consisted of the following (in thousands):\", \"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The total income before income taxes for the year ended June 30, 2017, is explicitly stated as $2,596 (in thousands) in both the 'Income before income taxes' table and the 'provision for income taxes' table. The value is consistent across both tables for the same period.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "2,596",
+          "row": "Total",
+          "column": "Year Ended June 30, 2017",
+          "scale_quote": "Income before income taxes is as follows (in thousands):",
+          "period": "2017",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "2,596",
+          "row": "Total",
+          "column": "Year Ended June 30, 2017",
+          "scale_quote": "The provision for income taxes for the years ended 2019, 2018 and 2017 consisted of the following (in thousands):",
+          "period": "2017",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The total income before income taxes for the year ended June 30, 2017, is explicitly stated as $2,596 (in thousands) in both the 'Income before income taxes' table and the 'provision for income taxes' table. The value is consistent across both tables for the same period."
+    },
+    "usage": {
+      "completion_tokens": 291,
+      "prompt_tokens": 2740,
+      "total_tokens": 3031,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 65.186,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 65.186,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

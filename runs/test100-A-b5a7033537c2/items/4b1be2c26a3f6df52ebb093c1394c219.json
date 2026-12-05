@@ -1,0 +1,24 @@
+{
+  "question_id": "4b1be2c26a3f6df52ebb093c1394c219",
+  "document_id": "0e833c1fe5fb6e786cd372c7255eaf6e",
+  "page": 1,
+  "image_path": "data/pages/test/0e833c1fe5fb6e786cd372c7255eaf6e.png",
+  "question": "What is the increase/ (decrease) in media revenue from 2017 to 2018?",
+  "raw": "{\n  \"working\": \"2018 Media Revenue - 2017 Media Revenue = 2,168 - 2,153 = 15\",\n  \"answer\": 15,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "15",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 23.597,
+  "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 2065,
+    "total_tokens": 2128,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

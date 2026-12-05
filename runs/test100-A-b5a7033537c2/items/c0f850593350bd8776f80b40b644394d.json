@@ -1,0 +1,24 @@
+{
+  "question_id": "c0f850593350bd8776f80b40b644394d",
+  "document_id": "097f22c33fd3ff811a21c799dd76e595",
+  "page": 1,
+  "image_path": "data/pages/test/097f22c33fd3ff811a21c799dd76e595.png",
+  "question": "What is the value of the voyage expenses in 2019 as a percentage of the voyage revenue in 2019?",
+  "raw": "{\n  \"working\": \"141770 / 317220 * 100\",\n  \"answer\": 44.67,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "44.67",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 33.798,
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 2068,
+    "total_tokens": 2119,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

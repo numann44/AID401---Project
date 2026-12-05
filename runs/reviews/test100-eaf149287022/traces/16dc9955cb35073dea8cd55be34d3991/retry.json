@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "94367a9927c0de60f9c41a2cb483161c59f9ec08b8746a455563c82cd6d7fc70",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 0, 1000, 208], \"reason\": \"The previous region is adequate except for a heading above it. The heading '12. ACCRUED LIABILITIES' is necessary to contextualize the table data.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        0,
+        1000,
+        208
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The heading '12. ACCRUED LIABILITIES' is necessary to contextualize the table data."
+    },
+    "usage": {
+      "completion_tokens": 68,
+      "prompt_tokens": 2440,
+      "total_tokens": 2508,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 10.776,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    248
+  ]
+}

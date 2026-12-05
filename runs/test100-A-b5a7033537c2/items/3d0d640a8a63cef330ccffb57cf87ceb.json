@@ -1,0 +1,24 @@
+{
+  "question_id": "3d0d640a8a63cef330ccffb57cf87ceb",
+  "document_id": "eb10d9aaf5d2d6725d4730ccec9220bc",
+  "page": 1,
+  "image_path": "data/pages/test/eb10d9aaf5d2d6725d4730ccec9220bc.png",
+  "question": "What is the total number of exercisable shares excluded for 2019 and 2018 altogether?",
+  "raw": "{\n  \"working\": \"1,216,000 + 1,259,500\",\n  \"answer\": 2475500,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "2475500",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 26.776,
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 2064,
+    "total_tokens": 2116,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

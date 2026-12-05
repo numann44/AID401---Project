@@ -1,0 +1,24 @@
+{
+  "question_id": "9aa04f2968dfabe3144285c4bf9277f9",
+  "document_id": "24e23b5428ac97c8ae3cca76f5382437",
+  "page": 1,
+  "image_path": "data/pages/test/24e23b5428ac97c8ae3cca76f5382437.png",
+  "question": "What was the common stockholders, basic for Classes A and B Net income per weighted-average share attributable to VMware, Inc. common stockholders, basic for Classes A and B in Q2 2020?",
+  "raw": "{\n  \"working\": \"Read the row 'Net income per weighted-average share attributable to VMware, Inc. common stockholders, basic for Classes A and B' and the column 'Q2 2020' in the Fiscal 2020 table. The value is 12.72.\",\n  \"answer\": 12.72,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "12.72",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 38.517,
+  "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 1884,
+    "total_tokens": 1972,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

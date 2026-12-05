@@ -1,0 +1,37 @@
+{
+  "question_id": "451727e561f0530ffca89ac9a5bd7ec4",
+  "document_id": "06f4135ecdf57596ac473ab26bbe4b21",
+  "page": 1,
+  "image_path": "data/pages/test/06f4135ecdf57596ac473ab26bbe4b21.png",
+  "question": "What is the Net income (loss) for 2019?",
+  "prediction": [
+    "-20",
+    "million"
+  ],
+  "draft": [
+    "-20.0",
+    "million"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 104.033,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/451727e561f0530ffca89ac9a5bd7ec4/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 34.187
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/451727e561f0530ffca89ac9a5bd7ec4/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 29.461
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "19d37bb0fdcb3d547ce344e1ce72eeea",
+  "document_id": "ed58fcb0ac048aac66d434a4391170a0",
+  "page": 1,
+  "image_path": "data/pages/test/ed58fcb0ac048aac66d434a4391170a0.png",
+  "question": "What was the cash and cash equivalents in 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Cash and cash equivalents' under 'December 31, 2019' in the 'Available Liquidity' table. The value is $121,398 (in thousands).\",\n  \"answer\": 121398,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "121398",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 26.523,
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 2004,
+    "total_tokens": 2084,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

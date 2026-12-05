@@ -1,0 +1,24 @@
+{
+  "question_id": "1b7436649beee022312bcaca2bf518b3",
+  "document_id": "dc105a860fbe0bfd73a477bda3945171",
+  "page": 1,
+  "image_path": "data/pages/test/dc105a860fbe0bfd73a477bda3945171.png",
+  "question": "What is the number of outstanding shares at the beginning of the period in 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Outstanding at the beginning of the period' under the '2019 NUMBER' column in the FY2019 Performance Rights Plan table.\",\n  \"answer\": 547949,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "547949",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 41.41,
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 1860,
+    "total_tokens": 1925,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

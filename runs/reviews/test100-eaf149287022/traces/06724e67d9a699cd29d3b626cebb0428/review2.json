@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "ecc70bfa8cccbeec9071f2636c0132e827cdbd4ef0e45c1ec7ac4e01ab972075",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"4.80\", \"row\": \"Aman Mehta\", \"column\": \"Sitting Fees for attending board/ committee meetings\", \"scale_quote\": \"(₹ lakh) \",\n\n\"period\": \"unknown\", \"unit\": \"ratio\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"315.00\", \"row\": \"Aman Mehta\", \"column\": \"Commission\", \"scale_quote\": \"(₹ lakh) \",\n\n\"period\": \"unknown\", \"unit\": \"ratio\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"319.80\", \"row\": \"Aman Mehta\", \"column\": \"Total Amount\", \"scale_quote\": \"(₹ lakh) \",\n\n\"period\": \"unknown\", \"unit\": \"ratio\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The value for 'Sitting Fees for attending board/ committee meetings' for Aman Mehta is explicitly stated as 4.80 in the table. The full-page draft incorrectly states '4.8' and 'percent', which is not accurate. The correct value is 4.80, and the unit is ₹ lakh, not a percentage. The draft's 'percent' is erroneous. The correct answer should be 4.80, not 4.8, and it is not a percentage. The draft's 'percent' is incorrect. The correct answer is 4.80, not 4.8, and it is not a percentage. The draft's 'percent' is incorrect. The correct answer is 4.80, not 4.8, and it is not a percentage. The draft's 'percent' is incorrect. The correct answer is 4.80, not 4.8, and it is not a percentage. The draft's 'percent' is incorrect. The correct answer is 4.80, not 4.8, and it is not a percentage. The draft's 'percent' is incorrect. The correct answer is 4.80, not 4.8, and it is not a percentage. The draft's 'percent' is incorrect. The correct answer is 4.80, not 4.8, and it is not a percentage. The draft's 'percent' is incorrect. The correct answer is 4.80, not 4.8, and it is not a percentage. The draft's 'percent' is incorrect. The correct answer is 4.80, not 4.8, and it is not a percentage. The draft's 'percent' is incorrect. The correct answer is 4.80, not 4.8, and",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2604,
+      "total_tokens": 3224,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 90.529,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 90.529,
+  "reason": "The visual reader requests additional source context."
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "034331bcf19c8055b79280249f2ff6f0",
+  "document_id": "270bd8844a1df7adb9e0877771195f85",
+  "page": 1,
+  "image_path": "data/pages/test/270bd8844a1df7adb9e0877771195f85.png",
+  "question": "How much was the amount capitalized related to the Company’s U.S. build-to-suit facility as of March 31, 2018?",
+  "raw": "{\n  \"working\": \"Read the footnote (1) under 'Property and equipment, net by geographic location'. It states: 'Includes amounts capitalized related to the Company’s U.S. build-to-suit facility of $41.8 million and $39.4 million as of March 31, 2019 and 2018, respectively.'\",\n  \"answer\": 39.4,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "39.4",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 45.245,
+  "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 2072,
+    "total_tokens": 2173,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

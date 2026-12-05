@@ -1,0 +1,18 @@
+{
+  "decision": {
+    "request_sha256": "98e5d931c8da71f51096bfd20fa59abb30268c714162cc425622e56f69da3613",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 140, 1000, 260], \"reason\": \"The table row 'Costs of closed restaurants and other' with its 2019 and 2018 values (8,628 and 4,803) and the unit caption '(in thousands)' are visible. The text below the table explicitly states the increase was $3.8 million, which is consistent with the difference (8,628 - 4,803 = 3,825 thousand). The previous region failed because it did not include the table row and its column headings, making it impossible to uniquely bind the value to",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 155,
+      "prompt_tokens": 2422,
+      "total_tokens": 2577,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 17.874,
+    "finish_reason": "length"
+  },
+  "box": null
+}

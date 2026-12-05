@@ -1,0 +1,24 @@
+{
+  "question_id": "bc2171eaf3888041c97557e13d73a5d4",
+  "document_id": "0e9c79da0db8e0e9f5e58f9c2bdf6bb8",
+  "page": 1,
+  "image_path": "data/pages/test/0e9c79da0db8e0e9f5e58f9c2bdf6bb8.png",
+  "question": "What is the total revenue earned in both 2017 and 2018?",
+  "raw": "{\n  \"working\": \"272098 + 213159\",\n  \"answer\": 485257,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "485257",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 36.218,
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 2060,
+    "total_tokens": 2108,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

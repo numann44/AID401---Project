@@ -1,0 +1,224 @@
+{
+  "split": "test100",
+  "manifest_sha256": "c19caa58f8a73fd9635d2c72c2423ea211ad5bbe68c95143198ba3881b79b5b7",
+  "paired": "C-A",
+  "gained": 15,
+  "lost": 1,
+  "net": 14,
+  "counts": {
+    "scale_change_suffices": 8,
+    "value_change_suffices": 7
+  },
+  "items": {
+    "20a8b3b2f3027534eda1a1ce1526e1df": {
+      "group": "direct",
+      "baseline": [
+        "5053",
+        ""
+      ],
+      "agent": [
+        "5053",
+        "thousand"
+      ],
+      "em_with_agent_scale_only": 1,
+      "em_with_agent_value_only": 0,
+      "contribution": "scale_change_suffices"
+    },
+    "d936b3cdf8b18f9559a9568e7fbdc76c": {
+      "group": "direct",
+      "baseline": [
+        "51932",
+        ""
+      ],
+      "agent": [
+        "51932",
+        "thousand"
+      ],
+      "em_with_agent_scale_only": 1,
+      "em_with_agent_value_only": 0,
+      "contribution": "scale_change_suffices"
+    },
+    "cc6823f9305ced1af85ac2ce5f77f3df": {
+      "group": "arithmetic",
+      "baseline": [
+        "47715",
+        ""
+      ],
+      "agent": [
+        "47715",
+        "thousand"
+      ],
+      "em_with_agent_scale_only": 1,
+      "em_with_agent_value_only": 0,
+      "contribution": "scale_change_suffices"
+    },
+    "e2feec99bc3b99c450a0ad1ef83bbc8a": {
+      "group": "arithmetic",
+      "baseline": [
+        "2134",
+        ""
+      ],
+      "agent": [
+        "2134",
+        "thousand"
+      ],
+      "em_with_agent_scale_only": 1,
+      "em_with_agent_value_only": 0,
+      "contribution": "scale_change_suffices"
+    },
+    "f2414f849b38b9f022d679416f43267e": {
+      "group": "arithmetic",
+      "baseline": [
+        "4017",
+        ""
+      ],
+      "agent": [
+        "4017",
+        "thousand"
+      ],
+      "em_with_agent_scale_only": 1,
+      "em_with_agent_value_only": 0,
+      "contribution": "scale_change_suffices"
+    },
+    "61c8f7e1310ea7b6474d55ad96663426": {
+      "group": "arithmetic",
+      "baseline": [
+        "-8.3",
+        "percent"
+      ],
+      "agent": [
+        "-8.39",
+        "percent"
+      ],
+      "em_with_agent_scale_only": 0,
+      "em_with_agent_value_only": 1,
+      "contribution": "value_change_suffices"
+    },
+    "d8462618b22a2624204cbae37f0e95aa": {
+      "group": "direct",
+      "baseline": [
+        "341250",
+        ""
+      ],
+      "agent": [
+        "341250",
+        "thousand"
+      ],
+      "em_with_agent_scale_only": 1,
+      "em_with_agent_value_only": 0,
+      "contribution": "scale_change_suffices"
+    },
+    "e9ef8058f7facc1df8b1ae4d2c0e1330": {
+      "group": "arithmetic",
+      "baseline": [
+        "-1.0",
+        "percent"
+      ],
+      "agent": [
+        "1",
+        "percent"
+      ],
+      "em_with_agent_scale_only": 0,
+      "em_with_agent_value_only": 1,
+      "contribution": "value_change_suffices"
+    },
+    "29caae87f7472e7a795629d3752bb631": {
+      "group": "arithmetic",
+      "baseline": [
+        "243.6",
+        "percent"
+      ],
+      "agent": [
+        "242.9",
+        "percent"
+      ],
+      "em_with_agent_scale_only": 0,
+      "em_with_agent_value_only": 1,
+      "contribution": "value_change_suffices"
+    },
+    "7676ec4c855457713914ceea0c6da8f8": {
+      "group": "arithmetic",
+      "baseline": [
+        "397.3333333333333",
+        ""
+      ],
+      "agent": [
+        "397.33",
+        "million"
+      ],
+      "em_with_agent_scale_only": 1,
+      "em_with_agent_value_only": 0,
+      "contribution": "scale_change_suffices"
+    },
+    "167d6179bc67cd2b7a926872c516ac2e": {
+      "group": "arithmetic",
+      "baseline": [
+        "114.76",
+        "percent"
+      ],
+      "agent": [
+        "114.89",
+        "percent"
+      ],
+      "em_with_agent_scale_only": 0,
+      "em_with_agent_value_only": 1,
+      "contribution": "value_change_suffices"
+    },
+    "9db7088d9ff2398e66be8c187cfb04d6": {
+      "group": "arithmetic",
+      "baseline": [
+        "106.27",
+        "percent"
+      ],
+      "agent": [
+        "109.39",
+        "percent"
+      ],
+      "em_with_agent_scale_only": 0,
+      "em_with_agent_value_only": 1,
+      "contribution": "value_change_suffices"
+    },
+    "59beedc93d4f89e5315506756fcd92b8": {
+      "group": "arithmetic",
+      "baseline": [
+        "12.3",
+        ""
+      ],
+      "agent": [
+        "12.3",
+        "million"
+      ],
+      "em_with_agent_scale_only": 1,
+      "em_with_agent_value_only": 0,
+      "contribution": "scale_change_suffices"
+    },
+    "16dc9955cb35073dea8cd55be34d3991": {
+      "group": "arithmetic",
+      "baseline": [
+        "73.67",
+        "percent"
+      ],
+      "agent": [
+        "73.68",
+        "percent"
+      ],
+      "em_with_agent_scale_only": 0,
+      "em_with_agent_value_only": 1,
+      "contribution": "value_change_suffices"
+    },
+    "ca377d98215cea2372b367c005c102a8": {
+      "group": "arithmetic",
+      "baseline": [
+        "-97.05882352941175",
+        "percent"
+      ],
+      "agent": [
+        "-94.12",
+        "percent"
+      ],
+      "em_with_agent_scale_only": 0,
+      "em_with_agent_value_only": 1,
+      "contribution": "value_change_suffices"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "15e4d550e10a33bb0402bebb5b791458",
+  "document_id": "637fab7088ea6c78a5dba55f17e833bd",
+  "page": 1,
+  "image_path": "data/pages/test/637fab7088ea6c78a5dba55f17e833bd.png",
+  "question": "What was the total assets from AMER in 2018?",
+  "prediction": [
+    "645791",
+    ""
+  ],
+  "draft": [
+    "645791",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 137.093,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/15e4d550e10a33bb0402bebb5b791458/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.474999999999994
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/15e4d550e10a33bb0402bebb5b791458/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 57.356
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "e198d6dc9f95e12d962246c0c5fe5c3f",
+  "document_id": "20bc91c9ad7a9d9909a1c533b1bd59d2",
+  "page": 1,
+  "image_path": "data/pages/test/20bc91c9ad7a9d9909a1c533b1bd59d2.png",
+  "question": "What is the general and administrative expenses for year ended 2019 ?",
+  "prediction": [
+    "178934",
+    "thousand"
+  ],
+  "draft": [
+    "178934",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 147.657,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/e198d6dc9f95e12d962246c0c5fe5c3f/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.548
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/e198d6dc9f95e12d962246c0c5fe5c3f/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 65.462
+    }
+  ]
+}

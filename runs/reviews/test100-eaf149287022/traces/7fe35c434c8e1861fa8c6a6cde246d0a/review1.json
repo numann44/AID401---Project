@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "19b09d227253782aba51e086fd9e7350523816b2af52d292c7644893743d28f1",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"27,154\", \"row\": \"Cost of revenues\", \"column\": \"2018\", \"scale_quote\": \"(dollars in thousands)\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"22,843\", \"row\": \"Cost of revenues\", \"column\": \"2019\", \"scale_quote\": \"(dollars in thousands)\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table explicitly states the cost of revenues for 2018 as $27,154 (in thousands) and for 2019 as $22,843 (in thousands). The prose confirms the 2019 decrease was $4.3 million, which is consistent with the table's $4,311 thousand change (rounded to $4.3 million). The units are specified as 'dollars in thousands' in the table header.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "27,154",
+          "row": "Cost of revenues",
+          "column": "2018",
+          "scale_quote": "(dollars in thousands)",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "22,843",
+          "row": "Cost of revenues",
+          "column": "2019",
+          "scale_quote": "(dollars in thousands)",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table explicitly states the cost of revenues for 2018 as $27,154 (in thousands) and for 2019 as $22,843 (in thousands). The prose confirms the 2019 decrease was $4.3 million, which is consistent with the table's $4,311 thousand change (rounded to $4.3 million). The units are specified as 'dollars in thousands' in the table header."
+    },
+    "usage": {
+      "completion_tokens": 275,
+      "prompt_tokens": 2308,
+      "total_tokens": 2583,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 72.719,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 72.719,
+  "reason": "The visual reader requests additional source context."
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "2aa9a20ee0ceefef42f85575bba879d8",
+  "document_id": "4b4d7f4fdc70ff44fecb6b6844cdb1bd",
+  "page": 1,
+  "image_path": "data/pages/test/4b4d7f4fdc70ff44fecb6b6844cdb1bd.png",
+  "question": "What was the service revenue from EMEA in 2018?",
+  "raw": "{\n  \"working\": \"From the 'Service Revenue by Segment' table, locate the row for 'EMEA' under 'Service revenue' and the column for 'July 28, 2018'. The value is $2,754 million.\",\n  \"answer\": 2754,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "2754",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 42.36,
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 2005,
+    "total_tokens": 2087,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "1cec0995864fbdb4f2e7da6f97d20c62dc8d9948bafe227a121d5253a17d2308",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"35,719\", \"row\": \"Total\", \"column\": \"2019\", \"scale_quote\": \"Year Ended June 30,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"29,211\", \"row\": \"Total\", \"column\": \"2018\", \"scale_quote\": \"Year Ended June 30,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The difference between the total charges for fiscal year 2019 and 2018 is 6,508 dollars, as calculated from the table: 35,719 - 29,211 = 6,508.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "35,719",
+          "row": "Total",
+          "column": "2019",
+          "scale_quote": "Year Ended June 30,",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "29,211",
+          "row": "Total",
+          "column": "2018",
+          "scale_quote": "Year Ended June 30,",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The difference between the total charges for fiscal year 2019 and 2018 is 6,508 dollars, as calculated from the table: 35,719 - 29,211 = 6,508."
+    },
+    "usage": {
+      "completion_tokens": 229,
+      "prompt_tokens": 3479,
+      "total_tokens": 3708,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 67.813,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The cited caption or sentence does not establish the magnitude."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 67.813,
+  "reason": "The cited caption or sentence does not establish the magnitude."
+}

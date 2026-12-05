@@ -1,0 +1,24 @@
+{
+  "question_id": "87357c3dea83f72328308430fae24267",
+  "document_id": "6665869af8770e824f609a633f9a85a2",
+  "page": 1,
+  "image_path": "data/pages/test/6665869af8770e824f609a633f9a85a2.png",
+  "question": "What was the unrecognized compensation cost in 2020?",
+  "raw": "{\n  \"working\": \"As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures.\",\n  \"answer\": 12,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "12",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 45.827,
+  "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 2003,
+    "total_tokens": 2058,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "d9b81db920283c307bd37d6000baafcb",
+  "document_id": "1424e718ab72e7d0bc792bbed0f42df6",
+  "page": 1,
+  "image_path": "data/pages/test/1424e718ab72e7d0bc792bbed0f42df6.png",
+  "question": "What was the average cable expenditure?",
+  "raw": "{\n  \"working\": \"The table shows cable expenditures for 2019 and 2018. To find the average, add the two values and divide by 2: (1,153 + 1,429) / 2 = 2,582 / 2 = 1,291.\",\n  \"answer\": 1291,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "1291",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 48.341,
+  "usage": {
+    "completion_tokens": 100,
+    "prompt_tokens": 2047,
+    "total_tokens": 2147,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "d936b3cdf8b18f9559a9568e7fbdc76c",
+  "document_id": "5208576a85192612b24f629769981aa8",
+  "page": 1,
+  "image_path": "data/pages/test/5208576a85192612b24f629769981aa8.png",
+  "question": "What was the net accounts receivable in 2019?",
+  "prediction": [
+    "51932",
+    "thousand"
+  ],
+  "draft": [
+    "51932",
+    ""
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 105.816,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/d936b3cdf8b18f9559a9568e7fbdc76c/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.238
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/d936b3cdf8b18f9559a9568e7fbdc76c/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 40.873
+    }
+  ]
+}

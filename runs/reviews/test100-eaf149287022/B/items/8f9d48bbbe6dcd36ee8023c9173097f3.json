@@ -1,0 +1,37 @@
+{
+  "question_id": "8f9d48bbbe6dcd36ee8023c9173097f3",
+  "document_id": "bf16cbd8b1756a7bc0eee67b70efc4f3",
+  "page": 1,
+  "image_path": "data/pages/test/bf16cbd8b1756a7bc0eee67b70efc4f3.png",
+  "question": "What is the percentage change in exercise price between 2018 and 2019?",
+  "prediction": [
+    "0",
+    "percent"
+  ],
+  "draft": [
+    "0",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Another view is needed to see the source or disambiguate the question.",
+  "calls": 3,
+  "seconds": 105.211,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/8f9d48bbbe6dcd36ee8023c9173097f3/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 34.443
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/8f9d48bbbe6dcd36ee8023c9173097f3/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 31.851
+    }
+  ]
+}

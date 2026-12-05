@@ -1,0 +1,68 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "5,053",
+        "row_id": 6,
+        "value_id": 24,
+        "period_id": 23,
+        "column_id": 23,
+        "period": "2017",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 5,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "5,053",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2017",
+        "label": "Intrinsic value of SARS exercised",
+        "period_quote": "2017",
+        "column": "2017",
+        "scale_quote": "for the periods indicated (in thousands):",
+        "value_text": "$ 5,053",
+        "region_id": "d488ae9b6d6b50424b2db3c96189ef8c770e7cd38cf0ecec108649bb93513b2d"
+      }
+    ],
+    "prediction": [
+      "5053",
+      "thousand"
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 38.794,
+  "judge": {
+    "request_sha256": "a505db1ad78c262d394090e2bc67e8d76c0e81dedb40cf97053397a1277e6304",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2139,
+      "total_tokens": 2147,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 38.794,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "5053",
+    "thousand"
+  ],
+  "accepted": true
+}

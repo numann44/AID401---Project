@@ -1,0 +1,24 @@
+{
+  "question_id": "b9bdfe0738767c12fcc4c79ab2b35fdd",
+  "document_id": "515407a98017262d3f4fcc3842da58c3",
+  "page": 1,
+  "image_path": "data/pages/test/515407a98017262d3f4fcc3842da58c3.png",
+  "question": "What is the company's Number of Shares to be Issued Upon Exercise of Outstanding Options?",
+  "raw": "{\n  \"working\": \"19,536,441\",\n  \"answer\": 19536441,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "19536441",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 41.005,
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 2058,
+    "total_tokens": 2101,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

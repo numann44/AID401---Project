@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "f97882c96858ba4c5746f472cca8ba254e65936f46eeef68e2395a8aff329d42",
+    "raw": "{\"status\": \"supported\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"72,831\", \"row\": \"Software-as-a-service related\", \"column\": \"2019\", \"scale_quote\": \"Year Ended December 31,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"65,646\", \"row\": \"Software-as-a-service related\", \"column\": \"2018\", \"scale_quote\": \"Year Ended December 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The average software-as-a-service related revenue in 2018 and 2019 is ($65,646 + $72,831) / 2 = $69,238.5 thousand.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "72,831",
+          "row": "Software-as-a-service related",
+          "column": "2019",
+          "scale_quote": "Year Ended December 31,",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "65,646",
+          "row": "Software-as-a-service related",
+          "column": "2018",
+          "scale_quote": "Year Ended December 31,",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The average software-as-a-service related revenue in 2018 and 2019 is ($65,646 + $72,831) / 2 = $69,238.5 thousand."
+    },
+    "usage": {
+      "completion_tokens": 233,
+      "prompt_tokens": 2603,
+      "total_tokens": 2836,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 56.881,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 56.881,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

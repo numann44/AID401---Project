@@ -1,0 +1,70 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect",
+      "action": "inspect",
+      "box": [
+        50,
+        613,
+        940,
+        650
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect\",\n  \"action\": \"inspect\",\n  \"box\": [\n    50,\n    613,\n    940,\n    650\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 36.073,
+    "usage": {
+      "completion_tokens": 51,
+      "prompt_tokens": 2035,
+      "total_tokens": 2086,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    50,
+    613,
+    940,
+    650
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "6665869af8770e824f609a633f9a85a2",
+    "page": 1,
+    "box": [
+      0.05,
+      0.613,
+      0.94,
+      0.65
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/87357c3dea83f72328308430fae24267/1.png",
+    "size_px": [
+      2187,
+      119
+    ],
+    "sha256": "52227c02a35ea57588161edb30a87f896287f5f40b06dddafccfbbe4e1e1a63a",
+    "seconds": 0.008
+  },
+  "layout": [
+    {
+      "box": [
+        0.020348830649433054,
+        0.26315789805528333,
+        0.9883720994379956,
+        0.6333333391614439
+      ],
+      "text": "As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures, which"
+    },
+    {
+      "box": [
+        0.01889535266433598,
+        0.6578947351416751,
+        0.9505813913911985,
+        0.974999996626457
+      ],
+      "text": "is expected to be recognized over a weighted average period of 1.7 years. The fair value of performance-based"
+    }
+  ],
+  "ocr_seconds": 0.426
+}

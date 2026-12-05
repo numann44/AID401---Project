@@ -1,0 +1,37 @@
+{
+  "question_id": "7fe35c434c8e1861fa8c6a6cde246d0a",
+  "document_id": "434b94166389d203839e681526978a7d",
+  "page": 1,
+  "image_path": "data/pages/test/434b94166389d203839e681526978a7d.png",
+  "question": "What is the company's total cost of revenues in 2018 and 2019?",
+  "prediction": [
+    "27154000",
+    "thousand"
+  ],
+  "draft": [
+    "27154000",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 3,
+  "seconds": 154.262,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/7fe35c434c8e1861fa8c6a6cde246d0a/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 47.767999999999994
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/7fe35c434c8e1861fa8c6a6cde246d0a/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 72.719
+    }
+  ]
+}

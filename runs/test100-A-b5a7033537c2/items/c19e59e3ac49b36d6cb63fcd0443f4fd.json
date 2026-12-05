@@ -1,0 +1,24 @@
+{
+  "question_id": "c19e59e3ac49b36d6cb63fcd0443f4fd",
+  "document_id": "ce2ea049e35bd18c190d6f5676ec7d3d",
+  "page": 1,
+  "image_path": "data/pages/test/ce2ea049e35bd18c190d6f5676ec7d3d.png",
+  "question": "What is the percentage change in the revenue from 2018 to 2019?",
+  "raw": "{\n  \"working\": \"((172752 - 140368) / 140368) * 100\",\n  \"answer\": 23.07,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "23.07",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 33.492,
+  "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 1861,
+    "total_tokens": 1923,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

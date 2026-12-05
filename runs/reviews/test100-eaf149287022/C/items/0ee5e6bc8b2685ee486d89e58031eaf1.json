@@ -1,0 +1,37 @@
+{
+  "question_id": "0ee5e6bc8b2685ee486d89e58031eaf1",
+  "document_id": "f377d3e49270744c5c7e960acdcef404",
+  "page": 1,
+  "image_path": "data/pages/test/f377d3e49270744c5c7e960acdcef404.png",
+  "question": "What is the average Cost of net revenue, for the Years Ended December 31, 2019 to 2018?",
+  "prediction": [
+    "162859",
+    "thousand"
+  ],
+  "draft": [
+    "162859",
+    "thousand"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 4,
+  "seconds": 148.29,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/0ee5e6bc8b2685ee486d89e58031eaf1/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.569
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/0ee5e6bc8b2685ee486d89e58031eaf1/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 67.537
+    }
+  ]
+}

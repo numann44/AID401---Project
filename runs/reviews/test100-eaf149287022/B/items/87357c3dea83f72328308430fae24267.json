@@ -1,0 +1,37 @@
+{
+  "question_id": "87357c3dea83f72328308430fae24267",
+  "document_id": "6665869af8770e824f609a633f9a85a2",
+  "page": 1,
+  "image_path": "data/pages/test/6665869af8770e824f609a633f9a85a2.png",
+  "question": "What was the unrecognized compensation cost in 2020?",
+  "prediction": [
+    "12",
+    ""
+  ],
+  "draft": [
+    "12",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Another view is needed to see the source or disambiguate the question.",
+  "calls": 4,
+  "seconds": 111.052,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/87357c3dea83f72328308430fae24267/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.507000000000005
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/87357c3dea83f72328308430fae24267/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 0,
+      "seconds": 28.718
+    }
+  ]
+}

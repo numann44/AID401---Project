@@ -1,0 +1,62 @@
+{
+  "reading": {
+    "request_sha256": "76619d4249ac179a67412b8883d09c539282c14f926b2e0b62ec142e88699e13",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"prose\", \"printed\": \"19.1\", \"row\": \"Research and development expense increased by $19.1 million in 2018 compared to 2017.\", \"column\": \"increase in research and development in 2018\", \"scale_quote\": \"$19.1 million\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"prose\", \"printed\": \"18.1\", \"row\": \"The increase was primarily due to a $18.1 million increase in\", \"column\": \"increase in employee-related costs\", \"scale_quote\": \"$18.1 million\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"prose\", \"printed\": \"2.9\", \"row\": \"The remaining increase was principally the result of a $2.9 million increase in\", \"column\": \"increase in hosting and software related cost\", \"scale_quote\": \"$2.9 million\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The text explicitly states: 'Research and development expense increased by $19.1 million in 2018 compared to 2017.' This is a direct read of the requested value.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "prose",
+          "printed": "19.1",
+          "row": "Research and development expense increased by $19.1 million in 2018 compared to 2017.",
+          "column": "increase in research and development in 2018",
+          "scale_quote": "$19.1 million",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "prose",
+          "printed": "18.1",
+          "row": "The increase was primarily due to a $18.1 million increase in",
+          "column": "increase in employee-related costs",
+          "scale_quote": "$18.1 million",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "prose",
+          "printed": "2.9",
+          "row": "The remaining increase was principally the result of a $2.9 million increase in",
+          "column": "increase in hosting and software related cost",
+          "scale_quote": "$2.9 million",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The text explicitly states: 'Research and development expense increased by $19.1 million in 2018 compared to 2017.' This is a direct read of the requested value."
+    },
+    "usage": {
+      "completion_tokens": 328,
+      "prompt_tokens": 771,
+      "total_tokens": 1099,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 34.242,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The operation and number of selected source values disagree."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 34.242,
+  "reason": "The operation and number of selected source values disagree."
+}

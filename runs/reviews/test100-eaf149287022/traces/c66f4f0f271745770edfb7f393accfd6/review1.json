@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "1e21a9d53a945aa8e3c47ce1b0806d2b2723b68d686f8a3fc37d5fddff920d5b",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"64.0\", \"row\": \"Revenue\", \"column\": \"2019\", \"scale_quote\": \"Summarised income statement\", \"period\": \"2019\", \"unit\": \"EUR\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"68.3\", \"row\": \"Revenue\", \"column\": \"2018\", \"scale_quote\": \"Summarised income statement\", \"period\": \"2018\", \"unit\": \"EUR\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The text explicitly states the revenue for 2019 as 64.0 and for 2018 as 68.3, both in millions of pounds. The change is therefore 64.0 - 68.3 = -4.3 million. The full-page draft correctly identifies this value, but the working is misstated as '64.0 - 68.3' which is mathematically correct but should be presented as a subtraction of the newer value from the older one for a change, which is -4.3. The draft's answer is correct, but the working should be presented as '68.3 - 64.0 = 4.3' to show the magnitude of change, or '64.0 - 68.3 = -4.3' to show the signed change. The draft's working is technically correct but the presentation is ambiguous. The correct answer is -4.3 million, and the working is 68.3 - 64.0 = 4.3, or 64.0 - 68.3 = -4.3. The draft's answer is correct, but the working is misstated. The correct working is 68.3 - 64.0 = 4.3, or 64.0 - 68.3 = -4.3. The draft's answer is correct, but the working is misstated. The correct working is 68.3 - 64.0 = 4.3, or 64.0 - 68.3 = -4.3. The draft's answer is correct, but the working is misstated. The correct working is 68.3 - 64.0 = 4.3, or 64.0 - 68.3 = -4.3. The draft's answer is correct, but the working is misstated. The correct working is 68.3 - 64.0 = 4.3, or 64.0 - 68.3 = -4.",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2484,
+      "total_tokens": 3104,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 85.089,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 85.089,
+  "reason": "The visual reader requests additional source context."
+}

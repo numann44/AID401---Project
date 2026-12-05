@@ -1,0 +1,27 @@
+{
+  "decision": {
+    "request_sha256": "3cb432fb54802dd0bb7d1a9b109cb2415eae05e20082d6b74b30d786197406c8",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [77, 773, 477, 800], \"reason\": \"The previous region is adequate except for a heading above it. The text explicitly states the number of employees for fiscal year 2019, but the heading 'Our research and development labour resources' is not present in the provided region. To properly bind the value to its context, the heading must be included in the region.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        77,
+        773,
+        477,
+        800
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The text explicitly states the number of employees for fiscal year 2019, but the heading 'Our research and development labour resources' is not present in the provided region. To properly bind the value to its context, the heading must be included in the region."
+    },
+    "usage": {
+      "completion_tokens": 102,
+      "prompt_tokens": 2363,
+      "total_tokens": 2465,
+      "prompt_tokens_details": {
+        "cached_tokens": 1908
+      }
+    },
+    "seconds": 13.225,
+    "finish_reason": "stop"
+  },
+  "box": null
+}

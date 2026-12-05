@@ -1,0 +1,223 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        100,
+        387,
+        900,
+        430
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    100,\n    387,\n    900,\n    430\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 44.747,
+    "usage": {
+      "completion_tokens": 54,
+      "prompt_tokens": 2096,
+      "total_tokens": 2150,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    237,
+    1000,
+    505
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "eb10d9aaf5d2d6725d4730ccec9220bc",
+    "page": 1,
+    "box": [
+      0.0,
+      0.237,
+      1.0,
+      0.505
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/3d0d640a8a63cef330ccffb57cf87ceb/1.png",
+    "size_px": [
+      2493,
+      858
+    ],
+    "sha256": "cc2bcb943876c73952d38b6aff1a4a7da578f64a88862aff8777008c1aea2e6e",
+    "seconds": 0.057
+  },
+  "layout": [
+    {
+      "box": [
+        0.11031516626813678,
+        0.03333333243884107,
+        0.9484240886192796,
+        0.08333333421725475
+      ],
+      "text": "Reconciliations of the weighted average shares outstanding for basic and diluted Earnings per Share for the years ended April"
+    },
+    {
+      "box": [
+        0.05009842860273035,
+        0.08515665387083848,
+        0.4814443032330933,
+        0.14498620572767307
+      ],
+      "text": "30, 2019 and 2018, respectively, were as follows (in thousands):"
+    },
+    {
+      "box": [
+        0.1416666713528928,
+        0.31325301112715687,
+        0.4791666615637739,
+        0.37349397675027896
+      ],
+      "text": "Basic EPS Shares outstanding (weighted average)"
+    },
+    {
+      "box": [
+        0.14183381160376887,
+        0.378787879104169,
+        0.32951289129737726,
+        0.4254079257242156
+      ],
+      "text": "Effect of Dilutive Securities"
+    },
+    {
+      "box": [
+        0.14165102158765663,
+        0.43767894880675673,
+        0.35550110260240453,
+        0.4920794573050131
+      ],
+      "text": "Diluted EPS Shares outstanding"
+    },
+    {
+      "box": [
+        0.6174785138117468,
+        0.2039627039450983,
+        0.8266475605395183,
+        0.2541666675382679
+      ],
+      "text": "For the years ended April 30,"
+    },
+    {
+      "box": [
+        0.6346704875726507,
+        0.2583333327741466,
+        0.6704871054144554,
+        0.3041666669966867
+      ],
+      "text": "2019"
+    },
+    {
+      "box": [
+        0.7705579958516099,
+        0.26088217257390456,
+        0.8068059008578045,
+        0.3057844939158927
+      ],
+      "text": "2018"
+    },
+    {
+      "box": [
+        0.6432166989761291,
+        0.3243911035689513,
+        0.7149494899988023,
+        0.3756088963200235
+      ],
+      "text": "8,916,250"
+    },
+    {
+      "box": [
+        0.7822349583421113,
+        0.3249999990564454,
+        0.8510028638641925,
+        0.37500000083485907
+      ],
+      "text": "8,841,166"
+    },
+    {
+      "box": [
+        0.6962750719243531,
+        0.37916666720857173,
+        0.7134670483048734,
+        0.4041666658747616
+      ],
+      "text": "**"
+    },
+    {
+      "box": [
+        0.8338108879191579,
+        0.37916666720857173,
+        0.8495702007484639,
+        0.4041666658747616
+      ],
+      "text": "**"
+    },
+    {
+      "box": [
+        0.6445461728153529,
+        0.4397874249204121,
+        0.7150526809152614,
+        0.4935459083091751
+      ],
+      "text": "9,159,124"
+    },
+    {
+      "box": [
+        0.7822067962882189,
+        0.4413633701503583,
+        0.8510310259530864,
+        0.4961366297022891
+      ],
+      "text": "8,841,166"
+    },
+    {
+      "box": [
+        0.10881508151897033,
+        0.5623982480157734,
+        0.9484640280531523,
+        0.6313405670010078
+      ],
+      "text": "** For the years ended April 30, 2019 and 2018, dilutive securities are excluded since the inclusion of such shares would be"
+    },
+    {
+      "box": [
+        0.050114664398432526,
+        0.6166667797179909,
+        0.949895231509499,
+        0.679224760448808
+      ],
+      "text": "antidilutive due to the net loss for the period. The exercisable shares excluded for 2019 and 2018 are 1,216,000 and 1,259,500,"
+    },
+    {
+      "box": [
+        0.05010284419819523,
+        0.6726541221488256,
+        0.8281306088803073,
+        0.7383185913720258
+      ],
+      "text": "respectively. The effect of dilutive securities for 2019 and 2018 would have been 242,874 and 127,536, respectively."
+    },
+    {
+      "box": [
+        0.0515759304547921,
+        0.791375290475754,
+        0.4226361037770154,
+        0.8416666675455429
+      ],
+      "text": "5. Costs and Estimated Earnings in Excess of Billings"
+    },
+    {
+      "box": [
+        0.1103152097279139,
+        0.8997668997590722,
+        0.9426933861012097,
+        0.954545454537627
+      ],
+      "text": "At April 30, 2019 and 2018, costs and estimated earnings in excess of billings, net, consisted of the following (in thousands):"
+    }
+  ],
+  "ocr_seconds": 0.52
+}

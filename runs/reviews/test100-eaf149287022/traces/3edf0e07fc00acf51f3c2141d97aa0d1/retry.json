@@ -1,0 +1,27 @@
+{
+  "decision": {
+    "request_sha256": "3cb9ddb0af072b675bf12a0a4509a53c59879e3d677f9f59449e135888295607",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 200, 1000, 542], \"reason\": \"The previous region is adequate except for a heading above it. The text explicitly states the 13% year-on-year change for VAS revenues, and the table provides the supporting data. To verify the unit and ensure the context is complete, a new region containing the table and its headings is needed.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        200,
+        1000,
+        542
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The text explicitly states the 13% year-on-year change for VAS revenues, and the table provides the supporting data. To verify the unit and ensure the context is complete, a new region containing the table and its headings is needed."
+    },
+    "usage": {
+      "completion_tokens": 97,
+      "prompt_tokens": 2330,
+      "total_tokens": 2427,
+      "prompt_tokens_details": {
+        "cached_tokens": 1858
+      }
+    },
+    "seconds": 12.714,
+    "finish_reason": "stop"
+  },
+  "box": null
+}

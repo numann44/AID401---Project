@@ -1,0 +1,52 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "83,692",
+        "row_id": 6,
+        "value_id": 14,
+        "period_id": 12,
+        "column_id": 12,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 13,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "83,692",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Issued and paid up capital",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "$'000",
+        "value_text": "83,692",
+        "region_id": "16a9baa5069cbec9338f5b6a34d534559857bbdfe6e99b67742200040d04f67c"
+      }
+    ],
+    "prediction": [
+      "83692",
+      "thousand"
+    ]
+  },
+  "calls": 0,
+  "tools": 0,
+  "seconds": 0.0,
+  "candidate": [
+    "83692",
+    "thousand"
+  ],
+  "accepted": true,
+  "corroborated_draft": true
+}

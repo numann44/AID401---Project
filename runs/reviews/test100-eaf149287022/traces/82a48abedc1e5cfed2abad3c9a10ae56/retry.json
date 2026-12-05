@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "8c5b30142a3868206f7f79c38df22279d1edcd8157f5e6445464b284d5c7f3f6",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 163, 1000, 273], \"reason\": \"The table 'How we performed' is clearly visible and contains the required row and column. The unit is explicitly stated in the column header as '£m', which stands for millions of pounds. The value 283.8 is correctly located in the cell at the intersection of 'Group operating profit (£m)' row and '2019 maximum' column. The unit is now verifiable from the column header.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        163,
+        1000,
+        273
+      ],
+      "reason": "The table 'How we performed' is clearly visible and contains the required row and column. The unit is explicitly stated in the column header as '£m', which stands for millions of pounds. The value 283.8 is correctly located in the cell at the intersection of 'Group operating profit (£m)' row and '2019 maximum' column. The unit is now verifiable from the column header."
+    },
+    "usage": {
+      "completion_tokens": 122,
+      "prompt_tokens": 2256,
+      "total_tokens": 2378,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 15.396,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    388
+  ]
+}

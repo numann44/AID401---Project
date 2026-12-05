@@ -1,0 +1,507 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "8bf3df18a086f04608ee6da57046af30",
+    "page": 1,
+    "box": [
+      0.0,
+      0.064,
+      1.0,
+      0.782
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/4bdef511635af0081cac39f9fdbded24/2.png",
+    "size_px": [
+      2473,
+      2299
+    ],
+    "sha256": "f6cc3c049344c039666d391a15500a3e6fc3473c45018ba99bd73ca95685422d",
+    "seconds": 0.104
+  },
+  "layout": [
+    {
+      "box": [
+        0.6511627909835849,
+        -7.440492666432874e-12,
+        0.7122093018943222,
+        0.006249999992559485
+      ],
+      "text": "conumaca"
+    },
+    {
+      "box": [
+        0.059593023436092664,
+        0.08434782607306768,
+        0.1584302321646825,
+        0.0969565217252415
+      ],
+      "text": "Plan Descriptions"
+    },
+    {
+      "box": [
+        0.05959301973734147,
+        0.11718749999841849,
+        0.9360465149942634,
+        0.1328124999984185
+      ],
+      "text": "On March 23, 2010, the Company adopted the Amended and Restated SIP, which was subsequently approved by the Company's stockholders at the annual"
+    },
+    {
+      "box": [
+        0.05813952792820186,
+        0.13434782608575668,
+        0.9360465184420458,
+        0.14843749999880007
+      ],
+      "text": "stockholder meeting on May 18, 2010 and reapproved by the Company's stockholders at the annual stockholder meeting on May 20, 2015. The Amended and"
+    },
+    {
+      "box": [
+        0.05956392708737479,
+        0.14740339467052355,
+        0.936078704206918,
+        0.16621653952021775
+      ],
+      "text": "Restated SIP provides key employees, directors and consultants with various equity-based incentives as described in the plan document. The Amended and"
+    },
+    {
+      "box": [
+        0.05959301629831049,
+        0.1671874999985744,
+        0.9375000068121545,
+        0.1828124999985744
+      ],
+      "text": "Restated SIP is administered by the Board of Directors or a committee thereof, which is authorized to determine, among other things, the key employees, directors"
+    },
+    {
+      "box": [
+        0.058139527946617475,
+        0.18434782608541456,
+        0.9360465184604615,
+        0.19843749999845806
+      ],
+      "text": "or consultants who will receive awards under the plan, the amount and type of award, exercise prices or performance criteria, if applicable, and vesting schedules."
+    },
+    {
+      "box": [
+        0.0581395279125253,
+        0.1999999999982207,
+        0.9360465184263692,
+        0.2173913043460468
+      ],
+      "text": "On May 15, 2012, stockholders approved certain amendments to the Amended and Restated SIP to increase the number of shares of common stock subject to all"
+    },
+    {
+      "box": [
+        0.05813952792723042,
+        0.21718749999863896,
+        0.9360465184410744,
+        0.23281249999863896
+      ],
+      "text": "awards under the Amended and Restated SIP by 33.0 million. On May 17, 2017, stockholders approved certain amendments to the Amended and Restated SIP to"
+    },
+    {
+      "box": [
+        0.058139521041388594,
+        0.23434782608579618,
+        0.9389535020690767,
+        0.24843749999883968
+      ],
+      "text": "increase the number of shares of common stock subject to all awards under the Amended and Restated SIP by 27.9 million to 87.0 million, exclusive of shares of"
+    },
+    {
+      "box": [
+        0.058139524487932276,
+        0.2499999999970407,
+        0.9375000102586982,
+        0.2656521739100842
+      ],
+      "text": "common stock subject to awards that were previously granted pursuant to the 2000 SIP that have or will become available for grant pursuant to the Amended and"
+    },
+    {
+      "box": [
+        0.05809281772764638,
+        0.266921998712798,
+        0.13376764723380732,
+        0.283078001255045
+      ],
+      "text": "Restated SIP."
+    },
+    {
+      "box": [
+        0.059593016296319544,
+        0.299999999998796,
+        0.9375000068101637,
+        0.314062499998796
+      ],
+      "text": "Generally, RSUs granted under the Amended and Restated SIP vest over three years or based on the achievement of certain performance or market-based"
+    },
+    {
+      "box": [
+        0.058139521040104586,
+        0.3171874999987577,
+        0.9389535020677925,
+        0.33130434782484475
+      ],
+      "text": "conditions and are payable in shares of the Company's stock upon vesting. The options granted under the Amended and Restated SIP vest over a period of three to"
+    },
+    {
+      "box": [
+        0.05812656268279634,
+        0.3326927515411633,
+        0.9375177387261473,
+        0.34993869933752875
+      ],
+      "text": "four years and have a contractual term of seven years. Under the plan, certain outstanding options vest automatically upon a change of control, as defined in the"
+    },
+    {
+      "box": [
+        0.056686032655006574,
+        0.3499999999981831,
+        0.9375000136826945,
+        0.3673913043460092
+      ],
+      "text": "plan document, provided the option holder is employed by the Company on the date of the change of control. Certain other outstanding options may also vest upon"
+    },
+    {
+      "box": [
+        0.05813952223338838,
+        0.3656249997395833,
+        0.9360465127472325,
+        0.38130434756567033
+      ],
+      "text": "a change of control if the Board of Directors of the Company, at its discretion, provides for acceleration of the vesting of said options. Generally, upon the"
+    },
+    {
+      "box": [
+        0.05813951760957246,
+        0.3826086956506942,
+        0.9404069938941825,
+        0.3984374999985203
+      ],
+      "text": "termination of an option holder's employment, all unvested options will immediately terminate and vested options will generally remain exercisable for a period of"
+    },
+    {
+      "box": [
+        0.059593022035382484,
+        0.432608695650639,
+        0.8517441871210232,
+        0.44843749999846505
+      ],
+      "text": "As of December 31, 2019, there was an aggregate of25.5 million shares of common stock available for grant under the Amended and Restated SIP."
+    },
+    {
+      "box": [
+        0.05665438932907821,
+        0.4669946222538358,
+        0.138113052344359,
+        0.48300537770984797
+      ],
+      "text": "Stock Options"
+    },
+    {
+      "box": [
+        0.059569070784137965,
+        0.497775764312942,
+        0.9389775162734771,
+        0.5163529095991704
+      ],
+      "text": "The number of options outstanding at December 31, 2018 was0.3 million at a weighted average exercise price of $6.41 per option, of which 0.3 million options"
+    },
+    {
+      "box": [
+        0.05959301634491088,
+        0.515624999997018,
+        0.9375000068587549,
+        0.531304347823105
+      ],
+      "text": "were exercised at a weighted average exercise price of $6.37 per option during the year ended December 31, 2019. There were an insignificant number of options"
+    },
+    {
+      "box": [
+        0.05813952794133531,
+        0.532608695650216,
+        0.9360465184551792,
+        0.548437499998042
+      ],
+      "text": "outstanding as of December 31, 2019, at a weighted average exercise price of $8.19 per option and had an aggregate intrinsic value of $0.2 million. All"
+    },
+    {
+      "box": [
+        0.05811490691633402,
+        0.5474167730850495,
+        0.9375289773109379,
+        0.5667263012700232
+      ],
+      "text": "outstanding options had exercise prices below $24.38 per share, the closing price of the Company's common stock at December 31, 2019, and will expire at"
+    },
+    {
+      "box": [
+        0.05807008601388256,
+        0.5659488303504193,
+        0.268945465349599,
+        0.5816402492055059
+      ],
+      "text": "varying times between 2020 and 2021."
+    },
+    {
+      "box": [
+        0.059593020453236126,
+        0.5999999999929888,
+        0.1831395375316327,
+        0.6109374999929887
+      ],
+      "text": "Restricted Stock Units"
+    },
+    {
+      "box": [
+        0.058107458186294085,
+        0.6310569198263393,
+        0.7122438260211517,
+        0.6511323280984604
+      ],
+      "text": "A summary of the RSU transactions for the year ended December 31, 2019 are as follows (number of shares in millions):"
+    },
+    {
+      "box": [
+        0.6145537496756559,
+        0.6675540432190606,
+        0.7226194172867804,
+        0.6870253493979415
+      ],
+      "text": "Number of Shares"
+    },
+    {
+      "box": [
+        0.061046510695028235,
+        0.6937499999961366,
+        0.3270348845092587,
+        0.7078260869526584
+      ],
+      "text": "Nonvested shares of RSUs at December 31, 2018"
+    },
+    {
+      "box": [
+        0.07399088858848218,
+        0.7135193368411614,
+        0.12077655312761888,
+        0.7286681631085696
+      ],
+      "text": "Granted"
+    },
+    {
+      "box": [
+        0.07409046214147312,
+        0.7342076301290745,
+        0.12794442149255247,
+        0.7486048698141331
+      ],
+      "text": "Achieved"
+    },
+    {
+      "box": [
+        0.075581395421799,
+        0.756249999983428,
+        0.1249999997860939,
+        0.7671874999834281
+      ],
+      "text": "Released"
+    },
+    {
+      "box": [
+        0.07412790633033403,
+        0.7765624999793199,
+        0.12645348887315436,
+        0.7906249999793199
+      ],
+      "text": "Canceled"
+    },
+    {
+      "box": [
+        0.06104651069462896,
+        0.8015624999956836,
+        0.3270348845088594,
+        0.8173913043435097
+      ],
+      "text": "Nonvested shares of RSUS at December 31, 2019"
+    },
+    {
+      "box": [
+        0.7252906976196734,
+        0.6906249999338941,
+        0.7470930231652103,
+        0.7078124999338942
+      ],
+      "text": "8.6"
+    },
+    {
+      "box": [
+        0.7252906976196734,
+        0.7124999999399039,
+        0.7470930231652103,
+        0.7281249999399039
+      ],
+      "text": "5.4"
+    },
+    {
+      "box": [
+        0.7238372096599528,
+        0.7328124999386161,
+        0.7470930227528376,
+        0.7499999999386161
+      ],
+      "text": "0.2"
+    },
+    {
+      "box": [
+        0.7179690125608378,
+        0.7530176617969022,
+        0.7500542431484015,
+        0.7719823380319354
+      ],
+      "text": "(4.8)"
+    },
+    {
+      "box": [
+        0.7194767442321025,
+        0.77343749984375,
+        0.7499999996874711,
+        0.79218749984375
+      ],
+      "text": "(0.5)"
+    },
+    {
+      "box": [
+        0.7252906976136173,
+        0.7968749999348957,
+        0.7470930231591542,
+        0.8124999999348957
+      ],
+      "text": "8.9"
+    },
+    {
+      "box": [
+        0.7805232588975525,
+        0.651562499990625,
+        0.9302325549120406,
+        0.6704347825993207
+      ],
+      "text": "Weighted-Average Grant"
+    },
+    {
+      "box": [
+        0.8052325585925156,
+        0.6671874998772322,
+        0.9040697673211056,
+        0.6843749998772323
+      ],
+      "text": "Date Fair Value"
+    },
+    {
+      "box": [
+        0.8909883726658016,
+        0.6906249999609375,
+        0.9258720923051287,
+        0.7078124999609375
+      ],
+      "text": "16.59"
+    },
+    {
+      "box": [
+        0.8909883723871587,
+        0.7109374999140625,
+        0.9273255811157485,
+        0.7281249999140625
+      ],
+      "text": "21.64"
+    },
+    {
+      "box": [
+        0.890988371485775,
+        0.7343749999680398,
+        0.924418605119669,
+        0.7484374999680398
+      ],
+      "text": "24.46"
+    },
+    {
+      "box": [
+        0.8909883731115958,
+        0.7546874998437499,
+        0.9244186036616603,
+        0.7703124998437499
+      ],
+      "text": "14.41"
+    },
+    {
+      "box": [
+        0.8908648711789582,
+        0.77315766781276,
+        0.9274490823264547,
+        0.792467331999984
+      ],
+      "text": "19.74"
+    },
+    {
+      "box": [
+        0.8909883726658016,
+        0.7984374999573864,
+        0.9258720923051287,
+        0.8171874999573864
+      ],
+      "text": "20.84"
+    },
+    {
+      "box": [
+        0.05812022851138634,
+        0.8464467707867781,
+        0.9375241346034944,
+        0.8657725479235393
+      ],
+      "text": "During 2019, the Company awarded 2.6 million RSUs to certain officers and employees of the Company that vest upon the achievement of certain performance"
+    },
+    {
+      "box": [
+        0.05668603266929555,
+        0.8639130434768043,
+        0.9375000136969835,
+        0.8813043478246304
+      ],
+      "text": "criteria and market conditions. The number of units expected to vest is evaluated each reporting period and compensation expense is recognized for those units for"
+    },
+    {
+      "box": [
+        0.05813952176813276,
+        0.8795652173725543,
+        0.9389535027958206,
+        0.89843749998125
+      ],
+      "text": "which achievement of the performance criteria is considered probable. Compensation expense for RSUs with market conditions are recognized based on the grant"
+    },
+    {
+      "box": [
+        0.05813953357699283,
+        0.8982608695527885,
+        0.13808139648048603,
+        0.9095652173788755
+      ],
+      "text": "date fair value"
+    },
+    {
+      "box": [
+        0.48546511663669717,
+        0.960937499949777,
+        0.5087209297295819,
+        0.9749999999497769
+      ],
+      "text": "104"
+    }
+  ],
+  "ocr_seconds": 0.638,
+  "box": [
+    0,
+    64,
+    1000,
+    782
+  ],
+  "reinspection": true
+}

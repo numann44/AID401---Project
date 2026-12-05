@@ -1,0 +1,100 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "percent_change",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "1.25",
+        "row_id": 7,
+        "value_id": 12,
+        "period_id": 4,
+        "column_id": 4,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": -1,
+        "scale": "unknown"
+      },
+      {
+        "kind": "table",
+        "printed": "1.25",
+        "row_id": 7,
+        "value_id": 17,
+        "period_id": 6,
+        "column_id": 6,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": -1,
+        "scale": "unknown"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "1.25",
+        "scale": "",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Exercise price",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "",
+        "value_text": "1.25",
+        "region_id": "410681a861417713c33d1988b484dab6cdbd009d8bf14f13c7630a1216a1e26f"
+      },
+      {
+        "value": "1.25",
+        "scale": "",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Exercise price",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "",
+        "value_text": "1.25",
+        "region_id": "410681a861417713c33d1988b484dab6cdbd009d8bf14f13c7630a1216a1e26f"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 31.851,
+  "calculator": {
+    "ok": true,
+    "answer": "0",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "0",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "1bfaa6d82114becea60d10a5c17e02b0aabaf2237ed69924b0b4ac5374cf98b1",
+    "raw": "{\"verdict\": \"insufficient_context\"}",
+    "parsed": {
+      "verdict": "insufficient_context"
+    },
+    "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 2186,
+      "total_tokens": 2196,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 31.851,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "0",
+    "percent"
+  ],
+  "reason": "Another view is needed to see the source or disambiguate the question."
+}

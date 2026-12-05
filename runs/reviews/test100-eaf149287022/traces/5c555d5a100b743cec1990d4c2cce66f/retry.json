@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "b783b41e2af21382f73ec4e1ee0af678b46a5cdf94f8ec977f64e0cec12eef97",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 133, 1000, 303], \"reason\": \"The table heading 'Issuer Purchases of Equity Securities' and the column headers are necessary to correctly interpret the data and its context. The previous region included the table but lacked the proper heading to frame the data.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        133,
+        1000,
+        303
+      ],
+      "reason": "The table heading 'Issuer Purchases of Equity Securities' and the column headers are necessary to correctly interpret the data and its context. The previous region included the table but lacked the proper heading to frame the data."
+    },
+    "usage": {
+      "completion_tokens": 78,
+      "prompt_tokens": 2454,
+      "total_tokens": 2532,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 12.296,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    718
+  ]
+}

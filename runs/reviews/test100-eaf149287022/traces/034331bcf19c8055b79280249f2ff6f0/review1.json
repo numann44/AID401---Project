@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "3fd471763097f558fd416b6db52ba036ec91e7eece60072b5d6c31cc34e7321c",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"62,064\", \"row\": \"United States (1)\", \"column\": \"2018\", \"scale_quote\": \"As of March 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"62,455\", \"row\": \"United States (1)\", \"column\": \"2019\", \"scale_quote\": \"As of March 31,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"17,402\", \"row\": \"United Kingdom (2)\", \"column\": \"2019\", \"scale_quote\": \"As of March 31,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"46,664\", \"row\": \"United Kingdom (2)\", \"column\": \"2018\", \"scale_quote\": \"As of March 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"6,170\", \"row\": \"South Africa\", \"column\": \"2019\", \"scale_quote\": \"As of March 31,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"6,512\", \"row\": \"South Africa\", \"column\": \"2018\", \"scale_quote\": \"As of March 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"3,481\", \"row\": \"Australia\", \"column\": \"2019\", \"scale_quote\": \"As of March 31,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"3,953\", \"row\": \"Australia\", \"column\": \"2018\", \"scale_quote\": \"As of March 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"million\", \"observation\": \"The footnote (1) explicitly states: 'Includes amounts capitalized related to the Company's U.S. build-to-suit facility of $41.8 million",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2612,
+      "total_tokens": 3232,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 93.085,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 93.085,
+  "reason": "The visual reader requests additional source context."
+}

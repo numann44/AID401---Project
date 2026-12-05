@@ -1,0 +1,24 @@
+{
+  "question_id": "97bd54f9e3a19194e08d60efcd8bacc6",
+  "document_id": "4bbe0a4d66c239a61db4574c14b7374c",
+  "page": 1,
+  "image_path": "data/pages/test/4bbe0a4d66c239a61db4574c14b7374c.png",
+  "question": "In fiscal year ended June 30, 2017, what is the percentage constitution of cash remuneration among the total compensation to the Board of directors?",
+  "raw": "{\n  \"working\": \"Cash remuneration in 2017 = $388 (thousands), Total compensation to Board of directors in 2017 = $2,213 (thousands). Percentage = (388 / 2213) * 100 = 17.53%\",\n  \"answer\": 17.53,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "17.53",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 42.564,
+  "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 2075,
+    "total_tokens": 2174,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

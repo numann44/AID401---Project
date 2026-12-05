@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "686c373546f906f6fbeeb4c87d20a9fe30acd21a86fdf1301d65ef5a780ec13c",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"80\", \"row\": \"The fair value of our equity interest in LNTL was determined using discounted cash flow techniques to be $80 million\", \"column\": \"fair value of our equity interest in LNTL\", \"scale_quote\": \"The fair value of our equity interest in LNTL was determined using discounted cash flow techniques to be $80 million\", \"period\": \"April 26, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"80\", \"row\": \"The fair value of our equity interest in LNTL was determined using discounted cash flow techniques to be $80 million\", \"column\": \"fair value of our equity interest in LNTL\", \"scale_quote\": \"The fair value of our equity interest in LNTL was determined using discounted cash flow techniques to be $80 million\", \"period\": \"April 26, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The text explicitly states: 'The fair value of our equity interest in LNTL was determined using discounted cash flow techniques to be $80 million.' This is a direct read from the prose, not a table value. The full-page draft correctly identifies this value as 80 million.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "80",
+          "row": "The fair value of our equity interest in LNTL was determined using discounted cash flow techniques to be $80 million",
+          "column": "fair value of our equity interest in LNTL",
+          "scale_quote": "The fair value of our equity interest in LNTL was determined using discounted cash flow techniques to be $80 million",
+          "period": "April 26, 2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "80",
+          "row": "The fair value of our equity interest in LNTL was determined using discounted cash flow techniques to be $80 million",
+          "column": "fair value of our equity interest in LNTL",
+          "scale_quote": "The fair value of our equity interest in LNTL was determined using discounted cash flow techniques to be $80 million",
+          "period": "April 26, 2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The text explicitly states: 'The fair value of our equity interest in LNTL was determined using discounted cash flow techniques to be $80 million.' This is a direct read from the prose, not a table value. The full-page draft correctly identifies this value as 80 million."
+    },
+    "usage": {
+      "completion_tokens": 327,
+      "prompt_tokens": 2701,
+      "total_tokens": 3028,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 67.801,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 67.801,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

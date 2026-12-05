@@ -1,0 +1,109 @@
+{
+  "reading": {
+    "request_sha256": "d021accce1cab768d38091c90841d5e36bbd34a1f4eef5f125c76d6c587b15f1",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"35,881\", \"row\": \"Total Micron shareholders' equity\", \"column\": \"2019\", \"scale_quote\": \"(in millions, except per share amounts)\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"36,770\", \"row\": \"Total equity\", \"column\": \"2019\", \"scale_quote\": \"(in millions, except per share amounts)\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"percent\", \"observation\": \"The table shows that in 2019, Total Micron shareholders' equity was $35,881 million and Total equity was $36,770 million. The percentage of total Micron shareholders' equity contributing to total equity is calculated as (35,881 / 36,770) * 100, which equals approximately 97.56%. This matches the full-page draft's answer.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "35,881",
+          "row": "Total Micron shareholders' equity",
+          "column": "2019",
+          "scale_quote": "(in millions, except per share amounts)",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "36,770",
+          "row": "Total equity",
+          "column": "2019",
+          "scale_quote": "(in millions, except per share amounts)",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table shows that in 2019, Total Micron shareholders' equity was $35,881 million and Total equity was $36,770 million. The percentage of total Micron shareholders' equity contributing to total equity is calculated as (35,881 / 36,770) * 100, which equals approximately 97.56%. This matches the full-page draft's answer."
+    },
+    "usage": {
+      "completion_tokens": 278,
+      "prompt_tokens": 3289,
+      "total_tokens": 3567,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 72.858,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "35,881",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Total Micron shareholders' equity",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(in millions, except per share amounts)",
+        "value_text": "35,881",
+        "region_id": "3d3fb30baa727097143fcf606d45e6afcb0eb3c36bad8bcaf2f3f7575a134a12"
+      },
+      {
+        "value": "36,770",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Total equity",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(in millions, except per share amounts)",
+        "value_text": "36,770",
+        "region_id": "3d3fb30baa727097143fcf606d45e6afcb0eb3c36bad8bcaf2f3f7575a134a12"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 78.569,
+  "calculator": {
+    "ok": true,
+    "answer": "2.48",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "2.48",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "10587c84a3a24ed6072862a9347509f762642571a36435d0c6726bbafe679d65",
+    "raw": "{\"verdict\": \"insufficient_context\"}",
+    "parsed": {
+      "verdict": "insufficient_context"
+    },
+    "usage": {
+      "completion_tokens": 14,
+      "prompt_tokens": 2433,
+      "total_tokens": 2447,
+      "prompt_tokens_details": {
+        "cached_tokens": 2003
+      }
+    },
+    "seconds": 5.711,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "2.48",
+    "percent"
+  ],
+  "reason": "Another view is needed to see the source or disambiguate the question."
+}

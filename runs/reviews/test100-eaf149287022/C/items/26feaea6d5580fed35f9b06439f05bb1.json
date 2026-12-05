@@ -1,0 +1,58 @@
+{
+  "question_id": "26feaea6d5580fed35f9b06439f05bb1",
+  "document_id": "ea8b291b240fab467592f64e1d073957",
+  "page": 1,
+  "image_path": "data/pages/test/ea8b291b240fab467592f64e1d073957.png",
+  "question": "What was the foreign pretax income in 2018?",
+  "prediction": [
+    "150051",
+    ""
+  ],
+  "draft": [
+    "150051",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The cited caption or sentence does not establish the magnitude.",
+  "calls": 5,
+  "seconds": 208.789,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/26feaea6d5580fed35f9b06439f05bb1/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.07
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/26feaea6d5580fed35f9b06439f05bb1/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 56.021
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/26feaea6d5580fed35f9b06439f05bb1/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 12.678
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/26feaea6d5580fed35f9b06439f05bb1/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.697
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/26feaea6d5580fed35f9b06439f05bb1/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 60.047
+    }
+  ]
+}

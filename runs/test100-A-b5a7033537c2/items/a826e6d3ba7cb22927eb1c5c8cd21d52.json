@@ -1,0 +1,24 @@
+{
+  "question_id": "a826e6d3ba7cb22927eb1c5c8cd21d52",
+  "document_id": "de0319bc30e6dff7c4736f1fa9de8361",
+  "page": 1,
+  "image_path": "data/pages/test/de0319bc30e6dff7c4736f1fa9de8361.png",
+  "question": "What was the income tax benefit related to share-based compensation in 2019?",
+  "raw": "{\n  \"working\": \"The text states: 'Income tax benefits related to share-based compensation of approximately $1.8 million, $1.3 million and $1.1 million were recorded for the years ended December 31, 2019, 2018 and 2017, respectively.'\",\n  \"answer\": 1800000,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "1800000",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 42.084,
+  "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 1858,
+    "total_tokens": 1956,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

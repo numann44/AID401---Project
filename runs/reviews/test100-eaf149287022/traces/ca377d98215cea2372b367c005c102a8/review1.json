@@ -1,0 +1,100 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "percent_change",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "3.4",
+        "row_id": 7,
+        "value_id": 39,
+        "period_id": 35,
+        "column_id": 35,
+        "period": "2017",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 3,
+        "scale": "million"
+      },
+      {
+        "kind": "table",
+        "printed": "0.2",
+        "row_id": 7,
+        "value_id": 27,
+        "period_id": 15,
+        "column_id": 15,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 3,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "3.4",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2017",
+        "label": "Net derivative gains (losses) allocated to Grocery & Snacks",
+        "period_quote": "2017",
+        "column": "2017",
+        "scale_quote": "(S in millions)",
+        "value_text": "3.4",
+        "region_id": "21b6880a78b241527cdfcd2bb022f84da3f19365b15d696d092fefb5d1758fa6"
+      },
+      {
+        "value": "0.2",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Net derivative gains (losses) allocated to Grocery & Snacks",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(S in millions)",
+        "value_text": "0.2",
+        "region_id": "21b6880a78b241527cdfcd2bb022f84da3f19365b15d696d092fefb5d1758fa6"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 35.597,
+  "calculator": {
+    "ok": true,
+    "answer": "-94.12",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "-94.12",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "9f5602139f187dbe86965a89b21cc19e32aead4edaa10bf48c9dd5277eff606d",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2377,
+      "total_tokens": 2385,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 35.597,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "-94.12",
+    "percent"
+  ],
+  "accepted": true
+}

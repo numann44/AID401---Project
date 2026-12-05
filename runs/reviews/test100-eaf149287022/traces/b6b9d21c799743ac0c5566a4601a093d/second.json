@@ -1,0 +1,345 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "6ad2ec5c0b711b3fb827cb77b1ebecbe",
+    "page": 1,
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      0.405
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/b6b9d21c799743ac0c5566a4601a093d/2.png",
+    "size_px": [
+      2473,
+      1296
+    ],
+    "sha256": "0581731dc401d23a22f214d2068c668c666ace7df1793b2007abd77da119e247",
+    "seconds": 0.071
+  },
+  "layout": [
+    {
+      "text": "of revenues as well as the relative growth of higher-margin merchant solutions products, namely Shopify Capital and referral fees from partners.",
+      "box": [
+        0.0276162801380984,
+        0.10802469127327419,
+        0.8604651150524578,
+        0.1412742387253767
+      ]
+    },
+    {
+      "text": "Gross profit increased $216.0 million, or 56.8%, for the year ended December 31, 2018 compared to the same period in 2017. As a percentage of total revenues,",
+      "box": [
+        0.027616268665036785,
+        0.16897506874788126,
+        0.9694767544358027,
+        0.2022160669806874
+      ]
+    },
+    {
+      "text": "gross profit decreased from 56.5% in the year ended December 31, 2017 to 55.6% in the year ended December 31, 2018, due to Shopify Payments representing a",
+      "box": [
+        0.02761626867205936,
+        0.20216049351882803,
+        0.9694767544428254,
+        0.23302469104969226
+      ]
+    },
+    {
+      "text": "larger percentage of total revenue, increasing the functionality and flexibility of our hosting infrastructure, and higher product costs associated with expanding our",
+      "box": [
+        0.02616277342049416,
+        0.22991689732726373,
+        0.970930249705104,
+        0.26620370321012965
+      ]
+    },
+    {
+      "text": "product offerings. This was partly offset by the relative growth of higher-margin merchant solutions products, namely referral fees from partners, Shopify Capital,",
+      "box": [
+        0.02761626523060015,
+        0.2631172836013065,
+        0.9709302462582882,
+        0.2963988924654196
+      ]
+    },
+    {
+      "text": "and Shopify Shipping.",
+      "box": [
+        0.027616280262348657,
+        0.29629629606258356,
+        0.1598837195410029,
+        0.3271604935934478
+      ]
+    },
+    {
+      "text": "Operating Expenses",
+      "box": [
+        0.02616279058082535,
+        0.354570637555361,
+        0.15116279058082535,
+        0.39612188313878927
+      ]
+    },
+    {
+      "text": "Sales and Marketing",
+      "box": [
+        0.024499461485657584,
+        0.4136188855814602,
+        0.15138344702511164,
+        0.4573902761431645
+      ]
+    },
+    {
+      "text": "2019",
+      "box": [
+        0.3139534892428942,
+        0.5484764549868955,
+        0.34738371979295857,
+        0.5817174502762623
+      ]
+    },
+    {
+      "text": "Years ended December 31,",
+      "box": [
+        0.39970930124601944,
+        0.5123456793086025,
+        0.553779070695955,
+        0.5401662046545814
+      ]
+    },
+    {
+      "text": "2018",
+      "box": [
+        0.4606329022200847,
+        0.5561873166989921,
+        0.48994849298217447,
+        0.5795467552184111
+      ]
+    },
+    {
+      "text": "2019 vs 2018",
+      "box": [
+        0.723700808246047,
+        0.5082728844219349,
+        0.7995550056194333,
+        0.5388185282401662
+      ]
+    },
+    {
+      "text": "% Change",
+      "box": [
+        0.7337253415391823,
+        0.5530533667076208,
+        0.796773751299518,
+        0.5840164019849992
+      ]
+    },
+    {
+      "text": "2018 vs 2017",
+      "box": [
+        0.8691075477994402,
+        0.5089108748804695,
+        0.9433924521128939,
+        0.5381805377846202
+      ]
+    },
+    {
+      "text": "% Change",
+      "box": [
+        0.8790382173572461,
+        0.554296084140771,
+        0.9420493621202026,
+        0.5842843053210628
+      ]
+    },
+    {
+      "text": "Sales and marketing",
+      "box": [
+        0.0288112165498606,
+        0.6276599175094555,
+        0.14276850368370889,
+        0.6680491550899315
+      ]
+    },
+    {
+      "text": "Percentage of total revenues",
+      "box": [
+        0.02883705071935864,
+        0.6705791466665268,
+        0.18479559181235075,
+        0.7107842868392262
+      ]
+    },
+    {
+      "text": "472,841",
+      "box": [
+        0.32117536934031526,
+        0.639642741630049,
+        0.366324630518877,
+        0.6706065657491459
+      ]
+    },
+    {
+      "text": "30.0 %",
+      "box": [
+        0.3415002398478996,
+        0.6809454523466703,
+        0.3896044111690931,
+        0.7068661819249474
+      ]
+    },
+    {
+      "text": "350,069",
+      "box": [
+        0.4665697666878748,
+        0.6398891972692475,
+        0.5130813959574739,
+        0.6703601101084071
+      ]
+    },
+    {
+      "text": "32.6 %",
+      "box": [
+        0.4868753543696559,
+        0.681134731678667,
+        0.5349269710661115,
+        0.706676902591798
+      ]
+    },
+    {
+      "box": [
+        0.6046511631698448,
+        0.5540166201788271,
+        0.6351744186252134,
+        0.5789473681175719
+      ],
+      "text": "2017"
+    },
+    {
+      "box": [
+        0.5232558111634973,
+        0.5979938273994041,
+        0.7093023282418939,
+        0.6288580249302683
+      ],
+      "text": "(in thousands, except percentages)"
+    },
+    {
+      "box": [
+        0.5537790698706655,
+        0.6398891968558571,
+        0.5624999997804973,
+        0.6620498608726749
+      ],
+      "text": "$"
+    },
+    {
+      "box": [
+        0.6119186038995215,
+        0.6398891972708857,
+        0.6584302331691205,
+        0.6703601101100453
+      ],
+      "text": "225,694"
+    },
+    {
+      "box": [
+        0.6322674422898095,
+        0.681440443164932,
+        0.6802325575648416,
+        0.7063711911036769
+      ],
+      "text": "33.5%"
+    },
+    {
+      "box": [
+        0.7761627910445967,
+        0.6371191136143882,
+        0.8255813954088916,
+        0.6651234567414152
+      ],
+      "text": "35.1 %"
+    },
+    {
+      "box": [
+        0.9214196731618809,
+        0.6392304284348471,
+        0.9695686987851992,
+        0.6654787127629781
+      ],
+      "text": "55.1 %"
+    },
+    {
+      "box": [
+        0.027616272098293444,
+        0.7476851856631738,
+        0.9680232626121374,
+        0.7811634354014196
+      ],
+      "text": "Sales and marketing expenses increased $122.8 million, or 35.1%, for the year ended December 31, 2019 compared to the same period in 2018, due to an increase"
+    },
+    {
+      "box": [
+        0.026136838204875706,
+        0.7778403894844996,
+        0.9695009499672039,
+        0.81679557757639
+      ],
+      "text": "of $70.4 million in expenditures on marketing programs to support the growth of our business, such as advertisements on search engines and social media, brand"
+    },
+    {
+      "box": [
+        0.026120628944442767,
+        0.8065970423735913,
+        0.9695254965993034,
+        0.845322185971041
+      ],
+      "text": "campaigns, event sponsorships and payments to partners. Employee-related costs increased $48.7 million ($14.1 million of which related to stock-based"
+    },
+    {
+      "box": [
+        0.02616277313683438,
+        0.8393351795800077,
+        0.9694767541645223,
+        0.8753462602630212
+      ],
+      "text": "compensation and related payroll taxes) to support the growth of the business including in Shopify Plus and International operations. Computer hardware and"
+    },
+    {
+      "box": [
+        0.026162788278146703,
+        0.8725761770957265,
+        0.6104651184494281,
+        0.9089506179953283
+      ],
+      "text": "software costs increased by $3.7 million, largely due to the growth in sales and marketing headcount."
+    },
+    {
+      "box": [
+        0.02757560244643404,
+        0.9348621344730196,
+        0.9680552233159773,
+        0.9749463758220398
+      ],
+      "text": "Sales and marketing expenses increased $124.4 million, or 55.1%, for the year ended December 31, 2018 compared to the same period in 2017, primarily due to an"
+    },
+    {
+      "box": [
+        0.026162776669663063,
+        0.9667590034058442,
+        0.9694767576973511,
+        0.9972299162450037
+      ],
+      "text": "increase of $80.7 million in employee-related costs. In addition to employee-related costs, marketing costs increased by $39.7 million and computer hardware and"
+    }
+  ],
+  "ocr_seconds": 0.655,
+  "box": [
+    0,
+    0,
+    1000,
+    405
+  ],
+  "reinspection": true
+}

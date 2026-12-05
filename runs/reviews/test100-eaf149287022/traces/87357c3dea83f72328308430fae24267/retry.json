@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "246b50fae6486d7c7431f27bb482b2e53794ffa4f3ffe0b2418569937c8c859c",
+    "raw": "{\"action\": \"inspect_surrounding_lines\", \"box\": [50, 613, 940, 650], \"reason\": \"The sentence 'As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures...' is cut off in the previous selection. To verify the value and its context, I need to read the full sentence and ensure no other amounts or units are missing.\"}",
+    "parsed": {
+      "action": "inspect_surrounding_lines",
+      "box": [
+        50,
+        613,
+        940,
+        650
+      ],
+      "reason": "The sentence 'As of January 3, 2020, there was $12 million of unrecognized compensation cost, net of estimated forfeitures...' is cut off in the previous selection. To verify the value and its context, I need to read the full sentence and ensure no other amounts or units are missing."
+    },
+    "usage": {
+      "completion_tokens": 103,
+      "prompt_tokens": 2416,
+      "total_tokens": 2519,
+      "prompt_tokens_details": {
+        "cached_tokens": 1908
+      }
+    },
+    "seconds": 13.625,
+    "finish_reason": "stop"
+  },
+  "box": [
+    5,
+    548,
+    985,
+    750
+  ]
+}

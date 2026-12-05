@@ -1,0 +1,18 @@
+{
+  "decision": {
+    "request_sha256": "043e62033fa5023edfc51581c37f1e12536aa71dfa0686534896093cc8897717",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 4, 595, 282], \"reason\": \"The table heading and its associated unit caption are necessary to correctly interpret the data. The previous region includes the table but lacks a clear, verifiable heading that explicitly links the data to the 'Media' row and the '% Chg' column. The heading '2018 FULL-YEAR RESULTS COMPARED TO 2017' is too general. The specific row and column headers are visible, but the unit caption '(In millions of dollars, except margins)' is critical for understanding the scale of the numbers. The heading must be inspected to ensure it correctly frames the data for the Media row and % Ch",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 155,
+      "prompt_tokens": 2467,
+      "total_tokens": 2622,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 22.797,
+    "finish_reason": "length"
+  },
+  "box": null
+}

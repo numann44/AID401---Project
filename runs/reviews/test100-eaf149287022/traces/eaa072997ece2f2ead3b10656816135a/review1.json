@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "257d490cfe74ca63102e8f6f34791a7347858fb0210c876301354318e50c6510",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"-342100\", \"row\": \"Repurchases\", \"column\": \"2018\", \"scale_quote\": \"As of December 31,\",\"period\": \"2018\", \"unit\": \"shares\", \"scale\": \"unknown\"}, {\"kind\": \"prose\", \"printed\": \"342,100\", \"row\": \"During the year ended December 31, 2018 we purchased 342,100 shares for $9,440 under the previous authorized plan.\", \"column\": \"unknown\", \"scale_quote\": \"During the year ended December 31, 2018 we purchased\", \"period\": \"2018\", \"unit\": \"shares\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The table row 'Repurchases' for 2018 shows (342,100), which is the signed number. The prose confirms the same value as the number of shares purchased in 2018. The amount of Repurchases in 2018 was -342100.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "-342100",
+          "row": "Repurchases",
+          "column": "2018",
+          "scale_quote": "As of December 31,",
+          "period": "2018",
+          "unit": "shares",
+          "scale": "unknown"
+        },
+        {
+          "kind": "prose",
+          "printed": "342,100",
+          "row": "During the year ended December 31, 2018 we purchased 342,100 shares for $9,440 under the previous authorized plan.",
+          "column": "unknown",
+          "scale_quote": "During the year ended December 31, 2018 we purchased",
+          "period": "2018",
+          "unit": "shares",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table row 'Repurchases' for 2018 shows (342,100), which is the signed number. The prose confirms the same value as the number of shares purchased in 2018. The amount of Repurchases in 2018 was -342100."
+    },
+    "usage": {
+      "completion_tokens": 287,
+      "prompt_tokens": 2765,
+      "total_tokens": 3052,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 67.234,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 67.234,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

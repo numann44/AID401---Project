@@ -1,0 +1,1028 @@
+{
+  "split": "test100",
+  "questions": 100,
+  "correct": 52,
+  "exact_match": 0.52,
+  "f1": 0.52,
+  "metric_revision": "870accc41953dcde885aabeb963d94aabdc0fbc3",
+  "items": {
+    "4b1be2c26a3f6df52ebb093c1394c219": {
+      "answer": "15",
+      "scale": "million",
+      "reference": 15,
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "ea58f1b247c68304f6b13ca2e6bd775d": {
+      "answer": "2037",
+      "scale": "million",
+      "reference": 2037,
+      "reference_scale": "",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": [
+        ""
+      ]
+    },
+    "20a8b3b2f3027534eda1a1ce1526e1df": {
+      "answer": "5053",
+      "scale": "",
+      "reference": [
+        "$5,053"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": [
+        "thousand"
+      ]
+    },
+    "19d37bb0fdcb3d547ce344e1ce72eeea": {
+      "answer": "121398",
+      "scale": "thousand",
+      "reference": [
+        "$121,398"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "647fcf75a45e4b25b4813595d50d5641": {
+      "answer": "-584",
+      "scale": "thousand",
+      "reference": 13.92,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "3d0d640a8a63cef330ccffb57cf87ceb": {
+      "answer": "2475500",
+      "scale": "",
+      "reference": 2475500,
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": [
+        "thousand"
+      ]
+    },
+    "d936b3cdf8b18f9559a9568e7fbdc76c": {
+      "answer": "51932",
+      "scale": "",
+      "reference": [
+        "51,932"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": [
+        "thousand"
+      ]
+    },
+    "bb741115f47e1edd1da34d48b9953377": {
+      "answer": "470",
+      "scale": "",
+      "reference": 502,
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "cc6823f9305ced1af85ac2ce5f77f3df": {
+      "answer": "47715",
+      "scale": "",
+      "reference": 47715,
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": [
+        "thousand"
+      ]
+    },
+    "accb6822f54c2c318d11195c5e0e1e70": {
+      "answer": "-13.17",
+      "scale": "percent",
+      "reference": 13.19,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "0dbe4d05378cd2a3e3be41e7374e565d": {
+      "answer": "20",
+      "scale": "percent",
+      "reference": 20,
+      "reference_scale": "percent",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "7fe35c434c8e1861fa8c6a6cde246d0a": {
+      "answer": "27154000",
+      "scale": "thousand",
+      "reference": 49997,
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "db1107483af4d2c267972a5dcb6a86ca": {
+      "answer": "367",
+      "scale": "thousand",
+      "reference": 367,
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "2d576f19aa66f83b74e574d65c35b39e": {
+      "answer": "-448.3",
+      "scale": "percent",
+      "reference": 448.26,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "c0f850593350bd8776f80b40b644394d": {
+      "answer": "44.67",
+      "scale": "percent",
+      "reference": 44.69,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "6096137019a10c6956daad12b03449d7": {
+      "answer": "8751",
+      "scale": "thousand",
+      "reference": 8751,
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "ecd9a0d6cbb8ebf2c523a0254c461cbc": {
+      "answer": "49700",
+      "scale": "percent",
+      "reference": 49700,
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": [
+        "thousand"
+      ]
+    },
+    "15f17f90e7f8f4fa381627277244c930": {
+      "answer": "26",
+      "scale": "million",
+      "reference": [
+        "26"
+      ],
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "77ccdc4a2f152ed1708466fec79576fb": {
+      "answer": "9184",
+      "scale": "million",
+      "reference": [
+        "9,184"
+      ],
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "c19e59e3ac49b36d6cb63fcd0443f4fd": {
+      "answer": "23.07",
+      "scale": "percent",
+      "reference": 23.07,
+      "reference_scale": "percent",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "65f3019f7719398d2e925044d1e73af3": {
+      "answer": "0.603",
+      "scale": "percent",
+      "reference": 0.6,
+      "reference_scale": "",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": [
+        ""
+      ]
+    },
+    "e2feec99bc3b99c450a0ad1ef83bbc8a": {
+      "answer": "2134",
+      "scale": "",
+      "reference": 2134,
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": [
+        "thousand"
+      ]
+    },
+    "bc2171eaf3888041c97557e13d73a5d4": {
+      "answer": "485257",
+      "scale": "thousand",
+      "reference": 485257,
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "4c309d1eb940630e20f4996998ab95bd": {
+      "answer": "18344",
+      "scale": "",
+      "reference": 18344,
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": [
+        "thousand"
+      ]
+    },
+    "dcf3008c61d97c04c7dd9fc741aa28af": {
+      "answer": "317558",
+      "scale": "thousand",
+      "reference": [
+        "317,558"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "cae49496d2fc55436a2bb9d00df5dcec": {
+      "answer": "551214",
+      "scale": "",
+      "reference": [
+        "551,214"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "c447c5ff9ca6cfb0b23f273af3ac9a27": {
+      "answer": "-67.6",
+      "scale": "percent",
+      "reference": [
+        "(59.9)"
+      ],
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": []
+    },
+    "f2414f849b38b9f022d679416f43267e": {
+      "answer": "4017",
+      "scale": "",
+      "reference": 4017,
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": [
+        "thousand"
+      ]
+    },
+    "9aa04f2968dfabe3144285c4bf9277f9": {
+      "answer": "12.72",
+      "scale": "",
+      "reference": [
+        "12.72"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "b9052616463aee5ec89dd6da25bc73a2": {
+      "answer": "-6",
+      "scale": "million",
+      "reference": -6,
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "d8ece346036d06776f8d935127548064": {
+      "answer": "0.1",
+      "scale": "percent",
+      "reference": -0.5,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "eaa072997ece2f2ead3b10656816135a": {
+      "answer": "-342100",
+      "scale": "",
+      "reference": [
+        "(342,100)"
+      ],
+      "reference_scale": "",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": []
+    },
+    "96befaa0c44ad3b87b7ae3ecbebecc15": {
+      "answer": "13",
+      "scale": "percent",
+      "reference": [
+        "13"
+      ],
+      "reference_scale": "percent",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "97bd54f9e3a19194e08d60efcd8bacc6": {
+      "answer": "17.53",
+      "scale": "percent",
+      "reference": 17.53,
+      "reference_scale": "percent",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "fabca2d9eefc1a3f5d08db488553b999": {
+      "answer": "-89.18128653996102",
+      "scale": "percent",
+      "reference": -89.18,
+      "reference_scale": "percent",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "02d93b87f7211a93332d0df152b9f299": {
+      "answer": "0.9756",
+      "scale": "percent",
+      "reference": 97.58,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "61c8f7e1310ea7b6474d55ad96663426": {
+      "answer": "-8.3",
+      "scale": "percent",
+      "reference": -8.39,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "d8462618b22a2624204cbae37f0e95aa": {
+      "answer": "341250",
+      "scale": "",
+      "reference": [
+        "$341,250"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": [
+        "thousand"
+      ]
+    },
+    "5c555d5a100b743cec1990d4c2cce66f": {
+      "answer": "-60.0",
+      "scale": "percent",
+      "reference": -59.72,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "f83d005780a68744c7f63f815eac1141": {
+      "answer": "2596",
+      "scale": "thousand",
+      "reference": [
+        "2,596"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "e9ef8058f7facc1df8b1ae4d2c0e1330": {
+      "answer": "-1.0",
+      "scale": "percent",
+      "reference": 1,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "29caae87f7472e7a795629d3752bb631": {
+      "answer": "243.6",
+      "scale": "percent",
+      "reference": 242.9,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "bb6b3c241b6359e3b01d24144e5ef860": {
+      "answer": "5803",
+      "scale": "million",
+      "reference": [
+        "5,803"
+      ],
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "6e4e40783e5a0e72e00fd35299ee5a98": {
+      "answer": "22541352",
+      "scale": "",
+      "reference": 22541352,
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "034331bcf19c8055b79280249f2ff6f0": {
+      "answer": "39.4",
+      "scale": "",
+      "reference": [
+        "$39.4 million"
+      ],
+      "reference_scale": "",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": [
+        "million"
+      ]
+    },
+    "ab007d8a4c643492a9312c096956dffe": {
+      "answer": "0.3",
+      "scale": "million",
+      "reference": 0.3,
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "db7c302d1e4c5bd19dba0aa072dddfb8": {
+      "answer": "6500",
+      "scale": "thousand",
+      "reference": [
+        "$6.5 million"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "2aa9a20ee0ceefef42f85575bba879d8": {
+      "answer": "2754",
+      "scale": "million",
+      "reference": [
+        "2,754"
+      ],
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "653397f888b9461a9d37b7bc372cc33b": {
+      "answer": "4.43",
+      "scale": "percent",
+      "reference": 3.92,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "b610b2e2b8975ae32ecd9774c45d7979": {
+      "answer": "0.0183",
+      "scale": "percent",
+      "reference": 0.02,
+      "reference_scale": "",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": [
+        ""
+      ]
+    },
+    "86547ff699ef3b43dc524f0aceb79496": {
+      "answer": "6726",
+      "scale": "thousand",
+      "reference": [
+        "$6.7 million"
+      ],
+      "reference_scale": "",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": []
+    },
+    "fb55ce5f77e259845830e2895c65d9fa": {
+      "answer": "80",
+      "scale": "million",
+      "reference": [
+        "$80 million"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "26feaea6d5580fed35f9b06439f05bb1": {
+      "answer": "150051",
+      "scale": "",
+      "reference": [
+        "150,051"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": [
+        "thousand"
+      ]
+    },
+    "d9b81db920283c307bd37d6000baafcb": {
+      "answer": "1291",
+      "scale": "million",
+      "reference": 1291,
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "f005fbea468ed191b98d44c447b868ba": {
+      "answer": "19100000",
+      "scale": "thousand",
+      "reference": [
+        "$19.1 million"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "4bdef511635af0081cac39f9fdbded24": {
+      "answer": "4.25",
+      "scale": "",
+      "reference": 4.25,
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "cc1a08b8d9e702e797bc5d11692a68c2": {
+      "answer": "2326",
+      "scale": "million",
+      "reference": [
+        "2,326"
+      ],
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "114006f0423a8985c53cc8f3f90a3edf": {
+      "answer": "19.2",
+      "scale": "million",
+      "reference": [
+        "19.2"
+      ],
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "1b7436649beee022312bcaca2bf518b3": {
+      "answer": "547949",
+      "scale": "",
+      "reference": [
+        "547,949"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "a826e6d3ba7cb22927eb1c5c8cd21d52": {
+      "answer": "1800000",
+      "scale": "thousand",
+      "reference": [
+        "$1.8 million"
+      ],
+      "reference_scale": "",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": [
+        ""
+      ]
+    },
+    "468c66eae0519507e989ecf48d8c818d": {
+      "answer": "6508",
+      "scale": "",
+      "reference": 6508,
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "7676ec4c855457713914ceea0c6da8f8": {
+      "answer": "397.3333333333333",
+      "scale": "",
+      "reference": 397.33,
+      "reference_scale": "million",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": [
+        "million"
+      ]
+    },
+    "e198d6dc9f95e12d962246c0c5fe5c3f": {
+      "answer": "178934",
+      "scale": "thousand",
+      "reference": [
+        "$ 178,934"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "15e4d550e10a33bb0402bebb5b791458": {
+      "answer": "645791",
+      "scale": "",
+      "reference": [
+        "645,791"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": [
+        "thousand"
+      ]
+    },
+    "167d6179bc67cd2b7a926872c516ac2e": {
+      "answer": "114.76",
+      "scale": "percent",
+      "reference": 114.89,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "9db7088d9ff2398e66be8c187cfb04d6": {
+      "answer": "106.27",
+      "scale": "percent",
+      "reference": 109.39,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "3edf0e07fc00acf51f3c2141d97aa0d1": {
+      "answer": "13",
+      "scale": "percent",
+      "reference": [
+        "13%"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "59beedc93d4f89e5315506756fcd92b8": {
+      "answer": "12.3",
+      "scale": "",
+      "reference": 12.3,
+      "reference_scale": "million",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": [
+        "million"
+      ]
+    },
+    "f6647f46037f82005ef3f04cda1052d3": {
+      "answer": "1958.1",
+      "scale": "",
+      "reference": 1958.1,
+      "reference_scale": "million",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": [
+        "million"
+      ]
+    },
+    "c66f4f0f271745770edfb7f393accfd6": {
+      "answer": "-4.3",
+      "scale": "million",
+      "reference": -4.3,
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "0ee5e6bc8b2685ee486d89e58031eaf1": {
+      "answer": "162859",
+      "scale": "thousand",
+      "reference": 162859,
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "bf0f732e7286dad472c3a7a3848415a2": {
+      "answer": "73333.33333333333",
+      "scale": "percent",
+      "reference": 77111,
+      "reference_scale": "",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "50d6a01be8a0986d1b43bdb3a32e3446": {
+      "answer": "-60921",
+      "scale": "thousand",
+      "reference": -60921,
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "ce93cfca1db46a3799ae96c2598be864": {
+      "answer": "4127",
+      "scale": "",
+      "reference": 4127,
+      "reference_scale": "million",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": [
+        "million"
+      ]
+    },
+    "b9bdfe0738767c12fcc4c79ab2b35fdd": {
+      "answer": "19536441",
+      "scale": "",
+      "reference": [
+        "19,536,441"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "8f9d48bbbe6dcd36ee8023c9173097f3": {
+      "answer": "0",
+      "scale": "percent",
+      "reference": 0,
+      "reference_scale": "percent",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "16dc9955cb35073dea8cd55be34d3991": {
+      "answer": "73.67",
+      "scale": "percent",
+      "reference": 73.68,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "01b08155e7ac7669ff4b7268a48733b8": {
+      "answer": "195956",
+      "scale": "",
+      "reference": [
+        "$195,956"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "ca377d98215cea2372b367c005c102a8": {
+      "answer": "-97.05882352941175",
+      "scale": "percent",
+      "reference": -94.12,
+      "reference_scale": "percent",
+      "exact_match": 0.0,
+      "group": "arithmetic",
+      "matching_scales_with_same_number": []
+    },
+    "4d01ba962642e28c284761f7f8edde1e": {
+      "answer": "69238.5",
+      "scale": "thousand",
+      "reference": 69238.5,
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "arithmetic"
+    },
+    "880f3d970b2e7e51e2d2200733264b72": {
+      "answer": "624",
+      "scale": "million",
+      "reference": [
+        "624"
+      ],
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "9123da58f13c1c8bef77a49ea2a56b65": {
+      "answer": "3486",
+      "scale": "thousand",
+      "reference": [
+        "3,486"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "b8730a5013ed27f310f4d165b4d82b49": {
+      "answer": "199",
+      "scale": "million",
+      "reference": [
+        "$199 million"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "63fffb36e0042affba1d4d1af514000c": {
+      "answer": "42212",
+      "scale": "",
+      "reference": [
+        "42,212"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": [
+        "thousand"
+      ]
+    },
+    "87357c3dea83f72328308430fae24267": {
+      "answer": "12",
+      "scale": "",
+      "reference": [
+        "$12 million"
+      ],
+      "reference_scale": "",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": [
+        "million"
+      ]
+    },
+    "06724e67d9a699cd29d3b626cebb0428": {
+      "answer": "4.8",
+      "scale": "percent",
+      "reference": [
+        "4.80"
+      ],
+      "reference_scale": "",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": [
+        ""
+      ]
+    },
+    "a81efaae1f1dad5df753e99f22fa6e21": {
+      "answer": "1000000",
+      "scale": "",
+      "reference": [
+        "1,000,000"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "2ea1b267a5f3a8eeb7dd51d349501f02": {
+      "answer": "75800",
+      "scale": "thousand",
+      "reference": [
+        "$75.8 million"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "82a48abedc1e5cfed2abad3c9a10ae56": {
+      "answer": "283.8",
+      "scale": "million",
+      "reference": [
+        "283.8"
+      ],
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "4402d5c57f53d23d6bdfe28ffdca56cb": {
+      "answer": "6644",
+      "scale": "",
+      "reference": [
+        "6,644"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": [
+        "thousand"
+      ]
+    },
+    "4cac8704d20d5c746d09258b90c49b09": {
+      "answer": "83692",
+      "scale": "thousand",
+      "reference": [
+        "66,128"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": []
+    },
+    "16d57c87245823674d260f04de86ec1f": {
+      "answer": "3667",
+      "scale": "",
+      "reference": [
+        "3,667"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "b6b9d21c799743ac0c5566a4601a093d": {
+      "answer": "122772",
+      "scale": "thousand",
+      "reference": [
+        "$122.8 million"
+      ],
+      "reference_scale": "",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": []
+    },
+    "7e10a1d1085d4dc82fcb0feb81580db7": {
+      "answer": "50.7",
+      "scale": "percent",
+      "reference": [
+        "50.7%"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "a35070ef4178b97257e072f7d2510581": {
+      "answer": "15988",
+      "scale": "thousand",
+      "reference": [
+        "15,988"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "9f8cf40f681b7cb032a8daf0a641f823": {
+      "answer": "3825",
+      "scale": "thousand",
+      "reference": [
+        "$3.8 million"
+      ],
+      "reference_scale": "",
+      "exact_match": 0.0,
+      "group": "direct",
+      "matching_scales_with_same_number": []
+    },
+    "112ca174c6f821d3b4df1c9e5f430757": {
+      "answer": "66.8",
+      "scale": "million",
+      "reference": [
+        "66.8"
+      ],
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "d3916f1eb990b4f3086630052d8d8216": {
+      "answer": "4055",
+      "scale": "",
+      "reference": [
+        "$4,055"
+      ],
+      "reference_scale": "",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "451727e561f0530ffca89ac9a5bd7ec4": {
+      "answer": "-20.0",
+      "scale": "million",
+      "reference": [
+        "$ (20.0)"
+      ],
+      "reference_scale": "million",
+      "exact_match": 1.0,
+      "group": "direct"
+    },
+    "ff973662834f26a04e0efb598dc8a544": {
+      "answer": "9198",
+      "scale": "thousand",
+      "reference": [
+        "$9,198"
+      ],
+      "reference_scale": "thousand",
+      "exact_match": 1.0,
+      "group": "direct"
+    }
+  },
+  "by_group": {
+    "arithmetic": {
+      "questions": 50,
+      "correct": 19,
+      "exact_match": 0.38,
+      "unanswered": 0,
+      "scale_only_recoverable": 13
+    },
+    "direct": {
+      "questions": 50,
+      "correct": 33,
+      "exact_match": 0.66,
+      "unanswered": 0,
+      "scale_only_recoverable": 11
+    }
+  },
+  "timing": {
+    "total_request_seconds": 3916.035,
+    "mean_seconds": 39.16,
+    "median_seconds": 40.073,
+    "model_calls": 100
+  }
+}

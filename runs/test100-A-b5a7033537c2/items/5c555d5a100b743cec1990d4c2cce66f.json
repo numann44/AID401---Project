@@ -1,0 +1,24 @@
+{
+  "question_id": "5c555d5a100b743cec1990d4c2cce66f",
+  "document_id": "6e260005a649d937ae07604bcf3af3ba",
+  "page": 1,
+  "image_path": "data/pages/test/6e260005a649d937ae07604bcf3af3ba.png",
+  "question": "What is the percentage change of the average price paid per share between fiscal year 2018 and 2019?",
+  "raw": "{\n  \"working\": \"((2.55 - 6.33) / 6.33) * 100\",\n  \"answer\": -60.0,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "-60.0",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 39.769,
+  "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 2067,
+    "total_tokens": 2122,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

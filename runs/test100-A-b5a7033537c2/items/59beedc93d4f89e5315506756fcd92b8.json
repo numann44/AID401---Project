@@ -1,0 +1,24 @@
+{
+  "question_id": "59beedc93d4f89e5315506756fcd92b8",
+  "document_id": "a4efce3956a7090938f1fc213ebfc40f",
+  "page": 1,
+  "image_path": "data/pages/test/a4efce3956a7090938f1fc213ebfc40f.png",
+  "question": "What was the change in Raw materials and supplies in 2019 from 2018?",
+  "raw": "{\n  \"working\": \"169.8 - 157.5\",\n  \"answer\": 12.3,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "12.3",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 41.492,
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 2062,
+    "total_tokens": 2103,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,58 @@
+{
+  "question_id": "5c555d5a100b743cec1990d4c2cce66f",
+  "document_id": "6e260005a649d937ae07604bcf3af3ba",
+  "page": 1,
+  "image_path": "data/pages/test/6e260005a649d937ae07604bcf3af3ba.png",
+  "question": "What is the percentage change of the average price paid per share between fiscal year 2018 and 2019?",
+  "prediction": [
+    "-60.0",
+    "percent"
+  ],
+  "draft": [
+    "-60.0",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "The visual reader requests additional source context.",
+  "calls": 5,
+  "seconds": 246.069,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/5c555d5a100b743cec1990d4c2cce66f/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 39.285
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/5c555d5a100b743cec1990d4c2cce66f/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 77.493
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/5c555d5a100b743cec1990d4c2cce66f/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 12.296
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/5c555d5a100b743cec1990d4c2cce66f/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.838
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/5c555d5a100b743cec1990d4c2cce66f/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 76.388
+    }
+  ]
+}

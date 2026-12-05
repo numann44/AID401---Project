@@ -1,0 +1,24 @@
+{
+  "question_id": "cae49496d2fc55436a2bb9d00df5dcec",
+  "document_id": "f1e5a9243865198ceddc74bd6a0b10b5",
+  "page": 1,
+  "image_path": "data/pages/test/f1e5a9243865198ceddc74bd6a0b10b5.png",
+  "question": "What were the RSAs granted in 2019?",
+  "raw": "{\n  \"working\": \"551,214\",\n  \"answer\": 551214,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "551214",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 32.105,
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 1853,
+    "total_tokens": 1891,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

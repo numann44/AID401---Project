@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "84d3abc478a22680043fb043182f1af50d773ab220cf4690f2d1dd384eb45d56",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"1,153\", \"row\": \"Cable\", \"column\": \"2019\", \"scale_quote\": \"(In millions of dollars, except capital intensity)\",\"period\": \"Years ended December 31\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"1,429\", \"row\": \"Cable\", \"column\": \"2018\", \"scale_quote\": \"(In millions of dollars, except capital intensity)\", \"period\": \"Years ended December 31\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The table shows cable expenditures for 2019 and 2018. To find the average, add the two values and divide by 2: (1,153 + 1,429) / 2 = 2,582 / 2 = 1,291. The full-page draft correctly calculates the average as 1,291 million dollars.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "1,153",
+          "row": "Cable",
+          "column": "2019",
+          "scale_quote": "(In millions of dollars, except capital intensity)",
+          "period": "Years ended December 31",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "1,429",
+          "row": "Cable",
+          "column": "2018",
+          "scale_quote": "(In millions of dollars, except capital intensity)",
+          "period": "Years ended December 31",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The table shows cable expenditures for 2019 and 2018. To find the average, add the two values and divide by 2: (1,153 + 1,429) / 2 = 2,582 / 2 = 1,291. The full-page draft correctly calculates the average as 1,291 million dollars."
+    },
+    "usage": {
+      "completion_tokens": 264,
+      "prompt_tokens": 3044,
+      "total_tokens": 3308,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 64.506,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 64.506,
+  "reason": "The visual reader requests additional source context."
+}

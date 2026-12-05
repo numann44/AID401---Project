@@ -1,0 +1,651 @@
+{
+  "split": "test100",
+  "manifest_sha256": "c19caa58f8a73fd9635d2c72c2423ea211ad5bbe68c95143198ba3881b79b5b7",
+  "transcription_sha256": "03f5dfdfd3100c8caed1547e4d510a4c0d4e33f8097dd64fc50a77ced177d86d",
+  "arithmetic_questions": 50,
+  "eligible": 47,
+  "model_em": 18,
+  "calculator_em": 27,
+  "gained": 9,
+  "lost": 0,
+  "items": {
+    "02d93b87f7211a93332d0df152b9f299": {
+      "raw_response": "{\n  \"working\": \"35,881 / 36,770\",\n  \"answer\": 0.9756,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "0.9756",
+      "scale": "percent",
+      "operation": "ratio",
+      "operands": [
+        "35,881",
+        "36,770"
+      ],
+      "calculator_answer": "0.98",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "0dbe4d05378cd2a3e3be41e7374e565d": {
+      "raw_response": "{\n  \"working\": \"From the first table, Barry Litwin's net sales weight is 20% and Thomas Clark's net sales weight is 0%. Total = 20 + 0 = 20.\",\n  \"answer\": 20,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "20",
+      "scale": "percent",
+      "operation": "sum",
+      "operands": [
+        "20",
+        "0"
+      ],
+      "calculator_answer": "20",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "0ee5e6bc8b2685ee486d89e58031eaf1": {
+      "raw_response": "{\n  \"working\": \"($149,495 + $176,223) / 2\",\n  \"answer\": 162859,\n  \"scale\": \"thousand\"\n}",
+      "model_answer": "162859",
+      "scale": "thousand",
+      "operation": "average",
+      "operands": [
+        "149,495",
+        "176,223"
+      ],
+      "calculator_answer": "162859",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "167d6179bc67cd2b7a926872c516ac2e": {
+      "raw_response": "{\n  \"working\": \"((1472 - 685) / 685) * 100\",\n  \"answer\": 114.76,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "114.76",
+      "scale": "percent",
+      "operation": "percent_change",
+      "operands": [
+        "685",
+        "1472"
+      ],
+      "calculator_answer": "114.89",
+      "model_em": 0,
+      "calculator_em": 1
+    },
+    "16dc9955cb35073dea8cd55be34d3991": {
+      "raw_response": "{\n  \"working\": \"((15562 - 8960) / 8960) * 100\",\n  \"answer\": 73.67,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "73.67",
+      "scale": "percent",
+      "operation": "percent_change",
+      "operands": [
+        "8960",
+        "15562"
+      ],
+      "calculator_answer": "73.68",
+      "model_em": 0,
+      "calculator_em": 1
+    },
+    "29caae87f7472e7a795629d3752bb631": {
+      "raw_response": "{\n  \"working\": \"((787.3 - 229.6) / 229.6) * 100\",\n  \"answer\": 243.6,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "243.6",
+      "scale": "percent",
+      "operation": "percent_change",
+      "operands": [
+        "229.6",
+        "787.3"
+      ],
+      "calculator_answer": "242.9",
+      "model_em": 0,
+      "calculator_em": 1
+    },
+    "2d576f19aa66f83b74e574d65c35b39e": {
+      "raw_response": "{\n  \"working\": \"(-26,936) - (-4,913) = -22,023; (-22,023) / (-4,913) * 100%\",\n  \"answer\": -448.3,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "-448.3",
+      "scale": "percent",
+      "operation": "percent_change",
+      "operands": [
+        "-4,913",
+        "-26,936"
+      ],
+      "calculator_answer": "448.26",
+      "model_em": 0,
+      "calculator_em": 1
+    },
+    "3d0d640a8a63cef330ccffb57cf87ceb": {
+      "raw_response": "{\n  \"working\": \"1,216,000 + 1,259,500\",\n  \"answer\": 2475500,\n  \"scale\": \"\"\n}",
+      "model_answer": "2475500",
+      "scale": "",
+      "operation": "sum",
+      "operands": [
+        "1,216,000",
+        "1,259,500"
+      ],
+      "calculator_answer": "2475500",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "468c66eae0519507e989ecf48d8c818d": {
+      "raw_response": "{\n  \"working\": \"35,719 - 29,211\",\n  \"answer\": 6508,\n  \"scale\": \"\"\n}",
+      "model_answer": "6508",
+      "scale": "",
+      "operation": "difference",
+      "operands": [
+        "35,719",
+        "29,211"
+      ],
+      "calculator_answer": "6508",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "4b1be2c26a3f6df52ebb093c1394c219": {
+      "raw_response": "{\n  \"working\": \"2018 Media Revenue - 2017 Media Revenue = 2,168 - 2,153 = 15\",\n  \"answer\": 15,\n  \"scale\": \"million\"\n}",
+      "model_answer": "15",
+      "scale": "million",
+      "operation": "difference",
+      "operands": [
+        "2,168",
+        "2,153"
+      ],
+      "calculator_answer": "15",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "4bdef511635af0081cac39f9fdbded24": {
+      "raw_response": "{\n  \"working\": \"20.84 - 16.59\",\n  \"answer\": 4.25,\n  \"scale\": \"\"\n}",
+      "model_answer": "4.25",
+      "scale": "",
+      "operation": "difference",
+      "operands": [
+        "20.84",
+        "16.59"
+      ],
+      "calculator_answer": "4.25",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "4c309d1eb940630e20f4996998ab95bd": {
+      "raw_response": "{\n  \"working\": \"Total goodwill impairment and restructuring charges in 2017: $9,170 thousand; in 2018: $9,174 thousand. Total = 9170 + 9174 = 18344\",\n  \"answer\": 18344,\n  \"scale\": \"\"\n}",
+      "model_answer": "18344",
+      "scale": "",
+      "operation": "sum",
+      "operands": [
+        "9170",
+        "9174"
+      ],
+      "calculator_answer": "18344",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "4d01ba962642e28c284761f7f8edde1e": {
+      "raw_response": "{\n  \"working\": \"($65,646 + $72,831) / 2\",\n  \"answer\": 69238.5,\n  \"scale\": \"thousand\"\n}",
+      "model_answer": "69238.5",
+      "scale": "thousand",
+      "operation": "average",
+      "operands": [
+        "65,646",
+        "72,831"
+      ],
+      "calculator_answer": "69238.5",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "50d6a01be8a0986d1b43bdb3a32e3446": {
+      "raw_response": "{\n  \"working\": \"(-72,836) - (-11,915) = -60,921\",\n  \"answer\": -60921,\n  \"scale\": \"thousand\"\n}",
+      "model_answer": "-60921",
+      "scale": "thousand",
+      "operation": "difference",
+      "operands": [
+        "-72,836",
+        "-11,915"
+      ],
+      "calculator_answer": "-60921",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "59beedc93d4f89e5315506756fcd92b8": {
+      "raw_response": "{\n  \"working\": \"169.8 - 157.5\",\n  \"answer\": 12.3,\n  \"scale\": \"\"\n}",
+      "model_answer": "12.3",
+      "scale": "",
+      "operation": "difference",
+      "operands": [
+        "169.8",
+        "157.5"
+      ],
+      "calculator_answer": "12.3",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "5c555d5a100b743cec1990d4c2cce66f": {
+      "raw_response": "{\n  \"working\": \"((2.55 - 6.33) / 6.33) * 100\",\n  \"answer\": -60.0,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "-60.0",
+      "scale": "percent",
+      "operation": "percent_change",
+      "operands": [
+        "6.33",
+        "2.55"
+      ],
+      "calculator_answer": "-59.72",
+      "model_em": 0,
+      "calculator_em": 1
+    },
+    "6096137019a10c6956daad12b03449d7": {
+      "raw_response": "{\n  \"working\": \"8751\",\n  \"answer\": 8751,\n  \"scale\": \"thousand\"\n}",
+      "model_answer": "8751",
+      "scale": "thousand",
+      "exclusion": "One number with no stated operation."
+    },
+    "61c8f7e1310ea7b6474d55ad96663426": {
+      "raw_response": "{\n  \"working\": \"((3943 - 4304) / 4304) * 100\",\n  \"answer\": -8.3,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "-8.3",
+      "scale": "percent",
+      "operation": "percent_change",
+      "operands": [
+        "4304",
+        "3943"
+      ],
+      "calculator_answer": "-8.39",
+      "model_em": 0,
+      "calculator_em": 1
+    },
+    "647fcf75a45e4b25b4813595d50d5641": {
+      "raw_response": "{\n  \"working\": \"4195 - 4779 = -584\",\n  \"answer\": -584,\n  \"scale\": \"thousand\"\n}",
+      "model_answer": "-584",
+      "scale": "thousand",
+      "operation": "difference",
+      "operands": [
+        "4195",
+        "4779"
+      ],
+      "calculator_answer": "-584",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "653397f888b9461a9d37b7bc372cc33b": {
+      "raw_response": "{\n  \"working\": \"((1141.9 - 1036.2) / 2378.2) * 100\",\n  \"answer\": 4.43,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "4.43",
+      "scale": "percent",
+      "numerator_operation": "difference",
+      "operation": "ratio",
+      "operands": [
+        "1141.9",
+        "1036.2",
+        "2378.2"
+      ],
+      "ratio_as_percent": true,
+      "calculator_answer": "4.44",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "65f3019f7719398d2e925044d1e73af3": {
+      "raw_response": "{\n  \"working\": \"net income attributable to Micron in 2017 / gross margin in 2017 = 5089 / 8436\",\n  \"answer\": 0.603,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "0.603",
+      "scale": "percent",
+      "operation": "ratio",
+      "operands": [
+        "5089",
+        "8436"
+      ],
+      "calculator_answer": "0.6",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "6e4e40783e5a0e72e00fd35299ee5a98": {
+      "raw_response": "{\n  \"working\": \"44491041 - 21949689\",\n  \"answer\": 22541352,\n  \"scale\": \"\"\n}",
+      "model_answer": "22541352",
+      "scale": "",
+      "operation": "difference",
+      "operands": [
+        "44491041",
+        "21949689"
+      ],
+      "calculator_answer": "22541352",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "7676ec4c855457713914ceea0c6da8f8": {
+      "raw_response": "{\n  \"working\": \"($361 + $397 + $434) / 3\",\n  \"answer\": 397.3333333333333,\n  \"scale\": \"\"\n}",
+      "model_answer": "397.3333333333333",
+      "scale": "",
+      "operation": "average",
+      "operands": [
+        "361",
+        "397",
+        "434"
+      ],
+      "calculator_answer": "397.33",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "7fe35c434c8e1861fa8c6a6cde246d0a": {
+      "raw_response": "{\n  \"working\": \"2018: $27,154 (thousands), 2019: $22,843 (thousands)\",\n  \"answer\": 27154000,\n  \"scale\": \"thousand\"\n}",
+      "model_answer": "27154000",
+      "scale": "thousand",
+      "exclusion": "Two period values with no stated operation."
+    },
+    "8f9d48bbbe6dcd36ee8023c9173097f3": {
+      "raw_response": "{\n  \"working\": \"1.25 - 1.25 = 0; (0 / 1.25) * 100 = 0\",\n  \"answer\": 0,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "0",
+      "scale": "percent",
+      "operation": "percent_change",
+      "operands": [
+        "1.25",
+        "1.25"
+      ],
+      "calculator_answer": "0",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "97bd54f9e3a19194e08d60efcd8bacc6": {
+      "raw_response": "{\n  \"working\": \"Cash remuneration in 2017 = $388 (thousands), Total compensation to Board of directors in 2017 = $2,213 (thousands). Percentage = (388 / 2213) * 100 = 17.53%\",\n  \"answer\": 17.53,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "17.53",
+      "scale": "percent",
+      "operation": "ratio",
+      "operands": [
+        "388",
+        "2213"
+      ],
+      "ratio_as_percent": true,
+      "calculator_answer": "17.53",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "9db7088d9ff2398e66be8c187cfb04d6": {
+      "raw_response": "{\n  \"working\": \"((329013 - 157133) / 157133) * 100\",\n  \"answer\": 106.27,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "106.27",
+      "scale": "percent",
+      "operation": "percent_change",
+      "operands": [
+        "157133",
+        "329013"
+      ],
+      "calculator_answer": "109.39",
+      "model_em": 0,
+      "calculator_em": 1
+    },
+    "ab007d8a4c643492a9312c096956dffe": {
+      "raw_response": "{\n  \"working\": \"2.1 - 1.8\",\n  \"answer\": 0.3,\n  \"scale\": \"million\"\n}",
+      "model_answer": "0.3",
+      "scale": "million",
+      "operation": "difference",
+      "operands": [
+        "2.1",
+        "1.8"
+      ],
+      "calculator_answer": "0.3",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "accb6822f54c2c318d11195c5e0e1e70": {
+      "raw_response": "{\n  \"working\": \"((36836 - 42432) / 42432) * 100\",\n  \"answer\": -13.17,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "-13.17",
+      "scale": "percent",
+      "operation": "percent_change",
+      "operands": [
+        "42432",
+        "36836"
+      ],
+      "calculator_answer": "-13.19",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "b610b2e2b8975ae32ecd9774c45d7979": {
+      "raw_response": "{\n  \"working\": \"Investor Relations 2019: 105,639; Consultants 2019: 245,386; Total Operating Expense 2019: 19,133,139; Proportion = (105639 + 245386) / 19133139\",\n  \"answer\": 0.0183,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "0.0183",
+      "scale": "percent",
+      "numerator_operation": "sum",
+      "operation": "ratio",
+      "operands": [
+        "105639",
+        "245386",
+        "19133139"
+      ],
+      "calculator_answer": "0.02",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "b9052616463aee5ec89dd6da25bc73a2": {
+      "raw_response": "{\n  \"working\": \"460 - 466\",\n  \"answer\": -6,\n  \"scale\": \"million\"\n}",
+      "model_answer": "-6",
+      "scale": "million",
+      "operation": "difference",
+      "operands": [
+        "460",
+        "466"
+      ],
+      "calculator_answer": "-6",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "bb741115f47e1edd1da34d48b9953377": {
+      "raw_response": "{\n  \"working\": \"252 + 199 + 19 = 470\",\n  \"answer\": 470,\n  \"scale\": \"\"\n}",
+      "model_answer": "470",
+      "scale": "",
+      "operation": "sum",
+      "operands": [
+        "252",
+        "199",
+        "19"
+      ],
+      "calculator_answer": "470",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "bc2171eaf3888041c97557e13d73a5d4": {
+      "raw_response": "{\n  \"working\": \"272098 + 213159\",\n  \"answer\": 485257,\n  \"scale\": \"thousand\"\n}",
+      "model_answer": "485257",
+      "scale": "thousand",
+      "operation": "sum",
+      "operands": [
+        "272098",
+        "213159"
+      ],
+      "calculator_answer": "485257",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "bf0f732e7286dad472c3a7a3848415a2": {
+      "raw_response": "{\n  \"working\": \"Sum of Fees Earned or Paid in Cash / Number of Directors\",\n  \"answer\": 73333.33333333333,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "73333.33333333333",
+      "scale": "percent",
+      "exclusion": "A formula is given without numerical operands."
+    },
+    "c0f850593350bd8776f80b40b644394d": {
+      "raw_response": "{\n  \"working\": \"141770 / 317220 * 100\",\n  \"answer\": 44.67,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "44.67",
+      "scale": "percent",
+      "operation": "ratio",
+      "operands": [
+        "141770",
+        "317220"
+      ],
+      "ratio_as_percent": true,
+      "calculator_answer": "44.69",
+      "model_em": 0,
+      "calculator_em": 1
+    },
+    "c19e59e3ac49b36d6cb63fcd0443f4fd": {
+      "raw_response": "{\n  \"working\": \"((172752 - 140368) / 140368) * 100\",\n  \"answer\": 23.07,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "23.07",
+      "scale": "percent",
+      "operation": "percent_change",
+      "operands": [
+        "140368",
+        "172752"
+      ],
+      "calculator_answer": "23.07",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "c66f4f0f271745770edfb7f393accfd6": {
+      "raw_response": "{\n  \"working\": \"64.0 - 68.3\",\n  \"answer\": -4.3,\n  \"scale\": \"million\"\n}",
+      "model_answer": "-4.3",
+      "scale": "million",
+      "operation": "difference",
+      "operands": [
+        "64.0",
+        "68.3"
+      ],
+      "calculator_answer": "-4.3",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "ca377d98215cea2372b367c005c102a8": {
+      "raw_response": "{\n  \"working\": \"((0.2 - 3.4) / 3.4) * 100\",\n  \"answer\": -97.05882352941176,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "-97.05882352941175",
+      "scale": "percent",
+      "operation": "percent_change",
+      "operands": [
+        "3.4",
+        "0.2"
+      ],
+      "calculator_answer": "-94.12",
+      "model_em": 0,
+      "calculator_em": 1
+    },
+    "cc6823f9305ced1af85ac2ce5f77f3df": {
+      "raw_response": "{\n  \"working\": \"24020 + 23695\",\n  \"answer\": 47715,\n  \"scale\": \"\"\n}",
+      "model_answer": "47715",
+      "scale": "",
+      "operation": "sum",
+      "operands": [
+        "24020",
+        "23695"
+      ],
+      "calculator_answer": "47715",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "ce93cfca1db46a3799ae96c2598be864": {
+      "raw_response": "{\n  \"working\": \"The share capital for 2019 is 4,127 and for 2018 is 4,127. Average = (4,127 + 4,127) / 2 = 4,127.\",\n  \"answer\": 4127,\n  \"scale\": \"\"\n}",
+      "model_answer": "4127",
+      "scale": "",
+      "operation": "average",
+      "operands": [
+        "4,127",
+        "4,127"
+      ],
+      "calculator_answer": "4127",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "d8ece346036d06776f8d935127548064": {
+      "raw_response": "{\n  \"working\": \"2.2% - 2.1% = 0.1%\",\n  \"answer\": 0.1,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "0.1",
+      "scale": "percent",
+      "operation": "difference",
+      "operands": [
+        "2.2",
+        "2.1"
+      ],
+      "calculator_answer": "0.1",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "d9b81db920283c307bd37d6000baafcb": {
+      "raw_response": "{\n  \"working\": \"The table shows cable expenditures for 2019 and 2018. To find the average, add the two values and divide by 2: (1,153 + 1,429) / 2 = 2,582 / 2 = 1,291.\",\n  \"answer\": 1291,\n  \"scale\": \"million\"\n}",
+      "model_answer": "1291",
+      "scale": "million",
+      "operation": "average",
+      "operands": [
+        "1,153",
+        "1,429"
+      ],
+      "calculator_answer": "1291",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "db1107483af4d2c267972a5dcb6a86ca": {
+      "raw_response": "{\n  \"working\": \"7241 - 6874\",\n  \"answer\": 367,\n  \"scale\": \"thousand\"\n}",
+      "model_answer": "367",
+      "scale": "thousand",
+      "operation": "difference",
+      "operands": [
+        "7241",
+        "6874"
+      ],
+      "calculator_answer": "367",
+      "model_em": 1,
+      "calculator_em": 1
+    },
+    "e2feec99bc3b99c450a0ad1ef83bbc8a": {
+      "raw_response": "{\n  \"working\": \"10,354 - 8,220\",\n  \"answer\": 2134,\n  \"scale\": \"\"\n}",
+      "model_answer": "2134",
+      "scale": "",
+      "operation": "difference",
+      "operands": [
+        "10,354",
+        "8,220"
+      ],
+      "calculator_answer": "2134",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "e9ef8058f7facc1df8b1ae4d2c0e1330": {
+      "raw_response": "{\n  \"working\": \"8.9 - 9.9 = -1.0\",\n  \"answer\": -1.0,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "-1.0",
+      "scale": "percent",
+      "operation": "difference",
+      "operands": [
+        "8.9",
+        "9.9"
+      ],
+      "calculator_answer": "-1",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "ea58f1b247c68304f6b13ca2e6bd775d": {
+      "raw_response": "{\n  \"working\": \"3,343 - 1,306\",\n  \"answer\": 2037,\n  \"scale\": \"million\"\n}",
+      "model_answer": "2037",
+      "scale": "million",
+      "operation": "difference",
+      "operands": [
+        "3,343",
+        "1,306"
+      ],
+      "calculator_answer": "2037",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "ecd9a0d6cbb8ebf2c523a0254c461cbc": {
+      "raw_response": "{\n  \"working\": \"99,700 - 50,000\",\n  \"answer\": 49700,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "49700",
+      "scale": "percent",
+      "operation": "difference",
+      "operands": [
+        "99,700",
+        "50,000"
+      ],
+      "calculator_answer": "49700",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "f2414f849b38b9f022d679416f43267e": {
+      "raw_response": "{\n  \"working\": \"4295 - 278\",\n  \"answer\": 4017,\n  \"scale\": \"\"\n}",
+      "model_answer": "4017",
+      "scale": "",
+      "operation": "difference",
+      "operands": [
+        "4295",
+        "278"
+      ],
+      "calculator_answer": "4017",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "f6647f46037f82005ef3f04cda1052d3": {
+      "raw_response": "{\n  \"working\": \"1294.8 - (-663.3)\",\n  \"answer\": 1958.1,\n  \"scale\": \"\"\n}",
+      "model_answer": "1958.1",
+      "scale": "",
+      "operation": "difference",
+      "operands": [
+        "1294.8",
+        "-663.3"
+      ],
+      "calculator_answer": "1958.1",
+      "model_em": 0,
+      "calculator_em": 0
+    },
+    "fabca2d9eefc1a3f5d08db488553b999": {
+      "raw_response": "{\n  \"working\": \"11.1 - 102.6 = -91.5; (-91.5 / 102.6) * 100\",\n  \"answer\": -89.18128653996102,\n  \"scale\": \"percent\"\n}",
+      "model_answer": "-89.18128653996102",
+      "scale": "percent",
+      "operation": "percent_change",
+      "operands": [
+        "102.6",
+        "11.1"
+      ],
+      "calculator_answer": "-89.18",
+      "model_em": 1,
+      "calculator_em": 1
+    }
+  }
+}

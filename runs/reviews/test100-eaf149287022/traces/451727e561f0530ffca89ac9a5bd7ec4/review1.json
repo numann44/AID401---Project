@@ -1,0 +1,68 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "(20.0)",
+        "row_id": 8,
+        "value_id": 16,
+        "period_id": 15,
+        "column_id": 15,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 7,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "(20.0)",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Net income (loss)",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(In millions, unaudited)",
+        "value_text": "$ (20.0) $",
+        "region_id": "78f4804ce225e615b00d6c4ca6255d1f8ba1b4c2dab9914c266a737a237a965a"
+      }
+    ],
+    "prediction": [
+      "-20",
+      "million"
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 29.461,
+  "judge": {
+    "request_sha256": "6db0979da440c1daf5dff93ef42c06b4b2b66f5e3d06da773a83ac7b9a9bd99e",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 1989,
+      "total_tokens": 1997,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 29.461,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "-20",
+    "million"
+  ],
+  "accepted": true
+}

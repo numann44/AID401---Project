@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "070c1895d65e782f6c75a91268897502598b7b93b951d08a6ac52e4ba8dc851c",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2019\", \"row\": \"Richard S. Hill\", \"column\": \"Fees Earned or Paid in Cash ($)\", \"scale_quote\": \"2019 Director Compensation Table\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2019\", \"row\": \"Darcy Antonellis\", \"column\": \"Fees Earned or Paid in Cash ($)\", \"scale_quote\": \"2019 Director Compensation Table\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2019\", \"row\": \"David C. Habiger\", \"column\": \"Fees Earned or Paid in Cash ($)\", \"scale_quote\": \"2019 Director Compensation Table\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2019\", \"row\": \"V. Sue Molina\", \"column\": \"Fees Earned or Paid in Cash ($)\", \"scale_quote\": \"2019 Director Compensation Table\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2019\", \"row\": \"George A. Riedel\", \"column\": \"Fees Earned or Paid in Cash ($)\", \"scale_quote\": \"2019 Director Compensation Table\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"2019\", \"row\": \"Christopher A. Seams\", \"column\": \"Fees Earned or Paid in Cash ($)\", \"scale_quote\": \"2019 Director Compensation Table\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The table shows six non-employee directors. The 'Fees Earned or Paid in Cash ($)' column contains the cash compensation for each director. The values are: Richard S. Hill: $106,000; Darcy Antonellis: $55,333; David C. Habiger: $70,000; V. Sue Molina: $81,000; George A. Riedel: $68,333; Christopher A. Seams: $82,000. The average is calculated by summing these values and dividing by the number of directors (6",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 3357,
+      "total_tokens": 3977,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 97.221,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 97.221,
+  "reason": "The visual reader requests additional source context."
+}

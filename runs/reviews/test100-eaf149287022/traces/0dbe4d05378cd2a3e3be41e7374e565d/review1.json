@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "ca2c07ca32849f86b188eeec24fc69d4a7928bfd1e5326de10baff12b7986b02",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"sum\", \"operands\": [{\"kind\": \"table\", \"printed\": \"20\", \"row\": \"Barry Litwin\", \"column\": \"Net Sales (%)\", \"scale_quote\": \"Net Sales (%)\",\"period\": \"2019\", \"unit\": \"ratio\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"0\", \"row\": \"Thomas Clark\", \"column\": \"Net Sales (%)\", \"scale_quote\": \"Net Sales (%)\", \"period\": \"2019\", \"unit\": \"ratio\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The table shows Barry Litwin's Net Sales weight as 20% and Thomas Clark's as 0%. The total percentage allocated is 20% + 0% = 20%.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "sum",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "20",
+          "row": "Barry Litwin",
+          "column": "Net Sales (%)",
+          "scale_quote": "Net Sales (%)",
+          "period": "2019",
+          "unit": "ratio",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "0",
+          "row": "Thomas Clark",
+          "column": "Net Sales (%)",
+          "scale_quote": "Net Sales (%)",
+          "period": "2019",
+          "unit": "ratio",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table shows Barry Litwin's Net Sales weight as 20% and Thomas Clark's as 0%. The total percentage allocated is 20% + 0% = 20%."
+    },
+    "usage": {
+      "completion_tokens": 196,
+      "prompt_tokens": 2768,
+      "total_tokens": 2964,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 73.878,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 73.878,
+  "reason": "The visual reader requests additional source context."
+}

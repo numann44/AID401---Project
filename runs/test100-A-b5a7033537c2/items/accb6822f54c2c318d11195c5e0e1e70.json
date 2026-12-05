@@ -1,0 +1,24 @@
+{
+  "question_id": "accb6822f54c2c318d11195c5e0e1e70",
+  "document_id": "db8d48c3fd57f4b9d317ed95b3a5b496",
+  "page": 1,
+  "image_path": "data/pages/test/db8d48c3fd57f4b9d317ed95b3a5b496.png",
+  "question": "What is the percentage change of the ending balance from 2017 to 2018?",
+  "raw": "{\n  \"working\": \"((36836 - 42432) / 42432) * 100\",\n  \"answer\": -13.17,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "-13.17",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 32.977,
+  "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 2062,
+    "total_tokens": 2121,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

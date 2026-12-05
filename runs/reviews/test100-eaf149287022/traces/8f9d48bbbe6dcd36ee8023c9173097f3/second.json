@@ -1,0 +1,480 @@
+{
+  "crop": {
+    "ok": true,
+    "document_id": "bf16cbd8b1756a7bc0eee67b70efc4f3",
+    "page": 1,
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/8f9d48bbbe6dcd36ee8023c9173097f3/2.png",
+    "size_px": [
+      2266,
+      3200
+    ],
+    "sha256": "5e5f7183dfaf33096bce8f9289d0bba65b2a950fe1da32454d98e261e352eb11",
+    "seconds": 0.101
+  },
+  "layout": [
+    {
+      "text": "The fair value ofthe derivative feature ofthe 127,346 and 295,945 warrants issued to the placement agent ofthe Company's 2016 private offering and to a holder of its",
+      "box": [
+        0.07392197303186775,
+        0.04062499987384516,
+        0.9671457885727437,
+        0.052325581186024706
+      ]
+    },
+    {
+      "text": "debt for debt cancellation in connection with the Merger, respectively on the issuance dates and at the balance sheet date were calculated using a Black-Scholes option model",
+      "box": [
+        0.026694062661084456,
+        0.05218750028980046,
+        0.9691991609551599,
+        0.06406250028980043
+      ]
+    },
+    {
+      "text": "valued with the following assumptions:",
+      "box": [
+        0.024640656631700567,
+        0.06395348831409808,
+        0.24229979462351572,
+        0.07412790700191851
+      ]
+    },
+    {
+      "text": "December 31,",
+      "box": [
+        0.6591375754831527,
+        0.08718750008249598,
+        0.7392197138274956,
+        0.09750000008249593
+      ]
+    },
+    {
+      "text": "2018",
+      "box": [
+        0.6817248456097682,
+        0.098837209333547,
+        0.7125256675319156,
+        0.10610465108311973
+      ]
+    },
+    {
+      "text": "December 31,",
+      "box": [
+        0.841867064105645,
+        0.08711933144211503,
+        0.9240466933717493,
+        0.09747369178414078
+      ]
+    },
+    {
+      "text": "2019",
+      "box": [
+        0.8644763857373243,
+        0.09883720928018658,
+        0.8973305955631549,
+        0.10755813949888315
+      ]
+    },
+    {
+      "text": "Exercise price",
+      "box": [
+        0.026694046824626214,
+        0.11187499997160355,
+        0.10266940262780362,
+        0.12063953486225532
+      ]
+    },
+    {
+      "text": "Risk free interest rate",
+      "box": [
+        0.026694041974597474,
+        0.12343750009631171,
+        0.14373716931903702,
+        0.13226744184588446
+      ]
+    },
+    {
+      "text": "Dividend yield",
+      "box": [
+        0.02664896761226145,
+        0.13354004557744892,
+        0.10682125806073894,
+        0.1440762334646406
+      ]
+    },
+    {
+      "text": "Expected volatility",
+      "box": [
+        0.026694044582610984,
+        0.1453124997799644,
+        0.12731006196378583,
+        0.15562499977996436
+      ]
+    },
+    {
+      "text": "Contractual term",
+      "box": [
+        0.02669404595336664,
+        0.15687499994478893,
+        0.12114989625659231,
+        0.1656976743980474
+      ]
+    },
+    {
+      "text": "1.25",
+      "box": [
+        0.7535934293430455,
+        0.11191860467357517,
+        0.7782340858706935,
+        0.1191860464231479
+      ]
+    },
+    {
+      "text": "2.46%",
+      "box": [
+        0.7535934290282917,
+        0.12209302317509696,
+        0.7905544146614887,
+        0.1322674418629174
+      ]
+    },
+    {
+      "text": "0.00%",
+      "box": [
+        0.7535934291137271,
+        0.1337209302059469,
+        0.7926078026506072,
+        0.14244186042464346
+      ]
+    },
+    {
+      "text": "152%",
+      "box": [
+        0.7577002051020156,
+        0.1453488371214704,
+        0.7926078028315294,
+        0.15552325580929083
+      ]
+    },
+    {
+      "text": "2.15 Years",
+      "box": [
+        0.7186642198231843,
+        0.15546755056891126,
+        0.7782556966541743,
+        0.16720686774763738
+      ]
+    },
+    {
+      "text": "1.25",
+      "box": [
+        0.9322381934336433,
+        0.11046511614065169,
+        0.9568788499612914,
+        0.11918604635934826
+      ]
+    },
+    {
+      "text": "1.59%",
+      "box": [
+        0.9301848048837477,
+        0.12209302317509696,
+        0.9691991784206277,
+        0.1322674418629174
+      ]
+    },
+    {
+      "text": "0.00%",
+      "box": [
+        0.9322381928507527,
+        0.13372093019588427,
+        0.9691991784839497,
+        0.14244186041458085
+      ]
+    },
+    {
+      "text": "133%",
+      "box": [
+        0.9342915808956813,
+        0.14534883713380298,
+        0.969199178625195,
+        0.1555232558216234
+      ]
+    },
+    {
+      "text": "1.15 Years",
+      "box": [
+        0.8993839826524804,
+        0.1568749999311625,
+        0.9568788506894088,
+        0.16569767438442096
+      ]
+    },
+    {
+      "text": "Risk-free interest rate: The Company uses the risk-free interest rate of a U.S. Treasury Note with a similar expected termon the date of measurement.",
+      "box": [
+        0.07392199603316907,
+        0.1787500000002632,
+        0.8685831383268584,
+        0.1904069763424644
+      ]
+    },
+    {
+      "text": "Dividend yield: The Company uses a 0% expected dividend yield as the Company has not paid dividends to date and does not anticipate declaring dividends in the",
+      "box": [
+        0.07597536111953306,
+        0.20203488392749502,
+        0.9691991766604091,
+        0.21374999983230303
+      ]
+    },
+    {
+      "text": "near future.",
+      "box": [
+        0.02456813361058526,
+        0.21358681739335994,
+        0.09258750561970099,
+        0.2232163047886465
+      ]
+    },
+    {
+      "text": "Volatility: The Company calculates the expected volatility of the stock price based on the corresponding volatility of the Company's peer group stock price for a",
+      "box": [
+        0.07392197302845072,
+        0.23687499988773963,
+        0.9671457885693268,
+        0.24854651141861583
+      ]
+    },
+    {
+      "text": "period consistent with the warrants' expected term.",
+      "box": [
+        0.026694053981836472,
+        0.24709302331838834,
+        0.3039014310797651,
+        0.25875000025663597
+      ]
+    },
+    {
+      "text": "Expected term: The Company's expected term is based on the remaining contractual maturity ofthe warrants.",
+      "box": [
+        0.0759753655328254,
+        0.27031250003928664,
+        0.6591375705816449,
+        0.2819767439758254
+      ]
+    },
+    {
+      "text": "During the year ended December 31, 2019 and 2018, the Company marked the derivative feature of the warrants to fair value and recorded a loss of $343,857 and a gain",
+      "box": [
+        0.07392197817011686,
+        0.29360465111998324,
+        0.9691991715139772,
+        0.30377906980780356
+      ]
+    },
+    {
+      "text": "of $250,241 relating to the change in fair value, respectively.",
+      "box": [
+        0.026694044572011758,
+        0.305232558094513,
+        0.34907597575236815,
+        0.3154069767823333
+      ]
+    },
+    {
+      "text": "Derivative Liability",
+      "box": [
+        0.024380494219406117,
+        0.3266034358402986,
+        0.13985338038824713,
+        0.34033068891971296
+      ]
+    },
+    {
+      "text": "The Company evaluates its options, warrants or other contracts, if any, to determine if those contracts or embedded components of those contracts qualify as",
+      "box": [
+        0.0759753559746285,
+        0.35174418600372714,
+        0.9671457937125201,
+        0.3619186046915477
+      ]
+    },
+    {
+      "text": "derivatives to be separately accounted for in accordance with ASC 815-10-05-4 and 815-40-25. The result of this accounting treatment is that the fair value of the embedded",
+      "box": [
+        0.026694030580839773,
+        0.36337209298055795,
+        0.9671458049423248,
+        0.3735465116683784
+      ]
+    },
+    {
+      "text": "derivative is marked-to-market each balance sheet date and recorded as either an asset or a liability. In the event that the fair value is recorded as a liability, the change in fair",
+      "box": [
+        0.02666432020107341,
+        0.3721214018494743,
+        0.9671751365142353,
+        0.3852594826848167
+      ]
+    },
+    {
+      "text": "value is recorded in the consolidated statement of operations as other income or expense. Upon conversion, exercise or cancellation of a derivative instrument, the instrument",
+      "box": [
+        0.02669406266154091,
+        0.3865624997770849,
+        0.9691991609556163,
+        0.39687499977708485
+      ]
+    },
+    {
+      "text": "is marked to fair value at the date of conversion, exercise or cancellation and then the related fair value is reclassified to equity.",
+      "box": [
+        0.026636702981118334,
+        0.39455406147669714,
+        0.7064384620865077,
+        0.4085588838500873
+      ]
+    },
+    {
+      "text": "The classification of derivative instruments, including whether such instruments should be recorded as liabilities or as equity, is re-assessed at the end of each",
+      "box": [
+        0.07597535597705003,
+        0.41999999992951476,
+        0.9671457937149417,
+        0.4303124999295147
+      ]
+    },
+    {
+      "text": "reporting period. Equity instruments that are initially classified as equity that become subject to reclassification are reclassified to liability at the fair value of the instrument on",
+      "box": [
+        0.02669406265912459,
+        0.4315624997491392,
+        0.9691991609532,
+        0.44187499974913913
+      ]
+    },
+    {
+      "text": "the reclassification date. Derivative instrument liabilities will be classified in the balance sheet as current or non-current based on whether or not net-cash settlement of the",
+      "box": [
+        0.026694062659041104,
+        0.44331395349434466,
+        0.9691991609531165,
+        0.45218749991587237
+      ]
+    },
+    {
+      "text": "derivative instrument is expected within 12 months of the balance sheet date.",
+      "box": [
+        0.026694047085837978,
+        0.4549418604697877,
+        0.44147843729883723,
+        0.4637500000323944
+      ]
+    },
+    {
+      "text": "Stock-Based Compensation",
+      "box": [
+        0.026694043830687506,
+        0.47674418599744584,
+        0.18480492924879072,
+        0.48691860468526627
+      ]
+    },
+    {
+      "text": "The Company accounts for stock based compensation costs under the provisions of ASC 718, \"Compensation-Stock Compensation\", which requires the",
+      "box": [
+        0.07392197304326172,
+        0.5000000002058974,
+        0.9671457885841377,
+        0.5116279067667953
+      ]
+    },
+    {
+      "text": "measurement and recognition of compensation expense related to the fair value of stock based compensation awards that are ultimately expected to vest. Stock based",
+      "box": [
+        0.02669403059896575,
+        0.5115624997769109,
+        0.9671458049604508,
+        0.5218749997769109
+      ]
+    },
+    {
+      "text": "compensation expense recognized includes the compensation cost for all stock based payments granted to employees, officers, and directors based on the grant date fair value",
+      "box": [
+        0.026694062679249266,
+        0.5231250001926123,
+        0.9691991609733247,
+        0.5334375001926123
+      ]
+    },
+    {
+      "text": "estimated in accordance with the provisions of ASC 718. ASC. 718 is also applied to awards modified, repurchased, or canceled during the periods reported.",
+      "box": [
+        0.026694061511737168,
+        0.5334302326497836,
+        0.8603695975437043,
+        0.5450581392106815
+      ]
+    },
+    {
+      "text": "If any award granted under the Company's 2016 Equity Compensation Plan (the \"2016 Plan) payable in shares of common stock is forfeited, cancelled, or returned for",
+      "box": [
+        0.07597535583489243,
+        0.5565624999776386,
+        0.9671457935727842,
+        0.5684374999776387
+      ]
+    },
+    {
+      "text": "failure to satisfy vesting requirements, otherwise terminates without payment being made, or if shares of common stock are withheld to cover withholding taxes on options or",
+      "box": [
+        0.02669406499567267,
+        0.5683139533196073,
+        0.9691991632897481,
+        0.5784883720074278
+      ]
+    },
+    {
+      "text": "other awards, the number of shares of common stock as to which such option or award was forfeited, or which were withheld, will be available for future grants under the 2016",
+      "box": [
+        0.02669406277449626,
+        0.5799418606703478,
+        0.9691991610685718,
+        0.5915697672312457
+      ]
+    },
+    {
+      "text": "Plan. The Company recognizes the impact of forfeitures when they occur.",
+      "box": [
+        0.0266940411841015,
+        0.5915624998028552,
+        0.4229979503646509,
+        0.6018749998028552
+      ]
+    },
+    {
+      "text": "F-10",
+      "box": [
+        0.48459958958276017,
+        0.6148255813659423,
+        0.5112936340140913,
+        0.6235465115846389
+      ]
+    }
+  ],
+  "ocr_seconds": 0.592,
+  "box": [
+    0,
+    0,
+    1000,
+    1000
+  ],
+  "reinspection": true
+}

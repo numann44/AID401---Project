@@ -1,0 +1,37 @@
+{
+  "question_id": "3d0d640a8a63cef330ccffb57cf87ceb",
+  "document_id": "eb10d9aaf5d2d6725d4730ccec9220bc",
+  "page": 1,
+  "image_path": "data/pages/test/eb10d9aaf5d2d6725d4730ccec9220bc.png",
+  "question": "What is the total number of exercisable shares excluded for 2019 and 2018 altogether?",
+  "prediction": [
+    "2475500",
+    ""
+  ],
+  "draft": [
+    "2475500",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 155.531,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/3d0d640a8a63cef330ccffb57cf87ceb/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 45.324000000000005
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/3d0d640a8a63cef330ccffb57cf87ceb/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 83.431
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "percent_change",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "4,304",
+        "row_id": 11,
+        "value_id": 15,
+        "period_id": 5,
+        "column_id": 5,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 18,
+        "scale": "thousand"
+      },
+      {
+        "kind": "table",
+        "printed": "3,943",
+        "row_id": 11,
+        "value_id": 21,
+        "period_id": 6,
+        "column_id": 6,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 18,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "4,304",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Tax Fees (3)",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(in thousands)",
+        "value_text": "4,304",
+        "region_id": "a0f2f837199d57b3199807ca90065bc86f5d9f73539d796ed5d822991c9b8196"
+      },
+      {
+        "value": "3,943",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Tax Fees (3)",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(in thousands)",
+        "value_text": "3,943",
+        "region_id": "a0f2f837199d57b3199807ca90065bc86f5d9f73539d796ed5d822991c9b8196"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 1,
+  "tools": 1,
+  "seconds": 37.35,
+  "calculator": {
+    "ok": true,
+    "answer": "-8.39",
+    "unit": "rate",
+    "scale": "percent",
+    "prediction": [
+      "-8.39",
+      "percent"
+    ]
+  },
+  "judge": {
+    "request_sha256": "6abf2fee80ba99a8241d28acdf80aa6dd74c43a8e27d9c3f080eea5fe1a6b58d",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2367,
+      "total_tokens": 2375,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 37.35,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "-8.39",
+    "percent"
+  ],
+  "accepted": true
+}

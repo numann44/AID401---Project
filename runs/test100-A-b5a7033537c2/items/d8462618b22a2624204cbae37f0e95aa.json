@@ -1,0 +1,24 @@
+{
+  "question_id": "d8462618b22a2624204cbae37f0e95aa",
+  "document_id": "a298069d226eb1c6834d1cdd303f3d08",
+  "page": 1,
+  "image_path": "data/pages/test/a298069d226eb1c6834d1cdd303f3d08.png",
+  "question": "What was the total debt obligations?",
+  "raw": "{\n  \"working\": \"Read the row 'Debt obligations(1)' and the column 'Total' in the table. The value is $341,250.\",\n  \"answer\": 341250,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "341250",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 39.176,
+  "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 1997,
+    "total_tokens": 2059,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

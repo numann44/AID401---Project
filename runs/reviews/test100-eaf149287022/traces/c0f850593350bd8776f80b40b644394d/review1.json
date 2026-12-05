@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "d769c55ab520d236f9fcf88e8d1aca1d8af6b0cace21f26538d2d882f7222254",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"141770\", \"row\": \"Voyage Expenses\", \"column\": \"2019\", \"scale_quote\": \"All figures in thousands of USD except share data\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"317220\", \"row\": \"Voyage Revenues\", \"column\": \"2019\", \"scale_quote\": \"All figures in thousands of USD except share data\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"percent\", \"observation\": \"The value of the voyage expenses in 2019 is 141,770 thousand USD, and the voyage revenue in 2019 is 317,220 thousand USD. The percentage is calculated as (141770 / 317220) * 100 = 44.67%. The full-page draft correctly states the answer as 44.67 percent.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "141770",
+          "row": "Voyage Expenses",
+          "column": "2019",
+          "scale_quote": "All figures in thousands of USD except share data",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "317220",
+          "row": "Voyage Revenues",
+          "column": "2019",
+          "scale_quote": "All figures in thousands of USD except share data",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The value of the voyage expenses in 2019 is 141,770 thousand USD, and the voyage revenue in 2019 is 317,220 thousand USD. The percentage is calculated as (141770 / 317220) * 100 = 44.67%. The full-page draft correctly states the answer as 44.67 percent."
+    },
+    "usage": {
+      "completion_tokens": 284,
+      "prompt_tokens": 3059,
+      "total_tokens": 3343,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 81.134,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 81.134,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

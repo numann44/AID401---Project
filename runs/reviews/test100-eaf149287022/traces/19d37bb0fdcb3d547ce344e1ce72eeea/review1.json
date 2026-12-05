@@ -1,0 +1,52 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "121,398",
+        "row_id": 3,
+        "value_id": 9,
+        "period_id": 8,
+        "column_id": 8,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 1,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "121,398",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Cash and cash equivalents",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "The following table sets forth our available liquidity for the periods indicated (in thousands):",
+        "value_text": "121,398",
+        "region_id": "7f585af94998ed0ac2a8cbaabe0fc39b4f27c959b0d8c3f21638149b025580d5"
+      }
+    ],
+    "prediction": [
+      "121398",
+      "thousand"
+    ]
+  },
+  "calls": 0,
+  "tools": 0,
+  "seconds": 0.0,
+  "candidate": [
+    "121398",
+    "thousand"
+  ],
+  "accepted": true,
+  "corroborated_draft": true
+}

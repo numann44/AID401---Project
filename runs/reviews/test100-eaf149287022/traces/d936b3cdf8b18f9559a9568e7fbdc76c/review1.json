@@ -1,0 +1,68 @@
+{
+  "draft_row_unit": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "51,932",
+        "row_id": 8,
+        "value_id": 16,
+        "period_id": 11,
+        "column_id": 11,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 3,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "51,932",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Accounts receivable, net",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(Expressed in thousands of U.S. dollars - except share data)",
+        "value_text": "51,932",
+        "region_id": "95a85eea777f810aabb0f2471a73c82cd74b5615032071af1067d84ca032617e"
+      }
+    ],
+    "prediction": [
+      "51932",
+      "thousand"
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 40.873,
+  "judge": {
+    "request_sha256": "4f5f872a1173d084448999c7395b5fb6208de5f9df38ad412e33256d948d8b14",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2282,
+      "total_tokens": 2290,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 40.873,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "51932",
+    "thousand"
+  ],
+  "accepted": true
+}

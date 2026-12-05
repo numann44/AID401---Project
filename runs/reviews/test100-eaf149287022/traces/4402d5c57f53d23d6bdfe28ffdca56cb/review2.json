@@ -1,0 +1,42 @@
+{
+  "reading": {
+    "request_sha256": "17d8ab75276cd1a388815491e67b8bb000d9d1ba59f5f08546c8affd3d4f4889",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"6,644\", \"row\": \"Work in process\", \"column\": \"2018\", \"scale_quote\": \"Components of inventories are as follows:\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The value for 'Work in process' in 2018 is explicitly stated as 6,644 in the table under NOTE 10, INVENTORIES.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "6,644",
+          "row": "Work in process",
+          "column": "2018",
+          "scale_quote": "Components of inventories are as follows:",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The value for 'Work in process' in 2018 is explicitly stated as 6,644 in the table under NOTE 10, INVENTORIES."
+    },
+    "usage": {
+      "completion_tokens": 138,
+      "prompt_tokens": 2813,
+      "total_tokens": 2951,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 52.392,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The cited caption or sentence does not establish the magnitude."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 52.392,
+  "reason": "The cited caption or sentence does not establish the magnitude."
+}

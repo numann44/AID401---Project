@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "ccec15d5039eb6e8bdd8e3804b26ebe80311a3c3f26e7b33b72376ebb8615fb8",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 227, 1000, 245], \"reason\": \"The table heading 'Year Ended December 31,' is missing its unit caption, which is necessary to confirm the scale of the data. The unit is implied by the '(In thousands)' caption above the table, but the heading itself does not contain it. This is a necessary step to ensure the unit is correctly associated with the table data.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        227,
+        1000,
+        245
+      ],
+      "reason": "The table heading 'Year Ended December 31,' is missing its unit caption, which is necessary to confirm the scale of the data. The unit is implied by the '(In thousands)' caption above the table, but the heading itself does not contain it. This is a necessary step to ensure the unit is correctly associated with the table data."
+    },
+    "usage": {
+      "completion_tokens": 105,
+      "prompt_tokens": 2345,
+      "total_tokens": 2450,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 14.696,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    402
+  ]
+}

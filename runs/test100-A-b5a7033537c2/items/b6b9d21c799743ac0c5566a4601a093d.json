@@ -1,0 +1,24 @@
+{
+  "question_id": "b6b9d21c799743ac0c5566a4601a093d",
+  "document_id": "6ad2ec5c0b711b3fb827cb77b1ebecbe",
+  "page": 1,
+  "image_path": "data/pages/test/6ad2ec5c0b711b3fb827cb77b1ebecbe.png",
+  "question": "How much did sales and marketing expenses increase by for year ended 2019 compared to year ended 2018?",
+  "raw": "{\n  \"working\": \"472841 - 350069\",\n  \"answer\": 122772,\n  \"scale\": \"thousand\"\n}",
+  "prediction": [
+    "122772",
+    "thousand"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 44.605,
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 2067,
+    "total_tokens": 2115,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "a826e6d3ba7cb22927eb1c5c8cd21d52",
+  "document_id": "de0319bc30e6dff7c4736f1fa9de8361",
+  "page": 1,
+  "image_path": "data/pages/test/de0319bc30e6dff7c4736f1fa9de8361.png",
+  "question": "What was the income tax benefit related to share-based compensation in 2019?",
+  "prediction": [
+    "1800000",
+    "thousand"
+  ],
+  "draft": [
+    "1800000",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 137.255,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/a826e6d3ba7cb22927eb1c5c8cd21d52/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 34.61000000000001
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/a826e6d3ba7cb22927eb1c5c8cd21d52/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 60.561
+    }
+  ]
+}

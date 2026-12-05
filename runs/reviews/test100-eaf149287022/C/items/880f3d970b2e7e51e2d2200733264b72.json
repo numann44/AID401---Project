@@ -1,0 +1,58 @@
+{
+  "question_id": "880f3d970b2e7e51e2d2200733264b72",
+  "document_id": "7b7a7da25f8e700f45fe0bee80fab798",
+  "page": 1,
+  "image_path": "data/pages/test/7b7a7da25f8e700f45fe0bee80fab798.png",
+  "question": "What was the cost of sales in 2019?",
+  "prediction": [
+    "624",
+    "million"
+  ],
+  "draft": [
+    "624",
+    "million"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 5,
+  "seconds": 243.56,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/880f3d970b2e7e51e2d2200733264b72/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.513
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/880f3d970b2e7e51e2d2200733264b72/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 89.362
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/880f3d970b2e7e51e2d2200733264b72/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 9.582
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/880f3d970b2e7e51e2d2200733264b72/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.6940000000000001
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/880f3d970b2e7e51e2d2200733264b72/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 60.418
+    }
+  ]
+}

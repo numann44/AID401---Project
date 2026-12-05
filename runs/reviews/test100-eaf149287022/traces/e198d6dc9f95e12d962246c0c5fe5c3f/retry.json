@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "ae46e87e9cadc8f58e278ed7fe2456883ba0118bffdf3b09a60541fb8bddd931",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 0, 1000, 232], \"reason\": \"The previous region is adequate except for a heading above it. The table heading 'General and Administrative' is necessary to properly contextualize the table data below it.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        0,
+        1000,
+        232
+      ],
+      "reason": "The previous region is adequate except for a heading above it. The table heading 'General and Administrative' is necessary to properly contextualize the table data below it."
+    },
+    "usage": {
+      "completion_tokens": 66,
+      "prompt_tokens": 2522,
+      "total_tokens": 2588,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 11.15,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    272
+  ]
+}

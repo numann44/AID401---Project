@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "abcd1fb911d5d292c5655ce44b312231c0c032e36620250a2712a963edacb0b7",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2,596\", \"row\": \"Total\", \"column\": \"Year Ended June 30, 2017\", \"scale_quote\": \"Income before income taxes is as follows (in thousands):\", \"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"2,596\", \"row\": \"Total\", \"column\": \"Year Ended June 30, 2017\", \"scale_quote\": \"The provision for income taxes for the years ended 2019, 2018 and 2017 consisted of the following (in thousands):\", \"period\": \"2017\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The total income before income taxes for 2017 is explicitly stated as $2,596 (in thousands) in both the 'Income before income taxes' table and the 'provision for income taxes' table. The full-page draft correctly identifies this value.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "2,596",
+          "row": "Total",
+          "column": "Year Ended June 30, 2017",
+          "scale_quote": "Income before income taxes is as follows (in thousands):",
+          "period": "2017",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "2,596",
+          "row": "Total",
+          "column": "Year Ended June 30, 2017",
+          "scale_quote": "The provision for income taxes for the years ended 2019, 2018 and 2017 consisted of the following (in thousands):",
+          "period": "2017",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The total income before income taxes for 2017 is explicitly stated as $2,596 (in thousands) in both the 'Income before income taxes' table and the 'provision for income taxes' table. The full-page draft correctly identifies this value."
+    },
+    "usage": {
+      "completion_tokens": 279,
+      "prompt_tokens": 3121,
+      "total_tokens": 3400,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 69.828,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 69.828,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

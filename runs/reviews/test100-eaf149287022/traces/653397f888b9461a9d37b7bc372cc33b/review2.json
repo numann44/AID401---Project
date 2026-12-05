@@ -1,0 +1,78 @@
+{
+  "reading": {
+    "request_sha256": "524bd6d9d2769f922b39a2d953cce90026b8532731c67270d518dad2e232401c",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"1,141.9\", \"row\": \"Property and equipment, net\", \"column\": \"2019\", \"scale_quote\": \"In millions\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"1,036.2\", \"row\": \"Property and equipment, net\", \"column\": \"2018\", \"scale_quote\": \"In millions\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"percent\", \"observation\": \"The percentage difference from 2018 to 2019 for Property and equipment, net values expressed as a percentage to Accumulated depreciation and amortization is calculated as ((1141.9 - 1036.2) / 2378.2) * 100 = 4.43 percent. The full-page draft correctly states 4.43 percent.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "1,141.9",
+          "row": "Property and equipment, net",
+          "column": "2019",
+          "scale_quote": "In millions",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "1,036.2",
+          "row": "Property and equipment, net",
+          "column": "2018",
+          "scale_quote": "In millions",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The percentage difference from 2018 to 2019 for Property and equipment, net values expressed as a percentage to Accumulated depreciation and amortization is calculated as ((1141.9 - 1036.2) / 2378.2) * 100 = 4.43 percent. The full-page draft correctly states 4.43 percent."
+    },
+    "usage": {
+      "completion_tokens": 269,
+      "prompt_tokens": 3039,
+      "total_tokens": 3308,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 67.07,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "1,141.9",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Property and equipment, net",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(In millions)",
+        "value_text": "1,141.9",
+        "region_id": "4d9aa7656a7f419045a04e6cde637236a83bee215717841d2dddb578ff312fb8"
+      },
+      {
+        "value": "1,036.2",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "Property and equipment, net",
+        "period_quote": "2018(1)",
+        "column": "2018(1)",
+        "scale_quote": "(In millions)",
+        "value_text": "1,036.2",
+        "region_id": "4d9aa7656a7f419045a04e6cde637236a83bee215717841d2dddb578ff312fb8"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 67.07,
+  "reason": "No calculator call remains."
+}

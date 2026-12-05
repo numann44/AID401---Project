@@ -1,0 +1,24 @@
+{
+  "question_id": "7676ec4c855457713914ceea0c6da8f8",
+  "document_id": "16d66c36e9b7633ddba1a029d6d2413e",
+  "page": 1,
+  "image_path": "data/pages/test/16d66c36e9b7633ddba1a029d6d2413e.png",
+  "question": "What was the average balance at the end of the period over the 3 year period from 2017 to 2019?",
+  "raw": "{\n  \"working\": \"($361 + $397 + $434) / 3\",\n  \"answer\": 397.3333333333333,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "397.3333333333333",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 41.709,
+  "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 2070,
+    "total_tokens": 2130,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

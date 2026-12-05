@@ -1,0 +1,52 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "3,486",
+        "row_id": 2,
+        "value_id": 9,
+        "period_id": 7,
+        "column_id": 7,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 8,
+        "scale": "thousand"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "3,486",
+        "scale": "thousand",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Trade payables",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "$'000",
+        "value_text": "3,486",
+        "region_id": "c220657c6ee082df320af2c113528cef048107a0226d9b4c86c2d9b876c45b40"
+      }
+    ],
+    "prediction": [
+      "3486",
+      "thousand"
+    ]
+  },
+  "calls": 0,
+  "tools": 0,
+  "seconds": 0.0,
+  "candidate": [
+    "3486",
+    "thousand"
+  ],
+  "accepted": true,
+  "corroborated_draft": true
+}

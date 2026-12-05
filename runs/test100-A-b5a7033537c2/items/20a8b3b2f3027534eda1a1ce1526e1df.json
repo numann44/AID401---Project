@@ -1,0 +1,24 @@
+{
+  "question_id": "20a8b3b2f3027534eda1a1ce1526e1df",
+  "document_id": "4cbc46fc4b5a4a86cbe15ef28007d948",
+  "page": 1,
+  "image_path": "data/pages/test/4cbc46fc4b5a4a86cbe15ef28007d948.png",
+  "question": "What was the Intrinsic value of SARS exercised in 2017?",
+  "raw": "{\n  \"working\": \"Read the row 'Intrinsic value of SARS exercised' and the column '2017' in the table. The value is $5,053.\",\n  \"answer\": 5053,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "5053",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 24.749,
+  "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 2007,
+    "total_tokens": 2070,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

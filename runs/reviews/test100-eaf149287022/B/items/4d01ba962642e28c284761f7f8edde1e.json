@@ -1,0 +1,37 @@
+{
+  "question_id": "4d01ba962642e28c284761f7f8edde1e",
+  "document_id": "58eaf446298eec4e8099090d51e77cec",
+  "page": 1,
+  "image_path": "data/pages/test/58eaf446298eec4e8099090d51e77cec.png",
+  "question": "What is the average software-as-a-service related revenue in 2018 and 2019?",
+  "prediction": [
+    "69238.5",
+    "thousand"
+  ],
+  "draft": [
+    "69238.5",
+    "thousand"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 129.959,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4d01ba962642e28c284761f7f8edde1e/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 33.11
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4d01ba962642e28c284761f7f8edde1e/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 56.881
+    }
+  ]
+}

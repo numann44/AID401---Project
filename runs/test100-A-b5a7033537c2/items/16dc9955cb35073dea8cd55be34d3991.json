@@ -1,0 +1,24 @@
+{
+  "question_id": "16dc9955cb35073dea8cd55be34d3991",
+  "document_id": "7618a93f40fbba431a7543cb1587330e",
+  "page": 1,
+  "image_path": "data/pages/test/7618a93f40fbba431a7543cb1587330e.png",
+  "question": "What is the percentage change in total accrued liabilities in 2018 and 2019?",
+  "raw": "{\n  \"working\": \"((15562 - 8960) / 8960) * 100\",\n  \"answer\": 73.67,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "73.67",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 43.552,
+  "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 2062,
+    "total_tokens": 2119,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

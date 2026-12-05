@@ -1,0 +1,24 @@
+{
+  "question_id": "bf0f732e7286dad472c3a7a3848415a2",
+  "document_id": "9246b58ea8656eecf7739094d072f0b8",
+  "page": 1,
+  "image_path": "data/pages/test/9246b58ea8656eecf7739094d072f0b8.png",
+  "question": "What is the average fee earned or paid in cash compensation for all non-employee directors?",
+  "raw": "{\n  \"working\": \"Sum of Fees Earned or Paid in Cash / Number of Directors\",\n  \"answer\": 73333.33333333333,\n  \"scale\": \"percent\"\n}",
+  "prediction": [
+    "73333.33333333333",
+    "percent"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 43.417,
+  "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 2058,
+    "total_tokens": 2115,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

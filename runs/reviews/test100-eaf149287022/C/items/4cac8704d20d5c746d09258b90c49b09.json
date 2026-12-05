@@ -1,0 +1,37 @@
+{
+  "question_id": "4cac8704d20d5c746d09258b90c49b09",
+  "document_id": "e451667af82b3c2c9542984300486ebd",
+  "page": 1,
+  "image_path": "data/pages/test/e451667af82b3c2c9542984300486ebd.png",
+  "question": "What was the Issued and paid up capital in 2019?",
+  "prediction": [
+    "83692",
+    "thousand"
+  ],
+  "draft": [
+    "83692",
+    "thousand"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 2,
+  "seconds": 72.996,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4cac8704d20d5c746d09258b90c49b09/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 33.603
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/4cac8704d20d5c746d09258b90c49b09/review1.json",
+      "kind": "review",
+      "calls": 0,
+      "tools": 0,
+      "seconds": 0.0
+    }
+  ]
+}

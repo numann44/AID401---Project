@@ -1,0 +1,109 @@
+{
+  "reading": {
+    "request_sha256": "0a3cdf9060246335a25ef9b64d83a8e5c0a009d00488602516b412f49ac8f74d",
+    "raw": "{\"status\": \"supported\", \"operation\": \"average\", \"operands\": [{\"kind\": \"table\", \"printed\": \"149,495\", \"row\": \"Cost of net revenue\", \"column\": \"2019\", \"scale_quote\": \"Year Ended December 31,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"176,223\", \"row\": \"Cost of net revenue\", \"column\": \"2018\", \"scale_quote\": \"Year Ended December 31,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The average Cost of net revenue for the Years Ended December 31, 2019 to 2018 is calculated as ($149,495 + $176,223) / 2 = $162,859 thousand. This is explicitly supported by the table and the prose which states the 2019 value as $149.5 million and the 2018 value as $176.2 million, which are equivalent to $149,495 thousand and $176,223 thousand respectively. The average is therefore $162,859 thousand.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "average",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "149,495",
+          "row": "Cost of net revenue",
+          "column": "2019",
+          "scale_quote": "Year Ended December 31,",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "176,223",
+          "row": "Cost of net revenue",
+          "column": "2018",
+          "scale_quote": "Year Ended December 31,",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The average Cost of net revenue for the Years Ended December 31, 2019 to 2018 is calculated as ($149,495 + $176,223) / 2 = $162,859 thousand. This is explicitly supported by the table and the prose which states the 2019 value as $149.5 million and the 2018 value as $176.2 million, which are equivalent to $149,495 thousand and $176,223 thousand respectively. The average is therefore $162,859 thousand."
+    },
+    "usage": {
+      "completion_tokens": 325,
+      "prompt_tokens": 2548,
+      "total_tokens": 2873,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 62.481,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "149,495",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "Cost of net revenue",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "(dollars in thousands)",
+        "value_text": "149,495",
+        "region_id": "0a0c03d4b5c7f45fdc02d1bd1e6d0cef05279be812d58ca42b56cd010c72c72c"
+      },
+      {
+        "value": "176,223",
+        "scale": "thousand",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "Cost of net revenue",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "(dollars in thousands)",
+        "value_text": "176,223",
+        "region_id": "0a0c03d4b5c7f45fdc02d1bd1e6d0cef05279be812d58ca42b56cd010c72c72c"
+      }
+    ],
+    "operation": "average"
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 67.537,
+  "calculator": {
+    "ok": true,
+    "answer": "162859",
+    "unit": "dollar",
+    "scale": "thousand",
+    "prediction": [
+      "162859",
+      "thousand"
+    ]
+  },
+  "judge": {
+    "request_sha256": "ce05192e2d4d3ad2a1465f0b979979b4ea27a44f02cee3d5336433647540f36e",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2376,
+      "total_tokens": 2384,
+      "prompt_tokens_details": {
+        "cached_tokens": 1930
+      }
+    },
+    "seconds": 5.056,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "162859",
+    "thousand"
+  ],
+  "accepted": true
+}

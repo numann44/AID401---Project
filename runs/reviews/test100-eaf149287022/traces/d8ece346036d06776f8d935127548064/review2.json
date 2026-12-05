@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "ec5c4f4b04f9b434399c99d7ff060c83287a56e83d3c23c9f0d1ffe11fac95a2",
+    "raw": "{\"status\": \"supported\", \"operation\": \"percent_change\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2.2\", \"row\": \"Discount rate\", \"column\": \"2018\", \"scale_quote\": \"Projected benefit obligation:\",\"period\": \"2018\", \"unit\": \"amount\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"1.7\", \"row\": \"Discount rate\", \"column\": \"2019\", \"scale_quote\": \"Projected benefit obligation:\", \"period\": \"2019\", \"unit\": \"amount\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The discount rate for the projected benefit obligation was 2.2% in 2018 and 1.7% in 2019. The percentage change is calculated as (1.7 - 2.2) / 2.2 * 100 = -22.727272727272727%, which is approximately -22.73%. The full-page draft incorrectly states 0.1%.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "percent_change",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "2.2",
+          "row": "Discount rate",
+          "column": "2018",
+          "scale_quote": "Projected benefit obligation:",
+          "period": "2018",
+          "unit": "amount",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "1.7",
+          "row": "Discount rate",
+          "column": "2019",
+          "scale_quote": "Projected benefit obligation:",
+          "period": "2019",
+          "unit": "amount",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The discount rate for the projected benefit obligation was 2.2% in 2018 and 1.7% in 2019. The percentage change is calculated as (1.7 - 2.2) / 2.2 * 100 = -22.727272727272727%, which is approximately -22.73%. The full-page draft incorrectly states 0.1%."
+    },
+    "usage": {
+      "completion_tokens": 259,
+      "prompt_tokens": 3046,
+      "total_tokens": 3305,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 68.549,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 68.549,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

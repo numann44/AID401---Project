@@ -1,0 +1,69 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "percent_change",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "1.25",
+        "row_id": 7,
+        "value_id": 12,
+        "period_id": 4,
+        "column_id": 4,
+        "period": "2018",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": -1,
+        "scale": "unknown"
+      },
+      {
+        "kind": "table",
+        "printed": "1.25",
+        "row_id": 7,
+        "value_id": 17,
+        "period_id": 6,
+        "column_id": 6,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": -1,
+        "scale": "unknown"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "1.25",
+        "scale": "",
+        "unit": "amount",
+        "period": "2018",
+        "label": "Exercise price",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "",
+        "value_text": "1.25",
+        "region_id": "5e5f7183dfaf33096bce8f9289d0bba65b2a950fe1da32454d98e261e352eb11"
+      },
+      {
+        "value": "1.25",
+        "scale": "",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Exercise price",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "",
+        "value_text": "1.25",
+        "region_id": "5e5f7183dfaf33096bce8f9289d0bba65b2a950fe1da32454d98e261e352eb11"
+      }
+    ],
+    "operation": "percent_change"
+  },
+  "calls": 0,
+  "tools": 0,
+  "seconds": 0.0,
+  "reason": "No calculator call remains."
+}

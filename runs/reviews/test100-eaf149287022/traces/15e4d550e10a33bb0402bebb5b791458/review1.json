@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "088fc85f443aa5553608b004073af40e53acc79a34578d4956e8cc0fcdcdc95d",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"645,791\", \"row\": \"AMER\", \"column\": \"September 29, 2018\", \"scale_quote\": \"Total assets:\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"645791\", \"row\": \"AMER\", \"column\": \"September 29, 2018\", \"scale_quote\": \"Total assets:\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The value 645,791 is explicitly printed in the table under the row 'AMER' and column 'September 29, 2018' for 'Total assets:'. The OCR text confirms this exact value.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "645,791",
+          "row": "AMER",
+          "column": "September 29, 2018",
+          "scale_quote": "Total assets:",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "645791",
+          "row": "AMER",
+          "column": "September 29, 2018",
+          "scale_quote": "Total assets:",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The value 645,791 is explicitly printed in the table under the row 'AMER' and column 'September 29, 2018' for 'Total assets:'. The OCR text confirms this exact value."
+    },
+    "usage": {
+      "completion_tokens": 234,
+      "prompt_tokens": 2662,
+      "total_tokens": 2896,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 57.356,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 57.356,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "26feaea6d5580fed35f9b06439f05bb1",
+  "document_id": "ea8b291b240fab467592f64e1d073957",
+  "page": 1,
+  "image_path": "data/pages/test/ea8b291b240fab467592f64e1d073957.png",
+  "question": "What was the foreign pretax income in 2018?",
+  "raw": "{\n  \"working\": \"Read the row 'Foreign' under 'NOTE 5. INCOME TAXES', period '2018', and unit 'Years Ended December 31'. The value is $150,051.\",\n  \"answer\": 150051,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "150051",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 42.276,
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 2004,
+    "total_tokens": 2080,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

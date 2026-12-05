@@ -1,0 +1,58 @@
+{
+  "question_id": "034331bcf19c8055b79280249f2ff6f0",
+  "document_id": "270bd8844a1df7adb9e0877771195f85",
+  "page": 1,
+  "image_path": "data/pages/test/270bd8844a1df7adb9e0877771195f85.png",
+  "question": "How much was the amount capitalized related to the Company’s U.S. build-to-suit facility as of March 31, 2018?",
+  "prediction": [
+    "39.4",
+    ""
+  ],
+  "draft": [
+    "39.4",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 262.954,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/034331bcf19c8055b79280249f2ff6f0/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.724999999999994
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/034331bcf19c8055b79280249f2ff6f0/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 93.085
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/034331bcf19c8055b79280249f2ff6f0/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 14.375
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/034331bcf19c8055b79280249f2ff6f0/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.7140000000000001
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/034331bcf19c8055b79280249f2ff6f0/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 70.81
+    }
+  ]
+}

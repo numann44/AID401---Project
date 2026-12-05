@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "cc0f9f4af01d40ae81f3faebba170959728e09fb6d6b6f82055a4d372c22549e",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"42212\", \"row\": \"Accrued running costs\", \"column\": \"December 31, 2018\", \"scale_quote\": \"NOTE 10: ACCRUED EXPENSES AND OTHER LIABILITIES\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"42212\", \"row\": \"Accrued running costs\", \"column\": \"December 31, 2018\", \"scale_quote\": \"NOTE 10: ACCRUED EXPENSES AND OTHER LIABILITIES\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The value for 'Accrued running costs' in the column 'December 31, 2018' is explicitly stated as 42,212 in the table under NOTE 10. The full-page draft correctly identifies this value as 42212.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "42212",
+          "row": "Accrued running costs",
+          "column": "December 31, 2018",
+          "scale_quote": "NOTE 10: ACCRUED EXPENSES AND OTHER LIABILITIES",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "42212",
+          "row": "Accrued running costs",
+          "column": "December 31, 2018",
+          "scale_quote": "NOTE 10: ACCRUED EXPENSES AND OTHER LIABILITIES",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The value for 'Accrued running costs' in the column 'December 31, 2018' is explicitly stated as 42,212 in the table under NOTE 10. The full-page draft correctly identifies this value as 42212."
+    },
+    "usage": {
+      "completion_tokens": 265,
+      "prompt_tokens": 2808,
+      "total_tokens": 3073,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 62.0,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The cited caption or sentence does not establish the magnitude."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 62.0,
+  "reason": "The cited caption or sentence does not establish the magnitude."
+}

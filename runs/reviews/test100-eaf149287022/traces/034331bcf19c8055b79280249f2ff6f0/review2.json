@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "a1d6d046af1f4e15560b3d020162c7778d40ddfb01d81aaea5f6bd0efab92b30",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"39.4\", \"row\": \"United States (1)\", \"column\": \"2018\", \"scale_quote\": \"Includes amounts capitalized related to the Company's U.S. build-to-suit facility of $41.8 million and $39.4 million as of March 31, 2019 and 2018, respectively.\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"39.4\", \"row\": \"United States (1)\", \"column\": \"2018\", \"scale_quote\": \"Includes amounts capitalized related to the Company's U.S. build-to-suit facility of $41.8 million and $39.4 million as of March 31, 2019 and 2018, respectively.\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The footnote (1) explicitly states: 'Includes amounts capitalized related to the Company’s U.S. build-to-suit facility of $41.8 million and $39.4 million as of March 31, 2019 and 2018, respectively.' This directly confirms the amount for 2018 is $39.4 million.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "39.4",
+          "row": "United States (1)",
+          "column": "2018",
+          "scale_quote": "Includes amounts capitalized related to the Company's U.S. build-to-suit facility of $41.8 million and $39.4 million as of March 31, 2019 and 2018, respectively.",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "39.4",
+          "row": "United States (1)",
+          "column": "2018",
+          "scale_quote": "Includes amounts capitalized related to the Company's U.S. build-to-suit facility of $41.8 million and $39.4 million as of March 31, 2019 and 2018, respectively.",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The footnote (1) explicitly states: 'Includes amounts capitalized related to the Company’s U.S. build-to-suit facility of $41.8 million and $39.4 million as of March 31, 2019 and 2018, respectively.' This directly confirms the amount for 2018 is $39.4 million."
+    },
+    "usage": {
+      "completion_tokens": 342,
+      "prompt_tokens": 2746,
+      "total_tokens": 3088,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 70.81,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 70.81,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

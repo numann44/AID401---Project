@@ -1,0 +1,18 @@
+{
+  "decision": {
+    "request_sha256": "a5818c59c6f08b967f0f84c7199da8b6f70af6e2b6792d833b817a31b27cda8d",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 337, 1000, 638], \"reason\": \"The table row 'Repurchases' for 2018 shows (342,100), which is the signed number. The prose confirms the same value as the number of shares purchased in 2018. The amount of Repurchases in 2018 is the signed number -342,100, which is the value in the table. The unit is implied to be shares, but the table does not explicitly state the unit. The table heading 'As of December 31,' is not sufficient to bind the value to its unit. The",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 155,
+      "prompt_tokens": 2479,
+      "total_tokens": 2634,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 19.777,
+    "finish_reason": "length"
+  },
+  "box": null
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "653397f888b9461a9d37b7bc372cc33b",
+  "document_id": "42e150a81c12286dac3083899a6488b1",
+  "page": 1,
+  "image_path": "data/pages/test/42e150a81c12286dac3083899a6488b1.png",
+  "question": "What is the percentage difference from 2018 to 2019 for Property and equipment, net values expressed as a percentage to Accumulated depreciation and amortization?",
+  "prediction": [
+    "4.43",
+    "percent"
+  ],
+  "draft": [
+    "4.43",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Another view is needed to see the source or disambiguate the question.",
+  "calls": 4,
+  "seconds": 146.648,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/653397f888b9461a9d37b7bc372cc33b/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 38.038
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/653397f888b9461a9d37b7bc372cc33b/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 66.462
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "question_id": "96befaa0c44ad3b87b7ae3ecbebecc15",
+  "document_id": "054153aec5a8b7066b1083f3ec3515ed",
+  "page": 1,
+  "image_path": "data/pages/test/054153aec5a8b7066b1083f3ec3515ed.png",
+  "question": "What was the target allocation for Equity Securities in 2020?",
+  "prediction": [
+    "13",
+    "percent"
+  ],
+  "draft": [
+    "13",
+    "percent"
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 5,
+  "seconds": 218.214,
+  "tools_used": 4,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/96befaa0c44ad3b87b7ae3ecbebecc15/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 40.481
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/96befaa0c44ad3b87b7ae3ecbebecc15/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 66.082
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/96befaa0c44ad3b87b7ae3ecbebecc15/retry.json",
+      "kind": "decide_reread",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 13.423
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/96befaa0c44ad3b87b7ae3ecbebecc15/second.json",
+      "kind": "crop_ocr",
+      "calls": 0,
+      "tools": 2,
+      "seconds": 0.7150000000000001
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/96befaa0c44ad3b87b7ae3ecbebecc15/review2.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 58.294
+    }
+  ]
+}

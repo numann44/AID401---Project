@@ -1,0 +1,24 @@
+{
+  "question_id": "b9052616463aee5ec89dd6da25bc73a2",
+  "document_id": "1748650ac0e54c64ee35cdf6e48b953e",
+  "page": 1,
+  "image_path": "data/pages/test/1748650ac0e54c64ee35cdf6e48b953e.png",
+  "question": "What is the increase/ (decrease) in Total inventories from 2018 to 2019?",
+  "raw": "{\n  \"working\": \"460 - 466\",\n  \"answer\": -6,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "-6",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 37.268,
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 2066,
+    "total_tokens": 2104,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

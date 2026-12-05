@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "9c6b05e75e920ad9e00fa83da28a768d31553b7e36afcb960434bbedea5bd8ff",
+    "raw": "{\"action\": \"inspect_full_page\", \"box\": [0, 0, 1000, 1000], \"reason\": \"The question asks for the percentage change in exercise price between 2018 and 2019. The table shows the exercise price as 1.25 for both years. To calculate the percentage change, we need to confirm the values and ensure there are no OCR errors or misinterpretations. A full-page view will allow for a more accurate reading of the table and its context.\"}",
+    "parsed": {
+      "action": "inspect_full_page",
+      "box": [
+        0,
+        0,
+        1000,
+        1000
+      ],
+      "reason": "The question asks for the percentage change in exercise price between 2018 and 2019. The table shows the exercise price as 1.25 for both years. To calculate the percentage change, we need to confirm the values and ensure there are no OCR errors or misinterpretations. A full-page view will allow for a more accurate reading of the table and its context."
+    },
+    "usage": {
+      "completion_tokens": 116,
+      "prompt_tokens": 2124,
+      "total_tokens": 2240,
+      "prompt_tokens_details": {
+        "cached_tokens": 1758
+      }
+    },
+    "seconds": 12.846,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    1000
+  ]
+}

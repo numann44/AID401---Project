@@ -1,0 +1,42 @@
+{
+  "reading": {
+    "request_sha256": "4bb65d8b36d8ddb85a747afcc5557eaa20477ed70fbcb16bd7b1c69a4a7e9bde",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"3,667\", \"row\": \"Our research and development labour resources\", \"column\": \"at June 30, 2019\", \"scale_quote\": \"employees\", \"period\": \"2019\", \"unit\": \"count\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The text explicitly states: 'Our research and development labour resources increased by 336 employees, from 3,331 employees at June 30, 2018 to 3,667 employees at June 30, 2019.' The value 3,667 is directly stated as the count at June 30, 2019.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "3,667",
+          "row": "Our research and development labour resources",
+          "column": "at June 30, 2019",
+          "scale_quote": "employees",
+          "period": "2019",
+          "unit": "count",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The text explicitly states: 'Our research and development labour resources increased by 336 employees, from 3,331 employees at June 30, 2018 to 3,667 employees at June 30, 2019.' The value 3,667 is directly stated as the count at June 30, 2019."
+    },
+    "usage": {
+      "completion_tokens": 191,
+      "prompt_tokens": 425,
+      "total_tokens": 616,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 19.418,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 19.418,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

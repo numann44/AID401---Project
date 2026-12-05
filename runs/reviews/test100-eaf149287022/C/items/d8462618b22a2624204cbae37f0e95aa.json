@@ -1,0 +1,37 @@
+{
+  "question_id": "d8462618b22a2624204cbae37f0e95aa",
+  "document_id": "a298069d226eb1c6834d1cdd303f3d08",
+  "page": 1,
+  "image_path": "data/pages/test/a298069d226eb1c6834d1cdd303f3d08.png",
+  "question": "What was the total debt obligations?",
+  "prediction": [
+    "341250",
+    "thousand"
+  ],
+  "draft": [
+    "341250",
+    ""
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 4,
+  "seconds": 144.272,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/d8462618b22a2624204cbae37f0e95aa/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 37.635999999999996
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/d8462618b22a2624204cbae37f0e95aa/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 0,
+      "seconds": 67.46
+    }
+  ]
+}

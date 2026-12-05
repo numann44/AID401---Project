@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "ee7f260c6e0cfbda3a4abea2b4eea3df5c8fd30a6bea97ec4b67696a50c64523",
+    "raw": "{\"action\": \"inspect_new_region\", \"box\": [0, 387, 1000, 490], \"reason\": \"The table row for 'Balance outstanding' with its corresponding 2019 and 2018 values is needed to calculate the change. The previous region was inadequate as it did not include the specific data row and its column headings required for the calculation.\"}",
+    "parsed": {
+      "action": "inspect_new_region",
+      "box": [
+        0,
+        387,
+        1000,
+        490
+      ],
+      "reason": "The table row for 'Balance outstanding' with its corresponding 2019 and 2018 values is needed to calculate the change. The previous region was inadequate as it did not include the specific data row and its column headings required for the calculation."
+    },
+    "usage": {
+      "completion_tokens": 89,
+      "prompt_tokens": 2245,
+      "total_tokens": 2334,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 11.993,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    387,
+    1000,
+    490
+  ]
+}

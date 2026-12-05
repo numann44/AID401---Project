@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "316be4a1505dda90a6f3d93864a646c541e3470bf4f49a637176814aa4919387",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"35,719\", \"row\": \"Total\", \"column\": \"2019\", \"scale_quote\": \"Year Ended June 30,\",\"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"29,211\", \"row\": \"Total\", \"column\": \"2018\", \"scale_quote\": \"Year Ended June 30,\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The difference between the total charges for fiscal year 2019 to 2018 is 6508, which is calculated as 35,719 - 29,211.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "35,719",
+          "row": "Total",
+          "column": "2019",
+          "scale_quote": "Year Ended June 30,",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "29,211",
+          "row": "Total",
+          "column": "2018",
+          "scale_quote": "Year Ended June 30,",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The difference between the total charges for fiscal year 2019 to 2018 is 6508, which is calculated as 35,719 - 29,211."
+    },
+    "usage": {
+      "completion_tokens": 218,
+      "prompt_tokens": 2747,
+      "total_tokens": 2965,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 58.205,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The cited caption or sentence does not establish the magnitude."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 58.205,
+  "reason": "The cited caption or sentence does not establish the magnitude."
+}

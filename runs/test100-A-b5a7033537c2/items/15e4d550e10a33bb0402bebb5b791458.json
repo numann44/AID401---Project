@@ -1,0 +1,24 @@
+{
+  "question_id": "15e4d550e10a33bb0402bebb5b791458",
+  "document_id": "637fab7088ea6c78a5dba55f17e833bd",
+  "page": 1,
+  "image_path": "data/pages/test/637fab7088ea6c78a5dba55f17e833bd.png",
+  "question": "What was the total assets from AMER in 2018?",
+  "raw": "{\n  \"working\": \"Read the row 'AMER' under 'Total assets:' and the column for 'September 29, 2018'.\",\n  \"answer\": 645791,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "645791",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 42.262,
+  "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 2055,
+    "total_tokens": 2114,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

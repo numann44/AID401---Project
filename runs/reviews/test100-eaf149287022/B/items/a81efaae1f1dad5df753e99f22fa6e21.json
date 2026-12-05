@@ -1,0 +1,37 @@
+{
+  "question_id": "a81efaae1f1dad5df753e99f22fa6e21",
+  "document_id": "dbab56c6c9ced463d8eb498d67c8bc9c",
+  "page": 1,
+  "image_path": "data/pages/test/dbab56c6c9ced463d8eb498d67c8bc9c.png",
+  "question": "What is Gregory S. Clark's base salary?",
+  "prediction": [
+    "1000000",
+    ""
+  ],
+  "draft": [
+    "1000000",
+    ""
+  ],
+  "answer_source": "draft",
+  "status": "answered",
+  "stop_reason": "Cannot uniquely bind the quoted value to its row, period, column and unit.",
+  "calls": 3,
+  "seconds": 141.297,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/a81efaae1f1dad5df753e99f22fa6e21/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.797
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/a81efaae1f1dad5df753e99f22fa6e21/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 60.403
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "reading": {
+    "request_sha256": "3d74c5b65026dab623d97a277902a131e5fd2641e28f710541ca50b4de919996",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"624\", \"row\": \"Cost of sales\", \"column\": \"July 27, 2019\", \"scale_quote\": \"Amortization of purchased intangible assets (in millions)\",\"period\": \"July 27, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"624\", \"row\": \"Cost of sales\", \"column\": \"July 27, 2019\", \"scale_quote\": \"Amortization of purchased intangible assets (in millions)\", \"period\": \"July 27, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The value in the row 'Cost of sales' under 'Amortization of purchased intangible assets' for the period 'July 27, 2019' is explicitly stated as $624 million. This matches the full-page draft's answer.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "624",
+          "row": "Cost of sales",
+          "column": "July 27, 2019",
+          "scale_quote": "Amortization of purchased intangible assets (in millions)",
+          "period": "July 27, 2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "624",
+          "row": "Cost of sales",
+          "column": "July 27, 2019",
+          "scale_quote": "Amortization of purchased intangible assets (in millions)",
+          "period": "July 27, 2019",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The value in the row 'Cost of sales' under 'Amortization of purchased intangible assets' for the period 'July 27, 2019' is explicitly stated as $624 million. This matches the full-page draft's answer."
+    },
+    "usage": {
+      "completion_tokens": 260,
+      "prompt_tokens": 2615,
+      "total_tokens": 2875,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 60.418,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "624",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "July 27, 2019",
+        "label": "Cost of sales . .",
+        "period_quote": "July 27, 2019",
+        "column": "July 27, 2019",
+        "scale_quote": "The following table presents the amortization of purchased intangible assets (in millions):",
+        "value_text": "624 $",
+        "region_id": "61bc3a91add8b0b6c1f249ac742aac29613e2a0724817ed36e30443128295a81"
+      }
+    ],
+    "prediction": [
+      "624",
+      "million"
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 60.418,
+  "candidate": [
+    "624",
+    "million"
+  ],
+  "accepted": true,
+  "corroborated_draft": true
+}

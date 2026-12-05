@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "d86063c40e42b53c0161ec10ec78f6bb35d7302497478cd7a2be43747779707b",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"50.7\", \"row\": \"Expected volatility\", \"column\": \"December 31, 2019\", \"scale_quote\": \"The grant weighted average assumptions used to estimate the fair value of stock options granted to employees were as follows:\",\"period\": \"December 31, 2019\", \"unit\": \"amount\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"54.2\", \"row\": \"Expected volatility\", \"column\": \"December 31, 2018\", \"scale_quote\": \"The grant weighted average assumptions used to estimate the fair value of stock options granted to employees were as follows:\", \"period\": \"December 31, 2018\", \"unit\": \"amount\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The table shows that the expected volatility as at December 31, 2019, is 50.7%.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "50.7",
+          "row": "Expected volatility",
+          "column": "December 31, 2019",
+          "scale_quote": "The grant weighted average assumptions used to estimate the fair value of stock options granted to employees were as follows:",
+          "period": "December 31, 2019",
+          "unit": "amount",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "54.2",
+          "row": "Expected volatility",
+          "column": "December 31, 2018",
+          "scale_quote": "The grant weighted average assumptions used to estimate the fair value of stock options granted to employees were as follows:",
+          "period": "December 31, 2018",
+          "unit": "amount",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table shows that the expected volatility as at December 31, 2019, is 50.7%."
+    },
+    "usage": {
+      "completion_tokens": 249,
+      "prompt_tokens": 2764,
+      "total_tokens": 3013,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 60.786,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The operation and number of selected source values disagree."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 60.786,
+  "reason": "The operation and number of selected source values disagree."
+}

@@ -1,0 +1,286 @@
+{
+  "plan": {
+    "parsed": {
+      "observation": "inspect_table",
+      "action": "inspect_table",
+      "box": [
+        24,
+        123,
+        976,
+        177
+      ]
+    },
+    "raw": "{\n  \"observation\": \"inspect_table\",\n  \"action\": \"inspect_table\",\n  \"box\": [\n    24,\n    123,\n    976,\n    177\n  ]\n}",
+    "finish_reason": "stop",
+    "seconds": 33.758,
+    "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 1893,
+      "total_tokens": 1946,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    }
+  },
+  "box": [
+    0,
+    0,
+    1000,
+    252
+  ],
+  "crop": {
+    "ok": true,
+    "document_id": "bf16cbd8b1756a7bc0eee67b70efc4f3",
+    "page": 1,
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      0.252
+    ],
+    "crop_path": "runs/reviews/test100-eaf149287022/crops/8f9d48bbbe6dcd36ee8023c9173097f3/1.png",
+    "size_px": [
+      2266,
+      807
+    ],
+    "sha256": "410681a861417713c33d1988b484dab6cdbd009d8bf14f13c7630a1216a1e26f",
+    "seconds": 0.05
+  },
+  "layout": [
+    {
+      "box": [
+        0.07412792102842003,
+        0.15841584132614173,
+        0.9665697539319396,
+        0.20792079182119128
+      ],
+      "text": "The fair value of the derivative feature of the 127,346 and 295,945 warrants issued to the placement agent ofthe Company's 2016 private offering and to a holder of its"
+    },
+    {
+      "box": [
+        0.02470933128586249,
+        0.2029702964651312,
+        0.9680232396734397,
+        0.25247524696018075
+      ],
+      "text": "debt for debt cancellation in connection with the Merger, respectively on the issuance dates and at the balance sheet date were calculated using a Black-Scholes option model"
+    },
+    {
+      "box": [
+        0.024514159218367863,
+        0.2440951812741372,
+        0.24152740465533,
+        0.30213087127960014
+      ],
+      "text": "valued with the following assumptions:"
+    },
+    {
+      "box": [
+        0.6568225819981441,
+        0.33543868339278515,
+        0.7399797434313379,
+        0.39220359292931684
+      ],
+      "text": "December 31,"
+    },
+    {
+      "box": [
+        0.6802325575187605,
+        0.38617886143806635,
+        0.7122093028010069,
+        0.4227642278099011
+      ],
+      "text": "2018"
+    },
+    {
+      "box": [
+        0.8414930450403348,
+        0.336458130544109,
+        0.9230418385266717,
+        0.39118414340666396
+      ],
+      "text": "December 31,"
+    },
+    {
+      "box": [
+        0.8633720924063065,
+        0.3861788614332524,
+        0.8953488376885529,
+        0.42276422780508716
+      ],
+      "text": "2019"
+    },
+    {
+      "box": [
+        0.02608779989071761,
+        0.4379039437648661,
+        0.10181917668007662,
+        0.480795240774778
+      ],
+      "text": "Exercise price"
+    },
+    {
+      "box": [
+        0.02616279136570147,
+        0.4837398370430086,
+        0.14098837088185054,
+        0.5203252034148432
+      ],
+      "text": "Risk free interest rate"
+    },
+    {
+      "box": [
+        0.02587171450909645,
+        0.5253217044595037,
+        0.10637039220640862,
+        0.5705125628283301
+      ],
+      "text": "Dividend yield"
+    },
+    {
+      "box": [
+        0.02616278905079502,
+        0.5767326742133212,
+        0.12645348985721327,
+        0.6178861783300217
+      ],
+      "text": "Expected volatility"
+    },
+    {
+      "box": [
+        0.026162791142415192,
+        0.6219512192124568,
+        0.1191860458601688,
+        0.6585365855842914
+      ],
+      "text": "Contractual term"
+    },
+    {
+      "box": [
+        0.7543604652351353,
+        0.4349593498384152,
+        0.7776162789145737,
+        0.47560975534451155
+      ],
+      "text": "1.25"
+    },
+    {
+      "box": [
+        0.754296205597023,
+        0.4792632602863265,
+        0.7907619337642143,
+        0.5248017801550827
+      ],
+      "text": "2.46%"
+    },
+    {
+      "box": [
+        0.7529069773731835,
+        0.5243902438860487,
+        0.7921511620102952,
+        0.5691056908869866
+      ],
+      "text": "0.00%"
+    },
+    {
+      "box": [
+        0.7558139540420975,
+        0.5691056910320513,
+        0.7906976737195301,
+        0.6138211380329892
+      ],
+      "text": "152%"
+    },
+    {
+      "box": [
+        0.7209302334538142,
+        0.6175742569495211,
+        0.7776162779296424,
+        0.658536584774482
+      ],
+      "text": "2.15 Years"
+    },
+    {
+      "box": [
+        0.9331395350788856,
+        0.43495934968597627,
+        0.956395348758324,
+        0.4756097551920726
+      ],
+      "text": "1.25"
+    },
+    {
+      "box": [
+        0.9331395349253366,
+        0.4796747967275268,
+        0.9709302323648553,
+        0.5243902437284648
+      ],
+      "text": "1.59%"
+    },
+    {
+      "box": [
+        0.9316860465593105,
+        0.5243902438897751,
+        0.9694767439988291,
+        0.569105690890713
+      ],
+      "text": "0.00%"
+    },
+    {
+      "box": [
+        0.9345930238130004,
+        0.5691056910272121,
+        0.969476743490433,
+        0.61382113802815
+      ],
+      "text": "133%"
+    },
+    {
+      "box": [
+        0.8996620813602973,
+        0.6133360248372859,
+        0.9578960579348643,
+        0.6590216985415277
+      ],
+      "text": "1.15 Years"
+    },
+    {
+      "box": [
+        0.07412791475815264,
+        0.7073170732188347,
+        0.867732550887345,
+        0.7524752469971043
+      ],
+      "text": "Risk-free interest rate: The Company uses the risk-free interest rate of a U.S. Treasury Note with a similar expected termon the date of measurement."
+    },
+    {
+      "box": [
+        0.07412789956645063,
+        0.7967479671202067,
+        0.9680232634372583,
+        0.8455284556159862
+      ],
+      "text": "Dividend yield: The Company uses a 0% expected dividend yield as the Company has not paid dividends to date and does not anticipate declaring dividends in the"
+    },
+    {
+      "box": [
+        0.0260870298076075,
+        0.8447885165828856,
+        0.09173815829539228,
+        0.8808799953272414
+      ],
+      "text": "near future."
+    },
+    {
+      "box": [
+        0.07499999080931814,
+        0.9183168325998883,
+        0.9708333420994495,
+        0.9888613870553339
+      ],
+      "text": "Volatility: The Company calculates the expected volatiliy of the stock price based on the coresponding volatility of the Company's peer group stock price for a"
+    }
+  ],
+  "ocr_seconds": 0.635
+}

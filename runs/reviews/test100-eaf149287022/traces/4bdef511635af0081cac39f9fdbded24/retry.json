@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "request_sha256": "7ac08b9a46a76b12cda87758a7505a677ed38621d0ac0bacde27086cea0bbab0",
+    "raw": "{\"action\": \"inspect_table_heading\", \"box\": [0, 403, 1000, 742], \"reason\": \"The table heading 'A summary of the RSU transactions for the year ended December 31, 2019 are as follows (number of shares in millions):' is necessary to correctly interpret the context of the data, including the unit 'million' for the 'Weighted-Average Grant Date Fair Value' column. This heading is required to uniquely bind the values to their respective periods and columns.\"}",
+    "parsed": {
+      "action": "inspect_table_heading",
+      "box": [
+        0,
+        403,
+        1000,
+        742
+      ],
+      "reason": "The table heading 'A summary of the RSU transactions for the year ended December 31, 2019 are as follows (number of shares in millions):' is necessary to correctly interpret the context of the data, including the unit 'million' for the 'Weighted-Average Grant Date Fair Value' column. This heading is required to uniquely bind the values to their respective periods and columns."
+    },
+    "usage": {
+      "completion_tokens": 119,
+      "prompt_tokens": 2558,
+      "total_tokens": 2677,
+      "prompt_tokens_details": {
+        "cached_tokens": 1958
+      }
+    },
+    "seconds": 15.497,
+    "finish_reason": "stop"
+  },
+  "box": [
+    0,
+    64,
+    1000,
+    782
+  ]
+}

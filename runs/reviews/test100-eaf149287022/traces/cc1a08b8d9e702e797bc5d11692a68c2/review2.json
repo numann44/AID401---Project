@@ -1,0 +1,25 @@
+{
+  "reading": {
+    "request_sha256": "36da46cfb709fb82b55f4e3219bbb5979160a088563c70da15121690faa28cc6",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"2,326\", \"row\": \"Lease receivables, net\", \"column\": \"July 27, 2019\", \"scale_quote\": \"Financing Receivables and Guarantees The following table summarizes our financing receivables (in millions):\", \"period\": \"July 27, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"2,576\", \"row\": \"Lease receivables, net\", \"column\": \"July 28, 2018\", \"scale_quote\": \"Financing Receivables and Guarantees The following table summarizes our financing receivables (in millions):\", \"period\": \"July 28, 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"(250)\", \"row\": \"Lease receivables, net\", \"column\": \"Increase (Decrease)\", \"scale_quote\": \"Financing Receivables and Guarantees The following table summarizes our financing receivables (in millions):\", \"period\": \"Increase (Decrease)\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"5,367\", \"row\": \"Loan receivables, net.\", \"column\": \"July 27, 2019\", \"scale_quote\": \"Financing Receivables and Guarantees The following table summarizes our financing receivables (in millions):\", \"period\": \"July 27, 2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"4,939\", \"row\": \"Loan receivables, net.\", \"column\": \"July 28, 2018\", \"scale_quote\": \"Financing Receivables and Guarantees The following table summarizes our financing receivables (in millions):\", \"period\": \"July 28, 2018\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"428\", \"row\": \"Loan receivables, net.\", \"column\": \"Increase (Decrease)\", \"scale_quote\": \"Financing Receivables and Guarantees The following table summarizes our financing receivables (in millions):\", \"period\": \"Increase (Decrease)\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"2,360",
+    "parsed": null,
+    "usage": {
+      "completion_tokens": 620,
+      "prompt_tokens": 2934,
+      "total_tokens": 3554,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 95.713,
+    "finish_reason": "length"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 95.713,
+  "reason": "The visual reader requests additional source context."
+}

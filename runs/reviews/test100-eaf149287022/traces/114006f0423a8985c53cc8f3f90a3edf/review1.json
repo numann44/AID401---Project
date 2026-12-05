@@ -1,0 +1,109 @@
+{
+  "reading": {
+    "request_sha256": "f3ebcdfd565679fd1994ee4c34509c8b71b57f72ad97b6a56ff372ae125a3990",
+    "raw": "{\"status\": \"supported\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"57.8\", \"row\": \"AMER\", \"column\": \"2019\", \"scale_quote\": \"in millions\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"million\"}, {\"kind\": \"table\", \"printed\": \"38.6\", \"row\": \"AMER\", \"column\": \"2018\", \"scale_quote\": \"in millions\", \"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"million\"}], \"output_scale\": \"million\", \"observation\": \"The increase in operating income from AMER between 2018 and 2019 was $19.2 million, as explicitly stated in the prose: 'AMER. Operating income increased $19.2 million in fiscal 2019 as compared to fiscal 2018...' This is confirmed by the table showing $57.8 million in 2019 and $38.6 million in 2018, with a difference of $19.2 million.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "57.8",
+          "row": "AMER",
+          "column": "2019",
+          "scale_quote": "in millions",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "million"
+        },
+        {
+          "kind": "table",
+          "printed": "38.6",
+          "row": "AMER",
+          "column": "2018",
+          "scale_quote": "in millions",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "million"
+        }
+      ],
+      "output_scale": "million",
+      "observation": "The increase in operating income from AMER between 2018 and 2019 was $19.2 million, as explicitly stated in the prose: 'AMER. Operating income increased $19.2 million in fiscal 2019 as compared to fiscal 2018...' This is confirmed by the table showing $57.8 million in 2019 and $38.6 million in 2018, with a difference of $19.2 million."
+    },
+    "usage": {
+      "completion_tokens": 274,
+      "prompt_tokens": 2668,
+      "total_tokens": 2942,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 62.515,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "57.8",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2019",
+        "label": "AMER",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "A discussion of operating income by reportable segment is presented below (in millions):",
+        "value_text": "57.8",
+        "region_id": "f3e3e9b5ef1f09b4ba4d32465f166e1892ae5a7aad6217d84cc714064ad1bd7c"
+      },
+      {
+        "value": "38.6",
+        "scale": "million",
+        "unit": "dollar",
+        "period": "2018",
+        "label": "AMER",
+        "period_quote": "2018",
+        "column": "2018",
+        "scale_quote": "A discussion of operating income by reportable segment is presented below (in millions):",
+        "value_text": "38.6",
+        "region_id": "f3e3e9b5ef1f09b4ba4d32465f166e1892ae5a7aad6217d84cc714064ad1bd7c"
+      }
+    ],
+    "operation": "difference"
+  },
+  "calls": 2,
+  "tools": 1,
+  "seconds": 68.12,
+  "calculator": {
+    "ok": true,
+    "answer": "19.2",
+    "unit": "dollar",
+    "scale": "million",
+    "prediction": [
+      "19.2",
+      "million"
+    ]
+  },
+  "judge": {
+    "request_sha256": "9c47eb7cf4a4bb43b2217de756416b5307f0dd23818c0675829bcec645106b90",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2449,
+      "total_tokens": 2457,
+      "prompt_tokens_details": {
+        "cached_tokens": 2007
+      }
+    },
+    "seconds": 5.605,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "19.2",
+    "million"
+  ],
+  "accepted": true
+}

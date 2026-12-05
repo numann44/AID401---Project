@@ -1,0 +1,37 @@
+{
+  "question_id": "ca377d98215cea2372b367c005c102a8",
+  "document_id": "cc28d90c509efebe48d4151df5bfda73",
+  "page": 1,
+  "image_path": "data/pages/test/cc28d90c509efebe48d4151df5bfda73.png",
+  "question": "What is the percentage change of net derivative gains (losses) allocated to Grocery & Snacks from the fiscal year 2017 to 2018?",
+  "prediction": [
+    "-94.12",
+    "percent"
+  ],
+  "draft": [
+    "-97.05882352941175",
+    "percent"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 115.061,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ca377d98215cea2372b367c005c102a8/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 36.701
+    },
+    {
+      "record": "runs/reviews/test100-eaf149287022/traces/ca377d98215cea2372b367c005c102a8/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 1,
+      "seconds": 35.597
+    }
+  ]
+}

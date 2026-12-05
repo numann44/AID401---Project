@@ -1,0 +1,24 @@
+{
+  "question_id": "6e4e40783e5a0e72e00fd35299ee5a98",
+  "document_id": "d24c48b0becd146a74838fea128d3f82",
+  "page": 1,
+  "image_path": "data/pages/test/d24c48b0becd146a74838fea128d3f82.png",
+  "question": "What is the change in Products and Licensing revenue between December 31, 2018 and 2019?",
+  "raw": "{\n  \"working\": \"44491041 - 21949689\",\n  \"answer\": 22541352,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "22541352",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 35.629,
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 1867,
+    "total_tokens": 1918,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

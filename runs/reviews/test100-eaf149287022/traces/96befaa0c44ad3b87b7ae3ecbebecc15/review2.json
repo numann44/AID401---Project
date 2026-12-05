@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "c214c9b7c14f2cdb30f43a58ccc6ce90e5f4db8a86bd9499584b31e2987f6a65",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"13\", \"row\": \"Equity securities\", \"column\": \"Target Allocations\", \"scale_quote\": \"2020\", \"period\": \"2020\", \"unit\": \"amount\", \"scale\": \"percent\"}, {\"kind\": \"table\", \"printed\": \"13\", \"row\": \"Equity securities\", \"column\": \"Target Allocations\", \"scale_quote\": \"2020\", \"period\": \"2020\", \"unit\": \"amount\", \"scale\": \"percent\"}], \"output_scale\": \"percent\", \"observation\": \"The table row 'Equity securities' under the 'Target Allocations' column for the year '2020' explicitly states '13%'. This matches the full-page draft's answer.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "13",
+          "row": "Equity securities",
+          "column": "Target Allocations",
+          "scale_quote": "2020",
+          "period": "2020",
+          "unit": "amount",
+          "scale": "percent"
+        },
+        {
+          "kind": "table",
+          "printed": "13",
+          "row": "Equity securities",
+          "column": "Target Allocations",
+          "scale_quote": "2020",
+          "period": "2020",
+          "unit": "amount",
+          "scale": "percent"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table row 'Equity securities' under the 'Target Allocations' column for the year '2020' explicitly states '13%'. This matches the full-page draft's answer."
+    },
+    "usage": {
+      "completion_tokens": 202,
+      "prompt_tokens": 2622,
+      "total_tokens": 2824,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 58.294,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 58.294,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}

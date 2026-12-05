@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "928845a0f6b3bf3fec9499146f3d5336bc544a57a923723c43f6b6a874d9d0e6",
+    "raw": "{\"status\": \"need_context\", \"operation\": \"difference\", \"operands\": [{\"kind\": \"table\", \"printed\": \"27,154\", \"row\": \"Cost of revenues\", \"column\": \"2018\", \"scale_quote\": \"(dollars in thousands)\",\"period\": \"2018\", \"unit\": \"dollar\", \"scale\": \"thousand\"}, {\"kind\": \"table\", \"printed\": \"22,843\", \"row\": \"Cost of revenues\", \"column\": \"2019\", \"scale_quote\": \"(dollars in thousands)\", \"period\": \"2019\", \"unit\": \"dollar\", \"scale\": \"thousand\"}], \"output_scale\": \"thousand\", \"observation\": \"The table explicitly states the cost of revenues for 2018 as $27,154 (in thousands) and for 2019 as $22,843 (in thousands). The text confirms these figures with the statement: 'Cost of revenues in 2019 decreased by $4.3 million, or 16%, as compared to 2018.' This confirms the 2018 value as the base for the change. The full-page draft incorrectly uses '27154000' which is not the correct representation as the table and text specify the figures are in thousands. The correct answer should be presented as the table values with the unit specified.\"}",
+    "parsed": {
+      "status": "need_context",
+      "operation": "difference",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "27,154",
+          "row": "Cost of revenues",
+          "column": "2018",
+          "scale_quote": "(dollars in thousands)",
+          "period": "2018",
+          "unit": "dollar",
+          "scale": "thousand"
+        },
+        {
+          "kind": "table",
+          "printed": "22,843",
+          "row": "Cost of revenues",
+          "column": "2019",
+          "scale_quote": "(dollars in thousands)",
+          "period": "2019",
+          "unit": "dollar",
+          "scale": "thousand"
+        }
+      ],
+      "output_scale": "thousand",
+      "observation": "The table explicitly states the cost of revenues for 2018 as $27,154 (in thousands) and for 2019 as $22,843 (in thousands). The text confirms these figures with the statement: 'Cost of revenues in 2019 decreased by $4.3 million, or 16%, as compared to 2018.' This confirms the 2018 value as the base for the change. The full-page draft incorrectly uses '27154000' which is not the correct representation as the table and text specify the figures are in thousands. The correct answer should be presented as the table values with the unit specified."
+    },
+    "usage": {
+      "completion_tokens": 323,
+      "prompt_tokens": 2707,
+      "total_tokens": 3030,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 87.077,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "The visual reader requests additional source context."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 87.077,
+  "reason": "The visual reader requests additional source context."
+}

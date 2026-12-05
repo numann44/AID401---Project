@@ -1,0 +1,24 @@
+{
+  "question_id": "cc1a08b8d9e702e797bc5d11692a68c2",
+  "document_id": "5e06ef4f2fa578664ca61a5d2a5f676e",
+  "page": 1,
+  "image_path": "data/pages/test/5e06ef4f2fa578664ca61a5d2a5f676e.png",
+  "question": "What was the net lease receivables in 2019?",
+  "raw": "{\n  \"working\": \"The net lease receivables in 2019 is listed in the table under 'Financing Receivables' for 'July 27, 2019' as $2,326 million.\",\n  \"answer\": 2326,\n  \"scale\": \"million\"\n}",
+  "prediction": [
+    "2326",
+    "million"
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 44.439,
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 2005,
+    "total_tokens": 2084,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    }
+  },
+  "finish_reason": "stop"
+}

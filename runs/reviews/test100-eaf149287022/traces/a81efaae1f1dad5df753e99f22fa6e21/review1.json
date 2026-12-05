@@ -1,0 +1,52 @@
+{
+  "reading": {
+    "request_sha256": "196a7494ad45decc8347c064038738e0219ae5786400b1ccbfeb6d89c78a44d5",
+    "raw": "{\"status\": \"supported\", \"operation\": \"read\", \"operands\": [{\"kind\": \"table\", \"printed\": \"1,000,000\", \"row\": \"Gregory S. Clark(1)\", \"column\": \"Base Salary\", \"scale_quote\": \"FY19 EAIP NEO Payout Amounts\", \"period\": \"FY19\", \"unit\": \"dollar\", \"scale\": \"unknown\"}, {\"kind\": \"table\", \"printed\": \"0\", \"row\": \"Gregory S. Clark(1)\", \"column\": \"Individual Payout Amount ($)(4)\", \"scale_quote\": \"FY19 EAIP NEO Payout Amounts\", \"period\": \"FY19\", \"unit\": \"dollar\", \"scale\": \"unknown\"}], \"output_scale\": \"percent\", \"observation\": \"The table row for Gregory S. Clark(1) under the column 'Base Salary' explicitly states '1,000,000'. The full-page draft correctly identifies this value as 1000000.\"}",
+    "parsed": {
+      "status": "supported",
+      "operation": "read",
+      "operands": [
+        {
+          "kind": "table",
+          "printed": "1,000,000",
+          "row": "Gregory S. Clark(1)",
+          "column": "Base Salary",
+          "scale_quote": "FY19 EAIP NEO Payout Amounts",
+          "period": "FY19",
+          "unit": "dollar",
+          "scale": "unknown"
+        },
+        {
+          "kind": "table",
+          "printed": "0",
+          "row": "Gregory S. Clark(1)",
+          "column": "Individual Payout Amount ($)(4)",
+          "scale_quote": "FY19 EAIP NEO Payout Amounts",
+          "period": "FY19",
+          "unit": "dollar",
+          "scale": "unknown"
+        }
+      ],
+      "output_scale": "percent",
+      "observation": "The table row for Gregory S. Clark(1) under the column 'Base Salary' explicitly states '1,000,000'. The full-page draft correctly identifies this value as 1000000."
+    },
+    "usage": {
+      "completion_tokens": 239,
+      "prompt_tokens": 2755,
+      "total_tokens": 2994,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 60.403,
+    "finish_reason": "stop"
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 60.403,
+  "reason": "Cannot uniquely bind the quoted value to its row, period, column and unit."
+}
