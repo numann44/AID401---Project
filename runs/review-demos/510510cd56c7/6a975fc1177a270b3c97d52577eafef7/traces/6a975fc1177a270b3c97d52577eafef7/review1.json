@@ -1,0 +1,68 @@
+{
+  "matched_annual_row": {
+    "status": "supported",
+    "operation": "read",
+    "operands": [
+      {
+        "kind": "table",
+        "printed": "37.8",
+        "row_id": 9,
+        "value_id": 18,
+        "period_id": 16,
+        "column_id": 16,
+        "period": "2019",
+        "unit": "amount",
+        "scale_quote": "",
+        "scale_id": 7,
+        "scale": "million"
+      }
+    ],
+    "output_scale": "auto"
+  },
+  "validation": {
+    "ok": true,
+    "operands": [
+      {
+        "value": "37.8",
+        "scale": "million",
+        "unit": "amount",
+        "period": "2019",
+        "label": "Contract assets",
+        "period_quote": "2019",
+        "column": "2019",
+        "scale_quote": "Other non-current assets consist of the following (in millions):",
+        "value_text": "37.8",
+        "region_id": "d241844d9eed505ef3e4793e1053aff6c85803fa3802d261d401c44b6ef8da8e"
+      }
+    ],
+    "prediction": [
+      "37.8",
+      "million"
+    ]
+  },
+  "calls": 1,
+  "tools": 0,
+  "seconds": 33.068,
+  "judge": {
+    "request_sha256": "acd8c8176d4baea7d5faf8140299f912ad3522333b37006206233dd6e6a6d028",
+    "raw": "{\"verdict\": \"verified\"}",
+    "parsed": {
+      "verdict": "verified"
+    },
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 2284,
+      "total_tokens": 2292,
+      "prompt_tokens_details": {
+        "cached_tokens": 4
+      }
+    },
+    "seconds": 33.068,
+    "finish_reason": "stop"
+  },
+  "candidate": [
+    "37.8",
+    "million"
+  ],
+  "accepted": true
+}

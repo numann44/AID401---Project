@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Financial document QA · AID 401</title>
+    <link rel="stylesheet" href="/demo.css" />
+    <script src="/demo.js" defer></script>
+  </head>
+  <body>
+    <header class="mast">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">∑</span> Financial document QA
+      </div>
+      <span class="model">Qwen3-VL-8B · Local inference</span>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <h1>Numerical verification</h1>
+          <p>
+            Inspect how a visual agent checks an answer against a financial
+            report.
+          </p>
+        </div>
+        <label for="example"
+          >Report example<select id="example" disabled>
+            <option>Loading reports…</option>
+          </select></label
+        >
+      </section>
+      <div class="workspace">
+        <section class="panel document">
+          <header class="panelbar">
+            <h2>Source document</h2>
+            <a id="open-page" target="_blank" rel="noopener"
+              >Open full size ↗</a
+            >
+          </header>
+          <div class="paper-back">
+            <div class="paper">
+              <img id="page" alt="Original financial report page" />
+              <div id="box" hidden></div>
+            </div>
+          </div>
+          <footer id="caption">TAT-DQA · Original report page</footer>
+        </section>
+        <div class="right">
+          <section class="panel question">
+            <h2>Question</h2>
+            <p id="question">Loading the selected question…</p>
+            <div class="actions">
+              <button id="live" class="primary" disabled>
+                <span aria-hidden="true">▶</span> Run live</button
+              ><button id="recorded" disabled>View recorded demo</button>
+            </div>
+            <div id="status">
+              <span id="phase" role="status">Connecting to the local demo…</span
+              ><span id="elapsed" aria-hidden="true"></span>
+            </div>
+          </section>
+          <section class="panel answers" aria-label="Answer comparison">
+            <div>
+              <h2>Single pass <span>A</span></h2>
+              <strong id="a">—</strong>
+            </div>
+            <div>
+              <h2>Full agent <span>C</span></h2>
+              <strong id="c">—</strong>
+            </div>
+            <p id="outcome" hidden></p>
+          </section>
+          <section class="panel evidence">
+            <header class="panelbar">
+              <h2>Evidence trace</h2>
+              <span id="mode"></span>
+            </header>
+            <div id="trace">
+              <p class="empty">
+                Run the agent or open a recorded example to inspect its actions.
+              </p>
+            </div>
+          </section>
+        </div>
+      </div>
+      <section class="benchmark">
+        <h2>Frozen test results</h2>
+        <div id="scores"></div>
+      </section>
+    </main>
+    <template id="region-template"
+      ><article class="event">
+        <div class="eventhead">
+          <h3></h3>
+          <button class="locate" type="button">Locate on page</button>
+        </div>
+        <a class="crop-link" target="_blank" rel="noopener"
+          ><img class="crop" alt=""
+        /></a>
+        <details>
+          <summary></summary>
+          <pre></pre>
+        </details></article
+    ></template>
+  </body>
+</html>

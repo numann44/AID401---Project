@@ -1,0 +1,37 @@
+{
+  "question_id": "7928b32690d0fee58874309708bd6d09",
+  "document_id": "1a6355211f4927c88d1a7c1325562cdc",
+  "page": 1,
+  "image_path": "data/examples/1a6355211f4927c88d1a7c1325562cdc.png",
+  "question": "What was the change in the investments into Novasentis between 2018 and 2019?",
+  "prediction": [
+    "-1893",
+    "thousand"
+  ],
+  "draft": [
+    "-1893",
+    "thousand"
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 4,
+  "seconds": 92.822,
+  "tools_used": 3,
+  "steps": [
+    {
+      "record": "runs/review-demos/5dd1c7469c53/7928b32690d0fee58874309708bd6d09/traces/7928b32690d0fee58874309708bd6d09/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 5.314
+    },
+    {
+      "record": "runs/review-demos/5dd1c7469c53/7928b32690d0fee58874309708bd6d09/traces/7928b32690d0fee58874309708bd6d09/review1.json",
+      "kind": "review",
+      "calls": 2,
+      "tools": 1,
+      "seconds": 58.613
+    }
+  ]
+}

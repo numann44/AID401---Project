@@ -1,0 +1,401 @@
+:root {
+  color-scheme: light;
+  --ink: #172d31;
+  --muted: #526a6d;
+  --line: #d8ded9;
+  --green: #07594d;
+  --paper: #fffefa;
+  --wash: #f4f5ef;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--wash);
+  color: var(--ink);
+}
+button,
+select {
+  font: inherit;
+}
+.mast {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px max(5vw, 20px);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 17px;
+  font-weight: 650;
+}
+.logo {
+  display: grid;
+  place-items: center;
+  color: white;
+  background: var(--green);
+  border-radius: 7px;
+  width: 34px;
+  height: 34px;
+  font:
+    25px Georgia,
+    serif;
+}
+.model,
+#caption,
+#mode {
+  font-size: 13px;
+  color: var(--muted);
+}
+main {
+  max-width: 1480px;
+  margin: auto;
+  padding: 30px max(4vw, 18px) 44px;
+}
+.intro {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+h1 {
+  font:
+    500 clamp(32px, 4.3vw, 52px) / 1.08 "Baskervville",
+    Georgia,
+    serif;
+  letter-spacing: -0.04em;
+  margin: 0 0 8px;
+}
+p {
+  line-height: 1.5;
+}
+.intro p {
+  margin: 0;
+  color: var(--muted);
+}
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 600;
+}
+select {
+  max-width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #bdcac4;
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 15px;
+}
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.right {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  overflow: hidden;
+}
+.panelbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 49px;
+  padding: 10px 19px;
+  border-bottom: 1px solid var(--line);
+}
+h2 {
+  font-size: 15px;
+  margin: 0;
+  font-weight: 650;
+}
+.panel a,
+.locate {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+.paper-back {
+  padding: 16px;
+  background: #e9ede7;
+}
+.paper {
+  position: relative;
+  background: white;
+  box-shadow: 0 1px 6px #183a3620;
+}
+.paper img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+#box {
+  position: absolute;
+  border: 2px solid #c34b20;
+  background: #eb7e2820;
+  pointer-events: none;
+}
+#caption {
+  padding: 11px 17px;
+}
+.question {
+  padding: 20px;
+}
+.question h2,
+.answers h2 {
+  color: var(--muted);
+  font-size: 13px;
+}
+.question p {
+  font:
+    500 clamp(21px, 2.2vw, 32px) / 1.24 "Baskervville",
+    Georgia,
+    serif;
+  margin: 10px 0 18px;
+  letter-spacing: -0.02em;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+button {
+  cursor: pointer;
+  padding: 10px 14px;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid #b5c4bb;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+button:hover:not(:disabled) {
+  background: #e8efe8;
+}
+.primary {
+  background: var(--green);
+  border-color: var(--green);
+  color: white;
+}
+.primary:hover:not(:disabled) {
+  background: #02493f;
+}
+.primary span {
+  font-size: 11px;
+  margin-right: 4px;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+:focus-visible {
+  outline: 3px solid #ca7137;
+  outline-offset: 3px;
+}
+#status {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 13px;
+  line-height: 1.45;
+}
+#status[data-state="running"]::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 7px;
+  border-radius: 50%;
+  background: #087668;
+}
+#status[data-state="failed"] {
+  color: #9b381c;
+}
+.answers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.answers > div {
+  padding: 16px 18px;
+}
+.answers > div:nth-child(2) {
+  border-left: 1px solid var(--line);
+  background: #edf4ed;
+}
+.answers h2 span {
+  font-size: 11px;
+  margin-left: 4px;
+  color: #738781;
+}
+.answers strong {
+  font:
+    500 clamp(23px, 2.6vw, 36px) / 1.25 Georgia,
+    serif;
+  display: block;
+  margin-top: 7px;
+  overflow-wrap: anywhere;
+}
+.answers p {
+  margin: 0;
+  padding: 12px 18px;
+  grid-column: 1/-1;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+}
+#trace {
+  padding: 0 18px;
+}
+.event {
+  padding: 15px 0;
+}
+.event + .event {
+  border-top: 1px solid var(--line);
+}
+.event h3 {
+  font-size: 15px;
+  margin: 0;
+}
+.event p,
+.empty,
+details {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 6px 0;
+}
+.empty {
+  padding: 11px 0;
+}
+.eventhead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+}
+.locate {
+  padding: 4px 7px;
+  font-size: 12px;
+}
+.crop-link {
+  display: block;
+  margin: 10px 0;
+}
+.crop {
+  border: 1px solid var(--line);
+  width: 100%;
+  max-height: 150px;
+  object-fit: contain;
+  background: white;
+  display: block;
+}
+details > summary {
+  cursor: pointer;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 220px;
+  overflow: auto;
+  font:
+    13px/1.45 ui-monospace,
+    monospace;
+}
+.event ul {
+  padding-left: 19px;
+  margin: 8px 0;
+  font-size: 14px;
+}
+.event li {
+  margin: 5px 0;
+}
+.event b {
+  font-weight: 650;
+}
+.benchmark {
+  margin-top: 22px;
+  border-top: 1px solid #bac9bf;
+  padding-top: 16px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+#scores {
+  display: flex;
+  gap: 10px 22px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 13px;
+}
+#scores strong {
+  color: var(--ink);
+  margin-left: 4px;
+}
+@media (min-width: 900px) {
+  .document {
+    position: sticky;
+    top: 12px;
+  }
+}
+@media (max-width: 799px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+  .intro {
+    display: grid;
+    gap: 16px;
+  }
+  .document {
+    grid-row: 2;
+  }
+  .right {
+    display: contents;
+  }
+  .question {
+    grid-row: 1;
+  }
+  .answers {
+    grid-row: 3;
+  }
+  .evidence {
+    grid-row: 4;
+  }
+  .mast {
+    padding: 10px 18px;
+  }
+  .model {
+    font-size: 11px;
+  }
+  .brand {
+    font-size: 14px;
+  }
+  .intro label {
+    max-width: 100%;
+  }
+  main {
+    padding-top: 21px;
+  }
+  .model {
+    max-width: 120px;
+    text-align: right;
+  }
+}

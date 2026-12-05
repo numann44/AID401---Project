@@ -1,0 +1,24 @@
+{
+  "question_id": "6a975fc1177a270b3c97d52577eafef7",
+  "document_id": "5234f98bb83149f43344086a551cb9b2",
+  "page": 1,
+  "image_path": "data/examples/5234f98bb83149f43344086a551cb9b2.png",
+  "question": "What were the amount of contract assets in 2019?",
+  "raw": "{\n  \"working\": \"Read the row 'Contract assets' under 'Other non-current assets' for the column '2019'.\",\n  \"answer\": 37.8,\n  \"scale\": \"\"\n}",
+  "prediction": [
+    "37.8",
+    ""
+  ],
+  "status": "answered",
+  "calls": 1,
+  "seconds": 30.831,
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 2054,
+    "total_tokens": 2106,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

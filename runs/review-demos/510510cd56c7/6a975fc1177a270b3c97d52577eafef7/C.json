@@ -1,0 +1,37 @@
+{
+  "question_id": "6a975fc1177a270b3c97d52577eafef7",
+  "document_id": "5234f98bb83149f43344086a551cb9b2",
+  "page": 1,
+  "image_path": "data/examples/5234f98bb83149f43344086a551cb9b2.png",
+  "question": "What were the amount of contract assets in 2019?",
+  "prediction": [
+    "37.8",
+    "million"
+  ],
+  "draft": [
+    "37.8",
+    ""
+  ],
+  "answer_source": "source_review",
+  "status": "answered",
+  "stop_reason": "accepted",
+  "calls": 3,
+  "seconds": 69.366,
+  "tools_used": 2,
+  "steps": [
+    {
+      "record": "runs/review-demos/510510cd56c7/6a975fc1177a270b3c97d52577eafef7/traces/6a975fc1177a270b3c97d52577eafef7/first.json",
+      "kind": "plan_crop_ocr",
+      "calls": 1,
+      "tools": 2,
+      "seconds": 5.467
+    },
+    {
+      "record": "runs/review-demos/510510cd56c7/6a975fc1177a270b3c97d52577eafef7/traces/6a975fc1177a270b3c97d52577eafef7/review1.json",
+      "kind": "review",
+      "calls": 1,
+      "tools": 0,
+      "seconds": 33.068
+    }
+  ]
+}
